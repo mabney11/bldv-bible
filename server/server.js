@@ -12996,6 +12996,7 @@ const nameCard = (n, vmap) => {
     return {
         slug: n.slug, sn: n.sn, name: n.name, english: n.english, paleo: n.paleo, letters: n.letters, meaning: n.meaning || '',
         explained: n.explained, king: n.king, ot: n.ot, more: n.more, score: n.score,
+        rank: Number.isFinite(n.rank) ? n.rank : null,   // the page re-sorts by it (names.json `rank`: Jesus first)
         common: (n.common || []).map(c => c.name).length ? n.common.map(c => c.name) : n.kjv,
         origin: o ? { ref: o.ref, label: v?.label || o.ref, first: !!o.first, marks: o.marks, reader: v?.reader || null, text: (v?.verses || []).map(x => x.text).join(' ') } : null,
     };
