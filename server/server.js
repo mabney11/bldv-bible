@@ -4371,6 +4371,12 @@ function canonicalizeRootSurface(rawPaleo, sn, snRenumber) {
             const canonical = getCanonicalRoot(normSn, entry.raw_root) || entry.raw_root;
             return canonical + rawPaleo.slice(entry.raw_root.length);
         }
+        // Optional stem splice for inflected forms that do not start with the whole
+        // old root (H1330 virgin: 𐤁𐤕𐤅𐤋𐤕 / 𐤁𐤕𐤅𐤋𐤅𐤕 -> 𐤁𐤍𐤕𐤅𐤋𐤕 / 𐤁𐤍𐤕𐤅𐤋𐤅𐤕).
+        const st = entry.surface_stem;
+        if (st && st.from && st.to && rawPaleo.startsWith(st.from) && !rawPaleo.startsWith(st.to)) {
+            return st.to + rawPaleo.slice(st.from.length);
+        }
     }
     return rawPaleo;
 }
