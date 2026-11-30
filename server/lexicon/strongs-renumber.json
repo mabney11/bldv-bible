@@ -21,5 +21,21 @@
             "daughter",
             "daughters"
         ]
+    },
+    "H1330": {
+        "to": "H1151b",
+        "reason": "H1330 (virgin, betulah) follows the H1323 daughter fix: fieldy, 2026-11-30: \"make 'virgin' into Banaththawalah instead of Bathawalah -- following the same theme of the bath->banath (daughter) fix\". Root carries the nun restored (𐤁𐤍𐤕𐤅𐤋𐤄, Banathawalah) and is renumbered H1151b so it sits right after Banath (H1151a) in the ban-/𐤁𐤍- family. surface_stem splices the stem in forms that do not start with the whole old root (𐤁𐤕𐤅𐤋𐤕, 𐤁𐤕𐤅𐤋𐤅𐤕).",
+        "date": "2026-11-30",
+        "raw_root": "𐤁𐤕𐤅𐤋𐤄",
+        "surface_stem": {
+            "from": "𐤁𐤕𐤅𐤋",
+            "to": "𐤁𐤍𐤕𐤅𐤋"
+        },
+        "gloss_words": [
+            "virgin",
+            "virgins",
+            "maiden",
+            "maidens"
+        ]
     }
 }
