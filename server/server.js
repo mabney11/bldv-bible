@@ -4367,15 +4367,16 @@ function canonicalizeRootSurface(rawPaleo, sn, snRenumber) {
     for (const entry of Object.values(snRenumber)) {
         if (!entry || !entry.to || !entry.raw_root) continue;
         if (('H' + String(entry.to).replace(/^H+/, '')) !== normSn) continue;
-        if (rawPaleo.startsWith(entry.raw_root)) {
-            const canonical = getCanonicalRoot(normSn, entry.raw_root) || entry.raw_root;
-            return canonical + rawPaleo.slice(entry.raw_root.length);
-        }
-        // Optional stem splice for inflected forms that do not start with the whole
-        // old root (H1330 virgin: 𐤁𐤕𐤅𐤋𐤕 / 𐤁𐤕𐤅𐤋𐤅𐤕 -> 𐤁𐤍𐤕𐤅𐤋𐤕 / 𐤁𐤍𐤕𐤅𐤋𐤅𐤕).
+        // Optional stem splice, checked first: only the stem's letters change and every
+        // other letter of the word stays (H1330 virgin 𐤁𐤕𐤅𐤋𐤕 -> 𐤁𐤍𐤕𐤅𐤋𐤕; H1331 virginity,
+        // whose root is the stem 𐤁𐤍𐤕𐤅𐤋, 𐤁𐤕𐤅𐤋𐤉𐤌 -> 𐤁𐤍𐤕𐤅𐤋𐤉𐤌 — the raw_root swap would drop 𐤉𐤌).
         const st = entry.surface_stem;
         if (st && st.from && st.to && rawPaleo.startsWith(st.from) && !rawPaleo.startsWith(st.to)) {
             return st.to + rawPaleo.slice(st.from.length);
+        }
+        if (rawPaleo.startsWith(entry.raw_root)) {
+            const canonical = getCanonicalRoot(normSn, entry.raw_root) || entry.raw_root;
+            return canonical + rawPaleo.slice(entry.raw_root.length);
         }
     }
     return rawPaleo;
