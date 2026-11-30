@@ -37,5 +37,18 @@
             "maiden",
             "maidens"
         ]
+    },
+    "H1331": {
+        "to": "H1151c",
+        "reason": "H1331 (virginity, betulim, masculine plural of H1330) follows H1330 -> H1151b: fieldy, 2026-11-30, yes to the same nun-restored spelling. Root 𐤁𐤍𐤕𐤅𐤋𐤉𐤌 (Banathawalayam), renumbered H1151c so it sorts right after Banathawalah (H1151b).",
+        "date": "2026-11-30",
+        "raw_root": "𐤁𐤕𐤅𐤋𐤉𐤌",
+        "surface_stem": {
+            "from": "𐤁𐤕𐤅𐤋",
+            "to": "𐤁𐤍𐤕𐤅𐤋"
+        },
+        "gloss_words": [
+            "virginity"
+        ]
     }
 }
