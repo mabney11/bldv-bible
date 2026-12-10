@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { getAdminStatus } from '../lib/localOverlay.js';
 import { apiAdminGetLexiconFile, apiAdminSaveLexiconFile } from '../lib/api.js';
 import './RootAdminEdit.css';
+import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 
 // Admin-only: set the lexicon value of a non-Hebrew word (Greek / Ge'ez / Latin /
 // Syriac) straight from its surface page. `file` and `lexKey` come from
@@ -57,8 +58,8 @@ export default function LexiconSurfaceEdit({ file, lexKey, current, onSaved }) {
 
   return (
     <span className="rae">
-      <button type="button" className="rae-toggle" onClick={() => setOpen(o => !o)} title="Set this word's lexicon value (admin)">
-        {open ? '✕' : '✎ set value'}
+      <button type="button" className={`rae-toggle ${open ? 'x-close-btn' : ''}`} onClick={() => setOpen(o => !o)} title="Set this word's lexicon value (admin)">
+        {open ? <CloseLabel /> : '✎ set value'}
       </button>
       {open && (
         <div className="rae-panel">
@@ -66,7 +67,7 @@ export default function LexiconSurfaceEdit({ file, lexKey, current, onSaved }) {
                     onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); save(); } }}
                     placeholder="Value…" autoFocus />
           <div className="rae-btns">
-            <button type="button" className="rae-btn" disabled={busy} onClick={save}>
+            <button type="button" className="rae-btn rae-btn-blue" disabled={busy} onClick={save}>
               {busy ? 'Saving…' : 'Save value'}
               <small>{file} · <span dir="ltr" className="rae-key">{lexKey}</span> · {existing !== undefined ? `now “${existing}”` : 'not set'}</small>
             </button>

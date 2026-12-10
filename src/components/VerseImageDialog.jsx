@@ -15,6 +15,7 @@ import '@fontsource/alegreya/600.css';
 import '@fontsource/alegreya/800.css';
 import '@fontsource/ysabeau/800.css';
 import './VerseImageDialog.css';
+import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 
 const PREF_KEY = 'verse-card-prefs';
 const GLOSSES = [
@@ -111,7 +112,7 @@ export default function VerseImageDialog({ open, onClose, bookName, chapter, ver
       <div className="vi-dialog" role="dialog" aria-label={`Image of ${bookName} ${chapter}:${verse}`} onClick={e => e.stopPropagation()}>
         <div className="vi-head">
           <span className="vi-title">Verse image</span>
-          <button className="vi-close" onClick={onClose} aria-label="Close">×</button>
+          <button className="vi-close x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
         </div>
         <div className="vi-preview">
           <canvas ref={canvasRef} className="vi-canvas" />

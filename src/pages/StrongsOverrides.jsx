@@ -12,6 +12,7 @@ import {
 } from '../lib/api.js';
 import { usePageTitle, pageTitle } from '../hooks/usePageTitle.js';
 import './StrongsOverrides.css';
+import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
 // /admin/strongs-overrides — browse to a verse by NAME (book/chapter/verse
 // dropdowns, same component the reader uses — nobody should have to know a
@@ -303,7 +304,7 @@ export default function StrongsOverrides() {
                           value={p.gloss} onChange={e => updatePart(i, 'gloss', e.target.value)}
                         />
                         {formParts.length > 2 && (
-                          <button className="so-part-del" onClick={() => removePart(i)} aria-label="Remove part">✕</button>
+                          <button className="so-part-del x-remove-btn" onClick={() => removePart(i)} aria-label="Remove part"><RemoveMark /></button>
                         )}
                       </div>
                     ))}
@@ -344,7 +345,7 @@ export default function StrongsOverrides() {
                   : o.strongs}
               </span>
               <span className="so-list-note">{o.note}</span>
-              <button className="so-list-del" onClick={() => removeOverride(o.key)} aria-label="Remove">✕</button>
+              <button className="so-list-del x-remove-btn" onClick={() => removeOverride(o.key)} aria-label="Remove"><RemoveMark /></button>
             </div>
           ))}
         </div>

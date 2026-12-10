@@ -24,3 +24,30 @@
 .aae-add { align-self: flex-start; }
 .aae-lbl { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--text3); }
 .aae-lbl .rae-input { font-size: 15px; }
+
+/* Save buttons by colour (fieldy, 2026-12-10): built-from / other saves blue, main root value green, homograph gold */
+.rae-btn-blue  { background: #2f6fd6; border-color: #2f6fd6; color: #fff; }
+.rae-btn-green { background: #2e9e57; border-color: #2e9e57; color: #fff; }
+.rae-btn-gold  { background: var(--gold, #d4a640); border-color: var(--gold, #d4a640); color: #1b1408; }
+.rae-btn-blue small, .rae-btn-green small { color: rgba(255, 255, 255, .8); }
+.rae-btn-gold small { color: rgba(27, 20, 8, .75); }
+.rae-btn-blue:hover:not(:disabled), .rae-btn-green:hover:not(:disabled), .rae-btn-gold:hover:not(:disabled) { filter: brightness(1.08); border-color: transparent; }
+
+/* Built-from editor rows stay inside the card on every width */
+.rae-panel, .aae-panel { width: 100%; box-sizing: border-box; min-width: 0; }
+.aae-part .rae-input { min-width: 0; }
+.aae-mini { flex: 0 0 auto; min-width: 30px; height: 32px; }
+.aae-del { padding: 4px 8px; }
+@media (max-width: 640px) {
+  /* phone: one part = a small card — number + spelling on the first line, the gloss on its own line,
+     then the move / remove buttons */
+  .aae-part {
+    flex-wrap: wrap; gap: 6px; padding: 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg2);
+  }
+  .aae-sn { flex: 0 0 84px; }
+  .aae-tr { flex: 1 1 120px; }
+  .aae-gl { flex: 1 1 100%; order: 3; }
+  .aae-part .aae-mini { order: 4; }
+  .aae-part .aae-del { margin-left: auto; }
+  .rae-btn { flex: 1 1 100%; }
+}

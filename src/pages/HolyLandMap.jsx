@@ -83,6 +83,7 @@ import levantBase from '../lib/models/levant-base.json';
 import worldLand from '../lib/models/world-land.json';
 import terrain from '../lib/models/terrain-climate.json';
 import { novelNodes } from '../components/NovelText.jsx';
+import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
 const OFM_STYLE_URL = 'https://tiles.openfreemap.org/styles/liberty';
 const DEM_TILES = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
@@ -1253,7 +1254,7 @@ export default function HolyLandMap() {
             <HolyInset ez={ez} selId={sel?.kind === 'holy' ? sel.entry.id : null} onPlot={(h) => selectRegion('holy', h)} onTitle={zoomHoly} />
           </div>
           {!panelOpen && <button type="button" className="hl-panel-show" onClick={() => setPanelOpen(true)} title="Show the panel">☰ Detailed Look · Cities · Peoples</button>}
-          {panelOpen && <button type="button" className="hl-sheet-x hl-sheet-x-float" onClick={() => setPanelOpen(false)} aria-label="Close the panel">Map ×</button>}
+          {panelOpen && <button type="button" className="hl-sheet-x hl-sheet-x-float x-close-btn" onClick={() => setPanelOpen(false)} aria-label="Close the panel"><CloseLabel /></button>}
           {/* ⚙ beside the zoom buttons: the everyday toggles, reachable without opening the panel */}
           <div className={`hl-gear${gearOpen ? ' open' : ''}`}>
             <button type="button" className="hl-gear-btn" onClick={() => setGearOpen((v) => !v)} title="Map settings" aria-expanded={gearOpen} aria-label="Map settings">⚙</button>
@@ -1748,7 +1749,7 @@ function Detail({ sel, ez, pin, onPin, onUnpin, onClose, onCity, onRegion, onFit
     const today = c.kind !== 'modern' ? ((tw && tw.rel === 'same' ? tw.modern.country : null) || countryName(countryOf(c))) : null;
     return (
       <div className={`hl-detail${c.id === KEY_CITY ? ' key' : ''}`}>
-        <button type="button" className="hl-detail-x" onClick={onClose} aria-label="Close">×</button>
+        <button type="button" className="hl-detail-x x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
         {c.kind !== 'modern' ? (
           <>
             <div className="hl-detail-paleo" dir="rtl">{c.paleo}</div>
@@ -1791,7 +1792,7 @@ function Detail({ sel, ez, pin, onPin, onUnpin, onClose, onCity, onRegion, onFit
     const color = sel.kind === 'holy' ? HOLY_KIND_STYLE[e.kind].color : TRIBE_COLORS[e.tribe];
     return (
       <div className="hl-detail">
-        <button type="button" className="hl-detail-x" onClick={onClose} aria-label="Close">×</button>
+        <button type="button" className="hl-detail-x x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
         <div className="hl-detail-name"><i className="hl-detail-sw" style={{ background: color }} /> {tribeDisplayName(e.name, e.tribe)} {e.tribe && <span className="hl-detail-paleo-inline" dir="rtl">{TRIBE_PALEO[e.tribe]}</span>}</div>
         {e.he && <div className="hl-detail-paleo" dir="rtl">{e.he}</div>}
         <div className="hl-detail-ref">{sel.kind === 'joshua' ? 'Joshua allotment' : 'Ezekiel — millennial allotment'}</div>
@@ -1812,7 +1813,7 @@ function Detail({ sel, ez, pin, onPin, onUnpin, onClose, onCity, onRegion, onFit
     const e = sel.entry;
     return (
       <div className="hl-detail hl-detail-wl">
-        <button type="button" className="hl-detail-x" onClick={onClose} aria-label="Close">×</button>
+        <button type="button" className="hl-detail-x x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
         <div className="hl-detail-name hl-detail-name-m"><i className="hl-detail-sw" style={{ background: e.color }} /> {e.name}</div>
         <div className="hl-detail-ref">Worldly allotment · {WORLDLY_KIND[e.kind]} — today's lines, for context</div>
         <p className="hl-detail-note"><b>{e.status}.</b>{e.note ? ` ${e.note}` : ''}</p>
@@ -1831,7 +1832,7 @@ function Detail({ sel, ez, pin, onPin, onUnpin, onClose, onCity, onRegion, onFit
     const w = sel.water;
     return (
       <div className="hl-detail hl-detail-water">
-        <button type="button" className="hl-detail-x" onClick={onClose} aria-label="Close">×</button>
+        <button type="button" className="hl-detail-x x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
         <div className="hl-detail-paleo" dir="rtl">{w.paleo}</div>
         <div className="hl-detail-name">{w.tr} <em>{w.en}</em></div>
         <div className="hl-detail-ref">{w.base === 'sea' || w.base === 'Dead Sea' || w.base === 'Sea of Galilee' ? 'Sea' : 'River'}</div>
@@ -1847,7 +1848,7 @@ function Detail({ sel, ez, pin, onPin, onUnpin, onClose, onCity, onRegion, onFit
   // Plain point
   return (
     <div className="hl-detail">
-      <button type="button" className="hl-detail-x" onClick={onClose} aria-label="Close">×</button>
+      <button type="button" className="hl-detail-x x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
       <div className="hl-detail-name">This spot</div>
       <div className="hl-detail-ref">{fmtLonLat(sel.lonLat)}</div>
       <AllotmentLines joshua={sel.joshua} ezekiel={sel.ezekiel} today={sel.today} />

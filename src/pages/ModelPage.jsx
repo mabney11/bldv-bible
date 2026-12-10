@@ -30,6 +30,7 @@ import { usePlayer, SpeedControl, Section, WordRow, ModelPassage, Caption, PaceS
 import ModelSheet from '../components/ModelSheet.jsx';
 import { STORY_ICONS } from '../components/ModelStories.jsx';
 import './Temple.css';
+import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
 const ModelScene = lazy(() => import('../components/ModelScene.jsx'));
 
@@ -56,7 +57,7 @@ function Card({ model, id, mode, onClose, onPick }) {
           <div className="st-card-h">
             <div className="st-detail-sub"><Glossed text={GROUPS[item.group]} /> · {item.refs}</div>
             <h2 className="st-card-title"><Glossed text={item.title} /></h2>
-            <button type="button" className="st-card-x" onClick={onClose} aria-label="Close">×</button>
+            <button type="button" className="st-card-x x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
           </div>
           <div className="st-words">
             {item.words.map((k) => WORDS[k] && <WordRow key={k} w={WORDS[k]} />)}
@@ -322,7 +323,7 @@ export default function ModelPage({ model }) {
 
         <aside className={`st-panel${sheetOpen ? ' open' : ''}`} ref={panelRef}>
           <div className="st-sheet-bar" onPointerDown={onGripDown} onPointerMove={onGripMove} onPointerUp={onGripUp} onPointerCancel={onGripUp}>
-            <span className="st-sheet-grip" /><button type="button" className="st-sheet-x" onClick={() => setSheetOpen(false)}>Model ×</button>
+            <span className="st-sheet-grip" /><button type="button" className="st-sheet-x x-close-btn" onClick={() => setSheetOpen(false)} aria-label="Close the panel"><CloseLabel /></button>
           </div>
           <Card model={model} id={sel} mode={mode} onClose={() => select(null)} onPick={select} />
         </aside>

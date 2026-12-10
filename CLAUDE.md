@@ -61,6 +61,18 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## CLOSE IS "𐤎𐤂𐤓 (close)", REMOVE IS A RED MINUS — and the admin save buttons by colour (2026-12-10)
+fieldy: "clear differentiators for 'close' vs 'remove' — lets not use a 'x' but a red minus for removing and close dialogues
+have '𐤎𐤂𐤓 (close)'". components/CloseRemove.jsx (CloseLabel, RemoveMark) + styles/close-remove.css (global; the button
+takes x-close-btn / x-remove-btn). Swept: the four admin editors' toggles (built from, set value ×2, edit name), every
+dialog / card / sheet close (search results, verse image, root card, display panel, divine titles, translit guide, Gloss
+Studio, Hebrew Viewer search, Holy Land map cards + panel, model / statue / globe cards and sheets, Reader sheets, Multi
+Viewer, Studio chapter view) and every remove (built-from part, name echo, Studio word link, Strong's override parts/rows).
+NOT changed: input "clear" ✕ (Lexicon/Models/Search/Hebrew Viewer), "✕ all" filters, presentation-mode exit, the Studio's
+mobile ☰/✕ toggle, × as "times". A NEW close or remove uses these two. Save colours (RootAdminEdit.css): blue = built
+from / name / surface value, gold = homograph (now FIRST — "i anticipate setting way more homographs"), green = main root.
+Built-from rows wrap into small cards under 640px (the gloss field had no room on a phone).
+
 ## THE HEBREW CARRIES ITS OWN PUNCTUATION AND QUOTES — heb-punct pass (2026-11-30)
 fieldy: "I want my hebrew transliterated text to have appropriate punctuation marks and quotation marks … these hebrew quotes
 to be my source of truth so I can look at them when making translations into english. Every quote, if someone is saying it,

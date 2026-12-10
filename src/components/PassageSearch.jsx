@@ -9,6 +9,7 @@ import { apiReaderSearch } from '../lib/api.js';
 import { chapterName } from '../lib/bookName.js';
 import NovelText from './NovelText.jsx';
 import './PassageSearch.css';
+import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -98,7 +99,7 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
             <>
               <div className="ps-head">
                 <span>{res.results.length ? `${res.results.length} verse${res.results.length === 1 ? '' : 's'}` : 'No verses found'}</span>
-                <button type="button" className="ps-x" onClick={close} aria-label="Close">✕</button>
+                <button type="button" className="ps-x x-close-btn" onClick={close} aria-label="Close"><CloseLabel /></button>
               </div>
               {res.chapters?.map(c => (
                 <button type="button" key={`c${c.book_id}-${c.chapter}`} className="ps-chapter" onClick={() => { close(); goChapter(c.book_id, c.chapter); }}>
@@ -124,7 +125,7 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
             <>
               <div className="ps-head">
                 <span>{res.total ? `${res.total.toLocaleString()} verse${res.total === 1 ? '' : 's'} with “${res.q}”` : `No verse has “${res.q}”`}</span>
-                <button type="button" className="ps-x" onClick={close} aria-label="Close">✕</button>
+                <button type="button" className="ps-x x-close-btn" onClick={close} aria-label="Close"><CloseLabel /></button>
               </div>
               {res.books?.length > 1 && (
                 <div className="ps-books">{res.books.slice(0, 40).map(b => (

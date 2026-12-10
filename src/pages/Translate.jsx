@@ -32,6 +32,7 @@ import { BOOK_NAMES } from '../lib/books.js';
 import { buildBookSlugs, resolveBookParam, bookToParam, parallelHref } from '../lib/bookSlug.js';
 import { usePageTitle, formatRef } from '../hooks/usePageTitle.js';
 import './Translate.css';
+import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
 // Util — JSON-parse-with-fallback
 const parseJ = (v, fb) => Array.isArray(v) ? v : (() => { try { return JSON.parse(v); } catch { return fb; } })();
@@ -2546,7 +2547,7 @@ export default function Translate() {
                                   ? <span className="tr-elink-heb"
                                           dangerouslySetInnerHTML={{ __html: paleoToSVG(hebText, '18px') }} />
                                   : <span className="tr-elink-heb" dir={langMeta.dir}>{hebText}</span>}
-                                <button className="tr-elink-del" onClick={() => deleteLink(l.id)} title="Delete">✕</button>
+                                <button className="tr-elink-del x-remove-btn" onClick={() => deleteLink(l.id)} title="Delete" aria-label="Delete"><RemoveMark /></button>
                               </div>
                             );
                           })}
@@ -2642,7 +2643,7 @@ export default function Translate() {
                 <button className={`tr-vlayout-btn ${chvLayout === 'english' ? 'active' : ''}`}
                         onClick={() => setChvLayout('english')}>English Only</button>
               </div>
-              <button className="tr-txt-btn" onClick={() => setChvOpen(false)}>✕ Close</button>
+              <button className="tr-txt-btn x-close-btn" onClick={() => setChvOpen(false)}><CloseLabel /></button>
             </div>
             <div className="tr-chv-verses">
               {!chvData ? <div className="tr-loading">Loading chapter…</div> :

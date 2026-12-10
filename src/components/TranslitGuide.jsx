@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { TRANSLIT_DATA } from '../lib/tokenLabels.js';
 import './TranslitGuide.css';
+import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 
 export default function TranslitGuide({ open, onClose }) {
   useEffect(() => {
@@ -14,7 +15,7 @@ export default function TranslitGuide({ open, onClose }) {
   return (
     <div className="tc-overlay" onClick={onClose}>
       <div className="tc-card" onClick={e => e.stopPropagation()}>
-        <button className="tc-close" onClick={onClose} aria-label="Close">✕</button>
+        <button className="tc-close x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
         <h2>Transliteration Guide</h2>
         <p className="tc-sub">
           Each letter has two sounds: <strong>med</strong> (middle of a word) and

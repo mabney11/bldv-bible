@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { getAdminStatus } from '../lib/localOverlay.js';
 import { apiAdminGetLexiconFile, apiAdminSaveLexiconFile, apiAdminLexiconSnIndex } from '../lib/api.js';
 import './RootAdminEdit.css';
+import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 
 // Admin-only: set the value for the root being viewed — either as the root's
 // main lexicon value (lexicon.json, key = the root's letters) or as a
@@ -60,20 +61,21 @@ export default function RootAdminEdit({ root, sn, current, onSaved }) {
   const hKey = existing.homoKey || `${letters}_${sn}`;
   return (
     <span className="rae">
-      <button type="button" className="rae-toggle" onClick={() => setOpen(o => !o)} title="Set this root's value (admin)">
-        {open ? '✕' : '✎ set value'}
+      <button type="button" className={`rae-toggle ${open ? 'x-close-btn' : ''}`} onClick={() => setOpen(o => !o)} title="Set this root's value (admin)">
+        {open ? <CloseLabel /> : '✎ set value'}
       </button>
       {open && (
         <div className="rae-panel">
           <textarea className="rae-input" rows={2} value={text} onChange={e => setText(e.target.value)} placeholder="Value…" autoFocus />
           <div className="rae-btns">
-            <button type="button" className="rae-btn" disabled={!!busy} onClick={() => save('lexicon.json', letters)}>
-              {busy === 'lexicon.json' ? 'Saving…' : 'Set as main root value'}
-              <small>lexicon.json · {existing.lex !== undefined ? `now “${existing.lex}”` : 'not set'}</small>
-            </button>
-            <button type="button" className="rae-btn" disabled={!!busy} onClick={() => save('homographs.json', hKey)}>
+            {/* homograph first — fieldy sets far more of those (2026-12-10) */}
+            <button type="button" className="rae-btn rae-btn-gold" disabled={!!busy} onClick={() => save('homographs.json', hKey)}>
               {busy === 'homographs.json' ? 'Saving…' : `Set as homograph value (${sn})`}
               <small>homographs.json · <span dir="ltr" className="rae-key">{hKey}</span> · {existing.homo !== undefined ? `now “${existing.homo}”` : 'not set'}</small>
+            </button>
+            <button type="button" className="rae-btn rae-btn-green" disabled={!!busy} onClick={() => save('lexicon.json', letters)}>
+              {busy === 'lexicon.json' ? 'Saving…' : 'Set as main root value'}
+              <small>lexicon.json · {existing.lex !== undefined ? `now “${existing.lex}”` : 'not set'}</small>
             </button>
           </div>
           {msg && <div className={msg.err ? 'rae-err' : 'rae-ok'}>{msg.err || msg.ok}</div>}

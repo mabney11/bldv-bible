@@ -33,6 +33,7 @@ import {
   phaseAt, selectableAt, pieceById, ALL_REFS, PASSAGE, pieceForWord,
 } from '../lib/models/statue.js';
 import '../components/ModelPage.css';
+import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
 const StatueScene = lazy(() => import('../components/StatueScene.jsx'));
 
@@ -135,7 +136,7 @@ function Card({ id, selectable, ended, onClose, onPick }) {
           <div className="st-card-h">
             <div className="st-detail-sub">{isStone ? 'The aban (stone)' : `Piece ${item.order} of 5 · ${WORDS[item.materialWord].translit.toLowerCase()} (${WORDS[item.materialWord].en})`}</div>
             <h2 className="st-card-title"><Glossed text={item.title} /></h2>
-            <button type="button" className="st-card-x" onClick={onClose} aria-label="Close">×</button>
+            <button type="button" className="st-card-x x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
           </div>
           <div className="st-words">
             {[...new Set([...item.words, item.materialWord, ...(isStone ? ['yashapah', 'tawar', 'har', 'arach', 'rawach'] : [])])].map((k) => <Word key={k} k={k} />)}
@@ -317,7 +318,7 @@ export default function Statue() {
 
         <aside className={`st-panel${sheetOpen ? ' open' : ''}`} ref={panelRef}>
           <div className="st-sheet-bar" onPointerDown={onGripDown} onPointerMove={onGripMove} onPointerUp={onGripUp} onPointerCancel={onGripUp}>
-            <span className="st-sheet-grip" /><button type="button" className="st-sheet-x" onClick={() => { setSheetOpen(false); }}>Model ×</button>
+            <span className="st-sheet-grip" /><button type="button" className="st-sheet-x x-close-btn" onClick={() => { setSheetOpen(false); }} aria-label="Close the panel"><CloseLabel /></button>
           </div>
           <Card id={shownSel} selectable={selectable} ended={ended} onClose={() => select(null)} onPick={select} />
         </aside>

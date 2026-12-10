@@ -11,6 +11,7 @@ import WordBlock from '../components/WordBlock.jsx';
 import { usePageTitle, formatRef } from '../hooks/usePageTitle.js';
 import './GlossStudio.css';
 import { novelNodes } from '../components/NovelText.jsx';
+import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
 // /gloss-studio — 100%-curated-by-you lexicon dashboard, laid out like
 // Translation Studio (tr-shell's book/chapter/verse three-pane browser)
@@ -631,7 +632,7 @@ export default function GlossStudio() {
             <div className="gs-verses-panel">
               <div className="gs-verses-header">
                 <span>Verses using <span className={lang === 'heb' ? 'gs-missing-paleo' : 'gs-missing-generic'} dir={LANG_DIR[lang]}>{selectedRoot}</span></span>
-                <button className="gs-close-btn" onClick={closeRoot}>✕ Close</button>
+                <button className="gs-close-btn x-close-btn" onClick={closeRoot}><CloseLabel /></button>
               </div>
               {versesBusy && <div className="gs-loading">Loading verses…</div>}
               {!versesBusy && rootVerses.verses.map((v, vi) => <VerseDetailCard key={vi} v={v} missingSet={null} genericSource={genericSource} dir={LANG_DIR[lang]} />)}

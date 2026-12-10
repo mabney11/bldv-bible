@@ -30,6 +30,7 @@ const HV_SOURCE_PRIORITY = ['BHS', 'HEB', 'GEZ', 'SYR', 'LXX', 'LAT', 'GRC', 'EN
 const HV_PILL_LABEL = { BHS:'Hebrew', HEB:'Heb·extra', GEZ:"Ge'ez", SYR:'Syriac', LXX:'Greek', LAT:'Latin', ENG:'English' };
 const hvPickSource = (sources=[]) => HV_SOURCE_PRIORITY.find(s => sources.includes(s)) || sources[0] || null;
 import './HebrewViewer.css';
+import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // MAIN PAGE
@@ -707,7 +708,7 @@ function SearchSection({ onClose }) {
         <button className="hv-search-btn" onClick={runSearch}>
           Search
         </button>
-        <button className="hv-search-close" onClick={onClose} aria-label="Close">✕</button>
+        <button className="hv-search-close x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
       </div>
       <div className="hv-paleo-kbd-wrap">
         <button className="hv-paleo-kbd-delete" onClick={backspace} aria-label="Backspace">⌦</button>

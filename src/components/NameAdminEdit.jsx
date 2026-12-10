@@ -9,6 +9,7 @@ import { useEffect, useState } from 'react';
 import { getAdminStatus } from '../lib/localOverlay.js';
 import { apiAdminGetLexiconFile, apiAdminSaveLexiconFile } from '../lib/api.js';
 import './RootAdminEdit.css';
+import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 
 const FILE = 'names.json';
 const blankEcho = () => ({ from: { name: '', paleo: '', gloss: '', sn: '' }, to: { name: '', paleo: '', gloss: '', sn: '' }, note: '' });
@@ -77,7 +78,7 @@ export default function NameAdminEdit({ sn, current, onSaved }) {
 
   return (
     <span className="rae aae nae">
-      <button type="button" className="rae-toggle" onClick={() => setOpen(o => !o)} title="Edit this name (admin)">{open ? '✕' : '✎ edit name'}</button>
+      <button type="button" className={`rae-toggle ${open ? 'x-close-btn' : ''}`} onClick={() => setOpen(o => !o)} title="Edit this name (admin)">{open ? <CloseLabel /> : '✎ edit name'}</button>
       {open && (
         <div className="rae-panel aae-panel">
           <label className="aae-lbl">Name translators wrote (shown large)
@@ -101,12 +102,12 @@ export default function NameAdminEdit({ sn, current, onSaved }) {
                 </div>
               ))}
               <input className="rae-input" value={x.note} placeholder="note (optional)" onChange={e => setEcho(i, null, 'note', e.target.value)} />
-              <button type="button" className="aae-mini" onClick={() => setEchoes(es => es.filter((_, j) => j !== i))}>✕ remove</button>
+              <button type="button" className="aae-mini x-remove-btn" onClick={() => setEchoes(es => es.filter((_, j) => j !== i))}><RemoveMark label="remove" /></button>
             </div>
           ))}
           <button type="button" className="aae-mini aae-add" onClick={() => setEchoes(es => [...es, blankEcho()])}>+ sound link</button>
           <div className="rae-btns">
-            <button type="button" className="rae-btn" disabled={busy} onClick={save}>{busy ? 'Saving…' : 'Save'}<small>{FILE} · {sn}</small></button>
+            <button type="button" className="rae-btn rae-btn-blue" disabled={busy} onClick={save}>{busy ? 'Saving…' : 'Save'}<small>{FILE} · {sn}</small></button>
             {has && <button type="button" className="rae-btn" disabled={busy} onClick={remove}>Remove what is written<small>back to the first-named verse</small></button>}
           </div>
           {msg && <div className={msg.err ? 'rae-err' : 'rae-ok'}>{msg.err || msg.ok}</div>}

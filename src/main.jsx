@@ -5,6 +5,7 @@ import App from './App.jsx';
 
 import './styles/tokens.css';
 import './styles/globals.css';
+import './styles/close-remove.css';
 import './lib/morphColors.css';
 import './components/WordBlock.css';
 

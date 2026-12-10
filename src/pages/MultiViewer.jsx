@@ -26,6 +26,7 @@ import BookChapterVerseSelects from '../components/BookChapterVerseSelects.jsx';
 import MultiWordBlock from '../components/MultiWordBlock.jsx';
 import WordBlock from '../components/WordBlock.jsx';
 import './MultiViewer.css';
+import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
 // Sources MultiViewer can render (GRC is reached only via the Works library).
 //
@@ -901,7 +902,7 @@ export default function MultiViewer() {
         <div className="rd-display-panel">
           <div className="rd-display-header">
             <span>Display</span>
-            <button onClick={() => setDisplayOpen(false)} aria-label="Close">✕</button>
+            <button className="x-close-btn" onClick={() => setDisplayOpen(false)} aria-label="Close"><CloseLabel /></button>
           </div>
           <SliderRow label="Word size"          storageKey="rd-paleo-size" cssVar="--paleo-size" min={18} max={64} def={32} suffix="px" />
           <SliderRow label="Translit + gloss"   storageKey="rd-sub-size"   cssVar="--sub-size"   min={9}  max={22} def={12} suffix="px" />
@@ -991,7 +992,7 @@ function DocPicker({ docs, currentDoc, onClose, onPick }) {
             onChange={e => setQ(e.target.value)}
             autoFocus
           />
-          <button onClick={onClose} aria-label="Close">✕</button>
+          <button className="x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
         </div>
         <div className="rd-doc-picker-body">
           {groups.map(g => (

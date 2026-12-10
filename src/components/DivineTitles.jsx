@@ -6,6 +6,7 @@ import { parallelHref } from '../lib/bookSlug.js';
 import WordBlock from './WordBlock.jsx';
 import './DivineTitles.css';
 import NovelText from './NovelText.jsx';
+import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 
 // Divine Titles tab (/lexicon-page?tab=divine) — every name and honorific title
 // of Yah, with every verse it occurs in across the whole corpus: BHS for the OT,
@@ -77,7 +78,7 @@ function VersePanel({ book, c, v, focusForms, titleId, onClose }) {
       <div className="dt-verse-h">
         <span className="dt-verse-ref">{chapterName(book.name)} {c}:{v}</span>
         <Link className="dt-verse-go" to={verseHref(book, c, v)}>Open verse →</Link>
-        <button className="dt-verse-x" onClick={onClose} aria-label="Close verse">✕</button>
+        <button className="dt-verse-x x-close-btn" onClick={onClose} aria-label="Close verse"><CloseLabel /></button>
       </div>
       {err && <div className="dt-msg">⚠ {err}</div>}
       {!data && !err && <div className="dt-msg"><span className="spin">◌</span> Loading verse…</div>}

@@ -1,0 +1,20 @@
+/* Close vs remove — components/CloseRemove.jsx. A close button reads "𐤎𐤂𐤓 (close)"; a remove button is a red minus.
+   The button classes override each dialog's own small round "×" button sizing so the words fit. */
+.x-close-btn {
+  width: auto !important; min-width: 0 !important; height: auto !important; min-height: 28px;
+  padding: 3px 10px !important; border-radius: 8px !important;
+  font-size: 13px !important; line-height: 1.2 !important; white-space: nowrap;
+  display: inline-flex !important; align-items: center; justify-content: center;
+}
+.x-close { display: inline-flex; align-items: baseline; gap: 4px; }
+.x-close-paleo { font-family: 'BLD Paleo', system-ui, sans-serif; font-weight: 700; font-size: 1.1em; unicode-bidi: isolate; }
+.x-close-en { opacity: .75; font-weight: 500; }
+
+.x-remove-btn {
+  display: inline-flex !important; align-items: center; justify-content: center; gap: 4px;
+  color: #e5484d !important; border-color: color-mix(in srgb, #e5484d 45%, transparent) !important;
+}
+.x-remove-btn:hover:not(:disabled) { background: color-mix(in srgb, #e5484d 14%, transparent) !important; border-color: #e5484d !important; }
+.x-remove { display: inline-flex; align-items: center; gap: 4px; }
+.x-remove-mark { color: #e5484d; font-weight: 800; font-size: 1.25em; line-height: 1; }
+.x-remove-label { color: inherit; }

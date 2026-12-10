@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { getAdminStatus } from '../lib/localOverlay.js';
 import { apiAdminGetLexiconFile, apiAdminSaveLexiconFile } from '../lib/api.js';
 import './RootAdminEdit.css';
+import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 
 // Admin-only: edit what a Strong's number is "Built from" — its parts (Strong's
 // number + gloss + optional spelling), the meaning sentence and the definition
@@ -85,8 +86,8 @@ export default function AnatomyAdminEdit({ sn, anatomy, onSaved }) {
 
   return (
     <span className="rae aae">
-      <button type="button" className="rae-toggle" onClick={() => setOpen(o => !o)} title="Edit what this number is built from (admin)">
-        {open ? '✕' : '✎ edit built from'}
+      <button type="button" className={`rae-toggle ${open ? 'x-close-btn' : ''}`} onClick={() => setOpen(o => !o)} title="Edit what this number is built from (admin)">
+        {open ? <CloseLabel /> : '✎ edit built from'}
       </button>
       {open && (
         <div className="rae-panel aae-panel">
@@ -97,7 +98,7 @@ export default function AnatomyAdminEdit({ sn, anatomy, onSaved }) {
               <input className="rae-input aae-gl" value={p.gloss} placeholder="gloss, e.g. My Father" onChange={e => setPart(i, 'gloss', e.target.value)} />
               <button type="button" className="aae-mini" onClick={() => move(i, -1)} disabled={i === 0} title="Move up">↑</button>
               <button type="button" className="aae-mini" onClick={() => move(i, 1)} disabled={i === parts.length - 1} title="Move down">↓</button>
-              <button type="button" className="aae-mini" onClick={() => setParts(ps => ps.filter((_, j) => j !== i))} title="Remove part">✕</button>
+              <button type="button" className="aae-mini aae-del x-remove-btn" onClick={() => setParts(ps => ps.filter((_, j) => j !== i))} title="Remove part" aria-label="Remove part"><RemoveMark /></button>
             </div>
           ))}
           <button type="button" className="aae-mini aae-add" onClick={() => setParts(ps => [...ps, blankPart()])}>+ part</button>
@@ -108,7 +109,7 @@ export default function AnatomyAdminEdit({ sn, anatomy, onSaved }) {
             <input className="rae-input" value={def} placeholder="Ab-Yadai, a son of Abaraham by Qatawarah" onChange={e => setDef(e.target.value)} />
           </label>
           <div className="rae-btns">
-            <button type="button" className="rae-btn" disabled={busy} onClick={save}>
+            <button type="button" className="rae-btn rae-btn-blue" disabled={busy} onClick={save}>
               {busy ? 'Saving…' : 'Save'}<small>{FILE} · {sn} · {curated ? 'curated' : 'dictionary now'}</small>
             </button>
             {curated && (

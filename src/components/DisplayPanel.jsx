@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { useIsMobile } from '../hooks/useIsMobile.js';
 import './DisplayPanel.css';
+import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 
 /**
  * DisplayPanel — context-sensitive settings popup.
@@ -63,7 +64,7 @@ export default function DisplayPanel({ open, onClose, title = 'Display', childre
           <div className="dp-handle" />
           <div className="dp-title-row">
             <span className="dp-title">{title}</span>
-            <button className="dp-close" onClick={onClose} aria-label="Close">✕</button>
+            <button className="dp-close x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
           </div>
           <div className="dp-body">{children}</div>
         </div>
@@ -75,7 +76,7 @@ export default function DisplayPanel({ open, onClose, title = 'Display', childre
     <div className="dp-floating" role="dialog" aria-label={title} ref={panelRef}>
       <div className="dp-title-row">
         <span className="dp-title">{title}</span>
-        <button className="dp-close" onClick={onClose} aria-label="Close">✕</button>
+        <button className="dp-close x-close-btn" onClick={onClose} aria-label="Close"><CloseLabel /></button>
       </div>
       <div className="dp-body">{children}</div>
     </div>

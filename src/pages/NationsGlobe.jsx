@@ -29,6 +29,7 @@ import { usePlayer, SpeedControl, Caption, PaceSelect, CanvasSubtitles, CanvasTi
 import { translitOf, labelAnchor } from '../lib/models/holyLand.js';
 import NATIONS from '../lib/models/nations.json';
 import './NationsGlobe.css';
+import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
 const SEA = '#7fa6c9', LAND = '#e6dcc6', GOLD = '#f5c070';
 const VIEW_IDS = Object.keys(NATIONS.views);
@@ -372,7 +373,7 @@ export default function NationsGlobe() {
             <div ref={mapEl} className="ng-map" />
             <CanvasTitle phase={phase} on={subs.on} playing={playing} scrubbed={scrubbed} />
             <CanvasSubtitles phase={phase} clock={clock} timeline={tl} on={subs.on} playing={playing} scrubbed={scrubbed} report={(r) => { player.subs.current = r; }} />
-            <button type="button" className="ng-panel-btn" onClick={() => setPanelOpen((o) => !o)}>{panelOpen ? (isNarrow() ? 'Map ×' : 'Hide names') : '☰ Names'}</button>
+            <button type="button" className="ng-panel-btn" onClick={() => setPanelOpen((o) => !o)}>{panelOpen ? (isNarrow() ? <CloseLabel /> : 'Hide names') : '☰ Names'}</button>
           </div>
           <div className="ng-playerbox">
             <div className="st-player">
@@ -401,7 +402,7 @@ export default function NationsGlobe() {
           <aside className="ng-panel">
             {sel ? (
               <div className="ng-card">
-                <button type="button" className="ng-card-x" onClick={() => setSelId(null)} aria-label="Close">×</button>
+                <button type="button" className="ng-card-x x-close-btn" onClick={() => setSelId(null)} aria-label="Close"><CloseLabel /></button>
                 <div className="ng-card-paleo" dir="rtl">{sel.paleo}</div>
                 <div className="ng-card-name"><i className="ng-sw" style={{ '--c': sel.color }} /> {sel.tr} <em>{sel.en}</em></div>
                 <div className="ng-card-sub">{sel.sn}{parent ? <> · son of <button type="button" className="ng-link" onClick={() => select(parent, true)}>{parent.tr}</button></> : null}</div>

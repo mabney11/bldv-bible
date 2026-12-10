@@ -64,6 +64,7 @@ import '@fontsource/opendyslexic/400.css';
 import '@fontsource/opendyslexic/700.css';
 import './Reader.css';
 import VersificationFooter from '../components/VersificationFooter.jsx';
+import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
 /**
  * Reader — the "pretty" reading surface for the average reader.
@@ -2650,7 +2651,7 @@ export default function Reader() {
                 <span className="rd-precept-ref">{chapterBookName} {chapter}:{preceptOpen}</span>
                 <span className="rd-precept-count">{precepts[preceptOpen].length}</span>
               </div>
-              <button className="rd-sheet-close" onClick={() => setPreceptOpen(null)} aria-label="Close">✕</button>
+              <button className="rd-sheet-close x-close-btn" onClick={() => setPreceptOpen(null)} aria-label="Close"><CloseLabel /></button>
             </div>
             <div className="rd-precept-body">
               <PreceptList items={precepts[preceptOpen]}
@@ -2677,7 +2678,7 @@ export default function Reader() {
             <div className="rd-sheet-head">
               <input className="rd-sheet-search" placeholder="Find a book…" value={bookQuery}
                      onChange={e => setBookQuery(e.target.value)} autoFocus />
-              <button className="rd-sheet-close" onClick={() => setNavOpen(false)} aria-label="Close">✕</button>
+              <button className="rd-sheet-close x-close-btn" onClick={() => setNavOpen(false)} aria-label="Close"><CloseLabel /></button>
             </div>
 
             <div className="rd-sheet-body">
