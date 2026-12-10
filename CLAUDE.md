@@ -61,6 +61,21 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## THE HEBREW CARRIES ITS OWN PUNCTUATION AND QUOTES — heb-punct pass (2026-11-30)
+fieldy: "I want my hebrew transliterated text to have appropriate punctuation marks and quotation marks … these hebrew quotes
+to be my source of truth so I can look at them when making translations into english. Every quote, if someone is saying it,
+it should be quoted correctly. Set it up to run in slices like the hebrew backfill." Full notes: server/heb-punct/README.md.
+- fieldy (same day): "im not looking to do this programatically. My texts will not change -- I want AI to correctly identify
+  where quotes should be" + names given are quoted too (Gen 1:5 “Yawam” / “Layalah”, 3:20 “Chawah”). So: AI reads each slice
+  and writes the HE line with marks — `GEN 1:3 | WaYaAmar Alahayam, “YaHayah Awar,” WaYaHayah-Awar.` Rules: heb-punct/GUIDE.md
+  (kept short on purpose). check.py only checks every verse is there with the words unchanged. ingest.py →
+  server/lexicon/heb-punctuation/<canon>.json (marks per token ordinal of the verse's own Hebrew). 1,098 slices / 52,644 verses.
+- server.js punctMarksFor / installPunctMarks: /api/tokens words get punctBefore / punctAfter (same segment mapping as the
+  divine marks; a store for another source is ignored). Read by mtime, nothing converted. Reader.jsx renderHebrewProseNodes +
+  renderHebrewWordCells draw `.hw-punct`; Translate.jsx shows a punctuated Hebrew reading line above Paleo Source.
+- Done: Genesis 1–4 (s0001, s0002), ingested. Tested: check.py (good + broken files), ingest, the server block in a harness
+  on the real store, esbuild. Not seen in a browser / on the live server.
+
 ## 𐤔𐤇𐤓𐤓 "SET FREE" = H2715a, AND THE CAUSATIVE 𐤔 STEM (Shaphel) IN ROOT STRIP (2026-11-24)
 fieldy, Romans 6:22 𐤌𐤔𐤇𐤓𐤓𐤉𐤌 read as 𐤔 "who" + Charar H2788 "parched". It is Mishnaic meshuchrarim "ones set free": participle
 𐤌 + causative stem 𐤔 + root 𐤇𐤓𐤓. His choices: a new number H2715a (like H3603a/H378a), the 𐤔 chip reads [Causing].

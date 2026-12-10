@@ -20,7 +20,7 @@ import {
 // up how I want") — same functions Reader.jsx renders the real page with,
 // so the preview matches exactly instead of approximating it. Also pulls in
 // Reader.css so the .rd-quote-* classes these produce actually render.
-import { sanitizeText, parseQuoteMarks, dissolveOverlongQuotes, sliceQuoteTree, renderQuoteTree } from './Reader.jsx';
+import { sanitizeText, parseQuoteMarks, dissolveOverlongQuotes, sliceQuoteTree, renderQuoteTree, renderHebrewProseNodes } from './Reader.jsx';
 import './Reader.css';
 import {
   getAdminStatus, refreshAdminStatus, mergeVerseWithLocal, getLocalVerse, saveLocalVerse, resetLocalVerse,
@@ -2151,6 +2151,11 @@ export default function Translate() {
                 <>
                   <section className="tr-paleo-viewer">
                     <div className="tr-section-label">{isBHS ? 'Paleo Source' : `${langMeta.label || lang} Source`}</div>
+                    {/* The Hebrew as the reader reads it, with its own punctuation and quotation marks
+                        (heb-punct pass) — fieldy's source of truth for who speaks and where a sentence ends. */}
+                    {isBHS && verseData?.displayBlocks?.some(b => b.punctBefore || b.punctAfter) && (
+                      <div className="rd-heb tr-heb-reading">{renderHebrewProseNodes(verseData.displayBlocks)}</div>
+                    )}
                     <div className="tr-paleo-tokens" dir={langMeta.dir}>
                       {isBHS
                         // Same component Parallel and the Hebrew Viewer render

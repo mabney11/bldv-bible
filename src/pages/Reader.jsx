@@ -921,16 +921,23 @@ const idOf = m => m.id ?? m.book_id ?? m.canon_id;
 // (they spell one word — "Ha" + "Ayash" -> "HaAyash") and every word gets the
 // SAME weight (.hw-word), so e.g. "Ba"+"Raashayath" reads as one uniform word
 // rather than a bold root stitched to a lighter-weight prefix.
-function renderHebrewProseNodes(words) {
+// Punctuation + quotation marks of the Hebrew itself (heb-punct pass, server/heb-punct →
+// lexicon/heb-punctuation, stamped by /api/tokens as word.punctBefore / word.punctAfter):
+// fieldy's source of truth for who is speaking and where a Hebrew sentence ends.
+const punctSpan = (text, key) => (text ? <span key={key} className="hw-punct">{text}</span> : null);
+
+export function renderHebrewProseNodes(words) {
   const nodes = [];
   let key = 0;
   (words || []).forEach((word) => {
     const parts = computeWordParts(word);
+    if (word?.punctBefore) nodes.push(punctSpan(word.punctBefore, key++));
     parts.transliterations.forEach((t) => {
       nodes.push(
         <span key={key++} className={`hw hw-word ${t.css}`} data-alt={t.altAttr || undefined}>{t.text}</span>
       );
     });
+    if (word?.punctAfter) nodes.push(punctSpan(word.punctAfter, key++));
     nodes.push(' ');
   });
   return nodes;
@@ -1014,7 +1021,7 @@ function divinePaleo(word) {
 function renderHebrewWordCells(words) {
   const list = words || [];
   let key = 0;
-  const buildCell = (word) => {
+  const buildCell = (word, punctBefore = word?.punctBefore, punctAfter = word?.punctAfter) => {
     const parts = computeWordParts(word);
     if (!parts.transliterations.length) return null;
     const hasGloss = parts.rootTrans.length > 0 || parts.modTrans.length > 0;
@@ -1022,9 +1029,11 @@ function renderHebrewWordCells(words) {
     return (
       <span className="hwc" key={key++}>
         <span className="hwc-word">
+          {punctSpan(punctBefore, 'pb')}
           {parts.transliterations.map((t, ti) => (
             <span key={ti} className={`hw hw-word ${t.css}`} data-alt={t.altAttr || undefined}>{t.text}</span>
           ))}
+          {punctSpan(punctAfter, 'pa')}
         </span>
         {/* Always rendered, even with nothing to show — every cell reserves the
             same gloss-line height so a row of words with mixed gloss coverage
@@ -1066,7 +1075,9 @@ function renderHebrewWordCells(words) {
 
     const split = internalMaqafSplit(word);
     if (split) {
-      const cells = split.map(seg => buildCell({ components: seg })).filter(Boolean);
+      const cells = split.map((seg, si) => buildCell({ components: seg },
+        si === 0 ? word.punctBefore : undefined,
+        si === split.length - 1 ? word.punctAfter : undefined)).filter(Boolean);
       if (cells.length >= 2) {
         out.push(
           <span className="hwc-maqaf-pair" key={key++}>

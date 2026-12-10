@@ -419,6 +419,8 @@
    varies, by morphology class. Used in both "All Hebrew" prose and the
    "With glosses" cells below. */
 .rd-heb .hw-word { font-weight: 600; font-size: 1em; }
+/* The Hebrew's own punctuation + quotation marks (heb-punct pass): reader ink, not a morpheme colour. */
+.rd-heb .hw-punct { font-weight: 600; color: var(--pr-ink-soft, inherit); letter-spacing: 0; }
 
 /* ── "With glosses" — one cell per word (renderHebrewWordCells) ─────────────
    Laid out like the Hebrew Viewer's WordBlock: transliteration on top, gloss

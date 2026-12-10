@@ -8977,6 +8977,11 @@ app.get('/api/tokens', production.cache(60), (req, res) => {
             }
             installDivineMarks(res, divHits);
         } catch (e) { console.warn('divine marks skipped:', e.message); }
+        // Punctuation + quotation marks (heb-punct pass) — same segment mapping as the divine marks.
+        try {
+            const punctSrc = tokenQueryFor(bookId, req.query.source) === TOKEN_QUERY_NT ? 'HEB' : 'BHS';
+            installPunctMarks(res, punctMarksFor(bookId, punctSrc, segments));
+        } catch (e) { console.warn('punctuation marks skipped:', e.message); }
         // Merge each segment's rows at the RAW ROW level, before any parsing/grouping/
         // homograph logic runs — that logic already operates on a flat rows array keyed
         // by .verse/.token_ordinal, not by chapter, so once the merge below produces one
@@ -9325,6 +9330,78 @@ function markDivineWords(words, hitMap) {
             if (h.title_id) w.divine = true;
         }
     }
+}
+
+// ── HEBREW PUNCTUATION + QUOTATION MARKS — the heb-punct pass (fieldy, 2026-11-30) ─────────
+// "I want my hebrew transliterated text to have appropriate punctuation marks and quotation marks …
+// these hebrew quotes to be my source of truth". server/heb-punct/ (slices -> check.py -> ingest.py)
+// writes lexicon/heb-punctuation/<canon>.json: per verse (its OWN Hebrew numbering — BHS for canon
+// 1-39, the HEB edition otherwise) the marks before ('b') / after ('a') a token ordinal. This block only
+// READS that file (re-read when its mtime changes) and stamps w.punctBefore / w.punctAfter on the
+// /api/tokens words, keyed in the response's verse space like the divine marks.
+const _punctCache = new Map();
+function punctStore(canon) {
+    const p = path.join(__dirname, 'lexicon', 'heb-punctuation', `${canon}.json`);
+    let st;
+    try { st = fs.statSync(p); } catch { _punctCache.delete(canon); return null; }
+    const hit = _punctCache.get(canon);
+    if (hit && hit.mtimeMs === st.mtimeMs) return hit.data;
+    let data = null;
+    try { data = JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { console.warn(`heb-punctuation/${canon}.json unreadable:`, e.message); }
+    _punctCache.set(canon, { mtimeMs: st.mtimeMs, data });
+    return data;
+}
+// marks: Map "verse\u0000ord" -> {b, a} in the RESPONSE's verse space.
+function installPunctMarks(res, marks) {
+    if (!marks.size) return;
+    const orig = res.json.bind(res);
+    res.json = (body) => {
+        try { if (Array.isArray(body)) markPunctWords(body, marks); }
+        catch (e) { console.warn('punctuation marks skipped:', e.message); }
+        return orig(body);
+    };
+}
+function markPunctWords(words, marks) {
+    for (const w of words) {
+        if (!w) continue;
+        const ords = new Set();
+        for (const st of (w.sourceTokens || [])) if (st && st.token_ordinal != null) ords.add(st.token_ordinal);
+        for (const c of (w.components || [])) if (c && c.token_ordinal != null) ords.add(c.token_ordinal);
+        if (w.token_ordinal != null) ords.add(w.token_ordinal);
+        let before = '', after = '';
+        for (const o of [...ords].sort((x, y) => x - y)) {
+            const m = marks.get(`${w.verse}\u0000${o}`);
+            if (!m) continue;
+            if (m.b) before += m.b;
+            if (m.a) after += m.a;
+        }
+        if (before) w.punctBefore = before;
+        if (after) w.punctAfter = after;
+    }
+}
+// The marks of one Hebrew chapter, mapped through a segment (Masoretic -> site numbering).
+function punctMarksFor(canon, source, segments) {
+    const store = punctStore(canon);
+    const out = new Map();
+    if (!store || !store.verses || (store.source && store.source !== source)) return out;
+    for (const seg of segments) {
+        const pre = `${seg.hebChapter}:`;
+        for (const [ref, e] of Object.entries(store.verses)) {
+            if (!ref.startsWith(pre)) continue;
+            const v = +ref.slice(pre.length);
+            for (const [kind, map] of [['b', e.b], ['a', e.a]]) {
+                for (const [ord, mark] of Object.entries(map || {})) {
+                    const m = segMapRow(seg, v, +ord);
+                    if (!m) continue;
+                    const key = `${m.verse}\u0000${m.ord}`;
+                    const cur = out.get(key) || {};
+                    cur[kind] = (cur[kind] || '') + mark;
+                    out.set(key, cur);
+                }
+            }
+        }
+    }
+    return out;
 }
 
 // BHS (Masoretic) chapter:verse → the app's English-authoritative display ref —
