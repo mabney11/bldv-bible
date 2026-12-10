@@ -384,6 +384,8 @@
 }
 .vp-text-hebrew span { color: var(--mc, var(--pr-ink)); }
 .vp-text-hebrew span.mark { opacity: .55; font-style: normal; }
+/* the Hebrew's own punctuation + quotes (heb-punct pass) — reader ink, not a morpheme colour */
+.vp-text-hebrew span.vp-punct { color: var(--pr-ink-soft); font-style: normal; }
 
 /* "Paleo" — the verse in Paleo letters alone, right to left (fieldy, 2026-12-10). Each morpheme keeps its colour
    (morphColors.css sets --mc on the span); the glyphs are the site's own SVG letters (paleoToSVG). */
