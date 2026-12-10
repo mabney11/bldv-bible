@@ -78,9 +78,9 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
 
   return (
     <div className={`ps-root ${mobileOpen ? 'ps-mobile-open' : ''}`} ref={rootRef}>
-      {/* phones: the box folds to this button (fieldy, 2026-12-10: no search icon — "Chaqar (Search)") */}
+      {/* phones: the box folds to this button (fieldy, 2026-12-10: no search icon — "𐤇𐤒𐤓 (Search)", white box, solid gold button) */}
       <button type="button" className="rd-bar-btn ps-icon" aria-label="Search" title="Search verses or words"
-              onClick={() => { setMobileOpen(o => !o); setTimeout(() => inputRef.current?.focus(), 0); }}>Chaqar</button>
+              onClick={() => { setMobileOpen(o => !o); setTimeout(() => inputRef.current?.focus(), 0); }}><span dir="rtl" lang="phn">𐤇𐤒𐤓</span></button>
       <form className="ps-form" role="search" onSubmit={e => { e.preventDefault(); run(0); }}>
         <input ref={inputRef} className="ps-input" type="search" value={q} enterKeyHint="search"
                placeholder={placeholder || 'John 3:16, Acts 1:3-4, or a word'}
@@ -88,7 +88,7 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
                onChange={e => setQ(e.target.value)}
                onFocus={() => { if (res) setOpen(true); }} />
         <button type="submit" className="ps-go" disabled={busy} title="Search verses or words">
-          {busy ? <span className="ps-busy" aria-hidden="true" /> : null}Chaqar <span className="ps-go-en">(Search)</span>
+          {busy ? <span className="ps-busy" aria-hidden="true" /> : null}<span className="ps-go-paleo" dir="rtl" lang="phn">𐤇𐤒𐤓</span> <span className="ps-go-en">(Search)</span>
         </button>
       </form>
 

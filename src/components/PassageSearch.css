@@ -4,21 +4,23 @@
 .ps-form { position: relative; flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 6px; }
 .ps-input {
   width: 100%; height: 36px; padding: 0 10px;
-  background: var(--pr-bg); border: 1px solid var(--pr-rule); border-radius: 10px;
-  color: var(--pr-ink); font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 14px;
+  background: #fff; border: 1px solid #fff; border-radius: 10px;
+  color: #1b1408; font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 14px;
 }
-.ps-input::placeholder { color: var(--pr-faint); }
+.ps-input::placeholder { color: #8a8378; }
 .ps-input:focus { outline: none; border-color: color-mix(in srgb, var(--pr-accent) 60%, transparent); }
 /* "Chaqar (Search)" — to the right of the box */
 .ps-go {
   flex: 0 0 auto; height: 36px; padding: 0 12px; display: inline-flex; align-items: center; gap: 6px;
-  background: color-mix(in srgb, var(--pr-accent) 16%, var(--pr-bg)); color: var(--pr-accent);
-  border: 1px solid color-mix(in srgb, var(--pr-accent) 45%, transparent); border-radius: 10px;
+  background: var(--pr-accent); color: #1b1408;
+  border: 1px solid var(--pr-accent); border-radius: 10px;
   font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap;
 }
-.ps-go:hover { background: color-mix(in srgb, var(--pr-accent) 26%, var(--pr-bg)); }
+.ps-go:hover { filter: brightness(1.08); }
+.ps-go-paleo { font-size: 16px; font-weight: 700; }
+.ps-go .ps-busy { border-color: rgba(27,20,8,.25); border-top-color: #1b1408; }
 .ps-go:disabled { opacity: .7; cursor: default; }
-.ps-go-en { color: var(--pr-ink-soft); font-weight: 400; }
+.ps-go-en { color: #1b1408; font-weight: 500; }
 .ps-busy { width: 12px; height: 12px; border-radius: 50%;
   border: 2px solid var(--pr-rule); border-top-color: var(--pr-accent); animation: ps-spin .8s linear infinite; }
 @keyframes ps-spin { to { transform: rotate(360deg); } }
@@ -60,7 +62,7 @@
 .ps-deep { display: block; text-align: center; padding: 8px; font-size: 13px; color: var(--pr-ink-soft); text-decoration: none; }
 .ps-deep:hover { color: var(--pr-accent); }
 
-/* phones: the box folds to a "Chaqar" button; tapped, it opens a full-width row under the bar */
+/* phones: the box folds to a "𐤇𐤒𐤓" button; tapped, it opens a full-width row under the bar */
 @media (max-width: 760px) {
   .ps-root { flex: 0 0 auto; position: static; }
   .ps-root .ps-icon { display: inline-flex; font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 14px; }
