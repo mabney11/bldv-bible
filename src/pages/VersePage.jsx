@@ -23,6 +23,9 @@ import VerseSwitch from '../components/VerseSwitch.jsx';
 import { modelsForVerse } from '../lib/models/seo.js';
 import VerseImageDialog from '../components/VerseImageDialog.jsx';
 import { printHref, readerPrefs } from '../lib/readerExport.js';
+import PassagePicker from '../components/PassagePicker.jsx';
+import PassageSearch from '../components/PassageSearch.jsx';
+import { paleoToSVG } from '../lib/paleoGlyphs.js';
 
 // Same key + default Reader.jsx persists its own typeface choice under —
 // "lets persist the font between the reader and the single scripture page":
@@ -204,13 +207,26 @@ export default function VersePage() {
     [hebrewWordPartsMarked]
   );
 
-  // English/Hebrew toggle for the main verse-text display. Falls back to
+  // "Paleo" — the verse in Paleo-Hebrew letters alone, right to left, no lexicon data (fieldy, 2026-12-10: "another tab for
+  // 'Paleo' … just the paleo letters without the lexicon data which the reader can already see in the 'word-by-word'").
+  // Each morpheme keeps the app's own colour (morphColors.css --mc), the marks (maqaf, sof pasuq) stay as written.
+  const paleoGlyphHtml = useMemo(() => hebrewWords.map(w => {
+    const parts = computeWordParts(w);
+    const glyphs = parts.compDescs.map(c => (/[\u{10900}-\u{1091F}]/u.test(c.paleo || '')
+      ? `<span class="${c.css}">${paleoToSVG(c.paleo)}</span>`
+      : `<span class="vp-paleo-mark">${String(c.paleo || '').replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]))}</span>`)).join('');
+    const mark = parts.trailingMark ? `<span class="vp-paleo-mark">${parts.trailingMark.paleo}</span>` : '';
+    return glyphs ? `<span class="vp-paleo-word">${glyphs}${mark}</span>` : '';
+  }).filter(Boolean).join(' '), [hebrewWords]);
+
+  // English/Hebrew/Paleo toggle for the main verse-text display. Falls back to
   // English if navigation lands on a verse with no Hebrew data while still
   // set to 'hebrew' (the toggle itself only renders when there IS data, but
   // the mode is remembered across verse navigation, so this guards against
   // showing a blank Hebrew pane on a verse that has none).
-  const [textMode, setTextMode] = useState('english'); // 'english' | 'hebrew'
+  const [textMode, setTextMode] = useState('english'); // 'english' | 'hebrew' | 'paleo'
   const showHebrewText = textMode === 'hebrew' && hebrewWords.length > 0;
+  const showPaleoText = textMode === 'paleo' && hebrewWords.length > 0;
 
   // Collapsible raw-text box (plain, copyable) below the word-by-word table —
   // mirrors HebrewViewer's own "descriptive raw tokens" toggle UX.
@@ -303,6 +319,13 @@ export default function VersePage() {
   const go = useCallback((b, c, v) => {
     navigate(`/${bookToParam(b, idToSlug)}/${c}/${v}`);
   }, [navigate, idToSlug]);
+
+  const pickerBooks = useMemo(() => books.map(b => ({ id: b.book_id, name: b.name })), [books]);
+  const pickerVerses = useMemo(() => {
+    const ch = (bookData?.chapters || []).find(c => c.chapter === chapter);
+    const n = ch?.total || 0;
+    return Array.from({ length: n }, (_, i) => i + 1);
+  }, [bookData, chapter]);
 
   const prevLoc = useMemo(() => {
     if (!bookData || !chapter || verse == null) return null;
@@ -417,26 +440,42 @@ export default function VersePage() {
     <div className="reader-root vp-root" data-typeface={typeface} style={{ '--pr-reading': typefaceStack }}>
       <header className="rd-bar">
         <Link to="/landing" className="rd-bar-btn rd-home" title="Home" aria-label="Home">𐤀𐤁</Link>
-        <div className="rd-ref vp-ref-static">
-          <span className="rd-ref-txt">{addressValid ? verseRef : 'Verse'}</span>
-        </div>
-        {/* ⇄ — this verse in the other verse pages (Hebrew Viewer, Parallel,
-            Studio), the same menu the novel reader's bar opens. The
-            VerseSwitch pills at the foot of the page stay as they are. */}
+        <PassageSearch
+          goVerse={(b, c, v) => go(b, c, v)}
+          goChapter={(b, c) => go(b, c, 1)}
+          verseHref={(b, c, v) => `/${bookToParam(b, idToSlug)}/${c}/${v}`}
+          rangeHref={(b, c, v1, v2) => `/bible?book=${bookToParam(b, idToSlug)}&chapter=${c}&verse=${v1}${v2 !== v1 ? `&verseEnd=${v2}` : ''}`} />
+        {/* Book ▾ Chapter ▾ : Verse ▾ — any verse from here (fieldy, 2026-12-10) */}
+        {addressValid ? (
+          <PassagePicker
+            books={pickerBooks} bookId={bookId} chapter={chapter} verse={verse}
+            bookLabel={bookName}
+            chapters={(bookData?.chapters || []).map(c => c.chapter)}
+            verses={pickerVerses}
+            onBook={id => { const b = books.find(x => x.book_id === id); go(id, b?.chapters?.[0]?.chapter || 1, 1); }}
+            onChapter={c => go(bookId, c, 1)}
+            onVerse={v => go(bookId, chapter, v)} />
+        ) : (
+          <div className="rd-ref vp-ref-static">
+            <span className="rd-ref-txt">Verse</span>
+          </div>
+        )}
+        {/* ⤓ save, 📖 the chapter in the reader, ⇄ this verse in the other verse pages (fieldy, 2026-12-10: download,
+            reader, context switcher) */}
         <div className="rd-bar-right">
           {addressValid && (
             <button className={`rd-bar-btn rd-save-btn ${saveOpen ? 'on' : ''}`} onClick={() => { setSaveOpen(o => !o); setSwitchOpen(false); }}
                     title="Save as PDF or image" aria-label="Save this verse as a PDF or an image"
                     aria-haspopup="menu" aria-expanded={saveOpen}>⤓</button>
           )}
+          <Link className="rd-bar-btn vp-chapter-link" to={chapterHref} title="Open this chapter as flowing text">
+            <BookIcon />
+          </Link>
           {addressValid && (
             <button className={`rd-bar-btn ${switchOpen ? 'on' : ''}`} onClick={() => { setSwitchOpen(o => !o); setSaveOpen(false); }}
                     title="Open this verse in…" aria-label="Open this verse in another view"
                     aria-haspopup="menu" aria-expanded={switchOpen}>⇄</button>
           )}
-          <Link className="rd-bar-btn vp-chapter-link" to={chapterHref} title="Open this chapter as flowing text">
-            <BookIcon />
-          </Link>
         </div>
         {switchOpen && addressValid && (
           <div className="rd-menu rd-menu-switch" role="menu">
@@ -519,13 +558,20 @@ export default function VersePage() {
                     onClick={() => setTextMode('hebrew')}
                     role="tab" aria-selected={textMode === 'hebrew'}
                   >Hebrew</button>
+                  <button
+                    className={`vp-text-mode-btn ${textMode === 'paleo' ? 'active' : ''}`}
+                    onClick={() => setTextMode('paleo')}
+                    role="tab" aria-selected={textMode === 'paleo'}
+                  >Paleo</button>
                 </div>
               )}
-              <p className="vp-text">
+              {showPaleoText ? (
+                <p className="vp-text vp-text-paleo" dir="rtl" lang="phn" dangerouslySetInnerHTML={{ __html: paleoGlyphHtml }} />
+              ) : <p className="vp-text">
                 {showHebrewText
                   ? <span className="vp-text-hebrew" dangerouslySetInnerHTML={{ __html: paleoSentenceHtml }} />
                   : renderVerseNodesWithQuotes(sanitizeText(verseData.text), 'both')}
-              </p>
+              </p>}
               {models3d.length > 0 && (
                 <nav className="vp-3d" aria-label="See it in 3D">
                   <span className="vp-3d-label">See it in 3D</span>

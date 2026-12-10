@@ -1,0 +1,63 @@
+/* PassageSearch — the search box in the Reader / Detailed Verse bar (Reader.css --pr-* tokens). */
+.ps-root { position: relative; flex: 0 1 260px; min-width: 0; display: flex; align-items: center; }
+.ps-icon { display: none; }
+.ps-form { position: relative; flex: 1 1 auto; min-width: 0; display: flex; align-items: center; }
+.ps-glass { position: absolute; left: 10px; color: var(--pr-faint); font-size: 16px; pointer-events: none; }
+.ps-input {
+  width: 100%; height: 36px; padding: 0 30px 0 30px;
+  background: var(--pr-bg); border: 1px solid var(--pr-rule); border-radius: 10px;
+  color: var(--pr-ink); font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 14px;
+}
+.ps-input::placeholder { color: var(--pr-faint); }
+.ps-input:focus { outline: none; border-color: color-mix(in srgb, var(--pr-accent) 60%, transparent); }
+.ps-busy { position: absolute; right: 10px; width: 12px; height: 12px; border-radius: 50%;
+  border: 2px solid var(--pr-rule); border-top-color: var(--pr-accent); animation: ps-spin .8s linear infinite; }
+@keyframes ps-spin { to { transform: rotate(360deg); } }
+
+.ps-panel {
+  position: absolute; top: calc(100% + 8px); left: 0; z-index: 45;
+  width: min(560px, calc(100vw - 24px));
+  max-height: calc(100dvh - 110px - env(safe-area-inset-top, 0px));
+  overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  background: var(--pr-bg-raise); border: 1px solid var(--pr-rule); border-radius: 14px;
+  box-shadow: 0 18px 44px rgba(0,0,0,.4); padding: 6px 8px 12px;
+}
+.ps-head { position: sticky; top: -6px; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 8px 6px; background: var(--pr-bg-raise);
+  font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 11px; text-transform: uppercase; letter-spacing: .12em; color: var(--pr-faint); }
+.ps-x { background: transparent; border: none; color: var(--pr-ink-soft); cursor: pointer; font-size: 14px; }
+.ps-note { padding: 14px 8px; color: var(--pr-faint); }
+.ps-dim { color: var(--pr-faint); }
+.ps-chapter { display: block; width: 100%; text-align: left; padding: 10px 8px; background: transparent; border: none; border-radius: 9px;
+  color: var(--pr-ink); font-size: 15px; cursor: pointer; }
+.ps-chapter:hover { background: color-mix(in srgb, var(--pr-accent) 12%, transparent); }
+.ps-run + .ps-run { margin-top: 8px; border-top: 1px solid var(--pr-rule); padding-top: 6px; }
+.ps-run-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 6px 8px 2px;
+  color: var(--pr-accent); font-weight: 600; font-size: 15px; }
+.ps-run-open { font-size: 12px; font-weight: 400; color: var(--pr-ink-soft); text-decoration: none; white-space: nowrap; }
+.ps-run-open:hover { color: var(--pr-accent); }
+.ps-item { display: flex; gap: 10px; padding: 8px; border-radius: 9px; text-decoration: none; color: var(--pr-ink);
+  font-family: var(--pr-reading, var(--pr-serif)); font-size: 15px; line-height: 1.5; }
+.ps-item:hover { background: color-mix(in srgb, var(--pr-accent) 10%, transparent); }
+.ps-num { flex: 0 0 auto; min-width: 20px; color: var(--pr-faint); font-size: 12px; padding-top: 3px; text-align: right; font-family: 'BLD Paleo', system-ui, sans-serif; }
+.ps-item:has(.ps-ref) { flex-direction: column; gap: 2px; }
+.ps-ref { color: var(--pr-accent); font-weight: 600; font-size: 13px; font-family: 'BLD Paleo', system-ui, sans-serif; }
+.ps-text { min-width: 0; }
+.ps-books { display: flex; flex-wrap: wrap; gap: 4px; padding: 0 6px 8px; }
+.ps-bookchip { font-size: 11px; color: var(--pr-ink-soft); background: var(--pr-bg); border: 1px solid var(--pr-rule); border-radius: 999px; padding: 2px 8px; }
+.ps-bookchip b { color: var(--pr-accent); font-weight: 600; }
+.ps-more { display: block; margin: 10px auto 4px; padding: 8px 14px; background: var(--pr-bg); color: var(--pr-ink);
+  border: 1px solid var(--pr-rule); border-radius: 9px; cursor: pointer; }
+.ps-deep { display: block; text-align: center; padding: 8px; font-size: 13px; color: var(--pr-ink-soft); text-decoration: none; }
+.ps-deep:hover { color: var(--pr-accent); }
+
+/* phones: the box folds to a ⌕ button; tapped, it opens a full-width row under the bar */
+@media (max-width: 760px) {
+  .ps-root { flex: 0 0 auto; position: static; }
+  .ps-icon { display: inline-flex; }
+  .ps-form { display: none; }
+  .ps-mobile-open .ps-form { display: flex; position: absolute; left: 10px; right: 10px; top: calc(100% + 6px); z-index: 46; }
+  .ps-mobile-open .ps-input { height: 42px; font-size: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+  .ps-mobile-open .ps-glass { left: 12px; }
+  .ps-panel { position: absolute; left: 10px; right: 10px; width: auto; top: calc(100% + 56px); }
+}

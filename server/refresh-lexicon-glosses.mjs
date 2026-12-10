@@ -103,6 +103,19 @@ if (!every) {
     }
   }
 }
+// a RENUMBERED Strong's (strongs-renumber.json: H1330 -> H1151b) is keyed by its new number and root in his files,
+// but the index still holds the old number and the old root: look those up too (fieldy 2026-12-10, Banathawalah)
+if (!every) {
+  const ren = readJson(LEX('strongs-renumber.json')), sroots = readJson(LEX('strongs-roots.json'));
+  for (const [from, e] of Object.entries(ren)) {
+    if (!e || typeof e !== 'object' || typeof e.to !== 'string') continue;
+    const toRoot = sroots[e.to] || '';
+    if (sns.has(e.to) || (toRoot && roots.has(toRoot))) {
+      sns.add(from);
+      if (e.raw_root) roots.add(e.raw_root);
+    }
+  }
+}
 const why = every ? (ALL ? '--all' : !prev.gloss ? 'first run' : `rule file changed: ${rulesChanged.join(', ')}`)
                   : `${roots.size} root(s), ${sns.size} Strong's number(s) changed`;
 if (!every && !roots.size && !sns.size) {

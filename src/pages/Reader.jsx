@@ -24,6 +24,8 @@ import { paleoToSVG } from '../lib/paleoGlyphs.js';
 import { usePaleoMode } from '../hooks/usePaleoMode.js';
 // ⤓ Save: this chapter / book / highlighted verses as a PDF (/print), a verse as an image.
 import VerseImageDialog from '../components/VerseImageDialog.jsx';
+import PassagePicker from '../components/PassagePicker.jsx';
+import PassageSearch from '../components/PassageSearch.jsx';
 import { printHref } from '../lib/readerExport.js';
 import { RD_SCROLL_KEY, RD_RETURN_VERSE_KEY, readSession, writeSession, removeSession,
          stampArrival, captureView, encodeView, decodeView, planRestore, applyView } from '../lib/readerScrollMemory.js';
@@ -1753,9 +1755,18 @@ export default function Reader() {
       p.set('book', bookToParam(b, idToSlug));
       p.set('chapter', String(c));
       if (v != null) p.set('verse', String(v)); else p.delete('verse');
+      p.delete('verseEnd');   // a range lit by the search box belongs to that visit only
       return p;
     });
   }, [idToSlug, setSp]);
+  // the search box's links into this reader: same page, same script / other params
+  const readerHref = useCallback((b, c, v1, v2) => {
+    const p = new URLSearchParams(sp);
+    p.set('book', bookToParam(b, idToSlug)); p.set('chapter', String(c));
+    if (v1 != null) p.set('verse', String(v1)); else p.delete('verse');
+    if (v2 != null && v2 !== v1) p.set('verseEnd', String(v2)); else p.delete('verseEnd');
+    return `/bible?${p.toString()}`;
+  }, [sp, idToSlug]);
 
   const prevLoc = useMemo(() => {
     if (chapter > firstCh) return { b: book, c: chapter - 1 };
@@ -1797,6 +1808,8 @@ export default function Reader() {
 
   const curChapters = [];
   for (let c = firstCh; c <= lastCh; c++) curChapters.push(c);
+  const pickerBooks = useMemo(() => booksOrdered.map(m => ({ id: idOf(m), name: m.name || `Book ${idOf(m)}` })), [booksOrdered]);
+  const pickerVerses = useMemo(() => [...new Set(verses.map(v => v.verse).filter(v => Number.isInteger(v) && v > 0))], [verses]);
 
   // Named sections spanning a chapter range within this book (e.g. Book of
   // Melchizedek's 3 originally-separate parts) — [] for the vast majority of
@@ -2110,10 +2123,21 @@ export default function Reader() {
       <header className="rd-bar">
         <Link to="/landing" className="rd-bar-btn rd-home" title="Home" aria-label="Home">𐤀𐤁</Link>
 
-        <button className="rd-ref" onClick={openNav} aria-haspopup="dialog" title="Choose book, chapter & verse">
-          <span className="rd-ref-txt">{refLabel}</span>
-          <span className="rd-ref-caret" aria-hidden="true">▾</span>
-        </button>
+        <PassageSearch
+          goVerse={(b, c, v) => go(b, c, v)}
+          goChapter={(b, c) => go(b, c, null)}
+          verseHref={(b, c, v) => readerHref(b, c, v)}
+          rangeHref={(b, c, v1, v2) => readerHref(b, c, v1, v2)} />
+        {/* Book ▾ Chapter ▾ : Verse ▾ — three pulldowns (fieldy, 2026-12-10); a book opens at its first chapter */}
+        <PassagePicker
+          books={pickerBooks} bookId={book} chapter={chapter} verse={verse}
+          bookLabel={bookName}
+          chapters={curChapters}
+          sections={navSections}
+          verses={pickerVerses}
+          onBook={id => { const m = booksOrdered.find(x => idOf(x) === id); go(id, m?.first || 1, null); }}
+          onChapter={c => go(book, c, null)}
+          onVerse={v => go(book, chapter, v)} />
 
         <div className="rd-bar-right">
           <button className={`rd-bar-btn rd-save-btn ${saveOpen ? 'on' : ''}`} onClick={() => { setSaveOpen(o => !o); setSwitchOpen(false); setAaOpen(false); }}

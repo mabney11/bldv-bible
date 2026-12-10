@@ -5926,6 +5926,148 @@ app.get('/api/book-order', production.cache(300), (req, res) => {
     res.json(ordered);
 });
 
+// ─── GET /api/reader/search?q=&offset= ─────────────────────────────────────
+// The Reader / Detailed Verse search box (fieldy, 2026-12-10): "search for specific verses (John 3:16), groups of
+// verses (John 1:1-10, Acts 1:3-4), words ('prostitute', 'virgin', 'banathawalah')". One box, two answers:
+//   kind 'refs'  — every part of q is a reference: the verses (or chapters) it names, with their reading text
+//   kind 'words' — otherwise: verses whose reading text (translation.db, what the reader shows) contains q
+// Verse numbers are the SITE's (translation.db's), the same numbers the reader and the verse page use.
+// Books are the reader's own list (/api/book-order), in its order.
+let _rsBooks = null, _rsBooksAt = 0;
+function readerSearchBooks() {
+    if (_rsBooks && Date.now() - _rsBooksAt < 300e3) return _rsBooks;
+    const ids = new Set();
+    for (const src of Object.values(SOURCES)) {
+        if (!src || !src.available || !src.handle) continue;
+        try { for (const r of src.handle.prepare('SELECT DISTINCT book_id FROM verses WHERE book_id IS NOT NULL').all()) ids.add(r.book_id); }
+        catch { /* skip source */ }
+    }
+    const list = [...ids].sort((a, b) => orderKey(a) - orderKey(b) || a - b).map(id => ({ id, name: canonName(id) }));
+    const keys = [];   // [normalized name, id]
+    for (const b of list) {
+        const names = [b.name, ...String(b.name).split('/')];
+        for (const n of names) { const k = rsNorm(n); if (k) keys.push([k, b.id]); }
+    }
+    _rsBooks = { list, keys, name: Object.fromEntries(list.map(b => [b.id, b.name])), pos: Object.fromEntries(list.map((b, i) => [b.id, i])) };
+    _rsBooksAt = Date.now();
+    return _rsBooks;
+}
+function rsNorm(s) {
+    let t = String(s || '').toLowerCase().trim()
+        .replace(/^(iii|3rd|third)\s+/, '3 ').replace(/^(ii|2nd|second)\s+/, '2 ').replace(/^(i|1st|first)\s+/, '1 ');
+    return t.replace(/[^a-z0-9]/g, '');
+}
+// short forms that are not the start of the book's name
+const RS_ALIAS = {
+    gn: 'genesis', ex: 'exodus', exo: 'exodus', lv: 'leviticus', nm: 'numbers', nu: 'numbers', dt: 'deuteronomy', jdg: 'judges', jg: 'judges',
+    rth: 'ruth', ps: 'psalms', psa: 'psalms', pss: 'psalms', psalm: 'psalms', pr: 'proverbs', prv: 'proverbs', qoh: 'ecclesiastes',
+    so: 'songofsongs', sos: 'songofsongs', song: 'songofsongs', songofsolomon: 'songofsongs', canticles: 'songofsongs',
+    ezk: 'ezekiel', jl: 'joel', ob: 'obadiah', jnh: 'jonah', mic: 'micah', hb: 'habakkuk', zp: 'zephaniah', zc: 'zechariah', ml: 'malachi',
+    mt: 'matthew', mk: 'mark', mrk: 'mark', lk: 'luke', jn: 'john', jhn: 'john', rm: 'romans', php: 'philippians', phm: 'philemon',
+    jas: 'james', jm: 'james', jd: 'jude', '1jn': '1john', '2jn': '2john', '3jn': '3john', '1th': '1thessalonians', '2th': '2thessalonians',
+    '1tm': '1timothy', '2tm': '2timothy', '1pt': '1peter', '2pt': '2peter', '1sm': '1samuel', '2sm': '2samuel', '1kgs': '1kings', '2kgs': '2kings',
+    '1ch': '1chronicles', '2ch': '2chronicles', apoc: 'revelation', sir: 'ecclesiasticussirach', wis: 'wisdomofsolomon',
+};
+function rsBook(text) {
+    const B = readerSearchBooks();
+    let k = rsNorm(text);
+    if (!k) return null;
+    if (RS_ALIAS[k]) k = RS_ALIAS[k];
+    const exact = B.keys.find(([n]) => n === k);
+    if (exact) return exact[1];
+    if (k.length < 2) return null;
+    const pre = B.keys.filter(([n]) => n.startsWith(k)).sort((a, b) => B.pos[a[1]] - B.pos[b[1]]);
+    return pre.length ? pre[0][1] : null;
+}
+// "John 3:16" | "John 3:16-18" | "John 3:16-4:2" | "John 3" | "Jn 3.16" | "16" / "4:2" / "3-5" after a reference
+const RS_REF = /^(?:(.*?[a-z].*?)\s*)?(\d+)(?:\s*[:.]\s*(\d+))?(?:\s*[-–—]\s*(\d+)(?:\s*[:.]\s*(\d+))?)?$/i;
+function rsParseRefs(q) {
+    const parts = String(q).split(/[;,]/).map(s => s.trim()).filter(Boolean);
+    if (!parts.length) return null;
+    const out = [];
+    let lastBook = null, lastCh = null;
+    for (const p of parts) {
+        const m = RS_REF.exec(p);
+        if (!m) return null;
+        let [, bookTxt, a, b, c, d] = m;
+        let book = bookTxt ? rsBook(bookTxt) : lastBook;
+        if (bookTxt && !book) return null;   // a word, not a book
+        if (!book) return null;
+        let ch, v1 = null, ch2 = null, v2 = null;
+        if (!bookTxt && b == null && lastCh != null && (lastBook === book) && out.length && out[out.length - 1].v1 != null) {
+            // "John 1:1-10, 14" — a bare number after a verse reference is another verse of that chapter
+            ch = lastCh; v1 = +a; if (c != null) v2 = +c;
+        } else {
+            ch = +a;
+            if (b != null) { v1 = +b; if (d != null) { ch2 = +c; v2 = +d; } else if (c != null) v2 = +c; }
+            else if (c != null) { ch2 = +c; }   // "John 3-4": chapters
+        }
+        out.push({ book, ch, v1, ch2, v2 });
+        lastBook = book; lastCh = ch2 || ch;
+    }
+    return out;
+}
+app.get('/api/reader/search', (req, res) => {
+    try {
+        const q = String(req.query.q || '').trim().slice(0, 200);
+        const offset = Math.max(0, parseInt(req.query.offset, 10) || 0);
+        const LIMIT = 60;
+        if (!q) return res.status(400).json({ error: 'q required' });
+        const B = readerSearchBooks();
+        const tdb = translationDb.tdb;
+        const verseText = tdb.prepare(`SELECT text FROM translations WHERE book_id=? AND chapter=? AND verse=?`);
+        const lastVerse = tdb.prepare(`SELECT MAX(verse) v FROM translations WHERE book_id=? AND chapter=?`);
+        const refs = rsParseRefs(q);
+        if (refs) {
+            const results = [];
+            const pushVerse = (book, ch, v) => {
+                const r = verseText.get(book, ch, v);
+                results.push({ book_id: book, book_name: B.name[book] || canonName(book), chapter: ch, verse: v, text: r ? r.text : '' });
+            };
+            const chapters = [];
+            for (const r of refs) {
+                if (results.length >= 400) break;
+                if (r.v1 == null) {   // whole chapter(s)
+                    for (let ch = r.ch; ch <= (r.ch2 || r.ch) && chapters.length < 50; ch++) {
+                        const lv = lastVerse.get(r.book, ch);
+                        if (lv && lv.v) chapters.push({ book_id: r.book, book_name: B.name[r.book] || canonName(r.book), chapter: ch, verses: lv.v });
+                    }
+                    continue;
+                }
+                const endCh = r.ch2 || r.ch;
+                for (let ch = r.ch; ch <= endCh && results.length < 400; ch++) {
+                    const lv = (lastVerse.get(r.book, ch) || {}).v || 0;
+                    if (!lv) continue;
+                    const from = ch === r.ch ? r.v1 : 1;
+                    const to = ch === endCh ? Math.min(r.v2 != null ? r.v2 : (r.ch2 ? lv : r.v1), lv) : lv;
+                    for (let v = from; v <= to && results.length < 400; v++) pushVerse(r.book, ch, v);
+                }
+            }
+            return res.json({ kind: 'refs', q, results, chapters, total: results.length });
+        }
+        // a book's name alone ("Ruth", "1 John", "Jasher") opens its first chapter
+        { const k = rsNorm(q), exact = B.keys.find(([n]) => n === (RS_ALIAS[k] || k));
+          if (exact) { const lv = lastVerse.get(exact[1], canonChapters(exact[1]).first || 1);
+            return res.json({ kind: 'refs', q, results: [], total: 0,
+                              chapters: [{ book_id: exact[1], book_name: B.name[exact[1]] || canonName(exact[1]), chapter: canonChapters(exact[1]).first || 1, verses: lv ? lv.v : 0 }] }); } }
+        if (q.length < 2) return res.json({ kind: 'words', q, results: [], total: 0, offset });
+        const like = '%' + q.replace(/[\\%_]/g, m => '\\' + m) + '%';
+        const hits = tdb.prepare(`SELECT book_id b, chapter c, verse v FROM translations WHERE text != '' AND text LIKE ? ESCAPE '\\'`).all(like)
+            .filter(h => B.pos[h.b] != null)
+            .sort((x, y) => B.pos[x.b] - B.pos[y.b] || x.c - y.c || x.v - y.v);
+        const page = hits.slice(offset, offset + LIMIT).map(h => ({
+            book_id: h.b, book_name: B.name[h.b] || canonName(h.b), chapter: h.c, verse: h.v, text: (verseText.get(h.b, h.c, h.v) || {}).text || '',
+        }));
+        const byBook = {};
+        for (const h of hits) byBook[h.b] = (byBook[h.b] || 0) + 1;
+        res.json({ kind: 'words', q, results: page, total: hits.length, offset, hasMore: offset + LIMIT < hits.length,
+                   books: Object.entries(byBook).map(([id, n]) => ({ book_id: +id, book_name: B.name[id] || canonName(+id), n })).sort((a, b) => B.pos[a.book_id] - B.pos[b.book_id]) });
+    } catch (err) {
+        console.error('GET /api/reader/search failed:', err);
+        res.status(500).json({ error: err.message });
+    }
+});
+
 // ─── Book Manager admin endpoints (added 2026-07-30) ───────────────────────
 // Backs the /book-manager screen: list every promoted (canon_id-bearing) book
 // plus every unpromoted Works-Library-only work, let admin drag-reorder

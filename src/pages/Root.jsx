@@ -1128,7 +1128,8 @@ export default function Root({ mode = 'root' }) {
                   const hitSet = new Set(cur.hit_ordinals || []);
                   const tokens = (cur.words || []).map(wb => wordBlockToToken(wb, ord => hitSet.has(ord), detail.kind === 'root' ? detail.sn : ''));
                   const engHit = englishHitTest(tokens);
-                  const readerHref = `/?book=${cur.book_id}&chapter=${cur.chapter}&verse=${cur.verse}`;
+                  // the Detailed Verse page (fieldy, 2026-12-10: "make this link to the detailed verse instead of the reader")
+                  const readerHref = `/${bookToParam(cur.book_id, idToSlug)}/${cur.chapter}/${cur.verse}`;
                   const atEnd = sel >= verses.length - 1;
                   return (
                     <>
@@ -1136,7 +1137,7 @@ export default function Root({ mode = 'root' }) {
                         <h2 style={{ margin: 0, color: 'var(--gold)', fontSize: 22 }}>
                           {chapterName(cur.book_name || BOOK_NAMES[cur.book_id]) || `Book ${cur.book_id}`} {cur.chapter}:{cur.verse}
                         </h2>
-                        <Link to={readerHref} className="r2-btn" style={{ marginLeft: 'auto' }}>open in reader ↗</Link>
+                        <Link to={readerHref} className="r2-btn" style={{ marginLeft: 'auto' }}>open verse ↗</Link>
                       </div>
                       {cur.translation && cur.translation.text && (
                         <NovelText as="div" className="verse-translation" style={{ marginBottom: 16, color: 'var(--text2)' }} text={cur.translation.text} highlight={engHit} />
@@ -1144,7 +1145,7 @@ export default function Root({ mode = 'root' }) {
                       <div className="r2-verse">
                         {tokens.length
                           ? tokens.map((t, i) => <RootWordBlock key={i} token={t} isHit={t.isHit} />)
-                          : <div style={{ color: 'var(--text3)' }}>No token breakdown for this verse. <Link to={readerHref} style={{ color: 'var(--teal)' }}>Open in reader ↗</Link></div>}
+                          : <div style={{ color: 'var(--text3)' }}>No token breakdown for this verse. <Link to={readerHref} style={{ color: 'var(--teal)' }}>Open the verse ↗</Link></div>}
                       </div>
                       {/* Owner only (renders nothing for readers): the public-domain English versions of this verse,
                           same panel as Translation Studio's (fieldy 2026-11-18). */}

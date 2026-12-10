@@ -367,7 +367,7 @@
   font-family: 'BLD Paleo', system-ui, sans-serif;
   transition: all 0.15s;
 }
-.vp-text-mode-btn:first-child        { border-right: 1px solid var(--pr-rule); }
+.vp-text-mode-btn + .vp-text-mode-btn { border-left: 1px solid var(--pr-rule); }
 .vp-text-mode-btn.active             { background: var(--pr-accent); color: #fff; }
 .vp-text-mode-btn:hover:not(.active) { color: var(--pr-ink); }
 
@@ -384,6 +384,17 @@
 }
 .vp-text-hebrew span { color: var(--mc, var(--pr-ink)); }
 .vp-text-hebrew span.mark { opacity: .55; font-style: normal; }
+
+/* "Paleo" — the verse in Paleo letters alone, right to left (fieldy, 2026-12-10). Each morpheme keeps its colour
+   (morphColors.css sets --mc on the span); the glyphs are the site's own SVG letters (paleoToSVG). */
+.vp-text-paleo {
+  direction: rtl;
+  display: flex; flex-wrap: wrap; align-items: flex-end; gap: .2em .55em;
+  font-size: 1.9em; line-height: 1.4;
+}
+.vp-paleo-word { display: inline-flex; align-items: flex-end; white-space: nowrap; }
+.vp-text-paleo span { color: var(--mc, var(--pr-ink)); }
+.vp-text-paleo .vp-paleo-mark { color: var(--pr-faint); font-size: .55em; padding: 0 .1em; align-self: center; }
 
 /* ── Raw transliteration text — collapsible, mirroring HebrewViewer.css's
    own .hv-token-viewer-toggle/.hv-token-viewer "descriptive raw tokens"

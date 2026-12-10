@@ -8,3 +8,5 @@
 .novel-hit { background: color-mix(in srgb, var(--gold, #d4a24c) 22%, transparent); color: inherit; border-radius: 4px; padding: 0 2px;
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--gold, #d4a24c) 55%, transparent); }
 .novel-hit .novel-root { color: var(--gold, #d4a24c); }
+/* a search match (the Reader / Detailed Verse search box) */
+.novel-find { background: color-mix(in srgb, var(--pr-accent, var(--gold, #d4a24c)) 28%, transparent); color: inherit; border-radius: 3px; padding: 0 1px; }

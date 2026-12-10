@@ -285,6 +285,15 @@ export function verseWordsLoader(sdb) {
   let LOC = {};
   try { LOC = JSON.parse(readFileSync(path.join(__dirname, 'lexicon', 'strongs-location-overrides.json'), 'utf8')); } catch { LOC = {}; }
   const locLetters = x => [...String(x || '')].filter(ch => ch >= '\u{10900}' && ch <= '\u{10915}').join('');
+  // His RENUMBERED Strong's (lexicon/strongs-renumber.json: H1330 -> H1151b Banathawalah, H802 -> H378a …): the corpus
+  // tokens keep the old number and the old root, but his gloss is keyed by the NEW number and root
+  // ("𐤁𐤍𐤕𐤅𐤋𐤄_H1151b": "Virgin"). server.js renumbers every row it serves; the reading text must read the same number
+  // and root, or his entry never reaches it (fieldy 2026-12-10, Lev 21:14 "KayaAm-Banathawalah (surely only 𐤁𐤕𐤅𐤋𐤄)").
+  // Only the number and the root's true_root change — the word's letters (paleo) stay as written.
+  let RENUM = {}, RROOTS = {};
+  try { RENUM = JSON.parse(readFileSync(path.join(__dirname, 'lexicon', 'strongs-renumber.json'), 'utf8')); } catch { RENUM = {}; }
+  try { RROOTS = JSON.parse(readFileSync(path.join(__dirname, 'lexicon', 'strongs-roots.json'), 'utf8')); } catch { RROOTS = {}; }
+  const renumberOf = sn => { const e = RENUM[String(sn || '').replace(/^H?/i, 'H')]; return e && typeof e === 'object' && typeof e.to === 'string' ? e : null; };
   return (source, b, c, v) => {
     const words = []; let pending = [];
     // ONE HEBREW WORD = WHAT THE DISPLAY DRAWS (fieldy, 2026-10-30: "make my texts match the hebrew — all connected words
@@ -312,6 +321,17 @@ export function verseWordsLoader(sdb) {
             && (!ov.word_raw || locLetters(ov.word_raw) === locLetters(r.word_raw))) {
           r.sn = ov.strongs;
           const rc = comps.find(x => x.css === 'root'); if (rc) comps = comps.map(x => x === rc ? { ...x, sn: /^H/i.test(String(x.sn || '')) ? ov.strongs : ov.strongs.replace(/^H+/i, '') } : x);
+        } }
+      { const rn = renumberOf(r.sn);
+        if (rn) {
+          const newRoot = RROOTS[rn.to] || '';
+          r.sn = rn.to;
+          comps = comps.map(x => {
+            if (x.css !== 'root') return x;
+            const y = { ...x, sn: /^H/i.test(String(x.sn || '')) || !x.sn ? rn.to : rn.to.replace(/^H+/i, '') };
+            if (newRoot && (!rn.raw_root || !y.true_root || y.true_root === rn.raw_root || y.true_root === x.paleo)) y.true_root = newRoot;
+            return y;
+          });
         } }
       // every letter of the word must be in its components: an index baked before
       // build-surface-index's coverLetters() can hold 𐤋𐤊𐤍 as the lone chip 𐤋 ("L (To)")

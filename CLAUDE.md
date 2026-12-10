@@ -76,6 +76,28 @@ it should be quoted correctly. Set it up to run in slices like the hebrew backfi
 - Done: Genesis 1–4 (s0001, s0002), ingested. Tested: check.py (good + broken files), ingest, the server block in a harness
   on the real store, esbuild. Not seen in a browser / on the live server.
 
+## READER / DETAILED VERSE NAVIGATION + SEARCH; RENUMBERED GLOSSES REACH THE TEXT (2026-12-10)
+fieldy: Root page "open in reader" -> the Detailed Verse; any verse reachable from the verse page; book / chapter / verse as
+separate pulldowns (a book opens at its first chapter); a search box for "John 3:16", "John 1:1-10, Acts 1:3-4" and words; a
+Paleo tab (English / Hebrew / Paleo); verse-page bar order ⤓, 📖 reader, ⇄ switcher.
+- src/components/PassagePicker.jsx/.css — Book ▾ Chapter ▾ : Verse ▾ (one panel each; Escape / click outside closes). Used by
+  Reader.jsx (books = master list, sections = level-2 headings, verses = the chapter's) and VersePage.jsx (books/chapters/verse
+  counts from /api/translate/progress). The Reader's footer button still opens the old combined sheet.
+- src/components/PassageSearch.jsx/.css + `GET /api/reader/search?q=&offset=` (server.js after /api/book-order): every comma /
+  semicolon part a reference (book by name, "1 John"/"I John", a unique prefix, or RS_ALIAS short forms; "3:16", "3:16-18",
+  "3:16-4:2", "3", a bare "14" after a verse = same chapter) -> kind 'refs'; a book's name alone -> its first chapter; else kind
+  'words': translations.text LIKE (the reading text as served; site numbers), sorted by book order, 60 a page, per-book counts.
+  One verse -> straight there; one chapter -> opens it; else a panel (runs of verses with "read in the reader" = ?verse=&verseEnd=).
+  On phones the box folds to a ⌕ button. Matches lit by NovelText's new `markRe` (a matching "root (gloss)" pair lights whole).
+  Reader go() now drops ?verseEnd=.
+- VersePage "Paleo" tab: each word's components as the site's SVG glyphs, RTL, morpheme colours, marks kept; no glosses.
+- **Renumbered Strong's in the reading text:** surface-index keeps the OLD number (H1330) while his gloss is keyed by the NEW one
+  ("𐤁𐤍𐤕𐤅𐤋𐤄_H1151b": "Virgin"), so merge-modforms' homoOf never found it and Lev 21:14 read "(surely only 𐤁𐤍𐤕𐤅𐤋𐤄)".
+  modform-lib verseWordsLoader now applies strongs-renumber.json (number + the root's true_root; letters unchanged);
+  refresh-lexicon-glosses also looks up the old number / raw_root of a renumbered entry. Dry run on Lev 21:14: "(surely only Virgin)".
+  Existing rows change only on a refresh: `node refresh-lexicon-glosses.mjs --all` (local), and on the box after deploy.
+Verified: esbuild + vite build, reference parser unit-tested, merge-modforms --dry on Lev 21:14. Not seen in a browser.
+
 ## 𐤔𐤇𐤓𐤓 "SET FREE" = H2715a, AND THE CAUSATIVE 𐤔 STEM (Shaphel) IN ROOT STRIP (2026-11-24)
 fieldy, Romans 6:22 𐤌𐤔𐤇𐤓𐤓𐤉𐤌 read as 𐤔 "who" + Charar H2788 "parched". It is Mishnaic meshuchrarim "ones set free": participle
 𐤌 + causative stem 𐤔 + root 𐤇𐤓𐤓. His choices: a new number H2715a (like H3603a/H378a), the 𐤔 chip reads [Causing].

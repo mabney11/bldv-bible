@@ -81,6 +81,10 @@ export const apiDivineTitleRefs = (id) => jsonFetch(`/api/divine-titles/refs?id=
 export const apiSearch   = (q, offset, mode) =>
   jsonFetch(`/api/search?q=${encodeURIComponent(q)}&offset=${offset}&mode=${mode}`);
 
+// The Reader / Detailed Verse search box: references ("John 3:16", "John 1:1-10, Acts 1:3-4") or words in the reading text
+export const apiReaderSearch = (q, offset = 0) =>
+  jsonFetch(`/api/reader/search?q=${encodeURIComponent(q)}&offset=${offset}`);
+
 // ── Translation studio ─────────────────────────────────────────────────────────
 export const apiTransProgress = ()                          => jsonFetch('/api/translate/progress');
 // every verse marked done / in progress in the Translation Studio (public, read-only — /progress)
