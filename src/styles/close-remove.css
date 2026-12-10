@@ -5,7 +5,11 @@
   padding: 3px 10px !important; border-radius: 8px !important;
   font-size: 13px !important; line-height: 1.2 !important; white-space: nowrap;
   display: inline-flex !important; align-items: center; justify-content: center;
+  /* white with black text everywhere (fieldy, 2026-12-10) */
+  background: #fff !important; color: #111 !important; border: 1px solid #fff !important; opacity: 1 !important;
 }
+.x-close-btn:hover { background: #e9e6df !important; border-color: #e9e6df !important; color: #000 !important; }
+.x-close-btn .x-close-en { opacity: 1; color: #333; }
 .x-close { display: inline-flex; align-items: baseline; gap: 4px; }
 .x-close-paleo { font-family: 'BLD Paleo', system-ui, sans-serif; font-weight: 700; font-size: 1.1em; unicode-bidi: isolate; }
 .x-close-en { opacity: .75; font-weight: 500; }
