@@ -2391,6 +2391,16 @@ if it's STILL "YaThan" after restart, that's new information (means this really
 is a live code path this session's synthetic `parseToken` calls didn't reach) and
 worth flagging back rather than assuming the rebuild alone fixed it.
 
+## The widget runs commands on the box — "ON THE BOX" (2026-12-10)
+fieldy: "I shouldnt have to ssh into the box to run commands on it -- lets make it possible with my widget".
+scripts/observability_widget.pyw (the Tk widget that actually runs; observability-widget.ps1 is the older one) has an
+ON THE BOX section under Actions: a command box + Run (Enter; Up/Down = history in ~/.paleo-box-history) and presets
+Status / Site log / Refresh glosses (= the box watcher's refresh-lexicon-glosses.mjs with --all; armed, click twice).
+Each run writes the script to %TEMP% and sends it as `ssh paleo-prod 'sudo -n bash -s' < file` (no quoting to escape),
+in /root/paleo-studio, body run with stdin closed. Helpers: `live` (live container name), `app <cmd>` (docker exec in
+/app/server of the live container — what pexec did), $DATA (/mnt/paleo-data). Output -> the LOG panel + ~/box.log;
+the dot goes red on a non-zero exit. Tested here with a stand-in docker (quotes, cat, exit code, refresh command).
+
 ## Desktop observability widget (added 2026-09-18)
 
 fieldy, 2026-09-18, after a lexicon-sync stall sat unnoticed for hours — first a

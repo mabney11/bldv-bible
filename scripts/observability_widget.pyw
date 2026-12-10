@@ -109,6 +109,8 @@ ICON_PATH = os.path.join(SCRIPT_DIR, 'paleo-studio.ico')
 ACTIONS_LOG = os.path.join(USERPROFILE, 'paleo-widget-actions.log')
 DEPLOY_LOG = os.path.join(USERPROFILE, 'deploy.log')
 REBAKE_LOG = os.path.join(USERPROFILE, 'rebake.log')
+BOX_LOG = os.path.join(USERPROFILE, 'box.log')
+BOX_HISTORY = os.path.join(USERPROFILE, '.paleo-box-history')
 
 SINGLE_INSTANCE_PORT = 47653  # arbitrary, unlikely-collision localhost port
 
@@ -305,7 +307,7 @@ def main():
     except Exception:
         pass
     root.configure(bg=BG)
-    WIDTH, HEIGHT = 380, 710   # +30 for the action-log header (2026-09-24)
+    WIDTH, HEIGHT = 380, 800   # +30 action-log header (2026-09-24), +90 ON THE BOX (2026-12-10)
     root.geometry(f'{WIDTH}x{HEIGHT}')
     root.update_idletasks()
     screen_w = root.winfo_screenwidth()
@@ -404,6 +406,45 @@ def main():
     for i, b in enumerate(buttons_in_order):
         r, c = divmod(i, 3)
         b.grid(row=r, column=c, sticky='ew', padx=3, pady=3)
+
+    # ── ON THE BOX (fieldy, 2026-12-10: "I shouldnt have to ssh into the box to run commands on it --
+    # lets make it possible with my widget"). Anything typed here runs on the box as root, in the box's
+    # checkout, sent over ssh as a script on stdin (so quotes need no escaping). Output -> LOG + ~/box.log. ──
+    box_header = tk.Label(main_frame, text="ON THE BOX", fg=FG_DIM, bg=BG, font=('Segoe UI', 8), anchor='w')
+    box_header.pack(fill='x', pady=(8, 4))
+    BOX_HELP = ("Runs on the box as root, in its checkout (/root/paleo-studio). Helpers you can type:\n"
+                "  live        the live container's name (paleo-a / paleo-b)\n"
+                "  app <cmd>   run <cmd> inside the live container, in /app/server\n"
+                "              e.g.  app node verify-heb-sources.mjs\n"
+                "  $DATA       the data volume (/mnt/paleo-data)\n"
+                "Enter runs; Up/Down recall earlier commands. Output shows in LOG below and in ~/box.log.")
+    ToolTip(box_header, lambda: BOX_HELP)
+    box_presets = tk.Frame(main_frame, bg=BG)
+    box_presets.pack(fill='x')
+    for col in range(3):
+        box_presets.grid_columnconfigure(col, weight=1)
+    box_status_btn = make_button(box_presets, "Status",
+        "The box at a glance: running containers, the checkout's commit, disk and memory, "
+        "and the last lines of the lexicon watchers' logs")
+    box_sitelog_btn = make_button(box_presets, "Site log",
+        "The last 100 lines the live site container printed (docker logs)")
+    box_refresh_btn = make_button(box_presets, "Refresh glosses",
+        "Re-write every untouched reading-text verse on prod from your current lexicon "
+        "(refresh-lexicon-glosses.mjs --all, the same job the box's watcher runs for one changed root). "
+        "Your saved verses are never written. A few minutes. Click again to confirm.")
+    for i, b in enumerate([box_status_btn, box_sitelog_btn, box_refresh_btn]):
+        b.grid(row=0, column=i, sticky='ew', padx=3, pady=3)
+    box_row = tk.Frame(main_frame, bg=BG)
+    box_row.pack(fill='x', pady=(4, 0), padx=3)
+    box_var = tk.StringVar()
+    box_entry = tk.Entry(box_row, textvariable=box_var, font=('Consolas', 9),
+                         bg='#333333', fg=FG_WHITE, insertbackground=FG_WHITE,
+                         highlightthickness=1, highlightbackground=BORDER, highlightcolor=BORDER,
+                         relief='flat')
+    box_entry.pack(side='left', fill='x', expand=True, padx=(0, 6), ipady=3)
+    ToolTip(box_entry, lambda: BOX_HELP)
+    box_run_btn = make_button(box_row, "Run", "Run the command on the box (Enter does the same)")
+    box_run_btn.pack(side='right')
 
     autofix_label = tk.Label(main_frame, fg=FG_LINK, bg=BG, font=('Segoe UI', 9), anchor='w',
                               justify='left', wraplength=340)
@@ -896,6 +937,97 @@ def main():
 
     make_armed_action(deploy_btn, "Deploy", DEPLOY_LOG, "Deploy", deploy_command, "Deploying...")
     make_armed_action(rebake_btn, "Rebake", REBAKE_LOG, "Rebake", rebake_command, "Rebaking...")
+
+    # ── ON THE BOX wiring ──────────────────────────────────────────────
+    BOX_PREAMBLE = r"""cd @RREPO@ || { echo "no checkout at @RREPO@"; exit 1; }
+DATA="${PALEO_PROD_DATA_DIR:-/mnt/paleo-data}"
+live() { docker ps --format '{{.Names}}' | grep -E '^paleo(-a|-b)?$' | head -1; }
+app() { docker exec -w /app/server "$(live)" "$@"; }
+echo "[box] $(hostname) $(date '+%F %T') - live container: $(live)"
+"""
+    BOX_STATUS = r"""docker ps --format 'table {{.Names}}\t{{.Status}}\t{{.Image}}'
+echo; git log -1 --format='checkout: %h %ci %s'
+echo; df -h / "$DATA" | awk '!seen[$0]++'
+echo; free -h | head -2
+for f in /root/lexicon-pull-watch.log /root/lexicon-refresh-watch.log /root/lexicon-sync.log; do
+  [ -f "$f" ] && { echo; echo "== $f"; tail -n 4 "$f"; }
+done
+true"""
+    BOX_SITELOG = 'docker logs --tail 100 "$(live)" 2>&1'
+    BOX_REFRESH = r"""nice -n 10 docker run --rm --entrypoint node --cpus=2 --memory=4g -v "$DATA":/data \
+  -v "$(pwd)/server/lexicon":/app/server/lexicon \
+  -v "$(pwd)/server/name-map-expanded.json":/app/server/name-map-expanded.json \
+  paleo-studio refresh-lexicon-glosses.mjs /data/corpus.db /data/translation.db /data/surface-index.db \
+  --state /data/.lexicon-refresh-state.json --all"""
+
+    def box_command(body):
+        """The local bash command that runs `body` on the box: the script goes over ssh on stdin to
+        `sudo -n bash -s`; the body runs with stdin closed so a command in it can't swallow the rest."""
+        target = get_prod_ssh_target()
+        tmp_dir = os.environ.get('TEMP') or USERPROFILE
+        path = os.path.join(tmp_dir, f"paleo-box-{int(time.time() * 1000)}.sh")
+        script = (BOX_PREAMBLE.replace('@RREPO@', target['rrepo'])
+                  + "{\n" + body.rstrip() + "\n} < /dev/null\n")
+        with open(path, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(script)
+        p = path.replace('\\', '/')
+        return (f"ssh -o BatchMode=yes -o ConnectTimeout=15 -o ControlMaster=no "
+                f"{target['host_alias']} 'sudo -n bash -s' < '{p}'; rc=$?; rm -f '{p}'; exit $rc")
+
+    def start_box(button, idle_text, running_text, label, body):
+        if not log_state['expanded']:
+            toggle_log()
+        return start_tracked(button, idle_text, running_text, label, box_command(body), BOX_LOG)
+
+    box_status_btn.config(command=lambda: start_box(box_status_btn, "Status", "Checking...", "Box status", BOX_STATUS))
+    box_sitelog_btn.config(command=lambda: start_box(box_sitelog_btn, "Site log", "Reading...", "Box site log", BOX_SITELOG))
+
+    def box_refresh_cmd(target):
+        if not log_state['expanded']:
+            toggle_log()
+        return box_command(BOX_REFRESH)
+    make_armed_action(box_refresh_btn, "Refresh glosses", BOX_LOG, "Refresh glosses (all)",
+                      box_refresh_cmd, "Refreshing...")
+
+    box_hist = {'items': [], 'pos': None}
+    try:
+        with open(BOX_HISTORY, encoding='utf-8') as f:
+            box_hist['items'] = [ln.rstrip('\n') for ln in f if ln.strip()][-50:]
+    except OSError:
+        pass
+
+    def run_box(event=None):
+        cmd = box_var.get().strip()
+        if not cmd or str(box_run_btn['state']) == 'disabled':
+            return 'break'
+        items = [c for c in box_hist['items'] if c != cmd] + [cmd]
+        box_hist['items'], box_hist['pos'] = items[-50:], None
+        try:
+            with open(BOX_HISTORY, 'w', encoding='utf-8') as f:
+                f.write('\n'.join(box_hist['items']) + '\n')
+        except OSError:
+            pass
+        short = cmd if len(cmd) <= 40 else cmd[:37] + '...'
+        if start_box(box_run_btn, "Run", "Running...", f"Box: {short}", cmd):
+            box_var.set('')
+        return 'break'
+
+    def box_history(step):
+        items = box_hist['items']
+        if not items:
+            return 'break'
+        pos = box_hist['pos']
+        pos = len(items) if pos is None else pos
+        pos = max(0, min(len(items), pos + step))
+        box_hist['pos'] = pos
+        box_var.set(items[pos] if pos < len(items) else '')
+        box_entry.icursor('end')
+        return 'break'
+
+    box_run_btn.config(command=run_box)
+    box_entry.bind('<Return>', run_box)
+    box_entry.bind('<Up>', lambda e: box_history(-1))
+    box_entry.bind('<Down>', lambda e: box_history(1))
 
     def on_logs():
         try:
