@@ -73,6 +73,12 @@ it should be quoted correctly. Set it up to run in slices like the hebrew backfi
 - server.js punctMarksFor / installPunctMarks: /api/tokens words get punctBefore / punctAfter (same segment mapping as the
   divine marks; a store for another source is ignored). Read by mtime, nothing converted. Reader.jsx renderHebrewProseNodes +
   renderHebrewWordCells draw `.hw-punct`; Translate.jsx shows a punctuated Hebrew reading line above Paleo Source.
+- **fieldy fixes punctuation himself (2026-12-10):** Translation Studio's punctuated line (components/HebPunctEditor.jsx) →
+  "✎ Punctuation": a text box where any change to a word's letters is refused (only , ; : . ? ! — … “ ” ‘ ’ ( ) and spaces);
+  "Save as final" → PUT /api/heb-punct/verse (owner only; site ords mapped back to the verse's own Hebrew through the
+  versification segments; replaces that site verse's marks; stamps "by": "you"). ingest.py never overwrites a "by you"
+  verse. GET /api/heb-punct/verse says whether a verse is final. Detailed Verse page shows the marks on its Hebrew tab and
+  ends every verse with ׃ on its Paleo tab. All 1,098 slices were done and ingested by 2026-12-10.
 - Done: Genesis 1–4 (s0001, s0002), ingested. Tested: check.py (good + broken files), ingest, the server block in a harness
   on the real store, esbuild. Not seen in a browser / on the live server.
 

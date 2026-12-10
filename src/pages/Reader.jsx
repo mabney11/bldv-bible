@@ -2120,14 +2120,16 @@ export default function Reader() {
     <div className="reader-root" data-typeface={typeface}
          style={{ '--reader-size': `${fontPx}px`, '--pr-reading': typefaceStack, '--pr-measure': `${measureRem}rem` }}>
       {/* ── top bar ─────────────────────────────────────────────────────────── */}
-      <header className="rd-bar">
-        <Link to="/landing" className="rd-bar-btn rd-home" title="Home" aria-label="Home">𐤀𐤁</Link>
-
-        <PassageSearch
-          goVerse={(b, c, v) => go(b, c, v)}
-          goChapter={(b, c) => go(b, c, null)}
-          verseHref={(b, c, v) => readerHref(b, c, v)}
-          rangeHref={(b, c, v1, v2) => readerHref(b, c, v1, v2)} />
+      {/* home + search | Book ▾ Ch ▾ : Verse ▾ (always the bar's centre) | buttons — fieldy, 2026-12-10 */}
+      <header className="rd-bar rd-bar-3">
+        <div className="rd-bar-left">
+          <Link to="/landing" className="rd-bar-btn rd-home" title="Home" aria-label="Home">𐤀𐤁</Link>
+          <PassageSearch
+            goVerse={(b, c, v) => go(b, c, v)}
+            goChapter={(b, c) => go(b, c, null)}
+            verseHref={(b, c, v) => readerHref(b, c, v)}
+            rangeHref={(b, c, v1, v2) => readerHref(b, c, v1, v2)} />
+        </div>
         {/* Book ▾ Chapter ▾ : Verse ▾ — three pulldowns (fieldy, 2026-12-10); a book opens at its first chapter */}
         <PassagePicker
           books={pickerBooks} bookId={book} chapter={chapter} verse={verse}

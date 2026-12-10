@@ -7,6 +7,7 @@ import { transliterate } from '../lib/translit.js';
 import { useToast } from '../components/Toast.jsx';
 import WordBlock from '../components/WordBlock.jsx';
 import CompareVersions from '../components/CompareVersions.jsx';
+import HebPunctEditor from '../components/HebPunctEditor.jsx';
 import {
   apiTransProgress, apiTransChapter, apiTransVerse, apiTransBookText,
   apiTransSaveVerse, apiTransSetVerified, apiTransHistory, apiTransRevertToHistory, apiTransDeleteHistory,
@@ -2153,8 +2154,9 @@ export default function Translate() {
                     <div className="tr-section-label">{isBHS ? 'Paleo Source' : `${langMeta.label || lang} Source`}</div>
                     {/* The Hebrew as the reader reads it, with its own punctuation and quotation marks
                         (heb-punct pass) — fieldy's source of truth for who speaks and where a sentence ends. */}
-                    {isBHS && verseData?.displayBlocks?.some(b => b.punctBefore || b.punctAfter) && (
-                      <div className="rd-heb tr-heb-reading">{renderHebrewProseNodes(verseData.displayBlocks)}</div>
+                    {isBHS && verseData?.displayBlocks?.length > 0 && (
+                      <HebPunctEditor blocks={verseData.displayBlocks} book={activeBook} chapter={activeChapter} verse={activeVerse}
+                                      onSaved={blocks => setVerseData(d => d ? { ...d, displayBlocks: blocks } : d)} />
                     )}
                     <div className="tr-paleo-tokens" dir={langMeta.dir}>
                       {isBHS

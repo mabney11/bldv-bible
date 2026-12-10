@@ -1,0 +1,22 @@
+/* HebPunctEditor — Translation Studio's punctuated Hebrew line + the punctuation-only editor */
+.hpe { margin: 4px 0 10px; }
+.hpe-row { display: flex; align-items: flex-start; gap: 10px; }
+.hpe-row .hpe-line { flex: 1 1 auto; margin: 0; }
+.hpe-side { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; padding-top: 6px; }
+.hpe-final { font-size: 12px; font-weight: 600; color: #6fcf7f; white-space: nowrap; }
+.hpe-btn {
+  font-size: 12px; padding: 4px 10px; border-radius: 6px; cursor: pointer; white-space: nowrap;
+  background: transparent; color: var(--text2, #bbb); border: 1px solid var(--border, #444);
+}
+.hpe-btn:hover { color: var(--accent, #c9a227); border-color: var(--accent, #c9a227); }
+.hpe-save { background: var(--accent, #c9a227); color: #1b1408; border-color: var(--accent, #c9a227); font-weight: 600; }
+.hpe-save:disabled { opacity: .5; cursor: default; }
+.hpe-edit { border-left: 3px solid var(--accent, #c9a227); padding: 6px 0 6px 10px; }
+.hpe-input {
+  width: 100%; box-sizing: border-box; resize: vertical; min-height: 56px;
+  font-size: 1.05rem; line-height: 1.6; padding: 8px 10px; border-radius: 6px;
+  background: #fff; color: #1b1408; border: 1px solid var(--accent, #c9a227);
+}
+.hpe-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; }
+.hpe-hint { flex: 1 1 auto; font-size: 12px; color: var(--text3, #999); }
+.hpe-warn { font-size: 12px; color: #e8806a; }

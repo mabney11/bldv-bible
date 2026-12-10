@@ -23,6 +23,8 @@ for f in files:
         p = os.path.join(OUT_STORE, f'{canon}.json')
         stores[canon] = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {'canon': canon, 'source': W['source'], 'verses': {}}
     for ref, text in read_out(f):
+        if stores[canon]['verses'].get(ref, {}).get('by') == 'you':
+            continue          # fieldy fixed this verse himself in Translation Studio — final, never overwritten
         words = W['verses'][ref]
         before, after = place_marks(text, words)
         stores[canon]['verses'][ref] = {

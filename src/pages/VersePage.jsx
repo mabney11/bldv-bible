@@ -458,13 +458,16 @@ export default function VersePage() {
 
   return (
     <div className="reader-root vp-root" data-typeface={typeface} style={{ '--pr-reading': typefaceStack }}>
-      <header className="rd-bar">
-        <Link to="/landing" className="rd-bar-btn rd-home" title="Home" aria-label="Home">𐤀𐤁</Link>
-        <PassageSearch
-          goVerse={(b, c, v) => go(b, c, v)}
-          goChapter={(b, c) => go(b, c, 1)}
-          verseHref={(b, c, v) => `/${bookToParam(b, idToSlug)}/${c}/${v}`}
-          rangeHref={(b, c, v1, v2) => `/bible?book=${bookToParam(b, idToSlug)}&chapter=${c}&verse=${v1}${v2 !== v1 ? `&verseEnd=${v2}` : ''}`} />
+      {/* home + search | Book ▾ Ch ▾ : Verse ▾ (always the bar's centre) | buttons — fieldy, 2026-12-10 */}
+      <header className="rd-bar rd-bar-3">
+        <div className="rd-bar-left">
+          <Link to="/landing" className="rd-bar-btn rd-home" title="Home" aria-label="Home">𐤀𐤁</Link>
+          <PassageSearch
+            goVerse={(b, c, v) => go(b, c, v)}
+            goChapter={(b, c) => go(b, c, 1)}
+            verseHref={(b, c, v) => `/${bookToParam(b, idToSlug)}/${c}/${v}`}
+            rangeHref={(b, c, v1, v2) => `/bible?book=${bookToParam(b, idToSlug)}&chapter=${c}&verse=${v1}${v2 !== v1 ? `&verseEnd=${v2}` : ''}`} />
+        </div>
         {/* Book ▾ Chapter ▾ : Verse ▾ — any verse from here (fieldy, 2026-12-10) */}
         {addressValid ? (
           <PassagePicker

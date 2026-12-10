@@ -9546,6 +9546,96 @@ function punctMarksFor(canon, source, segments) {
     return out;
 }
 
+// PUT /api/heb-punct/verse — fieldy fixes a verse's punctuation himself in Translation Studio (2026-12-10: "I dont
+// want the ability to typo or modify the transliterations but I should be able to add or remove punctuation freely" /
+// "have the way to make this final"). Body: { book, chapter, verse (SITE numbers, as the Studio shows them),
+// words: [{ ords: [token ordinals of the word, as /api/tokens gave them], b: "“", a: ",”" }] } — one entry per word of
+// the verse, in order. The site ordinals are mapped back to the verse's own Hebrew (Masoretic segments, folds) and the
+// marks of every token of this site verse are REPLACED; the verse is stamped "by": "you" (heb-punct/ingest.py never
+// overwrites such a verse). Owner only. Words / letters are never sent or stored — only marks.
+const PUNCT_ALLOWED = /^[,;:.?!—…“”‘’()]*$/;
+app.put('/api/heb-punct/verse', express.json({ limit: '256kb' }), (req, res) => {
+    try {
+        if (ADMIN_KEY && !isAdminRequest(req)) return res.status(403).json({ error: 'owner only' });
+        const book = parseInt(req.body?.book, 10), chapter = parseInt(req.body?.chapter, 10), verse = parseInt(req.body?.verse, 10);
+        const words = Array.isArray(req.body?.words) ? req.body.words : null;
+        if (!book || !chapter || !Number.isFinite(verse) || !words) return res.status(400).json({ error: 'book, chapter, verse, words required' });
+        for (const w of words) {
+            if (!Array.isArray(w?.ords) || !w.ords.length || !w.ords.every(Number.isInteger)) return res.status(400).json({ error: 'every word needs its token ordinals' });
+            if (!PUNCT_ALLOWED.test(w.b || '') || !PUNCT_ALLOWED.test(w.a || '')) return res.status(400).json({ error: `only punctuation marks may be saved (got "${w.b || ''}" / "${w.a || ''}")` });
+        }
+        const inBhs = !!BOOK_META[book];
+        const source = inBhs ? 'BHS' : 'HEB';
+        const segments = inBhs ? resolveEnglishChapter(book, chapter)
+                               : [{ hebChapter: chapter, hebStart: 1, hebEnd: Infinity, engStart: 1 }];
+        const tokTable = inBhs ? 'tokens_bhs' : 'tokens_nt';
+        const hasTok = db.prepare(`SELECT 1 FROM ${tokTable} WHERE book_id=? AND chapter=? AND verse=? AND token_ordinal=?`);
+        // site (verse, ord) -> the Hebrew token it shows: the segment whose forward mapping gives exactly this pair
+        const toHeb = (ord) => {
+            for (const seg of segments) {
+                const v = seg.hebStart + (verse - seg.engStart);
+                const o = ord - (seg.ordShift || 0);
+                const m = segMapRow(seg, v, o);
+                if (m && m.verse === verse && m.ord === ord && hasTok.get(book, seg.hebChapter, v, o)) return { c: seg.hebChapter, v, o };
+            }
+            return null;
+        };
+        const store = punctStore(book) || { canon: book, source, verses: {} };
+        if (store.source && store.source !== source) return res.status(409).json({ error: `stored punctuation is for ${store.source}, this verse shows ${source}` });
+        store.verses = store.verses || {};
+        const touched = new Map();     // "c:v" -> entry being rebuilt
+        const entryFor = (c, v) => {
+            const k = `${c}:${v}`;
+            if (!touched.has(k)) {
+                const old = store.verses[k] || {};
+                touched.set(k, { ...old, b: { ...(old.b || {}) }, a: { ...(old.a || {}) } });
+            }
+            return touched.get(k);
+        };
+        const mapped = [];
+        for (const w of words) {
+            const hs = w.ords.map(toHeb);
+            if (hs.some(h => !h)) return res.status(400).json({ error: `token ${w.ords.join(',')} is not in ${chapter}:${verse}` });
+            mapped.push({ w, hs });
+            for (const h of hs) { const e = entryFor(h.c, h.v); delete e.b[h.o]; delete e.a[h.o]; }   // clear this site verse's tokens
+        }
+        for (const { w, hs } of mapped) {
+            const first = hs[0], last = hs[hs.length - 1];
+            if (w.b) entryFor(first.c, first.v).b[first.o] = w.b;
+            if (w.a) entryFor(last.c, last.v).a[last.o] = w.a;
+        }
+        const at = new Date().toISOString().slice(0, 19).replace('T', ' ');
+        for (const [k, e] of touched) store.verses[k] = { ...e, by: 'you', at };
+        store.verses = Object.fromEntries(Object.entries(store.verses).sort((x, y) => {
+            const [a1, a2] = x[0].split(':').map(Number), [b1, b2] = y[0].split(':').map(Number);
+            return a1 - b1 || a2 - b2;
+        }));
+        const dir = path.join(__dirname, 'lexicon', 'heb-punctuation');
+        fs.mkdirSync(dir, { recursive: true });
+        const file = path.join(dir, `${book}.json`);
+        fs.writeFileSync(file + '.tmp', JSON.stringify(store));
+        fs.renameSync(file + '.tmp', file);
+        _punctCache.delete(book);
+        res.json({ ok: true, verses: [...touched.keys()], by: 'you', at });
+    } catch (err) {
+        console.error('PUT /api/heb-punct/verse failed:', err);
+        res.status(500).json({ error: err.message });
+    }
+});
+// GET /api/heb-punct/verse?book&chapter&verse — whether fieldy has made this verse's punctuation final.
+app.get('/api/heb-punct/verse', (req, res) => {
+    const book = parseInt(req.query.book, 10), chapter = parseInt(req.query.chapter, 10), verse = parseInt(req.query.verse, 10);
+    const store = book && punctStore(book);
+    if (!store?.verses) return res.json({ final: false });
+    const segs = BOOK_META[book] ? resolveEnglishChapter(book, chapter) : [{ hebChapter: chapter, hebStart: 1, hebEnd: Infinity, engStart: 1 }];
+    for (const seg of segs) {
+        const v = seg.hebStart + (verse - seg.engStart);
+        const e = store.verses[`${seg.hebChapter}:${v}`];
+        if (e?.by === 'you') return res.json({ final: true, at: e.at || null });
+    }
+    res.json({ final: false });
+});
+
 // BHS (Masoretic) chapter:verse → the app's English-authoritative display ref —
 // the inverse of resolveEnglishChapter, so a listed reference opens the verse the
 // Parallel/Reader pages actually show under that number (Malachi 3:19 → 4:1 …).

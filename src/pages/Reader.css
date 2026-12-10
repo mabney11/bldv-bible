@@ -231,6 +231,12 @@
 .rd-ref-caret { color: var(--pr-faint); font-size: 11px; }
 
 .rd-bar-right { flex: 0 0 auto; display: inline-flex; gap: 6px; }
+/* Reader + Detailed Verse bar: three columns, the two sides equally wide, so Book ▾ Ch ▾ : Verse ▾ stays in the
+   middle of the bar whatever sits on either side (fieldy, 2026-12-10: "I still want the book/ch/vrs to stay centered"). */
+.rd-bar.rd-bar-3 { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+.rd-bar-3 .rd-bar-left { min-width: 0; display: flex; align-items: center; gap: 8px; justify-self: start; width: 100%; }
+.rd-bar-3 > .pp-root, .rd-bar-3 > .rd-ref { justify-self: center; }
+.rd-bar-3 > .rd-bar-right { justify-self: end; }
 
 /* ── bar menus (switch / Aa) ──────────────────────────────────────────────── */
 /* The Aa panel (Script/Glosses/Verse Selection/Typeface/Theme…) is tall
