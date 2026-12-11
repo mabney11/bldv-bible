@@ -1,4 +1,4 @@
-verify-verse-tokens  2026-12-11T02:44:01.326Z
+verify-verse-tokens  2026-12-11T02:53:37.280Z
 HEB edition: 71,822 verses, 1,496,418 words (37,378 rows with no canon_id not served, not judged)
 heb-settled: 796,523 etched readings
 BHS: 490,052 tokens

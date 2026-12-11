@@ -1,0 +1,12 @@
+{
+  "_README": "Corrections to the Scrollmapper English that reingest-apocrypha.mjs applies on every fetch (render-all step 4). 'add' = a verse the source lacks (text from a named public-domain edition); 'drop' = a row in the source that is not part of the work. fix-missing-chapters.py applies the same list to corpus.db / translation.db once.",
+  "add": [
+    { "code": "1_ENOCH", "canon_id": 67, "chapter": "44", "verse": "1",
+      "text": "Also another phenomenon I saw in regard to the lightnings: how some of the stars arise and become lightnings and cannot part with their new form.",
+      "source": "R. H. Charles, The Book of Enoch (1917), 44:1 — public domain; Scrollmapper's 1-enoch skips chapter 44" }
+  ],
+  "drop": [
+    { "code": "GAD_THE_SEER", "canon_id": 134, "chapter": "23", "verse": "3",
+      "why": "Not part of the work (it has 14 chapters): a stray line in Scrollmapper's gad-the-seer.json ending 'but how can I help you today?'" }
+  ]
+}

@@ -99,6 +99,22 @@ for (const slug of [...new Set(SLUGS)]) {
     }
   }
 }
+// apocrypha-corrections.json: verses the source lacks / rows that are not part of the work (survive every re-fetch)
+if (existsSync('./apocrypha-corrections.json')) {
+  const COR = JSON.parse((await import('node:fs')).readFileSync('./apocrypha-corrections.json', 'utf8'));
+  const key = (code, c, v) => `${code}|${c}|${v}`;
+  const drop = new Set((COR.drop || []).map(d => key(d.code, d.chapter, d.verse)));
+  let nd = 0, na = 0;
+  for (let i = rows.length - 1; i >= 0; i--) if (drop.has(key(rows[i].code, rows[i].cn, rows[i].vn))) { rows.splice(i, 1); nd++; }
+  const have = new Set(rows.map(r => key(r.code, r.cn, r.vn)));
+  for (const a of COR.add || []) {
+    if (have.has(key(a.code, a.chapter, a.verse))) continue;
+    const like = rows.find(r => r.code === a.code);
+    if (!like) continue;                       // the book itself was not fetched — nothing to add to
+    rows.push({ cid: a.canon_id, code: a.code, title: like.title, cn: String(a.chapter), vn: String(a.verse), text: a.text }); na++;
+  }
+  console.log(`corrections: ${na} verse(s) added, ${nd} row(s) dropped (apocrypha-corrections.json)`);
+}
 const byCode = new Map();
 for (const r of rows) { if (!byCode.has(r.code)) byCode.set(r.code, []); byCode.get(r.code).push(r); }
 console.log(`\nFetched ${fetched} books, ${rows.length} verses across ${byCode.size} codes`);

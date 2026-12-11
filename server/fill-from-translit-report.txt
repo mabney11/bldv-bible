@@ -1,29 +1,25 @@
-fill-from-transliteration — APPLY 2026-12-10 21:39
-A. Hebrew from the English transliterations: 0 verses, 0 words
-B. empty English rows (written from the Hebrew by render-all): 1122 verses
+fill-from-transliteration — APPLY 2026-12-10 22:29
+A. Hebrew from the English transliterations: 1 verses, 17 words
+B. empty English rows (written from the Hebrew by render-all): 0 verses
    verses with English but NO transliterated word (no letters to take — still missing): 0
-   English words with no Hebrew word (worklist — add to the lexicon / name map, then --undo + --apply): 0
-   how each English word was resolved: 
+   English words with no Hebrew word (worklist — add to the lexicon / name map, then --undo + --apply): 1
+   how each English word was resolved: dictionary 7, fixed 6, prefix 6, lexicon 4, no letter 1, suffix 1
 
-Romans (45): +0 Hebrew, +2 English
-Jubilees (68): +0 Hebrew, +453 English
-1 Maccabees (69): +0 Hebrew, +40 English
-Ecclesiasticus / Sirach (70): +0 Hebrew, +81 English
-Wisdom (71): +0 Hebrew, +4 English
-Judith (73): +0 Hebrew, +48 English
-2 Maccabees (76): +0 Hebrew, +105 English
-Susanna (79): +0 Hebrew, +12 English
-Psalms of Solomon (83): +0 Hebrew, +17 English
-Prayer of Manasseh (84): +0 Hebrew, +1 English
-Jasher (100): +0 Hebrew, +21 English
-Testament of Job (119): +0 Hebrew, +37 English
-Assumption of Moses (126): +0 Hebrew, +34 English
-2 Enoch (136): +0 Hebrew, +258 English
-2 Baruch (138): +0 Hebrew, +9 English
+1 Enoch (67): +1 Hebrew, +0 English
 
 SAMPLES
+1 Enoch (67) 44:1
+   EN Also another phenomenon I saw in regard to the lightnings: how some of the stars arise and become lightnings and cannot part with their new form.
+   HE 𐤂𐤌 𐤓𐤏 𐤀𐤍𐤉 𐤓𐤀𐤄 𐤁𐤇𐤅𐤎 𐤋𐤄𐤁𐤓𐤒 𐤀𐤉𐤊 𐤌 𐤄𐤊𐤅𐤊𐤁 𐤏𐤋𐤄 𐤅𐤄𐤐𐤊 𐤁𐤓𐤒 𐤅𐤋𐤀 𐤀𐤌 𐤏𐤌 𐤈𐤓𐤉𐤄𐤌 𐤉𐤑𐤓
 
 ENGLISH WORDS WITH NO HEBREW WORD (word x times, all books)
+  phenomenon x1
 
 ROOTS THE STRONG'S DICTIONARY CHOSE (your lexicon has no gloss for them yet — the reading text shows the placeholder
 until you add one): root  number  times  English words it stood for
+  𐤁𐤓𐤒  H1300  2  lightnings 2
+  𐤇𐤅𐤎  H2347  1  regard 1
+  𐤏𐤋𐤄  H5927  1  arise 1
+  𐤄𐤐𐤊  H2015  1  become 1
+  𐤀𐤌  H517  1  part 1
+  𐤈𐤓𐤉  H2961  1  new 1

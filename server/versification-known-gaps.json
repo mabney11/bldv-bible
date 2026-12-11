@@ -1,16 +1,32 @@
 {
   "_comment": "Pre-existing versification gaps accepted as known debt, NOT missing-verse regressions — see the ALLOWLIST RATCHET note in verify-versification.mjs's header. A normal run only fails on gaps NOT in this list. Regenerate with: node verify-versification.mjs --write-allowlist",
   "generated": "2026-09-03T13:20:50.774Z",
-  "count": 9,
+  "count": 20,
   "gaps": [
+    "NT:135:2",
     "NT:136:17",
     "NT:139:1",
     "NT:139:2",
+    "NT:146:2",
+    "NT:154:1",
+    "NT:154:2",
+    "NT:154:3",
+    "NT:154:4",
+    "NT:154:5",
+    "NT:154:6",
+    "NT:154:7",
+    "NT:154:8",
+    "NT:154:9",
     "NT:70:17",
     "NT:70:22",
     "NT:70:23",
     "NT:70:24",
     "NT:70:29",
     "NT:70:36"
-  ]
+  ],
+  "why_2026-12-10": {
+    "NT:135:2": "Odes of Solomon: Ode 2 is lost in every manuscript",
+    "NT:146:2": "Apocryphon of Joshua: the source's fragment numbering skips 2; no public text found",
+    "NT:154:1-9": "Greek Esther = the Additions, numbered 10:4-16:24 as in the KJV Apocrypha; chapters 1-9 are the Hebrew book (Esther, canon 17)"
+  }
 }
