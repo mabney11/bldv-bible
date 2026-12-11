@@ -396,6 +396,10 @@
 }
 .vp-paleo-word { display: inline-flex; align-items: flex-end; white-space: nowrap; }
 .vp-text-paleo span { color: var(--mc, var(--pr-ink)); }
+/* maqaf: a centred bar with equal room on both sides (fieldy 2026-12-11) — sits at the letters' middle, not up high */
+.vp-text-paleo .vp-paleo-maqaf { display: inline-block; width: .42em; height: .07em; background: var(--pr-faint); border-radius: .04em;
+  margin: 0 .16em; align-self: center; }
+.vp-text-hebrew .vp-maqaf { color: var(--pr-ink-soft); font-style: normal; font-weight: 600; padding: 0 .14em; }
 .vp-text-paleo .vp-paleo-mark { color: var(--pr-faint); font-size: .55em; padding: 0 .1em; align-self: center; }
 
 /* ── Raw transliteration text — collapsible, mirroring HebrewViewer.css's

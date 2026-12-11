@@ -1,4 +1,5 @@
-// PassagePicker — the Reader / Detailed Verse top bar's three pulldowns: Book ▾  Chapter ▾  Verse ▾
+// PassagePicker — the Reader / Detailed Verse top bar's three pulldowns: Book  Chapter : Verse — drawn as buttons, no ▾
+// (fieldy 2026-12-11: "make the book, chapter, verse look like buttons … a bit more contrast to make it pop out more")
 // (fieldy, 2026-12-10: "instead of having the book, chapter, verse under the same menu, lets have the books under its
 // own pulldown and when I select it, it navigates to the first chapter of the book … a separate chapter pulldown and a
 // separate verse pulldown"). Each opens its own small panel under its button; Escape or a click outside closes it.
@@ -51,7 +52,7 @@ export default function PassagePicker({
       <div className="pp-slot pp-slot-book">
         <button type="button" className={`pp-btn pp-btn-book ${open === 'book' ? 'on' : ''}`} onClick={() => toggle('book')}
                 aria-haspopup="listbox" aria-expanded={open === 'book'} title="Choose a book">
-          <span className="pp-btn-txt">{bookLabel || 'Book'}</span><span className="pp-caret" aria-hidden="true">▾</span>
+          <span className="pp-btn-txt">{bookLabel || 'Book'}</span>
         </button>
         {open === 'book' && (
           <div className="pp-panel pp-panel-books" role="listbox" aria-label="Books">
@@ -75,7 +76,7 @@ export default function PassagePicker({
       <div className="pp-slot">
         <button type="button" className={`pp-btn ${open === 'chapter' ? 'on' : ''}`} onClick={() => toggle('chapter')}
                 aria-haspopup="listbox" aria-expanded={open === 'chapter'} title="Choose a chapter" disabled={!chapters.length}>
-          <span className="pp-btn-txt">{chapter ?? 'Ch.'}</span><span className="pp-caret" aria-hidden="true">▾</span>
+          <span className="pp-btn-txt">{chapter ?? 'Ch.'}</span>
         </button>
         {open === 'chapter' && (
           <div className="pp-panel pp-panel-grid" role="listbox" aria-label="Chapters">
@@ -100,7 +101,7 @@ export default function PassagePicker({
       <div className="pp-slot">
         <button type="button" className={`pp-btn ${open === 'verse' ? 'on' : ''}`} onClick={() => toggle('verse')}
                 aria-haspopup="listbox" aria-expanded={open === 'verse'} title="Choose a verse" disabled={!verses.length}>
-          <span className="pp-btn-txt">{verse ?? '–'}</span><span className="pp-caret" aria-hidden="true">▾</span>
+          <span className="pp-btn-txt">{verse ?? '–'}</span>
         </button>
         {open === 'verse' && (
           <div className="pp-panel pp-panel-grid pp-panel-verses" role="listbox" aria-label="Verses">

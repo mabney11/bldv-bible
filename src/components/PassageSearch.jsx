@@ -79,9 +79,12 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
 
   return (
     <div className={`ps-root ${mobileOpen ? 'ps-mobile-open' : ''}`} ref={rootRef}>
-      {/* phones: the box folds to this button (fieldy, 2026-12-10: no search icon — "𐤇𐤒𐤓 (Search)", white box, solid gold button) */}
+      {/* phones: the box folds to a magnifier button (fieldy 2026-12-11: "the chaqar can be the search icon on mobile");
+          the open box still says "𐤇𐤒𐤓 (Search)" */}
       <button type="button" className="rd-bar-btn ps-icon" aria-label="Search" title="Search verses or words"
-              onClick={() => { setMobileOpen(o => !o); setTimeout(() => inputRef.current?.focus(), 0); }}><span dir="rtl" lang="phn">𐤇𐤒𐤓</span></button>
+              onClick={() => { setMobileOpen(o => !o); setTimeout(() => inputRef.current?.focus(), 0); }}>
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="6.5" /><line x1="15.5" y1="15.5" x2="21" y2="21" /></svg></button>
       <form className="ps-form" role="search" onSubmit={e => { e.preventDefault(); run(0); }}>
         <input ref={inputRef} className="ps-input" type="search" value={q} enterKeyHint="search"
                placeholder={placeholder || 'John 3:16, Acts 1:3-4, or a word'}

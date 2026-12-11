@@ -140,6 +140,14 @@ transliteration, Strong's number, his gloss, built from, first usage, and the ot
   Forwarded — Caddy and ngrok always add one, so outside traffic is still limited). Both readers (extractor + lexicon fetch) wait
   out a 429 (Retry-After) instead of failing and send ADMIN_KEY from the env as x-admin-key. Needs a server restart.
 
+**Printable set (2026-12-10, fieldy: "3-4 book groupings for practicality, but a huge master book to own as well"):** `--print` = US Letter,
+two columns, 9.5 pt, Paleo glyphs 1.3x / line 1.4x (was 1.45 / 1.75), split by `--volumes reader4` = canon ids 1,84,40,220 (Genesis–2 Chronicles /
+Prayer of Manasseh–Odes / Matthew–The Jewish War / Antiquities) -> `…-Vol-N-of-4.pdf`, each with its own title page ("Volume 2 of 4 · first – last")
+and folios. Every flag still overrides (`--volumes 1,6,40,217`). `--columns`, `--paleo-scale`, `--paleo-leading`, `--out-suffix=-x` (use `=`; a test run
+otherwise REPLACES the full book — happened once). Measured on Genesis/Matthew/Life: transliteration 0.45 of the 6x9 pages, Paleo ~1.37x the
+transliteration -> estimated translit volumes ~760/790/750/485 pages (under Lulu's 800), Paleo ~1,040/1,080/1,030/665 (needs a 1,200-page printer or
+more volumes). The master = the same settings without --volumes (one PDF).
+
 ## 𐤌 "FROM" + THEM READS Maham, NOT "m" (2026-12-10)
 Found by the heb-punct restyle workers (Lev 25:44, 25:45, Deut 25:5, 28:55, Num 26:65 … a lone word "m"); fieldy: fix it.
 tokens_bhs stores מֵהֶם as word_raw 𐤌 + prs=3mp (98× H9006, 1× H4480); the 3mp suffix is also 𐤌, so the parser peeled the

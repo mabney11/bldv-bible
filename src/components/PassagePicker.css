@@ -1,16 +1,20 @@
 /* PassagePicker — Book ▾ Chapter ▾ : Verse ▾ in the Reader / Detailed Verse bar. Lives inside .reader-root, so it uses
    Reader.css's --pr-* tokens (night / parchment). */
-.pp-root { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 4px; }
+.pp-root { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; justify-content: center; gap: 6px; }
 .pp-slot { position: relative; flex: 0 0 auto; min-width: 0; }
 .pp-slot-book { flex: 0 1 auto; min-width: 0; }
-.pp-btn {
+.pp-btn {   /* always a button: raised, outlined (fieldy 2026-12-11) */
   display: inline-flex; align-items: center; gap: 6px; max-width: 100%;
-  height: 38px; padding: 0 10px;
-  background: transparent; border: 1px solid transparent; border-radius: 9px;
+  height: 38px; padding: 0 12px;
+  background: var(--pr-bg-raise); border: 1px solid color-mix(in srgb, var(--pr-ink) 22%, var(--pr-rule)); border-radius: 9px;
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--pr-ink) 8%, transparent) inset, 0 1px 3px rgba(0,0,0,.25);
   color: var(--pr-ink); font-size: 17px; font-weight: 600; letter-spacing: .01em;
-  cursor: pointer; transition: background .15s, border-color .15s;
+  cursor: pointer; transition: background .15s, border-color .15s, color .15s;
 }
-.pp-btn:hover:not(:disabled), .pp-btn.on { background: var(--pr-bg-raise); border-color: var(--pr-rule); }
+.pp-btn:hover:not(:disabled), .pp-btn.on {
+  border-color: var(--pr-accent); color: var(--pr-accent);
+  background: color-mix(in srgb, var(--pr-accent) 10%, var(--pr-bg-raise));
+}
 .pp-btn:disabled { opacity: .5; cursor: default; }
 .pp-btn-txt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pp-btn-book { max-width: 100%; }
@@ -67,7 +71,8 @@
 .pp-empty { padding: 16px 10px; color: var(--pr-faint); font-size: 14px; }
 
 @media (max-width: 560px) {
-  .pp-btn { padding: 0 6px; font-size: 15px; gap: 4px; }
+  .pp-btn { padding: 0 9px; font-size: 15px; gap: 4px; }
+  .pp-root { gap: 4px; }
   .pp-panel, .pp-slot-book .pp-panel { position: fixed; left: 12px; right: 12px; width: auto; transform: none; top: calc(env(safe-area-inset-top, 0px) + 60px); animation-name: pp-pop-l; }
 }
 @media (prefers-reduced-motion: reduce) { .pp-panel { animation: none; } }

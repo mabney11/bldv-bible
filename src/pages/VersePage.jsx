@@ -191,7 +191,9 @@ export default function VersePage() {
   const paleoSentenceHtml = useMemo(
     () => hebrewLine.map(w => {
       const mark = m => (m ? `<span class="vp-punct">${escHtml(m)}</span>` : '');
-      const h = w.parts.map(p => `<span class="${p.css}"${p.alt ? ' data-alt="1"' : ''}>${escHtml(p.text)}</span>`).join('');
+      const h = w.parts.map(p => (p.css === 'maqaf'
+        ? '<span class="vp-maqaf" aria-label="maqaf">–</span>'
+        : `<span class="${p.css}"${p.alt ? ' data-alt="1"' : ''}>${escHtml(p.text)}</span>`)).join('');
       return `${mark(w.before)}${h}${mark(w.after)}`;
     }).join(' '),
     [hebrewLine]
@@ -200,7 +202,9 @@ export default function VersePage() {
   // "Paleo" — the verse in Paleo-Hebrew letters alone, right to left, no lexicon data (fieldy, 2026-12-10). Each
   // morpheme keeps its colour, the marks (maqaf, sof pasuq) stay as written, and every verse ends with sof pasuq.
   const paleoGlyphHtml = useMemo(() => paleoLineWords(hebrewWords).map(w => {
-    const glyphs = w.glyphs.map(g => (g.isMark
+    const glyphs = w.glyphs.map(g => (g.maqaf
+      ? '<span class="vp-paleo-maqaf" aria-label="maqaf"></span>'
+      : g.isMark
       ? `<span class="vp-paleo-mark">${escHtml(g.paleo)}</span>`
       : `<span class="${g.css}"${g.alt ? ' data-alt="1"' : ''}>${paleoToSVG(g.paleo)}</span>`)).join('');
     const mark = w.mark ? `<span class="vp-paleo-mark">${escHtml(w.mark)}</span>` : '';

@@ -62,10 +62,10 @@
 .ps-deep { display: block; text-align: center; padding: 8px; font-size: 13px; color: var(--pr-ink-soft); text-decoration: none; }
 .ps-deep:hover { color: var(--pr-accent); }
 
-/* phones: the box folds to a "𐤇𐤒𐤓" button; tapped, it opens a full-width row under the bar */
+/* phones: the box folds to a magnifier button; tapped, it opens a full-width row under the bar */
 @media (max-width: 760px) {
   .ps-root { flex: 0 0 auto; position: static; }
-  .ps-root .ps-icon { display: inline-flex; font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 14px; }
+  .ps-root .ps-icon { display: inline-flex; align-items: center; justify-content: center; }
   .ps-form { display: none; }
   .ps-mobile-open .ps-form { display: flex; position: absolute; left: 10px; right: 10px; top: calc(100% + 6px); z-index: 46; }
   .ps-mobile-open .ps-input { height: 42px; font-size: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }

@@ -48,6 +48,9 @@ TRIM = {"5.5x8.5": (5.5, 8.5), "6x9": (6.0, 9.0), "7x10": (7.0, 10.0), "8x10": (
         "8.5x11": (8.5, 11.0), "letter": (8.5, 11.0)}
 GOLD = '#8a6a1f'     # verse numbers, chapter numbers, Strong's numbers (export-bible-pdf.py's ink-gold)
 MARK_GREY = '#6b6257'
+VOLUME_STARTS = '1,84,40,220'   # Genesis, Prayer of Manasseh, Matthew, Antiquities (reader order) — each volume ~750-800 printed pages
+VOLUME_LINE = ''      # 'Volume 2 of 4 · Joshua – Odes' on a volume's title page
+PALEO_SCALE, PALEO_LEADING = 1.45, 1.75   # Paleo glyph size (x body size) and line spacing (x glyph size); --paleo-scale / --paleo-leading
 TITLE = {
     'translit': 'Paleo Hebrew Transliteration',
     'paleo': 'Paleo Hebrew',
@@ -89,7 +92,7 @@ def _paleo_print_font():
             if not os.path.exists(ttf):
                 sys.exit(f'BLD Paleo: no TTF and the woff2 cannot be read ({e}); pip install brotli')
             log(f'  ! BLDPaleo-Regular.woff2 is newer than the .ttf and could not be converted ({e}) - using the .ttf')
-    out = os.path.join(FONT_DIR, 'BLDPaleo-Print.ttf')
+    out = os.path.join(FONT_DIR, 'BLDPaleo-Print-2.ttf')   # -2: maqaf centred (2026-12-11); a new name so the old cached font is not reused
     if os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(ttf):
         return out
     f = FT(ttf)
@@ -112,7 +115,7 @@ def _paleo_print_font():
 
     W = 86   # the font's stroke weight
     marks = {
-        0x05BE: ('maqaf', rects((40, 600, 380, 600 + W)), 420),                          # high bar
+        0x05BE: ('maqaf', rects((90, 360 - W // 2, 470, 360 + W // 2)), 560),          # bar at the letters' middle, room both sides
         0x05C3: ('sofpasuq', rects((60, 40, 60 + 120, 160), (60, 400, 60 + 120, 520)), 240),   # two dots
         0x05C0: ('paseq', rects((60, -60, 60 + W, 760)), 210),
         0x05F3: ('geresh', poly([(70, 470), (170, 720), (250, 720), (150, 470)]), 290),
@@ -499,7 +502,7 @@ def translit_flowables(book, colour, ink, st, base):
 
 
 def paleo_tokens(verses, colour, base, ink):
-    size = base * 1.45
+    size = base * PALEO_SCALE
     vsize = base * 0.62
     vcol = GOLD if ink != 'black' else '#000000'
     toks = []
@@ -521,11 +524,11 @@ def paleo_tokens(verses, colour, base, ink):
 
 def paleo_flowables(book, colour, ink, st, base):
     fl = [outlined(Paragraph(html.escape(book['name']), st['booktitle']), book['name'], 0)]
-    size = base * 1.45
+    size = base * PALEO_SCALE
     for ch, verses in book['chapters']:
         fl.append(CondPageBreak(base * 8))
         fl.append(outlined(Paragraph(str(ch), st['chapter']), f"{chapter_name(book['name'])} {ch}", 1))
-        fl.append(RtlText(paleo_tokens(verses, colour, base, ink), leading=size * 1.75,
+        fl.append(RtlText(paleo_tokens(verses, colour, base, ink), leading=size * PALEO_LEADING,
                           space=pdfmetrics.stringWidth(' ', 'Text', size) * 1.1))
     return fl
 
@@ -645,7 +648,7 @@ def front_matter(path, geo, kind, toc, st, ink, stamp):
           Paragraph('The BLD Bible', st['sub']),
           Spacer(1, 8),
           Paragraph(html.escape(TITLE[kind]), st['title']),
-          Spacer(1, 14),
+          Spacer(1, 14)] + ([Paragraph(html.escape(VOLUME_LINE), st['sub']), Spacer(1, 10)] if VOLUME_LINE else []) + [
           Paragraph(f'bldbible.com · made {stamp}' + (' · black ink' if ink == 'black' else ''), st['sub']),
           PageBreak(),
           Paragraph('Contents', st['tochead'])]
@@ -660,7 +663,7 @@ def build_volume(kind, args, colour, st, books=None, entries=None):
     geo = Geometry(args.trim, args.inside, args.outside, args.top, args.bottom)
     stamp = date.today().isoformat()
     tag = '' if args.ink == 'colour' else '-ink'
-    part_dir = os.path.join(BUILD, f'{kind}{tag}')
+    part_dir = os.path.join(BUILD, f'{kind}{tag}{args.out_suffix}')
     os.makedirs(part_dir, exist_ok=True)
     base = args.size
     parts = []      # (pdf path, first folio, [(level, title, folio)])
@@ -681,7 +684,7 @@ def build_volume(kind, args, colour, st, books=None, entries=None):
             if folio % 2 == 0:
                 folio += 1          # every book opens on a right-hand page (a blank verso goes before it)
             path = os.path.join(part_dir, f'{i:03d}-{b["id"]}.pdf')
-            doc = BookDoc(path, geo, b['name'], folio, title=f'{TITLE[kind]} - {b["name"]}')
+            doc = BookDoc(path, geo, b['name'], folio, columns=args.columns, title=f'{TITLE[kind]} - {b["name"]}')
             doc.build(make(b, colour, args.ink, st, base))
             parts.append((path, folio, doc.marks))
             log(f'  [{i}/{len(books)}] {b["name"]}: {doc.page} pages (from p. {folio}, {time.time() - t0:.0f} s)')
@@ -714,7 +717,7 @@ def build_volume(kind, args, colour, st, books=None, entries=None):
             else:
                 w.add_outline_item(title=title, page_number=idx, parent=parent)
     w.add_metadata({'/Title': f'The BLD Bible - {TITLE[kind]}', '/Author': 'MaAratz - bldbible.com'})
-    out = os.path.join(OUT_DIR, f'{FILE[kind]}{tag}.pdf')
+    out = os.path.join(OUT_DIR, f'{FILE[kind]}{tag}{args.out_suffix}.pdf')
     tmp = out + '.tmp'
     with open(tmp, 'wb') as f:
         w.write(f)
@@ -735,10 +738,23 @@ def main():
     ap.add_argument('--outside', type=float, default=0.55)
     ap.add_argument('--top', type=float, default=0.7)
     ap.add_argument('--bottom', type=float, default=0.7)
+    ap.add_argument('--out-suffix', default='', help='added to the file name (keeps a test run from replacing the full book)')
+    ap.add_argument('--paleo-scale', type=float, default=1.45, help='Paleo glyph size as a multiple of --size')
+    ap.add_argument('--paleo-leading', type=float, default=1.75, help='Paleo line spacing as a multiple of the glyph size')
+    ap.add_argument('--volumes', default='', help="split into volumes: 'reader4' (Genesis–2 Chronicles / Prayer of Manasseh–Odes / Matthew–Jewish War / Antiquities) or the canon ids that open each volume, e.g. 1,84,40,220")
+    ap.add_argument('--print', action='store_true', help='the printable set: US Letter, two columns, 9.5 pt, tighter Paleo, the four volumes (overridable)')
+    ap.add_argument('--columns', type=int, choices=[1, 2], default=1, help='text columns for the transliteration / Paleo books')
     ap.add_argument('--books', default='', help='comma-separated canon ids, for a test run')
     ap.add_argument('--jobs', type=int, default=6, help='parallel API requests')
     ap.add_argument('--reuse-lines', action='store_true', help='use books/.build/corpus-lines.jsonl from the last run')
     a = ap.parse_args()
+    if a.print:
+        set_ = {a_.dest for a_ in ap._actions if any(o in sys.argv for o in a_.option_strings)}
+        for k, v in dict(trim='8.5x11', columns=2, size=9.5, paleo_scale=1.3, paleo_leading=1.4, inside=0.85, outside=0.6,
+                         volumes='reader4').items():
+            if k not in set_: setattr(a, k, v)
+    global PALEO_SCALE, PALEO_LEADING
+    PALEO_SCALE, PALEO_LEADING = a.paleo_scale, a.paleo_leading
     os.makedirs(BUILD, exist_ok=True)
     register_fonts()
     colour = load_colours(a.ink)
@@ -754,10 +770,26 @@ def main():
         if a.books:
             keep = {int(x) for x in a.books.split(',') if x.strip()}
             books = [b for b in books if b['id'] in keep]
+        groups = [('', books)]
+        if a.volumes:
+            starts = [int(x) for x in (VOLUME_STARTS if a.volumes == 'reader4' else a.volumes).split(',') if x.strip()]
+            groups, cur = [], []
+            for b in books:
+                if b['id'] in starts and cur:
+                    groups.append(cur); cur = []
+                cur.append(b)
+            if cur: groups.append(cur)
+            groups = [(f'-Vol-{i}-of-{len(groups)}', g) for i, g in enumerate(groups, 1)]
+        global VOLUME_LINE
+        suffix0 = a.out_suffix
         for kind in ('translit', 'paleo'):
-            if kind in want:
-                log(f'{TITLE[kind]}: setting {len(books)} books ...')
-                build_volume(kind, a, colour, st, books=books)
+            if kind not in want: continue
+            for vi, (vtag, g) in enumerate(groups, 1):
+                VOLUME_LINE = (f'Volume {vi} of {len(groups)} · {g[0]["name"]} – {g[-1]["name"]}' if vtag else '')
+                a.out_suffix = suffix0 + vtag
+                log(f'{TITLE[kind]}{(" " + VOLUME_LINE) if vtag else ""}: setting {len(g)} books ...')
+                build_volume(kind, a, colour, st, books=g)
+        a.out_suffix = suffix0
     if 'lexicon' in want:
         entries = fetch_lexicon(a.base_url, a.jobs)
         build_volume('lexicon', a, colour, st, entries=entries)

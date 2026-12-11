@@ -1,25 +1,2 @@
 ref	word	witness	prefixes [preformative] stem tails	SN	stem is
-67:44:1	𐤁𐤇𐤅𐤎	spelling	𐤁 𐤇𐤅𐤎 	H2347	root
-68:10:45	𐤍𐤀𐤇𐤆𐤕𐤌	english	[𐤍] 𐤀𐤇𐤆 𐤕+𐤌	H270	root
-68:41:32	𐤅𐤉𐤇𐤐𐤅𐤑	english	𐤅+[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
-69:10:95	𐤅𐤉𐤉𐤒𐤇	english	𐤅+[𐤉] 𐤉𐤒𐤇 	H3947	form
-70:10:1	𐤎𐤃𐤅𐤓𐤄	english	 𐤎𐤃𐤅𐤓 𐤄	H5468	matres
-70:35:18	𐤕𐤍𐤏𐤌	english	[𐤕] 𐤍𐤏𐤌 	H5276	root
-76:7:48	𐤌𐤒𐤅𐤓𐤁𐤍𐤅𐤕	english	𐤌 𐤒𐤅𐤓𐤁𐤍 𐤅𐤕	H7133	matres
-76:9:35	𐤅𐤉𐤉𐤕𐤅𐤌	english	𐤅 𐤉𐤉𐤕𐤅𐤌 	H3490	matres
-83:15:11	𐤉𐤇𐤓𐤉𐤁𐤅	spelling	[𐤉] 𐤇𐤓𐤉𐤁 𐤅	H2717	matres
-86:13:1	𐤉𐤇𐤉𐤃𐤉𐤅	english	 𐤉𐤇𐤉𐤃 𐤉+𐤅	H3173	root
-119:2:21	𐤕𐤕𐤇𐤐𐤑	english	[𐤕𐤕] 𐤇𐤐𐤑 	H2654	root
-119:8:26	𐤁𐤔𐤐𐤕𐤕𐤉	english	 𐤁𐤔𐤐𐤕 𐤕+𐤉	H8193	form
-126:3:13	𐤅𐤊𐤕𐤅𐤊𐤇𐤅𐤕𐤉𐤅	english	𐤅+𐤊 𐤕𐤅𐤊𐤇𐤅𐤕 𐤉+𐤅	H8433	form
-136:2:3	𐤀𐤕𐤉𐤉𐤉	english	 𐤀𐤕𐤉 𐤉+𐤉	H853	form
-136:33:13	𐤀𐤀𐤁𐤃𐤌	english	[𐤀] 𐤀𐤁𐤃 𐤌	H6	root
-136:53:5	𐤅𐤕𐤀𐤌𐤓𐤕𐤌	english	𐤅+[𐤕] 𐤀𐤌𐤓 𐤕+𐤌	H559	root
-136:57:2	𐤅𐤓𐤉𐤉𐤌𐤍	english	𐤅 𐤓𐤉𐤉𐤌𐤍 	H7417	matres
-136:61:5	𐤅𐤁𐤄𐤕𐤀𐤅𐤍𐤍𐤅	english	𐤅+𐤁+𐤄 𐤕𐤀𐤅𐤍 𐤍𐤅	H8384	matres
-136:69:20	𐤅𐤕𐤕𐤓𐤅𐤌𐤌	english	𐤅+[𐤕𐤕] 𐤓𐤅𐤌 𐤌	H7311	root
-136:72:16	𐤀𐤐𐤓𐤅𐤇𐤉𐤅	english	[𐤀] 𐤐𐤓𐤅𐤇 𐤉+𐤅	H6524	form
-136:72:17	𐤅𐤁𐤌𐤄𐤐𐤊𐤄	english	𐤅+𐤁 𐤌𐤄𐤐𐤊𐤄 	H4114	root
-136:73:3	𐤁𐤀𐤌𐤅𐤕𐤉𐤍𐤅	spelling	 𐤁𐤀𐤌𐤅𐤕 𐤉+𐤍𐤅	H520	form
-136:73:3	𐤁𐤀𐤌𐤅𐤕𐤉𐤍𐤅	spelling	 𐤁𐤀𐤌𐤅𐤕 𐤉+𐤍𐤅	H520	form
-138:5:3	𐤉𐤇𐤓𐤉𐤁𐤅	spelling	[𐤉] 𐤇𐤓𐤉𐤁 𐤅	H2717	matres
+

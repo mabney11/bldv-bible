@@ -1,4 +1,4 @@
-HEB-edition readings against their verse's sources (text_src + versions.db + Greek NT glosses), 2026-12-11T03:31:07.774Z
+HEB-edition readings against their verse's sources (text_src + versions.db + Greek NT glosses), 2026-12-11T03:41:40.897Z
 
 book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	blank	confirmed% of judgeable
 40 Matthew	6357	1835	231	302	4324	686	143	0	0	290	90.8
@@ -30,7 +30,7 @@ book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	
 66 Revelation	3544	979	83	54	1510	266	56	0	0	78	93.4
 67 1 Enoch	0	8478	102	533	8008	2440	240	0	0	472	76.0
 68 Jubilees	0	10731	106	1772	10358	3655	630	0	0	289	71.5
-69 1 Maccabees	0	3814	100	761	4987	3202	635	0	0	377	49.8
+69 1 Maccabees	0	3815	100	761	4987	3202	634	0	0	377	49.9
 70 Ecclesiasticus / Sirach	0	4770	96	408	5004	3499	682	0	22	419	53.3
 71 Wisdom	0	1628	46	40	2268	1627	308	0	0	99	45.7
 72 Tobit	0	1518	29	377	3071	1923	251	0	0	223	41.1
@@ -77,7 +77,7 @@ book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	
 123 Apocalypse of Elijah	0	842	27	53	822	192	49	0	0	16	77.7
 124 Apocalypse of Sedrach	0	694	15	27	751	241	35	0	0	33	71.5
 125 Apocalypse of Peter	0	939	11	28	1010	267	41	0	0	47	75.3
-126 Assumption of Moses	0	580	13	47	675	371	72	0	0	57	56.7
+126 Assumption of Moses	0	581	13	47	675	371	71	0	0	57	56.8
 127 Ladder of Jacob	0	478	8	30	452	137	21	0	0	17	75.2
 128 Lives of the Prophets	0	836	14	189	825	319	41	0	0	11	69.9
 129 Jannes and Jambres	0	285	6	28	422	143	18	0	0	28	63.9
@@ -87,7 +87,7 @@ book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	
 133 Wisdom of Ahikar	0	2461	62	155	2700	1095	314	0	0	118	63.6
 134 Words of Gad the Seer	0	2145	28	479	1962	525	77	0	0	46	78.1
 135 Odes of Solomon	0	1749	39	126	1948	616	117	0	0	44	70.5
-136 2 Enoch	0	2232	55	146	2667	1673	233	0	2061	454	53.9
+136 2 Enoch	0	2234	55	146	2667	1672	232	0	2061	454	54.0
 137 3 Baruch	0	860	29	55	1080	305	60	0	0	33	70.2
 138 2 Baruch	0	2598	58	240	4600	2481	403	0	21	325	47.4
 139 2 Esdras / 4 Ezra	0	3815	76	320	5622	2788	482	0	3	303	53.8
