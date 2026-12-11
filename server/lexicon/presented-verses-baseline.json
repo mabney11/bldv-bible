@@ -1,166 +1,16 @@
 {
  "_note": "verify-presented-verses.mjs --update-baseline. Per book (canon id): verses with English but no Hebrew, with Hebrew but no English, and books listed with no English and no Hebrew. A worklist: counts may only go down. Do not edit by hand.",
  "books": {
-  "45": {
-   "name": "Romans",
-   "engNoHeb": 3,
-   "hebNoEng": 2,
-   "empty": 0
-  },
-  "47": {
-   "name": "2 Corinthians",
-   "engNoHeb": 1,
-   "hebNoEng": 0,
-   "empty": 0
-  },
-  "67": {
-   "name": "1 Enoch",
-   "engNoHeb": 1025,
-   "hebNoEng": 0,
-   "empty": 0
-  },
-  "68": {
-   "name": "Jubilees",
-   "engNoHeb": 0,
-   "hebNoEng": 453,
-   "empty": 0
-  },
-  "69": {
-   "name": "1 Maccabees",
-   "engNoHeb": 10,
-   "hebNoEng": 40,
-   "empty": 0
-  },
-  "70": {
-   "name": "Ecclesiasticus / Sirach",
-   "engNoHeb": 455,
-   "hebNoEng": 81,
-   "empty": 0
-  },
-  "71": {
-   "name": "Wisdom",
-   "engNoHeb": 2,
-   "hebNoEng": 4,
-   "empty": 0
-  },
-  "72": {
-   "name": "Tobit",
-   "engNoHeb": 168,
-   "hebNoEng": 0,
-   "empty": 0
-  },
-  "73": {
-   "name": "Judith",
-   "engNoHeb": 4,
-   "hebNoEng": 48,
-   "empty": 0
-  },
   "75": {
    "name": "Letter of Jeremiah",
    "engNoHeb": 0,
    "hebNoEng": 0,
    "empty": 1
   },
-  "76": {
-   "name": "2 Maccabees",
-   "engNoHeb": 0,
-   "hebNoEng": 105,
-   "empty": 0
-  },
-  "77": {
-   "name": "3 Maccabees",
-   "engNoHeb": 0,
-   "hebNoEng": 0,
-   "empty": 1
-  },
-  "78": {
-   "name": "4 Maccabees",
-   "engNoHeb": 0,
-   "hebNoEng": 0,
-   "empty": 1
-  },
-  "79": {
-   "name": "Susanna",
-   "engNoHeb": 0,
-   "hebNoEng": 12,
-   "empty": 0
-  },
-  "81": {
-   "name": "1 Esdras",
-   "engNoHeb": 35,
-   "hebNoEng": 0,
-   "empty": 0
-  },
-  "82": {
-   "name": "Odes",
-   "engNoHeb": 0,
-   "hebNoEng": 0,
-   "empty": 1
-  },
-  "83": {
-   "name": "Psalms of Solomon",
-   "engNoHeb": 58,
-   "hebNoEng": 17,
-   "empty": 0
-  },
-  "84": {
-   "name": "Prayer of Manasseh",
-   "engNoHeb": 0,
-   "hebNoEng": 1,
-   "empty": 0
-  },
-  "85": {
-   "name": "Psalm 151",
-   "engNoHeb": 0,
-   "hebNoEng": 10,
-   "empty": 0
-  },
-  "86": {
-   "name": "Psalm 154",
-   "engNoHeb": 0,
-   "hebNoEng": 20,
-   "empty": 0
-  },
-  "100": {
-   "name": "Jasher",
-   "engNoHeb": 3623,
-   "hebNoEng": 21,
-   "empty": 0
-  },
-  "119": {
-   "name": "Testament of Job",
-   "engNoHeb": 1,
-   "hebNoEng": 37,
-   "empty": 0
-  },
-  "126": {
-   "name": "Assumption of Moses",
-   "engNoHeb": 17,
-   "hebNoEng": 34,
-   "empty": 0
-  },
   "132": {
    "name": "Genesis Apocryphon",
    "engNoHeb": 4,
    "hebNoEng": 0,
-   "empty": 0
-  },
-  "136": {
-   "name": "2 Enoch",
-   "engNoHeb": 33,
-   "hebNoEng": 258,
-   "empty": 0
-  },
-  "138": {
-   "name": "2 Baruch",
-   "engNoHeb": 15,
-   "hebNoEng": 9,
-   "empty": 0
-  },
-  "139": {
-   "name": "2 Esdras / 4 Ezra",
-   "engNoHeb": 5,
-   "hebNoEng": 71,
    "empty": 0
   },
   "146": {
