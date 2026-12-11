@@ -108,6 +108,13 @@ console.log('corpus.db English present for all 66 canonical books');
     exit 1
   fi
 
+  # PRESENTED GATE (2026-12-10, fieldy: "consistent English/Hebrew/Paleo no exceptions"): every verse a non-Masoretic book
+  # shows has its Hebrew served (index = tokens_nt), and its gaps (English without Hebrew, Hebrew without English) may only shrink.
+  if ! (cd server && node verify-presented-verses.mjs); then
+    echo "!! PRESENTED gate failed -- refusing to push. See server/presented-verses-report.txt; Hebrew missing from tokens_nt: (cd server && node sync-heb-tokens.mjs --apply), then Rebake again."
+    exit 1
+  fi
+
   step "2/5  corpus.db: comparing local vs prod"
   LOCAL_M=$(stat -c %Y server/corpus.db)
   PROD_M=$($SSH "$HOST" "stat -c %Y $DATA/corpus.db" 2>/dev/null || echo 0)

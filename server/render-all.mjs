@@ -68,6 +68,7 @@ const OT_STEPS = [
   // for the Greek's fountains) + its canon/ordinal promotion; the Hebrew half of the
   // script is skipped once it exists, so this is idempotent on every run.
   ['python', ['ingest_heb_azariah.py'],                      'Words of Azariah: errata + canon/ordinals (Hebrew skipped if present)'],
+  ['python', ['fill-from-transliteration.py', '--apply'],    'every presented verse has English AND Hebrew: adds only what is missing (the reloads above drop the empty English rows of Hebrew-only verses) — fill-from-translit-report.txt'],
   ['node', ['de-archaic-corpus.js'],                         'modernize archaic English (idempotent)'],
 ];
 // Snapshot the pristine untagged English into the immutable text_src column, right after
@@ -111,6 +112,7 @@ const TAIL_STEPS = [
   ['node', ['fix-divine-names.mjs', '--check'],              'divine-name gate: no Adanay over a Yahawah token (or the reverse); saved verses listed in divine-name-review.txt'],
   ['node', ['verify-verse-tokens.mjs'],                      'VERSE TOKENS gate: every verse\'s tokens are its words, in order (HEB edition vs the index, heb-settled.db, BHS vs tokens_bhs) — verse-tokens-report.txt'],
   ['node', ['verify-heb-sources.mjs'],                      'SOURCES gate: no NEW contradicted HEB reading (another source names another reading of its spelling), no book\'s share of unconfirmed readings growing past lexicon/heb-source-baseline.json — heb-sources-report.txt'],
+  ['node', ['verify-presented-verses.mjs'],                'PRESENTED gate: every verse a non-Masoretic book shows has its Hebrew served (index = tokens_nt) and English + Hebrew both; known gaps may only shrink (lexicon/presented-verses-baseline.json) — presented-verses-report.txt'],
   ['node', ['verify-integration.mjs'],                       'verify: baseline reaches Studio+reader, report missing chapters'],
 ];
 

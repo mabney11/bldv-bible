@@ -16,6 +16,11 @@
 #   the box (data volume + docker present, chosen below; PALEO_REFRESH_CMD still overrides): a
 #       `docker run … paleo-studio refresh-lexicon-glosses.mjs /data/…` against the data volume,
 #       with this checkout's server/lexicon mounted (the same mount the live container has).
+# The LEXICON BOOK (books/BLD-Bible-Lexicon.pdf, export-corpus-books.py lexicon — fieldy 2026-12-10: "a book form of my
+# lexicon that expands as lexicons grow") is made again here too, on fieldy's machine only (not the box): when any
+# server/lexicon/*.json changed and settled, at most every PALEO_LEXBOOK_EVERY seconds (default 900), and only while the
+# local server answers (PALEO_LEXBOOK_BASE, default http://localhost:3000). PALEO_LEXBOOK=0 turns it off; PALEO_BOOK_PY
+# picks the python (default `py -3.12`, else python3). Log: ~/lexicon-book.log.
 # Log: ~/lexicon-refresh-watch.log (set by the starter). State: server/.lexicon-watch/ (gitignored).
 set -o pipefail
 cd "$(dirname "$0")"
@@ -51,6 +56,31 @@ FILES="server/lexicon/lexicon.json server/lexicon/homographs.json server/lexicon
 content_hash() { cat $FILES 2>/dev/null | sha1sum | cut -d' ' -f1; }
 stat_sig() { stat -c '%n %s %Y' $FILES 2>/dev/null | sha1sum | cut -d' ' -f1; }   # changes when any file is rewritten
 
+# ── the lexicon book (fieldy's machine only) ──
+BOOK_ON=1; { [ "${PALEO_LEXBOOK:-1}" = 0 ] || [ -n "${PALEO_REFRESH_CMD:-}" ]; } && BOOK_ON=0
+BOOK_EVERY="${PALEO_LEXBOOK_EVERY:-900}"; BOOK_BASE="${PALEO_LEXBOOK_BASE:-http://localhost:3000}"
+BOOK_PY="${PALEO_BOOK_PY:-}"; if [ -z "$BOOK_PY" ]; then if command -v py >/dev/null 2>&1; then BOOK_PY="py -3.12"; else BOOK_PY="python3"; fi; fi
+BOOK_DONE="$STATE/.lexbook-done-sig" BOOK_SEEN="$STATE/.lexbook-seen-sig" BOOK_PID="" BOOK_STARTED=0 BOOK_SIG=""
+book_sig() { stat -c '%n %s %Y' server/lexicon/*.json 2>/dev/null | sha1sum | cut -d' ' -f1; }
+book_tick() {
+  [ "$BOOK_ON" = 1 ] || return 0
+  if [ -n "$BOOK_PID" ] && ! kill -0 "$BOOK_PID" 2>/dev/null; then
+    if wait "$BOOK_PID"; then echo "$BOOK_RUN_SIG" > "$BOOK_DONE"; LOG "lexicon book made (books/BLD-Bible-Lexicon.pdf)"
+    else LOG "lexicon book FAILED — see ~/lexicon-book.log; trying again after the next change or in ${BOOK_EVERY}s"; fi
+    BOOK_PID=""
+  fi
+  local bs; bs="$(book_sig)"
+  if [ -z "$BOOK_PID" ] && [ "$bs" != "$(cat "$BOOK_DONE" 2>/dev/null)" ] && [ "$bs" = "$(cat "$BOOK_SEEN" 2>/dev/null)" ] \
+     && [ $(( $(date +%s) - BOOK_STARTED )) -ge "$BOOK_EVERY" ]; then
+    if curl -sf -m 5 -o /dev/null "$BOOK_BASE/api/book-order"; then
+      LOG "lexicon changed — making the lexicon book"
+      BOOK_STARTED=$(date +%s); BOOK_RUN_SIG="$bs"
+      bash -c "$NICE $BOOK_PY export-corpus-books.py lexicon --base-url $BOOK_BASE --jobs 4 >> \"$HOME/lexicon-book.log\" 2>&1" & BOOK_PID=$!
+    fi
+  fi
+  echo "$bs" > "$BOOK_SEEN"
+}
+
 LOG "lexicon-refresh-watch starting — every ${POLL_INTERVAL}s; command: $CMD"
 RUN_PID=""
 SIG=""; H=""
@@ -74,8 +104,9 @@ while true; do
     fi
   fi
   echo "$H" > "$SEEN"
+  book_tick
   # New code arrived with a git pull: start over as it, but never in the middle of a refresh.
-  if [ -z "$RUN_PID" ] && [ "$(sha1sum < "$SELF" 2>/dev/null | cut -d' ' -f1)" != "$SELF_HASH" ]; then
+  if [ -z "$RUN_PID" ] && [ -z "$BOOK_PID" ] && [ "$(sha1sum < "$SELF" 2>/dev/null | cut -d' ' -f1)" != "$SELF_HASH" ]; then
     LOG "lexicon-refresh-watch.sh changed — restarting as the new version"; trap - EXIT; exec bash "$SELF"
   fi
   sleep "$POLL_INTERVAL"

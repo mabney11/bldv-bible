@@ -108,3 +108,9 @@ _claude_scratch_*.md
 tests/.tmp-*.cjs
 # learned English<->Strong's table, rewritten by every build-align-links.mjs run (read by merge-modforms.mjs)
 server/align-table.json
+
+# Printed corpus books (export-corpus-books.py) — PDFs + working files, regenerated
+/books/
+
+# downloaded source files (ingest_web_extra.py reads server/sources/eng-web_usfm.zip)
+server/sources/

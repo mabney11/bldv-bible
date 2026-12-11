@@ -3,6 +3,7 @@ import { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { useTheme } from '../hooks/useTheme.js';
 import { withEnglishPunct } from '../lib/englishPunct.js';
+import { hebrewLineWords, hebrewLineText, paleoLineWords } from '../lib/verseLines.js';
 import { apiTransProgress, apiTransVerse, apiTokens, apiRootFirstByLetters, apiPrecepts, apiPreceptReview } from '../lib/api.js';
 import { getAdminStatus } from '../lib/localOverlay.js';
 import PreceptList from '../components/Precepts.jsx';
@@ -180,71 +181,31 @@ export default function VersePage() {
     [chapterTokens, verse, verseData?.text]
   );
 
-  // ── Paleo translation — the verse's own transliteration, word by word,
-  // WITH punctuation ("the maqaf between Il and Panayam should be in the
-  // word-by-word, the paleo translation, and the raw text" — computeWordParts'
-  // { includeMarks: true } opt is exactly for this; see its own comment).
-  // Computed once per word, shared by both the colored inline sentence (the
-  // English/Hebrew toggle below) and the plain-text "raw text" box, so the
-  // two can never drift apart from independently re-deriving the same data.
-  const hebrewWordPartsMarked = useMemo(
-    // sof pasuq ׃ left out: the line ends with the English's own period (fieldy 2026-12-10); the Paleo tab keeps it
-    () => hebrewWords.map(w => {
-      const p = computeWordParts(w, { includeMarks: true });
-      return { ...p, transliterations: p.transliterations.filter(t => !/^\s*[׃׀]\s*$/.test(t.text || '')) };
-    }),
-    [hebrewWords]
-  );
-  // Plain string, e.g. "AthaHaShamayam WaAthaHaAratz ׃" — for copy/paste and
-  // the collapsible raw-text box below the word-by-word table.
-  // The Hebrew's own punctuation + quotation marks (heb-punct pass; /api/tokens stamps word.punctBefore / punctAfter).
-  const paleoSentence = useMemo(
-    () => hebrewWordPartsMarked
-      .map((p, i) => {
-        const t = p.transliterations.map(x => x.text).join('');
-        return t ? `${hebrewWords[i]?.punctBefore || ''}${t}${hebrewWords[i]?.punctAfter || ''}` : '';
-      })
-      .filter(Boolean)
-      .join(' '),
-    [hebrewWordPartsMarked, hebrewWords]
-  );
-  // Same sentence, but as HTML with the SAME per-component coloring every
-  // other transliteration line in the app uses (transliterationsToHtml —
-  // shared with WordRow's own Transliteration column) — this is what backs
-  // the "Hebrew" mode of the English/Hebrew toggle over the main verse text.
+  // ── The verse's two reading lines (Hebrew = transliteration, Paleo = letters), from lib/verseLines.js — the SAME
+  // data the printed corpus books are made from (export-corpus-books.py), so the page and the books cannot drift apart.
+  // Hebrew line: morpheme colours, the English's punctuation, maqaf kept, sof pasuq / paseq left out (fieldy 2026-12-10).
+  const hebrewLine = useMemo(() => hebrewLineWords(hebrewWords), [hebrewWords]);
+  // Plain string, e.g. "AthaHaShamayam WaAthaHaAratz." — for copy/paste and the raw-text box.
+  const paleoSentence = useMemo(() => hebrewLineText(hebrewLine), [hebrewLine]);
+  // Same sentence as HTML with the per-component colouring every transliteration line uses (morphColors.css).
   const paleoSentenceHtml = useMemo(
-    () => hebrewWordPartsMarked
-      .map((p, i) => {
-        const h = transliterationsToHtml(p.transliterations);
-        if (!h) return '';
-        const w = hebrewWords[i] || {};
-        const mark = m => (m ? `<span class="vp-punct">${escHtml(m)}</span>` : '');
-        return `${mark(w.punctBefore)}${h}${mark(w.punctAfter)}`;
-      })
-      .filter(Boolean)
-      .join(' '),
-    [hebrewWordPartsMarked, hebrewWords]
+    () => hebrewLine.map(w => {
+      const mark = m => (m ? `<span class="vp-punct">${escHtml(m)}</span>` : '');
+      const h = w.parts.map(p => `<span class="${p.css}"${p.alt ? ' data-alt="1"' : ''}>${escHtml(p.text)}</span>`).join('');
+      return `${mark(w.before)}${h}${mark(w.after)}`;
+    }).join(' '),
+    [hebrewLine]
   );
 
-  // "Paleo" — the verse in Paleo-Hebrew letters alone, right to left, no lexicon data (fieldy, 2026-12-10: "another tab for
-  // 'Paleo' … just the paleo letters without the lexicon data which the reader can already see in the 'word-by-word'").
-  // Each morpheme keeps the app's own colour (morphColors.css --mc), the marks (maqaf, sof pasuq) stay as written.
-  // A verse ends with sof pasuq ׃ as in the Masoretic text; the HEB edition (NT, Apocrypha …) has no punctuation rows,
-  // so its verses get the same ׃ here (fieldy, 2026-12-10: "for the paleo I expect the standard punctuation like is used
-  // in the old testament"). The quotes and commas stay on the Hebrew (transliterated) tab.
-  const paleoGlyphHtml = useMemo(() => {
-    const hasSof = hebrewWords.some(w => (w.components || []).some(c => (c?.paleo || '').includes('׃')));
-    const html = hebrewWords.map(w => {
-    const parts = computeWordParts(w);
-    const glyphs = parts.compDescs.map(c => (/[\u{10900}-\u{1091F}]/u.test(c.paleo || '')
-      ? `<span class="${c.css}">${paleoToSVG(c.paleo)}</span>`
-      : `<span class="vp-paleo-mark">${String(c.paleo || '').replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]))}</span>`)).join('');
-    const mark = parts.trailingMark ? `<span class="vp-paleo-mark">${parts.trailingMark.paleo}</span>` : '';
-    return glyphs ? `<span class="vp-paleo-word">${glyphs}${mark}</span>` : '';
-    }).filter(Boolean);
-    if (html.length && !hasSof) html[html.length - 1] = html[html.length - 1].replace(/<\/span>$/, '<span class="vp-paleo-mark">׃</span></span>');
-    return html.join(' ');
-  }, [hebrewWords]);
+  // "Paleo" — the verse in Paleo-Hebrew letters alone, right to left, no lexicon data (fieldy, 2026-12-10). Each
+  // morpheme keeps its colour, the marks (maqaf, sof pasuq) stay as written, and every verse ends with sof pasuq.
+  const paleoGlyphHtml = useMemo(() => paleoLineWords(hebrewWords).map(w => {
+    const glyphs = w.glyphs.map(g => (g.isMark
+      ? `<span class="vp-paleo-mark">${escHtml(g.paleo)}</span>`
+      : `<span class="${g.css}"${g.alt ? ' data-alt="1"' : ''}>${paleoToSVG(g.paleo)}</span>`)).join('');
+    const mark = w.mark ? `<span class="vp-paleo-mark">${escHtml(w.mark)}</span>` : '';
+    return `<span class="vp-paleo-word">${glyphs}${mark}</span>`;
+  }).join(' '), [hebrewWords]);
 
   // English/Hebrew/Paleo toggle for the main verse-text display. Falls back to
   // English if navigation lands on a verse with no Hebrew data while still

@@ -211,7 +211,13 @@ const RATE_WINDOW = parseInt(process.env.RATE_WINDOW_MS || '60000', 10);
 if (RATE_MAX > 0) {
   const hits = new Map();  // ip -> { n, resetAt }
   setInterval(() => { const now = Date.now(); for (const [ip, v] of hits) if (v.resetAt < now) hits.delete(ip); }, RATE_WINDOW).unref();
+  // Not limited (2026-12-10, export-corpus-books.py read ~6,000 chapters + ~17,000 roots and hit 429): the owner (admin key /
+  // session), and a request made on this machine itself — loopback socket and NO proxy header (Caddy / ngrok always add
+  // X-Forwarded-For, so nothing from outside counts as local).
+  const LOOPBACK = new Set(['127.0.0.1', '::1', '::ffff:127.0.0.1']);
+  const isLocal = req => LOOPBACK.has(req.socket?.remoteAddress) && !req.headers['x-forwarded-for'] && !req.headers['forwarded'];
   app.use('/api', (req, res, next) => {
+    if (isLocal(req) || isAdminRequest(req)) return next();
     const ip = req.ip || req.connection?.remoteAddress || 'unknown';
     const now = Date.now();
     let v = hits.get(ip);
@@ -9099,7 +9105,12 @@ app.get('/api/tokens', production.cache(60), (req, res) => {
         // this viewer. Let a book through when tokens_nt actually has rows for it.
         const inBhsMeta = !!BOOK_META[bookId];
         const inNtTokens = !inBhsMeta && NT_HAS_BOOK && !!NT_HAS_BOOK.get(bookId);
-        if (!inBhsMeta && !inNtTokens) {
+        // A book whose Hebrew is BAKED in the index is served from it even before tokens_nt has a copy (2026-12-10: 70
+        // books — 2 Adam and Eve, Melchizedek, the Testaments … — were baked, their English written from those words, yet
+        // the Hebrew and Paleo tabs said "no Hebrew source text" because only tokens_nt was asked; gate:
+        // verify-presented-verses.mjs, copy: sync-heb-tokens.mjs --apply).
+        const inIndex = !inBhsMeta && !inNtTokens && !!SURF_SOURCE_BOOKS?.get('HEB')?.has(bookId);
+        if (!inBhsMeta && !inNtTokens && !inIndex) {
             return res.status(404).json({ error: `Book ${bookId} not found` });
         }
 

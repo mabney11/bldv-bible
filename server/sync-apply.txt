@@ -3,39 +3,53 @@ corpus: C:\Users\fieldy\dev\projects\the-scriptures-app\paleo-studio\server\corp
 index:  C:\Users\fieldy\dev\projects\the-scriptures-app\paleo-studio\server\surface-index.db
 
   index BHS: 490,052 occurrences / 39 books
-  index HEB: 1,120,141 occurrences / 90 books
+  index HEB: 1,563,374 occurrences / 164 books
 
-  tokens_nt: 567,436 rows
+  tokens_nt: 1,370,656 rows
   columns:   book_id, chapter, verse, token_ordinal, word_raw, pos, morph, strongs, source_id
 
 ── WHAT CHANGES ─────────────────────────────────────────────────────────
-  rows:   tokens_nt 567,436  ->  projection 1,052,106
-  verses: in both 36,823, only in tokens_nt 0, only in the index 15,748
-  of the shared verses, 35,836 (97.3%) tokenize identically
-  where they do, Strong's agree on 538,682 and DISAGREE on 1,671 (0.3%)
+  rows:   tokens_nt 1,370,656  ->  projection 1,495,339
+  verses: in both 65,317, only in tokens_nt 0, only in the index 6,405
+  of the shared verses, 65,317 (100.0%) tokenize identically
+  where they do, Strong's agree on 1,333,703 and DISAGREE on 310 (0.0%)
 
   Disagreements (the index value is the one the reader already shows):
-    26:16:53.17 𐤅𐤔𐤁𐤉𐤕  tokens_nt=H7628  index=H7622
-    40:1:14.1 𐤅𐤏𐤆𐤅𐤓  tokens_nt=H5826  index=H5809
-    40:2:7.6 𐤅𐤉𐤇𐤒𐤓  tokens_nt=H2714  index=H2713
-    40:3:7.5 𐤅𐤄𐤑𐤃𐤅𐤒𐤉𐤌  tokens_nt=H6662  index=H6659
-    40:3:10.1 𐤅𐤊𐤁𐤓  tokens_nt=H3524  index=H3529
-    40:4:2.8 𐤅𐤉𐤓𐤏𐤁  tokens_nt=H7458  index=H7456
-    40:5:5.2 𐤄𐤏𐤍𐤅𐤉𐤌  tokens_nt=H6030  index=H6035
-    40:6:4.10 𐤉𐤂𐤌𐤋𐤊  tokens_nt=H1581  index=H1580
-    40:6:6.18 𐤉𐤂𐤌𐤋𐤊  tokens_nt=H1581  index=H1580
-    40:6:18.15 𐤉𐤂𐤌𐤋𐤊  tokens_nt=H1581  index=H1580
-    40:6:19.10 𐤅𐤂𐤍𐤁𐤉𐤌  tokens_nt=H1589  index=H1590
-    40:6:20.11 𐤅𐤂𐤍𐤁𐤉𐤌  tokens_nt=H1589  index=H1590
+    80:1:27.5 𐤅𐤔𐤏𐤓  tokens_nt=H8177  index=H8181
+    89:7:8.21 𐤔𐤌𐤅𐤏𐤄  tokens_nt=H8088  index=H8052
+    101:13:20.24 𐤈𐤓𐤐𐤄  tokens_nt=H2964  index=H2966
+    101:23:8.16 𐤔𐤓𐤉𐤌  tokens_nt=H7891  index=H7892
+    101:27:3.28 𐤋𐤔𐤉𐤓  tokens_nt=H7891  index=H7892
+    101:40:1.27 𐤄𐤉𐤓𐤀𐤄  tokens_nt=H3374  index=H7200
+    101:70:3.6 𐤌𐤓𐤀𐤉𐤄𐤌  tokens_nt=H4758  index=H7200
+    101:77:5.10 𐤁𐤄𐤁𐤋  tokens_nt=H1079  index=H1892
+    102:9:1.18 𐤋𐤂𐤌𐤓𐤉  tokens_nt=H1586  index=H1584
+    102:17:6.15 𐤌𐤓𐤀𐤉𐤄𐤌  tokens_nt=H4758  index=H7200
+    102:17:25.3 𐤁𐤉𐤓𐤃  tokens_nt=H3381  index=H1259
+    102:21:1.4 𐤏𐤃𐤄  tokens_nt=H5712  index=H5711
 
 ── TRANSLATION LINKS ────────────────────────────────────────────────────
-  23,452 links total, 3 bound to HEB.
-  already correct: 2   remappable: 1   NEEDS ATTENTION: 0
+  35,515 links total, 331 bound to HEB.
+  already correct: 250   remappable: 0   NEEDS ATTENTION: 81
+    link 124921 @ 1:1:7: ordinal 4 not in tokens_nt
+    link 124925 @ 1:1:7: "𐤄𐤌𐤉𐤌" occurs 2x in the new cut — ambiguous
+    link 124926 @ 1:1:7: "𐤀𐤔𐤓" occurs 2x in the new cut — ambiguous
+    link 124928 @ 1:1:7: "𐤋𐤓𐤒𐤉𐤏" occurs 2x in the new cut — ambiguous
+    link 124930 @ 1:1:7: "𐤀𐤔𐤓" occurs 2x in the new cut — ambiguous
+    link 125048 @ 1:1:10: "𐤀𐤋𐤄𐤉𐤌" occurs 2x in the new cut — ambiguous
+    link 125054 @ 1:1:10: "𐤀𐤋𐤄𐤉𐤌" occurs 2x in the new cut — ambiguous
+    link 125347 @ 1:1:11: "𐤄𐤀𐤓𐤑" occurs 2x in the new cut — ambiguous
+    link 125351 @ 1:1:11: "𐤄𐤀𐤓𐤑" occurs 2x in the new cut — ambiguous
+    link 125546 @ 1:1:12: "𐤋𐤌𐤉𐤍𐤄𐤅" occurs 2x in the new cut — ambiguous
+    link 125582 @ 1:1:13: ordinal 2 not in tokens_nt
+    link 125583 @ 1:1:13: "𐤅𐤉𐤄𐤉" occurs 2x in the new cut — ambiguous
+    …and 69 more
+  Those are left EXACTLY as they are — relink them by hand in the Studio.
 
 ── APPLYING ─────────────────────────────────────────────────────────────
-  tokens_nt rebuilt: 1,052,106 rows projected from the index.
-  previous table kept as tokens_nt_pre_sync_20260902 — delete it yourself once satisfied.
-  1 translation link(s) remapped to the new ordinals.
+  tokens_nt rebuilt: 1,495,339 rows projected from the index.
+  previous table kept as tokens_nt_pre_sync_20261211_2 — delete it yourself once satisfied.
+  81 link(s) left untouched — see the list above.
 
 ── NEXT ─────────────────────────────────────────────────────────────────
   1. Restart the server. tokens_nt and the index now agree BY CONSTRUCTION,

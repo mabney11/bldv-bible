@@ -61,6 +61,85 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## EVERY PRESENTED VERSE HAS ENGLISH, HEBREW AND PALEO — verify-presented-verses.mjs (2026-12-10)
+fieldy (2 Adam and Eve's English written in Hebrew-word form while its Hebrew tab said "no Hebrew source text"; Book of
+Melchizedek's verse page with no Hebrew/Paleo tabs): "If Im presenting it I need consistent English/Hebrew/Paleo no exceptions".
+- Cause: 70 non-Masoretic books (the AI-backfill ones: 1/2 Adam and Eve, Testaments of the Twelve, Meqabyan, Pistis Sophia,
+  Melchizedek works, Odes of Solomon … 12,669 verses) were BAKED into surface-index.db (their English was written from those
+  words) but never copied into corpus.db tokens_nt, and /api/tokens admitted a non-Masoretic book only when tokens_nt had it.
+- server.js /api/tokens: a book with HEB rows in the index (SURF_SOURCE_BOOKS) is served from it (`inIndex`). The Studio still
+  reads tokens_nt -> `node sync-heb-tokens.mjs --apply` (tokens_nt = a copy of the index; whole corpus, links remapped).
+- **Gate server/verify-presented-verses.mjs** [corpus.db] [surface-index.db] [translation.db]: for every listed non-Masoretic book,
+  A (always fatal) every index verse is in tokens_nt; B every English verse (corpus ENG + translation.db rows with text) has Hebrew,
+  every Hebrew verse has English, a listed book has text — counted per book in lexicon/presented-verses-baseline.json, which may
+  only SHRINK (`--update-baseline` after fixing). Report server/presented-verses-report.txt. Names from book-order.json.
+  Wired: render-all (after the SOURCES gate), rebake.sh step 1 (refuses to push), deploy-blue-green.sh data gates.
+- Measured read-only on fieldy's DBs (node:sqlite shim, immutable): 126 non-Masoretic books; A 12,669; English without Hebrew 5,482
+  (Jasher 3,623, 1 Enoch 1,025, Sirach 455, Tobit 168, Psalms of Solomon 58 incl. "verse 0" superscriptions …); Hebrew without
+  English 1,223 (Jubilees 453, 2 Enoch 258, 2 Maccabees 105, Sirach 81, 2 Esdras 71 …); empty books 4 (Letter of Jeremiah 75,
+  3 Maccabees 77, 4 Maccabees 78, Odes 82 — Greek/Syriac only). The B gaps are the worklist (Josephus-style Hebrew backfill,
+  English for Hebrew-only verses, versification pairing).
+- Seen, not fixed: Book of Melchizedek ch. 1 repeats the heading "The History of the Vase (written by Abaraham)" 14 times.
+- **Filling the gaps MECHANICALLY (fieldy, same evening: "the new text should be very mechanical 1+1=2. Just give me the letters
+  that the transliteration use")** — server/fill-from-transliteration.py [--apply | --undo]: English-only verse -> HEB row = the
+  Paleo letters each "Word (gloss)" pair's word spells (rekey/translit_letters.py = exact reverse of server.js CHAR_MAP: consonant+'a'
+  inside a word, bare consonant at its end, aleph 'a', ayin 'i'; each side of a hyphen a word of its own); Hebrew-only verse -> an
+  EMPTY ENG row the mechanical baseline writes from its Hebrew. New rows only, recorded in corpus.db table fill_from_translit
+  (src paleo-studio:from-transliteration / from-hebrew). Dry run on fieldy's DBs: +5,394 Hebrew verses (50,953 words), +1,223 English
+  rows; 61 verses have no transliterated word (no letters to take), 173 pair words are English (skipped). Consequence: the FORM rule
+  then rewrites those untouched English verses to their pairs only (text_src keeps the original). The word-level re-key aligner
+  (server/rekey/align-heb-to-english.mjs, export-rekey-input.py) was built first and is NOT used — fieldy chose mechanical.
+  Round-trip check of the reverse on every baked form: 89% exact; the rest are pronoun-suffix pieces spelled by sound ("ka" = 𐤊𐤄).
+- **Second pass, same evening (fieldy):** "proper separation in the paleo at all levels so 𐤌𐤇𐤅𐤉-𐤀𐤋" — a hyphen in a transliteration stays a
+  hyphen in the Paleo; and NO shorter English: "if a word exists the backwards translation should have caught it". So the Hebrew of an
+  English-only verse is the BACKWARD TRANSLATION of its whole English (server/rekey/backward.py), word by word in English order:
+  pair -> its letters; and/the/in/into/at/by/to/unto/as/like/from/than -> the app's prefix letters on the next word; my/his/her/its/our/
+  your/their -> the suffix letter on the next word; me/him/her/it/us/them -> suffix on a waiting preposition (to him = 𐤋𐤅) else on 𐤀𐤕;
+  a/an/of + helper verbs + verb particles (up, out, forth, away, down, let) -> no letter; a fixed table of small words (FIXED: with 𐤏𐤌,
+  not 𐤋𐤀, for 𐤊𐤉, so 𐤊𐤍, then 𐤀𐤆, who/which/that 𐤀𐤔𐤓, we 𐤀𐤍𐤇𐤍𐤅, himself 𐤍𐤐𐤔𐤅 …); names via name-map-expanded.json; then HIS
+  LEXICON (first word of each gloss alternative); then the Strong's kjv_def (one-word renderings, among a number's first three, corpus-
+  attested numbers only), the Hebrew word the corpus uses most winning. A word with none is listed, never guessed. Dry run on fieldy's
+  DBs: 5,455 verses / ~112,900 Hebrew words, 97.7% of English words resolved; ~4,500 left (names not in the name map — Raphael,
+  Tobias, Africa — and words with no one-word rendering) and 926 dictionary-chosen roots his lexicon has no gloss for (the reading text
+  shows his placeholder until he adds one) — both listed in fill-from-translit-report.txt as the worklist; after adding to the lexicon /
+  name map: --undo then --apply.
+- **The four empty books:** build-odes.py — Odes (82) copied verse by verse from its source passages (Exod 15, Deut 32, 1 Sam 2,
+  Isa 5:1-9 + 26:9-20, Jonah 2:3-10 = English 2:2-9, Hab 3, Isa 38:10-20, Prayer of Manasseh, Azariah 1:3-22 / 1:29-65, Luke 1:46-55,
+  2:29-32, 1:68-79; English from translation.db, Hebrew from corpus HEB); Ode 14 (morning hymn) translated from the Greek in the script,
+  its Hebrew by the backward translation. ingest_web_extra.py — Letter of Jeremiah (75), 3 Maccabees (77), 4 Maccabees (78) English
+  from the WEB USFM zip (server/sources/eng-web_usfm.zip, gitignored), Hebrew by the backward translation. Both record their rows in
+  fill_from_translit (fill-from-transliteration.py --undo removes everything).
+
+## THE CORPUS AS BOOKS — export-corpus-books.py (2026-12-10)
+fieldy: "enable hardcopies and pdfs of the corpus … a book of all paleo hebrew transliterations alongside a book of raw paleo, and
+naturally a book form of my lexicon that expands as lexicons grow". His choices: ONE master PDF per book (whole corpus, size doesn't
+matter), COLOUR by default (black ink an option), lexicon = every Root Explorer root, Paleo-alphabetical, glossed or not, with root,
+transliteration, Strong's number, his gloss, built from, first usage, and the other numbers spelled with the same letters.
+- `py -3.12 export-corpus-books.py all|translit|paleo|lexicon [--ink black] [--base-url …] [--trim 6x9] [--books 1,40] [--reuse-lines]`
+  -> books/BLD-Bible-Paleo-Hebrew-Transliteration.pdf, BLD-Bible-Paleo-Hebrew.pdf, BLD-Bible-Lexicon.pdf (-ink when black).
+  Needs the server running (reads the API, changes nothing) and python reportlab + fonttools + pypdf. /books/ is gitignored.
+- The lines are the SITE'S: src/lib/verseLines.js (hebrewLineWords / paleoLineWords) is what VersePage's Hebrew and Paleo tabs draw
+  from, and scripts/books/extract-corpus-lines.mjs (bundled with esbuild by the python, run with node) writes every verse's two
+  lines to books/.build/corpus-lines.jsonl. Change a reading line in verseLines.js and both the page and the books follow.
+- Colours = morphColors.css's light-theme (paper) values, read from the CSS at run time. Fonts: Alegreya (node_modules/@fontsource,
+  woff -> ttf) and BLD Paleo (public/fonts/BLDPaleo-Regular.ttf, committed beside the woff2 — build-paleo-font.py writes it; the
+  script converts the woff2 if it is newer). A print copy of BLD Paleo adds maqaf / sof pasuq / paseq / geresh / gershayim glyphs
+  (books/.fonts/BLDPaleo-Print.ttf) so the PDF carries the real marks.
+- Each reader book is set separately (pages numbered through the volume, every book opens on a right-hand page), then joined with
+  pypdf behind a title page + contents (roman folios), with bookmarks per book and chapter. Paleo is set right to left by RtlText
+  (lines filled from the right, justified; a verse number stays with its first word). Lexicon: two columns, a big Paleo letter
+  opens each letter, running head = first — last entry on the page; data from /api/root-explorer/list + /root + /api/strongs/:sn.
+- The lexicon book makes itself: lexicon-refresh-watch.sh (fieldy's machine only, never the box) runs `export-corpus-books.py lexicon`
+  when any server/lexicon/*.json changed and settled, at most every 15 min (PALEO_LEXBOOK_EVERY), only while localhost:3000 answers;
+  PALEO_LEXBOOK=0 turns it off. Log ~/lexicon-book.log.
+- Measured (synthetic 67,500-word book from real Genesis 1 data, VM): transliteration 322 pages in 29 s / 166 MB, Paleo 635 pages in
+  14 s. Full corpus (~1.4M words) ≈ 6,500 transliteration pages and ≈ 13,000 Paleo pages, ~10 min each. Tested against a mock API
+  serving real /api/tokens samples (Gen 1:1-3, John 4:1-2) and real root entries (H28, H517). NOT yet run on the real server.
+- **Rate limit (same evening, first real run died on HTTP 429 at Numbers 34):** server.js's /api limiter (RATE_MAX 300/min/IP) now
+  skips the owner (admin key/session) and a request from the server's own machine (loopback socket, no X-Forwarded-For /
+  Forwarded — Caddy and ngrok always add one, so outside traffic is still limited). Both readers (extractor + lexicon fetch) wait
+  out a 429 (Retry-After) instead of failing and send ADMIN_KEY from the env as x-admin-key. Needs a server restart.
+
 ## 𐤌 "FROM" + THEM READS Maham, NOT "m" (2026-12-10)
 Found by the heb-punct restyle workers (Lev 25:44, 25:45, Deut 25:5, 28:55, Num 26:65 … a lone word "m"); fieldy: fix it.
 tokens_bhs stores מֵהֶם as word_raw 𐤌 + prs=3mp (98× H9006, 1× H4480); the 3mp suffix is also 𐤌, so the parser peeled the
