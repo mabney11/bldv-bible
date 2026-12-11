@@ -1,10 +1,9 @@
 PRESENTED gate — 126 non-Masoretic books in the reader (Masoretic books: verify-site-verses)
   Hebrew baked but not in tokens_nt (FATAL, fix: node sync-heb-tokens.mjs --apply): 0 verses
-  English without Hebrew: 27 verses · Hebrew without English: 0 verses · books with neither: 1
+  English without Hebrew: 27 verses · Hebrew without English: 0 verses · books with neither: 0
   baseline: presented-verses-baseline.json (counts may only go down)
 
 GAPS (the worklist)
-Letter of Jeremiah (75): listed in the reader with NO English and NO Hebrew
 Genesis Apocryphon (132): 4 verses with English but no Hebrew — 1:29, 1:62, 1:65-66
 Apocryphon of Joshua (146): 17 verses with English but no Hebrew — 1:12, 1:14-15, 5:9, 8:1, 10:8-9, 11:7, 12:7, 13:6, 15:1, 15:6, 19:4, 20:5, 21:18, 22:1, 23:3
 Gospel of Philip (201): 1 verses with English but no Hebrew — 1:26
