@@ -759,10 +759,24 @@ def main():
         no_files_label.pack_forget()
         root.update_idletasks()
 
-        escaped_msg = msg.replace("'", "'\\''")
-        quoted_paths = ' '.join("'" + p.replace("'", "'\\''") + "'" for p in paths)
-        cmd = f"cd '{REPO_ROOT}' && git add -- {quoted_paths} && git commit -m '{escaped_msg}' && git push origin main"
-        result = run_bash_logged(cmd, ACTIONS_LOG, f"commit-and-push: {quoted_paths}")
+        # The paths and the message go through files, never the command line: 418 quoted paths on one bash -c line
+        # failed with "unexpected EOF while looking for matching" (2026-12-10). git reads both files itself.
+        import tempfile
+        tmpdir = tempfile.mkdtemp(prefix='paleo-commit-')
+        paths_file = os.path.join(tmpdir, 'paths.txt')
+        msg_file = os.path.join(tmpdir, 'message.txt')
+        with open(paths_file, 'w', encoding='utf-8', newline='\n') as f:
+            f.write('\n'.join(p.split(' -> ')[-1] for p in paths) + '\n')
+        with open(msg_file, 'w', encoding='utf-8', newline='\n') as f:
+            f.write(msg + '\n')
+        fwd = lambda x: x.replace('\\', '/')
+        cmd = (f"cd '{fwd(REPO_ROOT)}' && git add --pathspec-from-file='{fwd(paths_file)}' && "
+               f"git commit -F '{fwd(msg_file)}' && git push origin main")
+        result = run_bash_logged(cmd, ACTIONS_LOG, f"commit-and-push: {len(paths)} file(s)")
+        try:
+            os.remove(paths_file); os.remove(msg_file); os.rmdir(tmpdir)
+        except OSError:
+            pass
 
         commit_btn.config(text="Commit & Push", state='normal')
         commit_entry.config(state='normal')

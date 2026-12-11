@@ -6,3 +6,4 @@ _to_delete/
 out/*
 !out/s[0-9][0-9][0-9][0-9].txt
 !out/NOTES.txt
+out/.claims-restyle/

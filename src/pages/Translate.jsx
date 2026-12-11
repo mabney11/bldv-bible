@@ -2156,7 +2156,7 @@ export default function Translate() {
                     {/* The Hebrew as the reader reads it, with its own punctuation and quotation marks
                         (heb-punct pass) — fieldy's source of truth for who speaks and where a sentence ends. */}
                     {isBHS && verseData?.displayBlocks?.length > 0 && (
-                      <HebPunctEditor blocks={verseData.displayBlocks} book={activeBook} chapter={activeChapter} verse={activeVerse}
+                      <HebPunctEditor blocks={verseData.displayBlocks} english={verseData.text} book={activeBook} chapter={activeChapter} verse={activeVerse}
                                       onSaved={blocks => setVerseData(d => d ? { ...d, displayBlocks: blocks } : d)} />
                     )}
                     <div className="tr-paleo-tokens" dir={langMeta.dir}>

@@ -2,6 +2,7 @@ import { chapterName } from '../lib/bookName.js';
 import { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { useTheme } from '../hooks/useTheme.js';
+import { withEnglishPunct } from '../lib/englishPunct.js';
 import { apiTransProgress, apiTransVerse, apiTokens, apiRootFirstByLetters, apiPrecepts, apiPreceptReview } from '../lib/api.js';
 import { getAdminStatus } from '../lib/localOverlay.js';
 import PreceptList from '../components/Precepts.jsx';
@@ -172,9 +173,11 @@ export default function VersePage() {
       .catch(() => { if (!cancelled) setChapterTokens([]); });
     return () => { cancelled = true; };
   }, [addressValid, bookId, chapter]);
+  // Punctuation + quotes come from the verse's English reading text (lib/englishPunct.js — fieldy 2026-12-10:
+  // "implied from the english transliteration"); the stored heb-punct marks only when the English can't be read.
   const hebrewWords = useMemo(
-    () => chapterTokens.filter(t => t.verse === verse),
-    [chapterTokens, verse]
+    () => withEnglishPunct(chapterTokens.filter(t => t.verse === verse), verseData?.text),
+    [chapterTokens, verse, verseData?.text]
   );
 
   // ── Paleo translation — the verse's own transliteration, word by word,
@@ -185,7 +188,11 @@ export default function VersePage() {
   // English/Hebrew toggle below) and the plain-text "raw text" box, so the
   // two can never drift apart from independently re-deriving the same data.
   const hebrewWordPartsMarked = useMemo(
-    () => hebrewWords.map(w => computeWordParts(w, { includeMarks: true })),
+    // sof pasuq ׃ left out: the line ends with the English's own period (fieldy 2026-12-10); the Paleo tab keeps it
+    () => hebrewWords.map(w => {
+      const p = computeWordParts(w, { includeMarks: true });
+      return { ...p, transliterations: p.transliterations.filter(t => !/^\s*[׃׀]\s*$/.test(t.text || '')) };
+    }),
     [hebrewWords]
   );
   // Plain string, e.g. "AthaHaShamayam WaAthaHaAratz ׃" — for copy/paste and

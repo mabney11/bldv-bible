@@ -1,11 +1,18 @@
-# verify-reading-glosses — glossed words in YOUR SAVED verses that are not in that verse's Hebrew (2026-11-30T14:29:52.530Z)
+# verify-reading-glosses — glossed words in YOUR SAVED verses that are not in that verse's Hebrew (2026-12-10T22:09:07.978Z)
 # Fix each in the Studio, or sign a deliberate one off in lexicon/gloss-gate-accepted.json as "ref|pair": "why".
 translation 1:1:12  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Yawatzaa (brought forth)"  — "Yawatzaa" is no Hebrew word in 1:1:12
 translation 1:1:14  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "badayal (the division)"  — "badayal" is no Hebrew word in 1:1:14
 translation 1:1:15  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "awayar (shine)"  — "awayar" is no Hebrew word in 1:1:15
 translation 1:1:17  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "awayar (shine)"  — "awayar" is no Hebrew word in 1:1:17
 translation 1:1:18  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "badayal (division)"  — "badayal" is no Hebrew word in 1:1:18
+translation 1:1:28  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "lam (to them)"  — "lam" is no Hebrew word in 1:1:28
 translation 1:2:17  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "alak (you eat)"  — "alak" is no Hebrew word in 1:2:17
+translation 1:3:7  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Lam (for themselves)"  — "Lam" is no Hebrew word in 1:3:7
+translation 1:9:26  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Lam (to them)"  — "Lam" is no Hebrew word in 1:9:26
+translation 1:9:27  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Lam (to them)"  — "Lam" is no Hebrew word in 1:9:27
+translation 1:15:13  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Lam (theirs)"  — "Lam" is no Hebrew word in 1:15:13
+translation 3:24:12  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Lam (for them)"  — "Lam" is no Hebrew word in 3:24:12
+translation 27:2:35  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Lam (to them)"  — "Lam" is no Hebrew word in 27:2:35
 translation 43:4:40  [YOUR SAVED VERSE — not touched; fix in the Studio if you want it]  a gloss inside a gloss — "Thamayamam (thamayam (complete / whole) blemish)": the WEB's own brackets go, an inner word shows its English
 translation 66:6:16  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Ap (the wrath)"  — "Ap" is no Hebrew word in 66:6:16
 translation 39:4:2  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "qawam (arise)"  — "qawam" is no Hebrew word in 39:3:20

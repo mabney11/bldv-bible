@@ -1,4 +1,5 @@
 import { chapterName } from '../lib/bookName.js';
+import { withEnglishPunct } from '../lib/englishPunct.js';
 import { useState, useEffect, useLayoutEffect, useMemo, useRef, useCallback, Fragment } from 'react';
 import { Link, useSearchParams, useNavigationType } from 'react-router-dom';
 import { useTheme } from '../hooks/useTheme.js';
@@ -1946,7 +1947,17 @@ export default function Reader() {
   // same "own block per verse in glossed mode" layout rule below.
   const isForeignScript = script !== 'english';
   const srcLoading = script === 'hebrew' ? hebLoading : script === 'geez' ? gzLoading : false;
-  const srcWordsByVerse = script === 'hebrew' ? hebWordsByVerse : script === 'geez' ? gzWordsByVerse : null;
+  // The Hebrew's punctuation + quotes read from each verse's English reading text (lib/englishPunct.js, fieldy
+  // 2026-12-10); a verse whose English can't be read keeps the stored heb-punct marks.
+  const hebWordsPunctByVerse = useMemo(() => {
+    if (script !== 'hebrew') return hebWordsByVerse;
+    const en = {};
+    (verses || []).forEach(v => { en[v.verse] = v.text; });
+    const m = {};
+    for (const [v, ws] of Object.entries(hebWordsByVerse)) m[v] = withEnglishPunct(ws, en[v]);
+    return m;
+  }, [script, hebWordsByVerse, verses]);
+  const srcWordsByVerse = script === 'hebrew' ? hebWordsPunctByVerse : script === 'geez' ? gzWordsByVerse : null;
   const srcLabel = script === 'geez' ? 'Ge’ez' : 'Hebrew';
 
   // Verse numbers to actually render, driven by the ACTIVE script rather than

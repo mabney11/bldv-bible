@@ -5,12 +5,12 @@ BOOK_OF_JUBILEES 1:4 | WaYaIlah Mashah AlHar HaAlahayam, WaYaShakawan Kabawad Ha
 BOOK_OF_JUBILEES 1:5 | WaYaRaah AthKabawad HaKaAsh Akalath IlHar Sayanay, BaIlahawathaw LaLaqachath AthLaChayahawath HaAban WaHaThawarah WaHaMatzawah, IlPahay HaAsharYaAmar Alayaw YaIlah AlRaash HaHar.
 BOOK_OF_JUBILEES 1:6 | WaYaHayah Mashah BaHar Arabaiyam Yawam WaArabaiyam Layalah, WaYaYawarahaw HaAthAsharYaHayah WaAthAsharYaHayah.
 BOOK_OF_JUBILEES 1:7 | WaYaLamadaw AthChalaqahath HaYawamayam IlPahay HaThawarah WaHaIdawath LaAmawar:
-BOOK_OF_JUBILEES 1:8 | “HaSakahath AthKal HaDabar AsharAnakay Dawabar Alayak, WaKathabw IlSapar LaMainYadaiw  KayIzabathay Awatham IlKal HaRaih AsharIshahaw, KaySawaraw ManHaBarayath AsharAnakay Kawarth HaYawam Bayanay WaBayanayak BaHar Sayanay.
+BOOK_OF_JUBILEES 1:8 | “HaSakahath AthKal HaDabar AsharAnakay Dawabar Alayak, WaKathabw IlSapar LaMainYadaiw, KayIzabathay Awatham IlKal HaRaih AsharIshahaw, KaySawaraw ManHaBarayath AsharAnakay Kawarth HaYawam Bayanay WaBayanayak BaHar Sayanay.
 BOOK_OF_JUBILEES 1:9 | WaYaHayah KayThaMatzaan Awatham Raiwath Rabawath WaTzarahawath, WaInah HaDabar HaZah LaPanayamam LaId, WaYaYadaiw KayTzadaqahathay maHam BaKal Mashapatam WaBaKal Maishahayam, WaYaYadaiw KayHayahayathay Imam.
 BOOK_OF_JUBILEES 1:10 | WaAthah Kathawab Lak AthKal HaDabarayam AsharAnakay Dawabar HaYawam BaAzanayak, KayYadaithay AthMarayyam WaAthIrapam HaQashah, BaTaram ABawayaam AlHaAratz AsharNaShabaithay LaAbaraham LaYatzachaq WaLaYaiqab LaAmawar: ‘LaZaraikam ANathan AthHaAratz Zawabath Chalab WaDabash.’
 BOOK_OF_JUBILEES 1:11 | WaAkalaw WaShabaiw, WaPanahaw AlAlahayam Acharayam AsharLaa HaNatzayalaw Awatham MaKal Tzarahatham.
 BOOK_OF_JUBILEES 1:12 | WaNaShamaih HaIdawath HaZaath, WaHayahathah Lam LaIdah; KayYaShakachaw AthKal Matzahawawathay AsharAnakay MaTzawah Awatham.
-BOOK_OF_JUBILEES 1:13 | WaZanahaw Acharaya HaGawayam  WaIbadaw LaAlahayamayam, WaHayahaw Lam LaMakashawal, Tzarah WaTzawaqah, LaPach WaLaMawaqash.
+BOOK_OF_JUBILEES 1:13 | WaZanahaw Acharaya HaGawayam, WaIbadaw LaAlahayamayam, WaHayahaw Lam LaMakashawal, Tzarah WaTzawaqah, LaPach WaLaMawaqash.
 BOOK_OF_JUBILEES 1:14 | WaRabayam YaAbadaw, WaYaYalakaw Shabay LaPanayam Tzar, WaYaYaNapalaw BaYad Awayabayam, Iqab AsharShakachaw Chaqahawathay WaMatzawahawath WaMawaiday WaBarayathay HaPararaw,
 BOOK_OF_JUBILEES 1:15 | WaAthShabathawathay WaQadashay AsharHaQadashathay BaThawakam, WaAwahaly WaMaqadashay AsharHaQadashathay BaAratz LaShakan Shamay Sham.
 BOOK_OF_JUBILEES 1:16 | WaIshahaw Lam Matzabahawath Aban WaPasayalay Itz, WaHathaShachahawaw Lam LaChataa BaNapashawatham; WaZabachaw Banayam LaShaIyaryam WaLaKal Maishahay Thaithawaiy Lababam.
@@ -28,7 +28,7 @@ BOOK_OF_JUBILEES 1:27 | WaYaNapawal Mashah IlPanayamaw WaYaThaPalal LaAmawar:
 BOOK_OF_JUBILEES 1:28 | “HaAlawahay, AlNaa ThaIzab Imak WaNachalahathak, KayYaYalakaw BaSharayarawath Labam; WaAlThaNathanm BaYad Awayabayam LaMashawal Bam Gawayam, WaLaa Yaradaw BamaPanYaZanayachak.
 BOOK_OF_JUBILEES 1:29 | WaIthah YaGadal Naa Chasadak HaIlImak, WaYaBaraa Lam Rawach NaKawan;
 BOOK_OF_JUBILEES 1:30 | WaAlYaMashawal BamaRawach Balayail, LaHayahawath Lam LaShatan LaPanayamak, LaHaNatahawathm MaKal Darakay HaTzadaqah, LaMainYaAbadaw IlPanayamak.
-BOOK_OF_JUBILEES 1:31 | WaHam Imak WaNachalahathak, AsharPadahayath BaKach Gadawal MaYad HaMatzarayam;
+BOOK_OF_JUBILEES 1:31 | WaHam Imak WaNachalahathak AsharPadahayath BaKach Gadawal MaYad HaMatzarayam;
 BOOK_OF_JUBILEES 1:32 | YaBaraa Lam Lab Tahawar WaRawach Qadawash, WaAlYaKashalaw BaIyanayam MaIthah WaIdIwalam.”
 BOOK_OF_JUBILEES 1:33 | WaYaAmar HaAlMashah, “Yadaithay AthMaray Shayachayam WaAth WaAthQashahay Irapam; Laa YaShamaiw BaQawalay IdAsharYaAshamaw BaChataawathayahamay WaBaChataahawath Abawathayam.
 BOOK_OF_JUBILEES 1:34 | WaAcharayaKan YaShawabaw Alay BaAmath, BaKal Lababam WaBaKal Napasham; WaYaMawalthay AthIralahathaw Lababam WaAthIralahathaw Labab Zaraim, WaBaraathay Lam Rawach Qadawash, WaTaharathayam LaMainLaa YaSawaraw Iwad Manamay, MaYawam HaHawaa IdIwalam.

@@ -61,6 +61,24 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## 𐤌 "FROM" + THEM READS Maham, NOT "m" (2026-12-10)
+Found by the heb-punct restyle workers (Lev 25:44, 25:45, Deut 25:5, 28:55, Num 26:65 … a lone word "m"); fieldy: fix it.
+tokens_bhs stores מֵהֶם as word_raw 𐤌 + prs=3mp (98× H9006, 1× H4480); the 3mp suffix is also 𐤌, so the parser peeled the
+preposition's own letter off as the suffix — "from" kept no letter. build-surface-index.js parseToken + server.js parseHebrewData
+(kept in sync): `_wholeIsSuffix` — a bare PREPOSITION whose whole letter equals the suffix is never peeled; 𐤌 + 3mp/3fp gets the
+suffix as written after min, 𐤄𐤌 / 𐤄𐤍 → [𐤌 from] + [𐤄𐤌 Their] = "Maham" (suffix lowercase like every ending). Checked through the
+real parser: H9006 → Ma + ham; H4480 (min with its nun restored) → Mana + ham.
+**Then fieldy said yes to "to/in them" too — but the text does NOT spell them one way** (𐤁𐤄𐤌 154 vs 𐤁𐤌 125, 𐤋𐤄𐤌 624 vs 𐤋𐤌𐤅
+42, Aramaic 𐤄𐤅𐤍 13), so no blanket 𐤄. `server/restore-prep-suffix-spelling.py [corpus.db] [--apply]` lines each verse's
+tokens_bhs letters up with the HEB edition's verse text (same consonants; 17,013 verses differ only by these dropped suffix
+letters) and records the ending the text writes after every 𐤋 𐤁 𐤊 𐤌 + 3mp/3fp token as `prsw=<Paleo letters>` in its morph
+(whitelist: 3mp 𐤄𐤌 𐤌 𐤌𐤅 𐤄𐤅𐤍 𐤄𐤌𐤄, 3fp 𐤄𐤍 𐤄𐤍𐤄 𐤍). Dry run: 1,035 tokens (LaHam 624, BaHam 154, Bam 125, Lamaw 42, MaHam 42,
+BaHan 17 …); 114 left on the default (no letters / odd alignment). Both parsers: a prep with `prsw` shows exactly that ending
+(not reconstructed). Tested through parseToken. The token's morph changes, so it becomes its own surface.
+RUN ORDER: `python restore-prep-suffix-spelling.py corpus.db --apply`, `node build-surface-index.js`, `node render-all.mjs --surface`
+(machine reading text respells Lam → LaHam etc.; saved verses keep his spelling and may be listed by the gates), restart, Rebake
+(pushes corpus.db + index). Other suffixed preps (𐤋𐤅, 𐤋𐤊 …) were left as they are — their default endings match the text.
+
 ## CLOSE IS "𐤎𐤂𐤓 (close)", REMOVE IS A RED MINUS — and the admin save buttons by colour (2026-12-10)
 fieldy: "clear differentiators for 'close' vs 'remove' — lets not use a 'x' but a red minus for removing and close dialogues
 have '𐤎𐤂𐤓 (close)'". components/CloseRemove.jsx (CloseLabel, RemoveMark) + styles/close-remove.css (global; the button
@@ -93,6 +111,20 @@ it should be quoted correctly. Set it up to run in slices like the hebrew backfi
   ends every verse with ׃ on its Paleo tab. All 1,098 slices were done and ingested by 2026-12-10.
 - Done: Genesis 1–4 (s0001, s0002), ingested. Tested: check.py (good + broken files), ingest, the server block in a harness
   on the real store, esbuild. Not seen in a browser / on the live server.
+
+## THE HEBREW'S PUNCTUATION IS READ FROM THE ENGLISH — src/lib/englishPunct.js (2026-12-10, later)
+fieldy (Gen 3:3): "lets update the punctuations to be implied from the english transliteration … I dont have to make changes
+in multiple places when I want to add or remove a comma" + "no need for the maqaf ending since we are using periods".
+SUPERSEDES the heb-punct store as the source of the Hebrew line's marks wherever the English can be read.
+`punctFromEnglish(words, english)`: the verse's "Word (gloss)" pairs are matched to its /api/tokens word blocks by letters
+(case/hyphen ignored; one pair = several blocks "MawalaHaAlahayam"; several pairs = one block "Ath"+"Yahawah" = AthaYahawah);
+a mark after a pair (, ; : . ? ! — … ” ’ ) ) -> after its word, an opening quote / bracket right before a pair -> before it;
+English words outside pairs skipped. < 60% of pairs found -> null and the stored heb-punct marks stay. `withEnglishPunct` sets
+punctBefore/punctAfter (+ punctFromEnglish). Used by VersePage (Hebrew tab; its line also drops sof pasuq ׃ / paseq — the Paleo
+tab keeps ׃), Reader (Hebrew script, both modes), Translation Studio's line (HebPunctEditor `english` prop: shows "from the
+English", no ✎ Punctuation button). Live from the reading text: a comma changed in the Studio shows on the next load.
+Tested: Gen 3:3 -> `… HaGan, YaAmar Alahayam: “Laa … Baw, Pan-ThaMawathawan.”`; esbuild of the whole app. Not seen in a browser.
+Server-side heb-punct (store, PUT route, ingest) left in place, now only the fallback.
 
 ## READER / DETAILED VERSE NAVIGATION + SEARCH; RENUMBERED GLOSSES REACH THE TEXT (2026-12-10)
 fieldy: Root page "open in reader" -> the Detailed Verse; any verse reachable from the verse page; book / chapter / verse as

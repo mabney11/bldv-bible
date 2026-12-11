@@ -1154,7 +1154,10 @@ function parseToken(wordRaw, pos, morph, strongs) {
         // of 𐤃𐤇𐤉𐤕 / 𐤏𐤔𐤉𐤕 / 𐤓𐤀𐤉𐤕 (read as the 1cs 𐤉) and re-appended a
         // reconstructed one after the 𐤕 — the written Yod vanished (2026-09-24).
         const _vbeWritten = !!(vbeObj && vbeObj.paleo && !vbeObj.synthetic);
-        const _prsPeeled = !!(_prsInfo && _prsInfo.paleo && !_vbeWritten && rootZone.endsWith(_prsInfo.paleo));
+        // A bare preposition letter whose letter IS the suffix's (𐤌 "from" + 3mp, corpus word_raw 𐤌 for מֵהֶם) is the
+        // preposition, not the suffix — peeling it left "from" with no letter and the word read "m" (fieldy, 2026-12-10).
+        const _wholeIsSuffix = !!(_prsInfo && _prsInfo.paleo && rootZone === _prsInfo.paleo && attributes['sp'] === 'prep');
+        const _prsPeeled = !!(_prsInfo && _prsInfo.paleo && !_vbeWritten && !_wholeIsSuffix && rootZone.endsWith(_prsInfo.paleo));
         if (_prsPeeled) {
             rootZone = rootZone.slice(0, rootZone.length - _prsInfo.paleo.length);
         }
@@ -1162,6 +1165,12 @@ function parseToken(wordRaw, pos, morph, strongs) {
             prsObj = { paleo: _prsInfo.paleo, translit: '',
                        translation: `[${_prsInfo.trans}]`, css: _prsInfo.css,
                        reconstructed: !_prsPeeled };
+
+            // 𐤌 "from" + them: מֵהֶם / מֵהֶן — the suffix is written 𐤄𐤌 / 𐤄𐤍 after min ("MaHam", fieldy 2026-12-10)
+            if (_wholeIsSuffix && rootZone === '𐤌' && (attributes['prs'] === '3mp' || attributes['prs'] === '3fp')) prsObj.paleo = '𐤄' + _prsInfo.paleo;
+            // The ending as the verse writes it, recorded per occurrence by restore-prep-suffix-spelling.py (prsw=, Paleo):
+            // 𐤋𐤄𐤌 LaHam vs 𐤋𐤌𐤅 Lamaw vs 𐤁𐤌 Bam — never one default for all (fieldy, 2026-12-10).
+            if (attributes['prsw'] && attributes['sp'] === 'prep' && /^[\u{10900}-\u{10915}]+$/u.test(attributes['prsw'])) { prsObj.paleo = attributes['prsw']; prsObj.reconstructed = false; }
         } else if (prsObj && !prsObj.paleo) {
             prsObj = null;   // drop the empty [?tag] stub for unknown suffix codes
         }

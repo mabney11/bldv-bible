@@ -8,6 +8,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { computeWordParts } from './WordBlock.jsx';
 import { renderHebrewProseNodes } from '../pages/Reader.jsx';
 import { getAdminStatus } from '../lib/localOverlay.js';
+import { withEnglishPunct } from '../lib/englishPunct.js';
 import './HebPunctEditor.css';
 
 const MARKS = ',;:.?!—…“”‘’()';
@@ -54,7 +55,11 @@ function marksOf(text, ws) {
   return out;
 }
 
-export default function HebPunctEditor({ blocks, book, chapter, verse, onSaved }) {
+// english: the verse's reading text. When it can be read, the line's marks come from it (fieldy 2026-12-10: "implied
+// from the english transliteration … I dont have to make changes in multiple places") and there is nothing to edit here.
+export default function HebPunctEditor({ blocks: rawBlocks, english, book, chapter, verse, onSaved }) {
+  const blocks = useMemo(() => withEnglishPunct(rawBlocks || [], english), [rawBlocks, english]);
+  const fromEnglish = !!blocks?.[0]?.punctFromEnglish;
   const ws = useMemo(() => wordsOf(blocks), [blocks]);
   const original = useMemo(() => compose(ws), [ws]);
   const [editing, setEditing] = useState(false);
@@ -121,8 +126,9 @@ export default function HebPunctEditor({ blocks, book, chapter, verse, onSaved }
         <div className="hpe-row">
           <div className="rd-heb tr-heb-reading hpe-line">{renderHebrewProseNodes(blocks)}</div>
           <div className="hpe-side">
-            {final && <span className="hpe-final" title={final.at ? `Made final ${final.at} UTC` : 'Made final by you'}>✓ final</span>}
-            {canEdit && <button type="button" className="hpe-btn" onClick={() => { setText(original); setEditing(true); }}>✎ Punctuation</button>}
+            {fromEnglish && <span className="hpe-final" title="Punctuation and quotes are read from the English translation — change them there">from the English</span>}
+            {!fromEnglish && final && <span className="hpe-final" title={final.at ? `Made final ${final.at} UTC` : 'Made final by you'}>✓ final</span>}
+            {canEdit && !fromEnglish && <button type="button" className="hpe-btn" onClick={() => { setText(original); setEditing(true); }}>✎ Punctuation</button>}
           </div>
         </div>
       ) : (

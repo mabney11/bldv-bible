@@ -13,10 +13,10 @@ BOOK_OF_JUBILEES 4:12 | WaBaShanah HaRaashawanah LaShabawai HaRaashawan LaYawaba
 BOOK_OF_JUBILEES 4:13 | WaHaAdam Yadai AthChawah Ayashahathaw, WaThaYalad Iwad Thashaih Banayam.
 BOOK_OF_JUBILEES 4:14 | WaBaShabawai HaChamayashay LaYawabal YaLaqach Shath AthAchath Itzarah Law LaAyashah, WaThaYalad Law BaShanah HaRabayaiyath AthAnawash; Hawaa YaHaChalal LaQaraa BaSham HaIlHaAratz.
 BOOK_OF_JUBILEES 4:15 | WaBaYawabal HaShabayaiy BaShabai HaShalayashay YaLaqach Anawash AthAchath Naimah Law LaAyashah, WaThaYalad Law Ban BaShanah HaShalayashayath LaShabawai HaChamayashay, WaYaQaraa AthShamaw “Qayanan.”
-BOOK_OF_JUBILEES 4:16 | WaMaQatz HaYawabal HaShamayanay YaLaqach Qayanan AthAchath  Law LaAyashah, WaThaYalad Law Ban BaYawabal HaThashayaiy, BaShabawai HaRaashawan, BaShanah HaShalayashayath LaShabawai, WaYaQaraa AthShamaw “Mahalalaal.”
+BOOK_OF_JUBILEES 4:16 | WaMaQatz HaYawabal HaShamayanay YaLaqach Qayanan AthAchath  Law LaAyashah, WaThaYalad Law Ban BaYawabal HaThashayaiy BaShabawai HaRaashawan BaShanah HaShalayashayath LaShabawai, WaYaQaraa AthShamaw “Mahalalaal.”
 BOOK_OF_JUBILEES 4:17 | WaBaShabawai HaShanay LaYawabal HaIshayaray YaLaqach Mahalalaal AthDayanah Banath Barakaal Banath Achwath Abayaw Law LaAyashah, WaThaYalad Law Ban BaShabawai HaShalayashay BaShanah HaShashayath, WaYaQaraa AthShamaw “YaYarad,”
 BOOK_OF_JUBILEES 4:18 | KayBaYawamayaw Yaradaw Malaakay HaHaNaQaraayam Shamarayam IlHaAratz, LaLamad AthBanay Adam Mashapat WaMayasharayam LaIshahawatham BaAratz.
-BOOK_OF_JUBILEES 4:19 | WaBaYawabal HaIshathay Ishar YaLaqach Law YaYarad LaAyashah AthBarakah Banath  Banath Achwath Abayaw, BaShabawai HaRabayaiy LaYawabal HaZah,
+BOOK_OF_JUBILEES 4:19 | WaBaYawabal HaIshathay Ishar YaLaqach Law YaYarad LaAyashah AthBarakah Banath  Banath Achwath Abayaw BaShabawai HaRabayaiy LaYawabal HaZah,
 BOOK_OF_JUBILEES 4:20 | WaThaYalad Law Ban BaShabawai HaChamayashay BaShanah HaRabayaiyath LaYawabal, WaYaQaraa AthShamaw “Chanawak.”
 BOOK_OF_JUBILEES 4:21 | Hawaa YaHayah HaRaashawan MaBanay Adam HaYalawadayam IlHaAratz AsharLaYaMadad AthHaKathab, AthHaDaith WaAthHaChakamah;
 BOOK_OF_JUBILEES 4:22 | WaYaKathawab AthAwathathay HaShamayam LaSadar Chadashayaham BaSapar, LaMainYadaiw Banay Adam AthIth HaShanahayam LaSadary Chadash WaChawadash BaMasaparam.
@@ -33,15 +33,15 @@ BOOK_OF_JUBILEES 4:32 | WaBaIbawarwaYaHaBawayaa HaAthHaMabawal IlHaAratz, KayHaS
 BOOK_OF_JUBILEES 4:33 | WaYaQarab Qatarath Lah LaRatzawan IlHar HaNagab, KayBaArabai Maqawamawath Bachar HaIlHaAratz:
 BOOK_OF_JUBILEES 4:34 | HaLaa Hamah Gan HaIwadanaw, WaHar HaQadam, WaHaHar HaZah AsharAthah Iwamad Ilayaw HaYawam — Hawaa Har Sayanay — WaHar Tzayawan, AsharYaQawadash BaBarayaah HaChadashah LaQadawashth HaAratz.
 BOOK_OF_JUBILEES 4:35 | Baw ThaThaQadash HaAratz MaKal Ashamah WaMaKal Tamaahathah LaIwalam WaId.
-BOOK_OF_JUBILEES 4:36 | WaBaYawabal HaArabaih Ishar YaLaqach Mathawashalach AthIdayan Banath Izarayaal Banath Achwath Abayaw Law LaAyashah, BaShabawai HaShalayashay BaShanah HaRaashawanah; WaYaYawalad Ban, WaYaQaraa AthShamaw “Lamak.”
+BOOK_OF_JUBILEES 4:36 | WaBaYawabal HaArabaih Ishar YaLaqach Mathawashalach AthIdayan Banath Izarayaal Banath Achwath Abayaw Law LaAyashah BaShabawai HaShalayashay BaShanah HaRaashawanah; WaYaYawalad Ban, WaYaQaraa AthShamaw “Lamak.”
 BOOK_OF_JUBILEES 4:37 | WaBaYawabal HaChamashah Ishar BaShabawai HaShalayashay YaLaqach Law Lamak Ayashah, WaShamah BaYaNathanh Banath Barakaal Banath Achwath Abayaw, Law LaAyashah; WaBaShabawai HaZah Yaladah Law Ban,
 BOOK_OF_JUBILEES 4:38 | WaYaQaraa AthShamaw “Nawach,” LaAmawar: “Zah YaNachamay MaKal Itzabaway WaManHaAdamah AsharArarah H.”
-BOOK_OF_JUBILEES 4:39 | WaMaQatz Yawabal HaThashaih Ishar, BaShabai HaShabayaiy, BaShanah HaShashayath Baw, Mawath HaAdam; WaKal Banayaw Qabawarawahw BaAratz AsharNaBaraa Sham, WaHawaa YaHayah HaRaashawan AsharNaQabar BaAratz.
+BOOK_OF_JUBILEES 4:39 | WaMaQatz Yawabal HaThashaih Ishar BaShabai HaShabayaiy BaShanah HaShashayath Baw, Mawath HaAdam; WaKal Banayaw Qabawarawahw BaAratz AsharNaBaraa Sham, WaHawaa YaHayah HaRaashawan AsharNaQabar BaAratz.
 BOOK_OF_JUBILEES 4:40 | WaYaMawath Shabaiyam Shanah LaPanayam Malaath Law Alap Shanahayam, KayAlap Shanahayam KaYawam Achad LaPahay HaIdawath AsharBaShamayam.
 BOOK_OF_JUBILEES 4:41 | LaKanKathawab IlItz HaDaith LaAmawar: “BaYawam Akalakam Manamanaw ThaMawathaw.”
 BOOK_OF_JUBILEES 4:42 | IlKan Laa Malaaw Law Shanahawath HaYawam HaHawaa, KayAmMawath Baw.
 BOOK_OF_JUBILEES 4:43 | WaMaQatz HaYawabal HaZah HaWaMawath Qayan Acharayaw BaShanah HaHawayaa; Bayathaw YaNapal Ilayaw, WaYaMawath BaThawak Bayathaw, WaYaMawamath BaQarab Abanayaw.
 BOOK_OF_JUBILEES 4:44 | KayBaAban HaMawayath AthHabal, WaBaAban HaWaMawath Gam Hawaa, IlPahay Mashapat HaTzadaq.
 BOOK_OF_JUBILEES 4:45 | LaKanCharawath IlLawachwath HaShamayam LaAmawar: “BaDabar AsharHaMawayath Ayash AthRaiw Baw YaMawamath; KaAsharNathan Maawam BaImayathaw, Kan YaIshahaw Law.”
-BOOK_OF_JUBILEES 4:46 | WaBaYawabal HaChamashh WaIsharayam YaLaqach Law Nawach Ayashah, WaShamah  Banath  Banath Achath Law LaAyashah, BaShanah HaRaashawanah BaShabawai HaChamayashay.
+BOOK_OF_JUBILEES 4:46 | WaBaYawabal HaChamashh WaIsharayam YaLaqach Law Nawach Ayashah, WaShamah  Banath  Banath Achath Law LaAyashah BaShanah HaRaashawanah BaShabawai HaChamayashay.
 BOOK_OF_JUBILEES 4:47 | WaBaShanah HaShalayashayath Baw Yaladah Law AthSham, WaBaShanah HaChamayashayath Yaladah Law AthCham, WaBaShanah HaRaashawanah LaShabawai HaShashay Yaladah Law AthYapahath.

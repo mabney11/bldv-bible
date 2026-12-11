@@ -3614,7 +3614,10 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
             // what now ends displayRoot is not the suffix (the III-he 𐤉 of 𐤓𐤀𐤉𐤕 was
             // being peeled as the 1cs 𐤉 and re-appended after the 𐤕).
             const _vbeWritten = !!(vbeObj && vbeObj.paleo && !vbeObj.synthetic);
-            const _prsPeeled = !!(_prsInfo && _prsInfo.paleo && !_vbeWritten && rootZone.endsWith(_prsInfo.paleo));
+            // A bare preposition letter whose letter IS the suffix's (𐤌 "from" + 3mp, corpus word_raw 𐤌 for מֵהֶם) is the
+            // preposition, not the suffix — peeling it left "from" with no letter and the word read "m" (fieldy, 2026-12-10).
+            const _wholeIsSuffix = !!(_prsInfo && _prsInfo.paleo && rootZone === _prsInfo.paleo && attributes['sp'] === 'prep');
+            const _prsPeeled = !!(_prsInfo && _prsInfo.paleo && !_vbeWritten && !_wholeIsSuffix && rootZone.endsWith(_prsInfo.paleo));
             if (_prsPeeled) {
                 rootZone = rootZone.slice(0, rootZone.length - _prsInfo.paleo.length);
             }
@@ -3623,6 +3626,12 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
                 prsObj = { paleo: _prsInfo.paleo, translit: '',
                            translation: `[${_prsInfo.trans}]`, css: _prsInfo.css,
                            reconstructed: !_prsPeeled };
+
+                // 𐤌 "from" + them: מֵהֶם / מֵהֶן — the suffix is written 𐤄𐤌 / 𐤄𐤍 after min ("MaHam", fieldy 2026-12-10)
+                if (_wholeIsSuffix && rootZone === '𐤌' && (attributes['prs'] === '3mp' || attributes['prs'] === '3fp')) prsObj.paleo = '𐤄' + _prsInfo.paleo;
+                // The ending as the verse writes it, recorded per occurrence by restore-prep-suffix-spelling.py (prsw=, Paleo):
+                // 𐤋𐤄𐤌 LaHam vs 𐤋𐤌𐤅 Lamaw vs 𐤁𐤌 Bam — never one default for all (fieldy, 2026-12-10).
+                if (attributes['prsw'] && attributes['sp'] === 'prep' && /^[\u{10900}-\u{10915}]+$/u.test(attributes['prsw'])) { prsObj.paleo = attributes['prsw']; prsObj.reconstructed = false; }
             }
             const _rootZoneLen = [...rootZone].length;
             const pdp = attributes['pdp'] || '';

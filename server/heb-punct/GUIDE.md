@@ -32,10 +32,23 @@ Don't change, add, drop or reorder a word. Marks: `, ; : . ? ! — …` and `“
   field"), don't quote them; if the Hebrew has speech the English paraphrases, quote it.
 - Poetry and prophecy: quote speech within them ("Thus says Yahawah: “…”"); a poet's own lines are not quoted.
 
-## Punctuation
-End sentences with `.` `?` `!`. Commas where a reader breathes, `;` between two clauses that stand
-apart, `:` before a list or what is said after `LaAmar`. Keep it light — no comma inside a construct
-chain or between a verb and its object.
+## Punctuation — fieldy's style (2026-12-10): light, clear at a glance
+His own marking of Deuteronomy 13:2 is the model:
+```
+DEUT 13:2 | KayYaQawam BaQarabak Nabayaa AwaChalam Chalawam, WaYaNathan Alayak Awath AwaMawapath,
+```
+- **A comma marks where a new clause starts** — usually right before a `Wa…` verb, a `Kay…` (for / because /
+  when), `Am…` (if), `Pan…` (lest) or `LaMaan…` (so that) clause — and nowhere else inside a clause.
+- **Never** between a verb and its subject, object or the place / person it goes to; never inside a
+  construct chain ("son of …"), a name with its title, a noun with its "who / that" (`Ashar…`) phrase,
+  or a number with what it counts.
+- A short clause joined by `Wa` to the one before ("and he ate and he lived") can go without a comma.
+- Lists: commas between the items only when each item is more than a word or two — **except names: a
+  list of names keeps its commas** ("Raawaban, Shamaiwan, WaLaway, WaYahawadah"; fieldy: "i dont mind the commas between names").
+- `.` `?` `!` end a sentence; a verse whose sentence runs on ends with `,` `;` `:` or nothing.
+- `;` only between two whole sentences that belong together; `:` before a list or after `LaAmar` /
+  "Thus says Yahawah".
+- Don't copy the English's commas — read the Hebrew line and ask only "does a new clause start here?"
 
 ## Check
 `python3 check.py out/sNNNN.txt` — it only checks that every verse is there with the HE words unchanged.
