@@ -144,9 +144,19 @@ transliteration, Strong's number, his gloss, built from, first usage, and the ot
 two columns, 9.5 pt, Paleo glyphs 1.3x / line 1.4x (was 1.45 / 1.75), split by `--volumes reader4` = canon ids 1,84,40,220 (Genesis–2 Chronicles /
 Prayer of Manasseh–Odes / Matthew–The Jewish War / Antiquities) -> `…-Vol-N-of-4.pdf`, each with its own title page ("Volume 2 of 4 · first – last")
 and folios. Every flag still overrides (`--volumes 1,6,40,217`). `--columns`, `--paleo-scale`, `--paleo-leading`, `--out-suffix=-x` (use `=`; a test run
-otherwise REPLACES the full book — happened once). Measured on Genesis/Matthew/Life: transliteration 0.45 of the 6x9 pages, Paleo ~1.37x the
-transliteration -> estimated translit volumes ~760/790/750/485 pages (under Lulu's 800), Paleo ~1,040/1,080/1,030/665 (needs a 1,200-page printer or
-more volumes). The master = the same settings without --volumes (one PDF).
+otherwise REPLACES the full book — happened once). MEASURED (full run 2026-12-11, split 1,84,40,220): translit 750/814/767/480,
+Paleo 917/966/910/575, lexicon 370, masters translit 2,810 / Paleo 3,369. Vol 2 broke Lulu's 800, so the split is now 1,81,40,220 (Prayer of
+Manasseh, Ezra, Nehemiah move to Vol 1: ~773/~792). The master = the same settings without --volumes (one PDF).
+**IngramSpark (fieldy 2026-12-11, "lets do ingramspark instead"):** `--print` now defaults to `--volumes ingram3` = 1,20,202 (Genesis–Odes of
+Solomon / Proverbs–Secret Book of John / Pistis Sophia I–Antiquities), the same three volumes for both books, inside margin 0.9". IngramSpark's
+Standard Color on 50#/74gsm white takes up to 1,200 pages; measured translit ~926/968/915, Paleo ~1,126/1,150/1,092 (+front matter) — Paleo vol 2
+has ~45 pages of room. The physical master = this set; the -Master PDF stays the one-file digital copy. `--volumes reader4` = the Lulu split.
+`--ingram` (same day) makes the upload files `*-IngramSpark.pdf`
+with no Ghostscript: every colour set as CMYK while drawing (reportlab's _PDFColorSetter patched; grey/black = K only; total ink <= 240 %),
+page starting font = the embedded text face (reportlab otherwise lists unembedded Helvetica on every page), PDF/X-1a:2001 Info keys + /Trapped
+/False + /ID + SWOP output intent (CGATS TR 001), header %PDF-1.3, 0.125" bleed on top/bottom/outside (MediaBox/BleedBox, TrimBox = page),
+even page count. Checked on a test: 0 RGB/grey operators, every font embedded. Not run through a real preflight — IngramSpark's upload check
+is the judge. Covers not made (need IngramSpark's cover template for the spine width).
 
 ## 𐤌 "FROM" + THEM READS Maham, NOT "m" (2026-12-10)
 Found by the heb-punct restyle workers (Lev 25:44, 25:45, Deut 25:5, 28:55, Num 26:65 … a lone word "m"); fieldy: fix it.

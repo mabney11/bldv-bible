@@ -48,7 +48,13 @@ TRIM = {"5.5x8.5": (5.5, 8.5), "6x9": (6.0, 9.0), "7x10": (7.0, 10.0), "8x10": (
         "8.5x11": (8.5, 11.0), "letter": (8.5, 11.0)}
 GOLD = '#8a6a1f'     # verse numbers, chapter numbers, Strong's numbers (export-bible-pdf.py's ink-gold)
 MARK_GREY = '#6b6257'
-VOLUME_STARTS = '1,84,40,220'   # Genesis, Prayer of Manasseh, Matthew, Antiquities (reader order) — each volume ~750-800 printed pages
+VOLUME_PRESETS = {
+    # IngramSpark (fieldy 2026-12-11): Standard Color on 50# white takes up to 1,200 pages, so three volumes, the same split for
+    # both books. Measured from the 2026-12-11 masters: translit ~926 / ~968 / ~915, Paleo ~1,126 / ~1,150 / ~1,092 (+ front matter).
+    'ingram3': '1,20,202',      # Genesis–Odes of Solomon / Proverbs–Secret Book of John / Pistis Sophia I–Antiquities
+    'reader4': '1,81,40,220',   # Lulu (800 pages): Genesis–Nehemiah / 1 Esdras–Odes / Matthew–Jewish War / Antiquities
+}
+VOLUME_STARTS = '1,81,40,220'   # Genesis, 1 Esdras, Matthew, Antiquities (reader order) — measured 2026-12-11: translit ~773/~792/767/480 pages (Lulu caps at 800)
 VOLUME_LINE = ''      # 'Volume 2 of 4 · Joshua – Odes' on a volume's title page
 PALEO_SCALE, PALEO_LEADING = 1.45, 1.75   # Paleo glyph size (x body size) and line spacing (x glyph size); --paleo-scale / --paleo-leading
 TITLE = {
@@ -627,6 +633,97 @@ def lexicon_flowables(entries, ink, st, base):
     return fl
 
 
+# ---------------------------------------------------------------------------- IngramSpark (print-ready)
+# fieldy 2026-12-11: print at IngramSpark. Its colour interiors are CMYK only (PDF/X-1a:2001 or PDF/X-3:2002, all fonts
+# embedded, total ink <= 240 %). --ingram: every colour is set as CMYK while the pages are drawn (grey and black as black ink
+# alone — never a four-colour black on small text), the volume gets PDF/X-1a:2001 identification + a SWOP output intent,
+# a 0.125" bleed on the three trim edges (nothing prints there), and an even page count. No Ghostscript needed.
+INK_LIMIT = 2.40
+
+def rgb_to_cmyk(r, g, b):
+    if abs(r - g) < 0.02 and abs(g - b) < 0.02:          # grey / black: K only
+        return 0.0, 0.0, 0.0, round(1 - (r + g + b) / 3, 4)
+    k = 1 - max(r, g, b)
+    c, m, y = ((1 - x - k) / (1 - k) for x in (r, g, b))
+    tot = c + m + y + k
+    if tot > INK_LIMIT:                                   # trim the colour inks, keep the black
+        f = max(0.0, (INK_LIMIT - k) / (c + m + y))
+        c, m, y = c * f, m * f, y * f
+    return tuple(round(v, 4) for v in (c, m, y, k))
+
+
+def use_cmyk():
+    """Make every fill / stroke colour CMYK, wherever it is set (canvas, text objects, paragraphs)."""
+    from reportlab.lib import colors as RC
+    from reportlab.pdfgen import textobject
+    from reportlab import rl_config
+    rl_config.canvas_basefontname = 'Text'   # a page's starting font: the embedded text face, not Helvetica (PDF/X)
+    def conv(col):
+        col = RC.toColor(col) if not isinstance(col, RC.Color) else col
+        if isinstance(col, RC.CMYKColor):
+            return col
+        return RC.CMYKColor(*rgb_to_cmyk(col.red, col.green, col.blue), alpha=getattr(col, 'alpha', 1))
+    for name in ('setFillColor', 'setStrokeColor'):
+        orig = getattr(textobject._PDFColorSetter, name)
+        def wrapped(self, aColor, alpha=None, _orig=orig):
+            if isinstance(aColor, (tuple, list)) and len(aColor) == 3:
+                aColor = RC.Color(*aColor)
+            if not isinstance(aColor, (tuple, list)) and aColor is not None:
+                aColor = conv(aColor)
+            return _orig(self, aColor, alpha) if alpha is not None else _orig(self, aColor)
+        setattr(textobject._PDFColorSetter, name, wrapped)
+
+
+def ingram_finish(w, geo, title):
+    """Bleed boxes, even page count, PDF/X-1a:2001 identification + output intent (pypdf writer)."""
+    from pypdf.generic import (ArrayObject, DictionaryObject, NameObject, TextStringObject, RectangleObject, FloatObject)
+    if len(w.pages) % 2:
+        w.add_blank_page(geo.W, geo.H)
+    bl = 0.125 * inch
+    base14 = []
+    for i, pg in enumerate(w.pages):
+        # reportlab lists Helvetica (its starting font) on every page even when no text uses it; PDF/X needs every
+        # listed font embedded, so an unused one is dropped and a used one is reported
+        fonts = pg.get('/Resources', {}).get('/Font')
+        if fonts is not None:
+            fonts = fonts.get_object()
+            data = pg.get_contents().get_data().decode('latin1') if pg.get_contents() is not None else ''
+            for name in list(fonts.keys()):
+                f = fonts[name].get_object()
+                if '/FontDescriptor' in f or '/DescendantFonts' in f:
+                    continue
+                if re.search(re.escape(name) + r'\s+[\d.]+\s+Tf', data):
+                    base14.append((i + 1, str(f.get('/BaseFont'))))
+                else:
+                    del fonts[name]
+        recto = i % 2 == 0                                 # page 1 is a right-hand page: its outside edge is the right
+        pg.trimbox = RectangleObject([0, 0, geo.W, geo.H])
+        box = RectangleObject([0 if recto else -bl, -bl, geo.W + bl if recto else geo.W, geo.H + bl])
+        pg.mediabox = box
+        pg.bleedbox = box
+        pg.cropbox = box
+    if base14:
+        log(f'  ! {len(base14)} page(s) set text in a font that is not embedded: {base14[:5]} — IngramSpark will reject them')
+    intent = DictionaryObject({
+        NameObject('/Type'): NameObject('/OutputIntent'),
+        NameObject('/S'): NameObject('/GTS_PDFX'),
+        NameObject('/OutputConditionIdentifier'): TextStringObject('CGATS TR 001'),
+        NameObject('/RegistryName'): TextStringObject('http://www.color.org'),
+        NameObject('/Info'): TextStringObject('U.S. Web Coated (SWOP) v2'),
+    })
+    w._root_object[NameObject('/OutputIntents')] = ArrayObject([intent])
+    stamp = time.strftime("D:%Y%m%d%H%M%S")
+    w.add_metadata({'/Title': title, '/Author': 'MaAratz - bldbible.com', '/Creator': 'export-corpus-books.py',
+                    '/GTS_PDFXVersion': 'PDF/X-1:2001', '/GTS_PDFXConformance': 'PDF/X-1a:2001',
+                    '/CreationDate': stamp, '/ModDate': stamp})
+    w._info.get_object()[NameObject('/Trapped')] = NameObject('/False')
+    w.pdf_header = b'%PDF-1.3'
+    import hashlib                                       # PDF/X requires a document /ID
+    from pypdf.generic import ByteStringObject
+    h = hashlib.md5((title + stamp).encode()).digest()
+    w._ID = ArrayObject([ByteStringObject(h), ByteStringObject(h)])
+
+
 # ---------------------------------------------------------------------------- volume assembly
 def front_matter(path, geo, kind, toc, st, ink, stamp):
     """Title page + contents (roman folios). toc = [(title, page)]."""
@@ -717,7 +814,9 @@ def build_volume(kind, args, colour, st, books=None, entries=None):
             else:
                 w.add_outline_item(title=title, page_number=idx, parent=parent)
     w.add_metadata({'/Title': f'The BLD Bible - {TITLE[kind]}', '/Author': 'MaAratz - bldbible.com'})
-    out = os.path.join(OUT_DIR, f'{FILE[kind]}{tag}{args.out_suffix}.pdf')
+    if args.ingram:
+        ingram_finish(w, geo, f'The BLD Bible - {TITLE[kind]}' + (f' - {VOLUME_LINE}' if VOLUME_LINE else ''))
+    out = os.path.join(OUT_DIR, f'{FILE[kind]}{tag}{args.out_suffix}{"-IngramSpark" if args.ingram else ""}.pdf')
     tmp = out + '.tmp'
     with open(tmp, 'wb') as f:
         w.write(f)
@@ -741,8 +840,9 @@ def main():
     ap.add_argument('--out-suffix', default='', help='added to the file name (keeps a test run from replacing the full book)')
     ap.add_argument('--paleo-scale', type=float, default=1.45, help='Paleo glyph size as a multiple of --size')
     ap.add_argument('--paleo-leading', type=float, default=1.75, help='Paleo line spacing as a multiple of the glyph size')
-    ap.add_argument('--volumes', default='', help="split into volumes: 'reader4' (Genesis–2 Chronicles / Prayer of Manasseh–Odes / Matthew–Jewish War / Antiquities) or the canon ids that open each volume, e.g. 1,84,40,220")
-    ap.add_argument('--print', action='store_true', help='the printable set: US Letter, two columns, 9.5 pt, tighter Paleo, the four volumes (overridable)')
+    ap.add_argument('--volumes', default='', help="split into volumes: 'ingram3' (IngramSpark, the --print default), 'reader4' (Genesis–Nehemiah / 1 Esdras–Odes / Matthew–Jewish War / Antiquities) or the canon ids that open each volume, e.g. 1,81,40,220")
+    ap.add_argument('--print', action='store_true', help='the printable set: US Letter, two columns, 9.5 pt, tighter Paleo, IngramSpark\'s three volumes (overridable)')
+    ap.add_argument('--ingram', action='store_true', help='IngramSpark-ready files: CMYK (black text in black ink only, total ink <= 240%%), PDF/X-1a:2001 marks, 0.125" bleed, even page count -> *-IngramSpark.pdf')
     ap.add_argument('--columns', type=int, choices=[1, 2], default=1, help='text columns for the transliteration / Paleo books')
     ap.add_argument('--books', default='', help='comma-separated canon ids, for a test run')
     ap.add_argument('--jobs', type=int, default=6, help='parallel API requests')
@@ -750,10 +850,12 @@ def main():
     a = ap.parse_args()
     if a.print:
         set_ = {a_.dest for a_ in ap._actions if any(o in sys.argv for o in a_.option_strings)}
-        for k, v in dict(trim='8.5x11', columns=2, size=9.5, paleo_scale=1.3, paleo_leading=1.4, inside=0.85, outside=0.6,
-                         volumes='reader4').items():
+        for k, v in dict(trim='8.5x11', columns=2, size=9.5, paleo_scale=1.3, paleo_leading=1.4, inside=0.9, outside=0.6,
+                         volumes='ingram3').items():
             if k not in set_: setattr(a, k, v)
     global PALEO_SCALE, PALEO_LEADING
+    if a.ingram:
+        use_cmyk()
     PALEO_SCALE, PALEO_LEADING = a.paleo_scale, a.paleo_leading
     os.makedirs(BUILD, exist_ok=True)
     register_fonts()
@@ -772,7 +874,7 @@ def main():
             books = [b for b in books if b['id'] in keep]
         groups = [('', books)]
         if a.volumes:
-            starts = [int(x) for x in (VOLUME_STARTS if a.volumes == 'reader4' else a.volumes).split(',') if x.strip()]
+            starts = [int(x) for x in VOLUME_PRESETS.get(a.volumes, a.volumes).split(',') if x.strip()]
             groups, cur = [], []
             for b in books:
                 if b['id'] in starts and cur:
