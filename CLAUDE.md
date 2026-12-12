@@ -61,6 +61,39 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## ARAMAIC "THE" (EMPHATIC 𐤀) CLOSES THE WORD BEFORE IT IN THE WORD DISPLAY (2026-12-12)
+fieldy, Daniel 2:35 (reader "WaAbanaa (and the stone) Day-Machaath", word table "WaAban" + "ADayMachaath" with an unlabelled 𐤀 chip):
+"Is the 'a' a suffix for 'aban' or prefix for the following word? ... I thought all modifiers were accounted for?" BHS writes an Aramaic
+noun's emphatic state ("the") as its own row: 𐤀𐤁𐤍 (st=d) + 𐤀 (pos art). The reading text already joined it backwards (modform-lib,
+nme-emph), but the display treated every bare article as a proclitic waiting for the NEXT word ("AWaKal", "AHawaath", "ADayMachaath").
+server.js groupSurfaceTokens AND parseHebrewData (kept in sync): a bare 𐤀 art row is pushed onto the previous word (pending, or the last
+block of the same verse) as `{paleo:'𐤀', css:'nme-emph', translation:'The (Aramaic)'}`, re-transliterated; else it falls through as
+before. 812 rows in 253 verses (Daniel 629, Ezra 178, Jeremiah 10:11 5). Checked on Dan 2:35 through both functions (stubs for translit). Needs a restart only.
+
+## THE ARAMAIC CHAPTERS READ AS ARAMAIC — every chip checked (2026-12-12)
+fieldy: "my app needs to be correct -- there is no room for incorrect text anywhere" (+ "correct punctuation should be considered as well").
+Scope: Gen 31:47, Jer 10:11, Ezra 4:8-6:18 + 7:12-26, Dan 2:4b-7:28 (7,834 tokens). Both parsers (build-surface-index parseToken, server.js
+parseHebrewData) — kept in sync:
+- `alephHeSwap(S, C)` (mergeRootDisplay, fullMergeRootDisplay, the "written letters never dropped" check): a root whose last letter is 𐤀
+  written with 𐤄 (or 𐤄 written 𐤀; in an Aramaic token also 𐤄 written 𐤉) is that root's letter, not a modification: 𐤁𐤏𐤄 = 𐤉 + 𐤁𐤏𐤀,
+  𐤀𐤍𐤄 = 𐤀𐤍𐤀, 𐤂𐤋𐤀 = 𐤂𐤋𐤄, Hebrew 𐤌𐤈𐤓𐤄 / 𐤋𐤄 "not" too (no more [Hers] / [The (Aramaic)] on a spelling variant).
+- `aramaicLabels(comps, tags)` after applyFlatLabels, ONLY for an Aramaic Strong's (`isAramaicSN`: strongs-hebrew-paleo derivation/def says
+  Aramaic) or st=d — Hebrew keeps his one-letter-one-meaning labels: determined plural 𐤉 [Plural]; f.pl 𐤍 [Plural (f)]; verbal 𐤅𐤍 [Plural];
+  infinitive 𐤌 prefix and 𐤄 / 𐤅𐤕 / 𐤀 / 𐤉𐤄 ending [Infinitive]; final 𐤀 = [The (Aramaic)] (st=d) / [Feminine] / [Vowel letter]; 𐤍𐤄 "we" [Our];
+  𐤉𐤕 "I" [My/Of]. Never a tagged pronoun suffix (prs=), never a particle chip. applyFlatLabels skips mod-dbl ([Doubled]).
+- GRAMMAR_MAP.art 𐤀 = "The (Aramaic)"; parseHebrewData particles ask his Strong's-keyed homograph first and carry their sn (Daniel 4's
+  live-parsed 𐤃𐤉 read "Plenty / more than enough"). baseline-gloss-labels: the Aramaic "the" reads "the" in a machine verse's gloss.
+- Lexicon (his files; lexicon-watch pushed them): strongs-roots H1836 𐤃𐤍𐤄, H8536 𐤕𐤌𐤄, H412 𐤀𐤋𐤄, new H6211a 𐤏𐤔𐤁 "grass / herb"
+  (location overrides Dan 4:12/22/29/30, 5:21 — was H6212 Hebrew "herb" spelled 𐤏𐤔𐤁); ~60 homographs for Aramaic numbers whose spelling
+  carried a Hebrew word's gloss ("𐤃𐤍_H1836" this, not "Dan"; 𐤏𐤁𐤃_H5648 make / do, not servant; 𐤏𐤃𐤍_H5732 time, not Eden; 𐤀𐤌𐤓_H563 lamb;
+  𐤍𐤇𐤔_H5174 bronze; 𐤔𐤍𐤀_H8133 change; 𐤀𐤔_H787 foundation …) and for the particles/pronouns that showed placeholders (𐤀𐤃𐤉𐤍 then, 𐤒𐤁𐤋
+  before, 𐤀𐤍𐤀 I, 𐤀𐤍𐤕𐤄 you, 𐤄𐤌𐤅 they, 𐤌𐤄 what, 𐤊𐤏𐤍 now, 𐤀𐤉𐤕𐤉 there is …).
+- Whole-Bible check (HEAD vs working parseToken on all 37,514 BHS word/morph combos): 335 combos / 646 tokens change; every Hebrew one read
+  is a correction. NOT changed (his labels, asked): [Hers · feminine] on a feminine 𐤄 ending, [Feminine] on the 2ms perfect 𐤕, [His] on the
+  plural 𐤅 / 𐤅𐤍, [My/Of] on an imperative 𐤉. Known left: the Shaphel 𐤔 inside the root chip (𐤔𐤊𐤋𐤋); placeholders still unglossed in
+  these chapters (his worklist); Daniel 5:25 opens a “ the chapter never closes (machine text from the WEB).
+Run: `node build-surface-index.js` (the labels are baked), `node render-all.mjs --surface`, restart, Rebake, deploy (server.js).
+
 ## PRINT BOOKS + COVERS FROM THE ADMIN DASHBOARD; THE PRINTED LEXICON GLOSSES EVERY ENTRY (2026-12-12)
 fieldy: "this book needs to have glosses for every entry ... this shouldnt step on my existing lexicon expansions" / "lets make the book
 and cover exports a part of the admin dashboard that way I dont have to run a local server ... including setting dimensions".
@@ -440,7 +473,7 @@ no English is now written from its Hebrew, and `render-corpus --reset-src` then 
 gives a verse whose text is all pairs (written from its Hebrew) text_src '' ; restore-text-src treats a backup row with EMPTY
 English as an answer ('' restored), not a missing verse. Only 217:1:365 was affected.
 Known token mis-tags now visible as written: Luke 1:71 𐤌𐤀𐤉𐤁𐤉𐤍𐤅 "from our enemies"
-tagged H1 (reads MaAbanaw "father"); Antiquities 11:65 𐤁𐤄𐤅𐤄 tagged H3068 (BaYahawah).
+tagged H1 (reads MaAbanaw "father"); Antiquities 11:65 𐤁𐤄𐤅𐤄 tagged H3068 (BaYahawah). FIXED 2026-12-12 (Rebake failed on it: the divine-name gate paired the English "BaYahawah" with the verse's 𐤀𐤃𐤍𐤉 and wanted BaAdanay — both wrong): heb-occurrence-overrides 220|11|65|13 -> H1933 "be", 78|3|21|9 (4 Macc 3:21 "fell into calamities") -> H1943 "ruin"; the old chips drew a 𐤉 the word does not have.
 
 ## THE SITE'S VERSE NUMBER IS THE ENGLISH ONE — translation.db follows it (2026-11-18)
 fieldy, Hosea 2:11 (English showed 2:9's words "LaKan … Daganay … Tzamaray" over 2:13's Hebrew "WaHaShabathathay … Mashawashah"):

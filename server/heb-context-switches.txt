@@ -478,7 +478,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 67:38:1	𐤌𐤔𐤋	H4910->H4912	exact:𐤌𐤔𐤋 -> exact:𐤌𐤔𐤋	auto
 67:38:3	𐤄𐤎𐤕𐤓	H5641->H5642	exact:𐤄𐤎𐤕𐤓 -> root:𐤄 𐤎𐤕𐤓 	auto
 67:38:6	𐤓𐤇𐤌	H7358->H7355	exact:𐤓𐤇𐤌 -> exact:𐤓𐤇𐤌	auto
-67:39:1	𐤌𐤄𐤏𐤋𐤉	H4519->H5920	affixed:𐤌+𐤄+𐤏𐤋+𐤉 -> affixed:𐤌+𐤄+𐤏𐤋+𐤉	auto
+67:39:1	𐤌𐤄𐤏𐤋𐤉	H4519->H5943	affixed:𐤌+𐤄+𐤏𐤋+𐤉 -> root:𐤌+𐤄 𐤏𐤋𐤉 	auto
 67:39:1	𐤌𐤕𐤌	H4974->H4962	exact:𐤌𐤕𐤌 -> exact:𐤌𐤕𐤌	auto
 67:39:2	𐤅𐤎𐤐𐤓	H5608->H5612	exact:𐤅𐤎𐤐𐤓 -> exact:𐤅𐤎𐤐𐤓	auto
 67:39:4	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
@@ -829,7 +829,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 67:73:6	𐤀𐤅𐤓𐤄	H3384->H219	exact:𐤀𐤅𐤓𐤄 -> exact:𐤀𐤅𐤓𐤄	hand
 67:73:6	𐤀𐤅𐤓𐤄	H3384->H219	exact:𐤀𐤅𐤓𐤄 -> exact:𐤀𐤅𐤓𐤄	hand
 67:73:6	𐤔𐤁𐤉𐤏𐤉	H7651->H7637	plene:𐤔𐤁𐤏 -> bhs:𐤔𐤁𐤉𐤏𐤉	hand
-67:73:7	𐤁𐤒𐤓𐤄	H7135->H1240	exact:𐤁𐤒𐤓𐤄 -> root: 𐤁𐤒𐤓 𐤄	auto
+67:73:7	𐤁𐤒𐤓𐤄	H7135->H1239	exact:𐤁𐤒𐤓𐤄 -> root: 𐤁𐤒𐤓 𐤄	auto
 67:73:8	𐤔𐤁𐤉𐤏𐤉	H7651->H7637	plene:𐤔𐤁𐤏 -> bhs:𐤔𐤁𐤉𐤏𐤉	hand
 67:74:1	𐤌𐤔𐤅𐤓	H7794->H4883	exact:𐤌𐤔𐤅𐤓 -> bhs:𐤌𐤔𐤅𐤓	auto
 67:74:1	𐤓𐤏	H7451->H7453	exact:𐤓𐤏 -> exact:𐤓𐤏	auto
@@ -2208,6 +2208,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 77:5:36	𐤓𐤏	H7451->H7453	exact:𐤓𐤏 -> exact:𐤓𐤏	auto
 77:5:42	𐤊𐤓𐤏	H3766->H7453	exact:𐤊𐤓𐤏 -> exact:𐤊𐤓𐤏	auto
 77:5:42	𐤔𐤋𐤋	H7998->H7997	exact:𐤔𐤋𐤋 -> bhs:𐤔𐤋𐤋	auto
+77:5:42	𐤁𐤄𐤁𐤓𐤊	H1288->H1291	proclitic:𐤁+𐤄+𐤁𐤓𐤊 -> root:𐤁+𐤄 𐤁𐤓𐤊 	auto
 77:5:43	𐤇𐤅𐤄𐤅	H2332->H2333	suffix:𐤇𐤅𐤄+𐤅 -> root: 𐤇𐤅𐤄 𐤅	auto
 77:5:43	𐤅𐤒𐤃𐤌	H6924->H6923	proclitic:𐤅+𐤒𐤃𐤌 -> root:𐤅 𐤒𐤃𐤌 	auto
 77:5:44	𐤔𐤁𐤓	H7667->H7665	exact:𐤔𐤁𐤓 -> exact:𐤔𐤁𐤓	auto
@@ -2250,6 +2251,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 77:7:6	𐤍𐤑𐤄	H5322->H5328	exact:𐤍𐤑𐤄 -> exact:𐤍𐤑𐤄	auto
 77:7:9	𐤊𐤓𐤏𐤍𐤅	H3766->H7451	suffix:𐤊𐤓𐤏+𐤍𐤅 -> affixed:𐤊+𐤓𐤏+𐤍𐤅	auto
 77:7:10	𐤔𐤀𐤋𐤄	H7585->H7596	exact:𐤔𐤀𐤋𐤄 -> exact:𐤔𐤀𐤋𐤄	auto
+77:7:16	𐤔𐤋𐤌	H8003->H8000	exact:𐤔𐤋𐤌 -> exact:𐤔𐤋𐤌	auto
 77:7:18	𐤁𐤈𐤇𐤅𐤕	H982->H987	exact:𐤁𐤈𐤇𐤅𐤕 -> bhs:𐤁𐤈𐤇𐤅𐤕	auto
 77:7:19	𐤋𐤇𐤅𐤌	H3899->H3894	plene:𐤋𐤇𐤌 -> bhs:𐤋𐤇𐤅𐤌	auto
 77:7:20	𐤐𐤓𐤏	H6319->H6544	exact:𐤐𐤓𐤏 -> exact:𐤐𐤓𐤏	hand
@@ -2307,6 +2309,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 78:3:20	𐤀𐤇𐤆𐤄	H2372->H272	exact:𐤀𐤇𐤆𐤄 -> exact:𐤀𐤇𐤆𐤄	auto
 78:3:20	𐤒𐤎𐤌	H7081->H7080	exact:𐤒𐤎𐤌 -> bhs:𐤒𐤎𐤌	hand
 78:3:20	𐤌𐤌𐤔𐤋𐤄	H7887->H4475	proclitic:𐤌+𐤌𐤔𐤋𐤄 -> bhs:𐤌𐤌𐤔𐤋𐤄	auto
+78:3:21	𐤁𐤄𐤅𐤄	H3068->H1943	plene:𐤁𐤉𐤄𐤅𐤄 -> proclitic:𐤁+𐤄𐤅𐤄	hand
 78:4:1	𐤓𐤂𐤋	H7272->H7270	exact:𐤓𐤂𐤋 -> exact:𐤓𐤂𐤋	auto
 78:4:2	𐤌𐤌𐤔𐤋𐤄	H7887->H4475	proclitic:𐤌+𐤌𐤔𐤋𐤄 -> bhs:𐤌𐤌𐤔𐤋𐤄	auto
 78:4:3	𐤏𐤔𐤓	H6240->H6239	exact:𐤏𐤔𐤓 -> exact:𐤏𐤔𐤓	auto
@@ -2432,6 +2435,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 78:10:21	𐤒𐤎𐤌	H7081->H7080	exact:𐤒𐤎𐤌 -> bhs:𐤒𐤎𐤌	hand
 78:11:3	𐤁𐤌𐤅𐤕𐤉	H1116->H4194	exact:𐤁𐤌𐤅𐤕𐤉 -> plene:𐤁𐤌𐤅𐤕	auto
 78:11:6	𐤊𐤁𐤃	H3515->H3513	exact:𐤊𐤁𐤃 -> exact:𐤊𐤁𐤃	auto
+78:11:10	𐤁𐤁𐤓𐤊𐤅	H1288->H1291	proclitic:𐤁+𐤁𐤓𐤊𐤅 -> root:𐤁 𐤁𐤓𐤊 𐤅	auto
 78:11:10	𐤇𐤂𐤅𐤓𐤅	H2296->H2289	suffix:𐤇𐤂𐤅𐤓+𐤅 -> root: 𐤇𐤂𐤅𐤓 𐤅	auto
 78:11:13	𐤍𐤏𐤅𐤓	H5287->H5271	exact:𐤍𐤏𐤅𐤓 -> bhs:𐤍𐤏𐤅𐤓	auto
 78:11:16	𐤀𐤊𐤋	H398->H400	exact:𐤀𐤊𐤋 -> exact:𐤀𐤊𐤋	auto
@@ -2576,7 +2580,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 81:3:23	𐤆𐤊𐤓	H2145->H2142	exact:𐤆𐤊𐤓 -> exact:𐤆𐤊𐤓	auto
 81:3:24	𐤃𐤁𐤓	H1697->H1696	exact:𐤃𐤁𐤓 -> exact:𐤃𐤁𐤓	auto
 81:3:24	𐤇𐤓𐤔	H2789->H2790	exact:𐤇𐤓𐤔 -> exact:𐤇𐤓𐤔	auto
-81:4:63	𐤅𐤋𐤁𐤍𐤄	H3828->H1129	exact:𐤅𐤋𐤁𐤍𐤄 -> proclitic:𐤅+𐤋+𐤁𐤍𐤄	auto
+81:4:63	𐤅𐤋𐤁𐤍𐤄	H3828->H1124	exact:𐤅𐤋𐤁𐤍𐤄 -> proclitic:𐤅+𐤋+𐤁𐤍𐤄	auto
 81:5:73	𐤄𐤁𐤍𐤄	H1121->H1140	affixed:𐤄+𐤁𐤍+𐤄 -> root:𐤄 𐤁𐤍𐤄 	auto
 81:5:73	𐤇𐤉𐤉	H2416->H2421	exact:𐤇𐤉𐤉 -> exact:𐤇𐤉𐤉	auto
 81:5:73	𐤔𐤍𐤄𐤉𐤍	H5092->H8140	affixed:𐤔+𐤍𐤄𐤉+𐤍 -> root: 𐤔𐤍𐤄 𐤉+𐤍	auto
@@ -3314,6 +3318,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 100:18:17	𐤁𐤀𐤁𐤅𐤉	H341->H17	plene:𐤁𐤀𐤉𐤁𐤉 -> proclitic:𐤁+𐤀𐤁𐤅𐤉	auto
 100:18:17	𐤄𐤔𐤏𐤓𐤉	H8163->H5892	plene:𐤄𐤔𐤏𐤉𐤓 -> proclitic:𐤄+𐤔+𐤏𐤓𐤉	auto
 100:18:18	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
+100:18:18	𐤅𐤄𐤌𐤏𐤉𐤋	H4598->H4606	proclitic:𐤅+𐤄𐤌𐤏𐤉𐤋 -> root:𐤅+𐤄 𐤌𐤏𐤉𐤋 	auto
 100:18:18	𐤀𐤎𐤉𐤓𐤉	H615->H631	exact:𐤀𐤎𐤉𐤓𐤉 -> plene:𐤀𐤎𐤅𐤓𐤉	auto
 100:18:19	𐤄𐤓𐤇𐤁	H7337->H7339	exact:𐤄𐤓𐤇𐤁 -> root:𐤄 𐤓𐤇𐤁 	auto
 100:18:20	𐤅𐤌𐤔𐤅𐤓	H7794->H4883	proclitic:𐤅+𐤌𐤔𐤅𐤓 -> root:𐤅 𐤌𐤔𐤅𐤓 	auto
@@ -7776,7 +7781,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 101:68:8	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
 101:68:8	𐤂𐤁𐤅𐤓𐤕	H1404->H1369	plene:𐤂𐤁𐤓𐤕𐤉 -> plene:𐤂𐤁𐤓𐤕𐤉	auto
 101:68:8	𐤓𐤏𐤁𐤅	H7458->H7456	plene:𐤓𐤏𐤁 -> plene:𐤓𐤏𐤁	hand
-101:68:11	𐤁𐤍𐤅	H1121->H1129	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+101:68:11	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
 101:68:12	𐤀𐤔𐤉𐤌𐤍𐤅	H7760->H817	exact:𐤀𐤔𐤉𐤌𐤍𐤅 -> root: 𐤀𐤔𐤉𐤌 𐤍𐤅	auto
 101:68:12	𐤋𐤁𐤔𐤓𐤉	H8269->H1320	proclitic:𐤋+𐤁+𐤔𐤓𐤉 -> exact:𐤋𐤁𐤔𐤓𐤉	auto
 101:68:13	𐤍𐤂𐤄	H5051->H5050	exact:𐤍𐤂𐤄 -> exact:𐤍𐤂𐤄	hand
@@ -8500,6 +8505,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 113:1:46	𐤃𐤏𐤉	H1843->H3045	exact:𐤃𐤏𐤉 -> exact:𐤃𐤏𐤉	auto
 113:1:47	𐤉𐤓𐤀𐤄	H7200->H3373	exact:𐤉𐤓𐤀𐤄 -> exact:𐤉𐤓𐤀𐤄	auto
 113:1:49	𐤀𐤊𐤋	H398->H400	exact:𐤀𐤊𐤋 -> exact:𐤀𐤊𐤋	auto
+113:1:49	𐤌𐤏𐤅𐤓𐤁	H6153->H6151	plene:𐤌𐤏𐤓𐤁 -> plene:𐤌𐤏𐤓𐤁	auto
 113:1:51	𐤀𐤊𐤋	H398->H400	exact:𐤀𐤊𐤋 -> exact:𐤀𐤊𐤋	auto
 113:1:54	𐤃𐤏𐤉	H1843->H3045	exact:𐤃𐤏𐤉 -> exact:𐤃𐤏𐤉	auto
 113:1:55	𐤓𐤔𐤏𐤕	H7563->H7564	suffix:𐤓𐤔𐤏+𐤕 -> plene:𐤓𐤔𐤏𐤕𐤅	auto
@@ -8611,7 +8617,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 115:3:6	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
 115:3:6	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
 115:4:1	𐤁𐤌𐤏𐤋𐤅𐤕	H4609->H5954	exact:𐤁𐤌𐤏𐤋𐤅𐤕 -> affixed:𐤁+𐤌+𐤏𐤋+𐤅𐤕	auto
-115:4:1	𐤄𐤏𐤋𐤉𐤄	H5944->H5943	exact:𐤄𐤏𐤋𐤉𐤄 -> root:𐤄 𐤏𐤋𐤉 𐤄	auto
+115:4:1	𐤄𐤏𐤋𐤉𐤄	H5944->H5954	exact:𐤄𐤏𐤋𐤉𐤄 -> root: 𐤄𐤏𐤋 𐤉+𐤄	auto
 115:4:1	𐤀𐤌𐤄	H520->H517	exact:𐤀𐤌𐤄 -> exact:𐤀𐤌𐤄	auto
 115:4:2	𐤄𐤒𐤉𐤑	H6974->H6972	exact:𐤄𐤒𐤉𐤑 -> root:𐤄 𐤒𐤉𐤑 	auto
 115:4:2	𐤋𐤈𐤏𐤌	H2942->H2938	proclitic:𐤋+𐤈𐤏𐤌 -> proclitic:𐤋+𐤈𐤏𐤌	auto
@@ -8626,11 +8632,11 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 115:4:6	𐤅𐤀𐤃𐤍𐤉𐤅	H134->H113	exact:𐤅𐤀𐤃𐤍𐤉𐤅 -> proclitic:𐤅+𐤀𐤃𐤍𐤉𐤅	auto
 115:4:6	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
 115:5:2	𐤅𐤀𐤌𐤄	H520->H517	exact:𐤅𐤀𐤌𐤄 -> exact:𐤅𐤀𐤌𐤄	auto
-115:5:2	𐤄𐤏𐤋𐤉𐤄	H5944->H5943	exact:𐤄𐤏𐤋𐤉𐤄 -> root:𐤄 𐤏𐤋𐤉 𐤄	auto
+115:5:2	𐤄𐤏𐤋𐤉𐤄	H5944->H5954	exact:𐤄𐤏𐤋𐤉𐤄 -> root: 𐤄𐤏𐤋 𐤉+𐤄	auto
 115:5:2	𐤇𐤃𐤓𐤄	H2315->H2314	suffix:𐤇𐤃𐤓+𐤄 -> root: 𐤇𐤃𐤓 𐤄	auto
 115:5:3	𐤋𐤁𐤍𐤉𐤌	H3843->H3836	exact:𐤋𐤁𐤍𐤉𐤌 -> exact:𐤋𐤁𐤍𐤉𐤌	auto
 115:5:4	𐤅𐤓𐤁	H7227->H7379	exact:𐤅𐤓𐤁 -> exact:𐤅𐤓𐤁	auto
-115:6:1	𐤅𐤁𐤓𐤊𐤉𐤄	H1296->H1290	exact:𐤅𐤁𐤓𐤊𐤉𐤄 -> proclitic:𐤅+𐤁𐤓𐤊𐤉𐤄	auto
+115:6:1	𐤅𐤁𐤓𐤊𐤉𐤄	H1296->H1291	exact:𐤅𐤁𐤓𐤊𐤉𐤄 -> root:𐤅 𐤁𐤓𐤊 𐤉+𐤄	auto
 115:6:1	𐤁𐤔𐤓𐤄	H1309->H1320	exact:𐤁𐤔𐤓𐤄 -> exact:𐤁𐤔𐤓𐤄	auto
 115:6:2	𐤃𐤏𐤕	H1847->H3045	exact:𐤃𐤏𐤕 -> exact:𐤃𐤏𐤕	auto
 115:6:2	𐤓𐤏𐤉𐤌	H7451->H7453	exact:𐤓𐤏𐤉𐤌 -> exact:𐤓𐤏𐤉𐤌	auto
@@ -8641,7 +8647,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 115:7:5	𐤔𐤍𐤀𐤄	H8135->H8131	exact:𐤔𐤍𐤀𐤄 -> root: 𐤔𐤍𐤀 𐤄	auto
 115:7:6	𐤁𐤕𐤊𐤌	H8432->H1323	exact:𐤁𐤕𐤊𐤌 -> suffix:𐤁𐤕𐤊+𐤌	auto
 115:8:1	𐤀𐤌𐤄	H520->H517	exact:𐤀𐤌𐤄 -> exact:𐤀𐤌𐤄	auto
-115:8:1	𐤄𐤏𐤋𐤉𐤄	H5944->H5943	exact:𐤄𐤏𐤋𐤉𐤄 -> root:𐤄 𐤏𐤋𐤉 𐤄	auto
+115:8:1	𐤄𐤏𐤋𐤉𐤄	H5944->H5954	exact:𐤄𐤏𐤋𐤉𐤄 -> root: 𐤄𐤏𐤋 𐤉+𐤄	auto
 115:8:2	𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤍𐤏𐤓𐤄 -> exact:𐤍𐤏𐤓𐤄	hand
 115:8:3	𐤍𐤂𐤔𐤄	H5065->H5066	suffix:𐤍𐤂𐤔+𐤄 -> suffix:𐤍𐤂𐤔+𐤄	hand
 115:8:3	𐤇𐤆𐤄	H2370->H2373	exact:𐤇𐤆𐤄 -> exact:𐤇𐤆𐤄	auto
@@ -8657,16 +8663,16 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 115:8:3	𐤁𐤌𐤔𐤊𐤁𐤅	H4904->H7901	exact:𐤁𐤌𐤔𐤊𐤁𐤅 -> proclitic:𐤁+𐤌+𐤔𐤊𐤁𐤅	auto
 115:8:4	𐤅𐤉𐤑𐤓	H6696->H6887	exact:𐤅𐤉𐤑𐤓 -> exact:𐤅𐤉𐤑𐤓	auto
 115:8:5	𐤅𐤇𐤃𐤔	H2320->H2318	proclitic:𐤅+𐤇𐤃𐤔 -> proclitic:𐤅+𐤇𐤃𐤔	auto
-115:9:1	𐤄𐤏𐤋𐤉𐤄	H5944->H5943	exact:𐤄𐤏𐤋𐤉𐤄 -> root:𐤄 𐤏𐤋𐤉 𐤄	auto
+115:9:1	𐤄𐤏𐤋𐤉𐤄	H5944->H5954	exact:𐤄𐤏𐤋𐤉𐤄 -> root: 𐤄𐤏𐤋 𐤉+𐤄	auto
 115:9:1	𐤄𐤌𐤈𐤄	H4294->H4296	exact:𐤄𐤌𐤈𐤄 -> exact:𐤄𐤌𐤈𐤄	auto
 115:9:1	𐤁𐤇𐤋𐤉	H2344->H2470	plene:𐤁𐤇𐤅𐤋 -> affixed:𐤁+𐤇𐤋+𐤉	auto
 115:9:1	𐤅𐤆𐤏𐤄	H2111->H2188	affixed:𐤅+𐤆𐤏+𐤄 -> root:𐤅 𐤆𐤏𐤄 	auto
 115:10:2	𐤇𐤆𐤄	H2370->H2373	exact:𐤇𐤆𐤄 -> exact:𐤇𐤆𐤄	auto
 115:10:2	𐤄𐤌𐤈𐤄	H4294->H4296	exact:𐤄𐤌𐤈𐤄 -> exact:𐤄𐤌𐤈𐤄	auto
 115:10:2	𐤁𐤌𐤏𐤋𐤅𐤕	H4609->H5954	exact:𐤁𐤌𐤏𐤋𐤅𐤕 -> affixed:𐤁+𐤌+𐤏𐤋+𐤅𐤕	auto
-115:10:2	𐤄𐤏𐤋𐤉𐤄	H5944->H5943	exact:𐤄𐤏𐤋𐤉𐤄 -> root:𐤄 𐤏𐤋𐤉 𐤄	auto
+115:10:2	𐤄𐤏𐤋𐤉𐤄	H5944->H5954	exact:𐤄𐤏𐤋𐤉𐤄 -> root: 𐤄𐤏𐤋 𐤉+𐤄	auto
 115:10:2	𐤄𐤏𐤅𐤓	H5785->H5787	exact:𐤄𐤏𐤅𐤓 -> exact:𐤄𐤏𐤅𐤓	hand
-115:10:2	𐤄𐤏𐤋𐤉𐤄	H5944->H5943	exact:𐤄𐤏𐤋𐤉𐤄 -> root:𐤄 𐤏𐤋𐤉 𐤄	auto
+115:10:2	𐤄𐤏𐤋𐤉𐤄	H5944->H5954	exact:𐤄𐤏𐤋𐤉𐤄 -> root: 𐤄𐤏𐤋 𐤉+𐤄	auto
 115:10:3	𐤄𐤏𐤉𐤓𐤄	H5892->H5782	exact:𐤄𐤏𐤉𐤓𐤄 -> exact:𐤄𐤏𐤉𐤓𐤄	auto
 115:10:4	𐤁𐤌𐤈𐤕𐤉	H4133->H4296	plene:𐤁𐤌𐤈𐤅𐤕 -> proclitic:𐤁+𐤌𐤈𐤕𐤉	auto
 115:10:4	𐤅𐤋𐤐𐤕𐤇	H6607->H6605	proclitic:𐤅+𐤋+𐤐𐤕𐤇 -> exact:𐤅𐤋𐤐𐤕𐤇	auto
@@ -8702,7 +8708,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 115:11:6	𐤏𐤍𐤉𐤉	H6040->H6041	exact:𐤏𐤍𐤉𐤉 -> exact:𐤏𐤍𐤉𐤉	hand
 115:11:7	𐤏𐤍𐤉𐤉	H6040->H6041	exact:𐤏𐤍𐤉𐤉 -> exact:𐤏𐤍𐤉𐤉	hand
 115:11:7	𐤔𐤌	H8033->H8085	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
-115:11:7	𐤁𐤓𐤊𐤉𐤄	H1296->H1290	exact:𐤁𐤓𐤊𐤉𐤄 -> exact:𐤁𐤓𐤊𐤉𐤄	auto
+115:11:7	𐤁𐤓𐤊𐤉𐤄	H1296->H1291	exact:𐤁𐤓𐤊𐤉𐤄 -> root: 𐤁𐤓𐤊 𐤉+𐤄	auto
 115:12:1	𐤁𐤓𐤀𐤕	H7200->H1254	exact:𐤁𐤓𐤀𐤕 -> exact:𐤁𐤓𐤀𐤕	auto
 115:12:1	𐤁𐤓𐤉𐤀𐤕𐤊	H3374->H1254	plene:𐤁𐤉𐤓𐤀𐤕𐤊 -> root: 𐤁𐤓𐤉𐤀 𐤕+𐤊	auto
 115:12:3	𐤌𐤆𐤁𐤇𐤉	H4196->H2077	exact:𐤌𐤆𐤁𐤇𐤉 -> exact:𐤌𐤆𐤁𐤇𐤉	hand
@@ -8817,7 +8823,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 115:18:7	𐤅𐤄𐤍𐤀𐤅𐤄	H5000->H4998	proclitic:𐤅+𐤄+𐤍𐤀𐤅𐤄 -> proclitic:𐤅+𐤄+𐤍𐤀𐤅𐤄	auto
 115:18:7	𐤋𐤁𐤍𐤅	H3820->H1121	exact:𐤋𐤁𐤍𐤅 -> exact:𐤋𐤁𐤍𐤅	hand
 115:19:2	𐤁𐤌𐤏𐤋𐤅𐤕	H4609->H5954	exact:𐤁𐤌𐤏𐤋𐤅𐤕 -> affixed:𐤁+𐤌+𐤏𐤋+𐤅𐤕	auto
-115:19:2	𐤄𐤏𐤋𐤉𐤄	H5944->H5943	exact:𐤄𐤏𐤋𐤉𐤄 -> root:𐤄 𐤏𐤋𐤉 𐤄	auto
+115:19:2	𐤄𐤏𐤋𐤉𐤄	H5944->H5954	exact:𐤄𐤏𐤋𐤉𐤄 -> root: 𐤄𐤏𐤋 𐤉+𐤄	auto
 115:19:3	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
 115:19:3	𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤍𐤏𐤓𐤄 -> exact:𐤍𐤏𐤓𐤄	hand
 115:19:7	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
@@ -8911,6 +8917,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 116:2:5	𐤓𐤏	H7451->H7453	exact:𐤓𐤏 -> exact:𐤓𐤏	auto
 116:2:6	𐤔𐤃𐤉	H7706->H7704	exact:𐤔𐤃𐤉 -> exact:𐤔𐤃𐤉	auto
 116:2:7	𐤍𐤔𐤁	H3427->H7725	exact:𐤍𐤔𐤁 -> bhs:𐤍𐤔𐤁	auto
+116:2:8	𐤁𐤓𐤁	H7230->H7229	exact:𐤁𐤓𐤁 -> proclitic:𐤁+𐤓𐤁	auto
 116:3:1	𐤄𐤒𐤓𐤀	H7124->H7121	exact:𐤄𐤒𐤓𐤀 -> exact:𐤄𐤒𐤓𐤀	hand
 116:3:3	𐤄𐤉𐤒𐤓𐤄	H7136->H3365	plene:𐤄𐤒𐤓𐤄 -> proclitic:𐤄+𐤉𐤒𐤓𐤄	auto
 116:3:4	𐤔𐤀𐤁	H1->H7579	proclitic:𐤔+𐤀𐤁 -> exact:𐤔𐤀𐤁	auto
@@ -9043,7 +9050,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 116:17:12	𐤁𐤍𐤅𐤓𐤀	H3372->H5135	proclitic:𐤁+𐤍𐤅𐤓𐤀 -> proclitic:𐤁+𐤍𐤅𐤓𐤀	auto
 116:17:12	𐤍𐤅𐤓𐤀	H3372->H5135	exact:𐤍𐤅𐤓𐤀 -> exact:𐤍𐤅𐤓𐤀	auto
 116:17:13	𐤏𐤆	H5797->H5794	exact:𐤏𐤆 -> exact:𐤏𐤆	auto
-116:17:13	𐤅𐤍𐤇𐤔	H5172->H5174	exact:𐤅𐤍𐤇𐤔 -> exact:𐤅𐤍𐤇𐤔	auto
+116:17:13	𐤅𐤍𐤇𐤔	H5172->H5175	exact:𐤅𐤍𐤇𐤔 -> exact:𐤅𐤍𐤇𐤔	auto
 116:17:13	𐤁𐤓𐤅𐤔	H1265->H7219	exact:𐤁𐤓𐤅𐤔 -> proclitic:𐤁+𐤓𐤅𐤔	auto
 116:17:13	𐤏𐤆	H5797->H5794	exact:𐤏𐤆 -> exact:𐤏𐤆	auto
 116:17:13	𐤅𐤌𐤓𐤉𐤓𐤅𐤕	H4519->H4844	affixed:𐤅+𐤌+𐤓𐤉𐤓𐤅+𐤕 -> root:𐤅 𐤌𐤓𐤉𐤓 𐤅𐤕	auto
@@ -9106,6 +9113,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 117:5:4	𐤀𐤊𐤋	H398->H400	exact:𐤀𐤊𐤋 -> exact:𐤀𐤊𐤋	auto
 117:6:1	𐤌𐤃𐤁𐤓	H4057->H1697	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
 117:6:4	𐤌𐤃𐤁𐤓	H4057->H1697	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+117:6:5	𐤕𐤏𐤓𐤁	H6149->H6151	exact:𐤕𐤏𐤓𐤁 -> root:𐤕 𐤏𐤓𐤁 	auto
 117:6:7	𐤏𐤅𐤍𐤅𐤕𐤉	H6031->H5771	plene:𐤏𐤍𐤕𐤅 -> suffix:𐤏𐤅𐤍𐤅𐤕+𐤉	auto
 117:6:7	𐤄𐤁𐤓𐤉𐤀𐤄	H1277->H1254	exact:𐤄𐤁𐤓𐤉𐤀𐤄 -> root:𐤄 𐤁𐤓𐤉𐤀 𐤄	auto
 117:7:1	𐤁𐤌𐤀𐤊𐤋𐤅	H398->H400	proclitic:𐤁+𐤌+𐤀𐤊𐤋𐤅 -> proclitic:𐤁+𐤌+𐤀𐤊𐤋𐤅	auto
@@ -9369,7 +9377,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 120:1:68	𐤅𐤔𐤌𐤉	H8064->H4325	exact:𐤅𐤔𐤌𐤉 -> proclitic:𐤅+𐤔+𐤌𐤉	auto
 120:1:68	𐤁𐤏𐤋𐤅𐤕𐤉	H1172->H1167	plene:𐤁𐤏𐤋𐤕 -> root: 𐤁𐤏𐤋 𐤅𐤕+𐤉	auto
 120:1:68	𐤄𐤇𐤅𐤕𐤌	H2850->H2856	plene:𐤄𐤇𐤕𐤉𐤌 -> plene:𐤄𐤇𐤕𐤉𐤌	auto
-120:1:70	𐤌𐤔𐤊𐤍𐤊	H4519->H7931	affixed:𐤌+𐤔+𐤊𐤍+𐤊 -> affixed:𐤌+𐤔𐤊𐤍+𐤊	auto
+120:1:70	𐤌𐤔𐤊𐤍𐤊	H4519->H7932	affixed:𐤌+𐤔+𐤊𐤍+𐤊 -> affixed:𐤌+𐤔𐤊𐤍+𐤊	auto
 120:1:71	𐤀𐤁𐤋	H60->H61	exact:𐤀𐤁𐤋 -> exact:𐤀𐤁𐤋	hand
 120:1:71	𐤄𐤏𐤁𐤓𐤉𐤌	H5680->H5674	exact:𐤄𐤏𐤁𐤓𐤉𐤌 -> exact:𐤄𐤏𐤁𐤓𐤉𐤌	auto
 120:1:71	𐤅𐤔𐤏𐤓	H8179->H8177	exact:𐤅𐤔𐤏𐤓 -> exact:𐤅𐤔𐤏𐤓	auto
@@ -10191,7 +10199,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 130:1:2	𐤄𐤌𐤁𐤅𐤓𐤊𐤉𐤌	H953->H1288	affixed:𐤄+𐤌𐤁𐤅𐤓𐤊+𐤉𐤌 -> root:𐤄+𐤌 𐤁𐤅𐤓𐤊 𐤉𐤌	auto
 130:1:2	𐤄𐤌𐤁𐤅𐤓𐤊𐤉𐤌	H953->H1288	affixed:𐤄+𐤌𐤁𐤅𐤓𐤊+𐤉𐤌 -> root:𐤄+𐤌 𐤁𐤅𐤓𐤊 𐤉𐤌	auto
 130:1:5	𐤄𐤌𐤏𐤃𐤍𐤉𐤌	H4519->H4574	affixed:𐤄+𐤌+𐤏𐤃𐤍+𐤉𐤌 -> proclitic:𐤄+𐤌𐤏𐤃𐤍𐤉𐤌	auto
-130:2:2	𐤁𐤓𐤊𐤉𐤄	H1296->H1290	exact:𐤁𐤓𐤊𐤉𐤄 -> exact:𐤁𐤓𐤊𐤉𐤄	auto
+130:2:2	𐤁𐤓𐤊𐤉𐤄	H1296->H1291	exact:𐤁𐤓𐤊𐤉𐤄 -> root: 𐤁𐤓𐤊 𐤉+𐤄	auto
 130:2:3	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
 130:2:3	𐤔𐤍𐤉𐤌	H8147->H8127	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
 130:2:5	𐤌𐤉𐤌𐤉	H3117->H4325	exact:𐤌𐤉𐤌𐤉 -> exact:𐤌𐤉𐤌𐤉	auto
@@ -10391,8 +10399,9 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 132:1:101	𐤔𐤁𐤅	H7725->H7617	exact:𐤔𐤁𐤅 -> exact:𐤔𐤁𐤅	auto
 132:1:101	𐤔𐤁𐤅	H7725->H7617	exact:𐤔𐤁𐤅 -> exact:𐤔𐤁𐤅	auto
 132:1:101	𐤄𐤔𐤋𐤋	H7998->H7997	exact:𐤄𐤔𐤋𐤋 -> root:𐤄 𐤔𐤋𐤋 	auto
-132:1:101	𐤔𐤋𐤌	H8003->H7997	exact:𐤔𐤋𐤌 -> suffix:𐤔𐤋+𐤌	auto
+132:1:101	𐤔𐤋𐤌	H8003->H8000	exact:𐤔𐤋𐤌 -> exact:𐤔𐤋𐤌	auto
 132:1:101	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+132:1:102	𐤔𐤋𐤌	H8003->H8000	exact:𐤔𐤋𐤌 -> exact:𐤔𐤋𐤌	auto
 132:1:102	𐤅𐤌𐤔𐤕𐤄	H4960->H8354	exact:𐤅𐤌𐤔𐤕𐤄 -> proclitic:𐤅+𐤌+𐤔𐤕𐤄	auto
 132:1:102	𐤌𐤂𐤍	H4043->H4042	exact:𐤌𐤂𐤍 -> exact:𐤌𐤂𐤍	auto
 132:1:102	𐤌𐤏𐤔𐤓	H4643->H6218	exact:𐤌𐤏𐤔𐤓 -> root:𐤌 𐤏𐤔𐤓 	auto
@@ -10472,9 +10481,10 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 133:2:54	𐤌𐤃𐤁𐤓	H4057->H1697	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
 133:2:54	𐤀𐤁𐤋	H60->H61	exact:𐤀𐤁𐤋 -> exact:𐤀𐤁𐤋	hand
 133:2:55	𐤀𐤁𐤋	H60->H61	exact:𐤀𐤁𐤋 -> exact:𐤀𐤁𐤋	hand
+133:2:56	𐤕𐤔𐤍𐤀	H8133->H8130	exact:𐤕𐤔𐤍𐤀 -> exact:𐤕𐤔𐤍𐤀	auto
 133:2:58	𐤁𐤌𐤅𐤕	H1116->H4191	exact:𐤁𐤌𐤅𐤕 -> exact:𐤁𐤌𐤅𐤕	hand
 133:2:58	𐤄𐤋𐤏𐤂	H3933->H3932	exact:𐤄𐤋𐤏𐤂 -> proclitic:𐤄+𐤋𐤏𐤂	auto
-133:2:58	𐤅𐤒𐤃𐤌	H6924->H6923	proclitic:𐤅+𐤒𐤃𐤌 -> root:𐤅 𐤒𐤃𐤌 	auto
+133:2:58	𐤅𐤒𐤃𐤌	H6924->H6925	proclitic:𐤅+𐤒𐤃𐤌 -> proclitic:𐤅+𐤒𐤃𐤌	auto
 133:2:59	𐤄𐤔𐤇𐤅𐤓	H7837->H7835	plene:𐤄𐤔𐤇𐤓 -> root:𐤄 𐤔𐤇𐤅𐤓 	auto
 133:2:59	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
 133:2:59	𐤅𐤄𐤌𐤓	H4751->H4753	proclitic:𐤅+𐤄+𐤌𐤓 -> proclitic:𐤅+𐤄𐤌𐤓	auto
@@ -10856,7 +10866,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 135:6:2	𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
 135:6:2	𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
 135:6:7	𐤌𐤄𐤋𐤋𐤕	H3205->H1984	proclitic:𐤌+𐤄+𐤋𐤋𐤕 -> suffix:𐤌𐤄𐤋𐤋+𐤕	auto
-135:6:9	𐤁𐤍𐤅	H1121->H1129	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+135:6:9	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
 135:6:12	𐤄𐤌𐤔𐤒𐤄	H7262->H4945	proclitic:𐤄+𐤌+𐤔𐤒𐤄 -> exact:𐤄𐤌𐤔𐤒𐤄	auto
 135:6:13	𐤄𐤌𐤔𐤒𐤄	H7262->H4945	proclitic:𐤄+𐤌+𐤔𐤒𐤄 -> exact:𐤄𐤌𐤔𐤒𐤄	auto
 135:6:18	𐤄𐤊𐤉𐤓	H3595->H5234	exact:𐤄𐤊𐤉𐤓 -> exact:𐤄𐤊𐤉𐤓	auto
@@ -11081,9 +11091,9 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 137:1:3	𐤇𐤌𐤃𐤅𐤕	H2530->H2532	exact:𐤇𐤌𐤃𐤅𐤕 -> plene:𐤇𐤌𐤃𐤕	auto
 137:2:4	𐤔𐤀𐤋𐤕𐤉	H7596->H7592	exact:𐤔𐤀𐤋𐤕𐤉 -> exact:𐤔𐤀𐤋𐤕𐤉	auto
 137:2:5	𐤊𐤂𐤃𐤋	H1433->H1419	exact:𐤊𐤂𐤃𐤋 -> exact:𐤊𐤂𐤃𐤋	hand
-137:2:7	𐤁𐤍𐤅	H1121->H1129	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+137:2:7	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
 137:3:4	𐤀𐤉𐤋𐤉𐤌	H352->H354	exact:𐤀𐤉𐤋𐤉𐤌 -> suffix:𐤀𐤉𐤋+𐤉𐤌	auto
-137:4:3	𐤅𐤍𐤇𐤔	H5172->H5174	exact:𐤅𐤍𐤇𐤔 -> exact:𐤅𐤍𐤇𐤔	auto
+137:4:3	𐤅𐤍𐤇𐤔	H5172->H5175	exact:𐤅𐤍𐤇𐤔 -> exact:𐤅𐤍𐤇𐤔	auto
 137:4:6	𐤁𐤓𐤔𐤏	H7562->H7563	exact:𐤁𐤓𐤔𐤏 -> proclitic:𐤁+𐤓𐤔𐤏	auto
 137:4:6	𐤃𐤅𐤌𐤄	H1745->H1819	exact:𐤃𐤅𐤌𐤄 -> exact:𐤃𐤅𐤌𐤄	hand
 137:4:7	𐤌𐤊𐤋𐤌	H3637->H3605	exact:𐤌𐤊𐤋𐤌 -> exact:𐤌𐤊𐤋𐤌	hand
@@ -11267,6 +11277,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 139:16:46	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
 139:16:46	𐤉𐤅𐤋𐤉𐤃𐤅	H3205->H3211	suffix:𐤉𐤅𐤋𐤉𐤃+𐤅 -> root: 𐤉𐤅𐤋𐤉𐤃 𐤅	auto
 139:16:48	𐤋𐤒𐤑𐤐	H7110->H7107	proclitic:𐤋+𐤒𐤑𐤐 -> proclitic:𐤋+𐤒𐤑𐤐	auto
+139:16:50	𐤕𐤔𐤍𐤀	H8133->H8130	exact:𐤕𐤔𐤍𐤀 -> exact:𐤕𐤔𐤍𐤀	auto
 139:16:50	𐤁𐤇𐤐𐤑	H2654->H2656	proclitic:𐤁+𐤇𐤐𐤑 -> exact:𐤁𐤇𐤐𐤑	hand
 139:16:51	𐤕𐤃𐤌𐤅	H1826->H1819	exact:𐤕𐤃𐤌𐤅 -> plene:𐤕𐤃𐤌𐤉	auto
 139:16:56	𐤁𐤃𐤁𐤓𐤅	H1696->H1697	exact:𐤁𐤃𐤁𐤓𐤅 -> exact:𐤁𐤃𐤁𐤓𐤅	auto
@@ -11287,6 +11298,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 140:5:11	𐤇𐤃𐤔𐤉𐤌	H2320->H2319	exact:𐤇𐤃𐤔𐤉𐤌 -> exact:𐤇𐤃𐤔𐤉𐤌	auto
 140:5:13	𐤄𐤀𐤇𐤓𐤍𐤅𐤕	H321->H314	affixed:𐤄+𐤀𐤇𐤓𐤍+𐤅𐤕 -> root:𐤄 𐤀𐤇𐤓𐤍 𐤅𐤕	auto
 140:6:0	𐤌𐤑𐤃𐤄	H6654->H4686	exact:𐤌𐤑𐤃𐤄 -> bhs:𐤌𐤑𐤃𐤄	hand
+140:6:12	𐤓𐤅𐤌	H7312->H7314	exact:𐤓𐤅𐤌 -> bhs:𐤓𐤅𐤌	auto
 140:7:0	𐤌𐤑𐤃𐤄	H6654->H4686	exact:𐤌𐤑𐤃𐤄 -> bhs:𐤌𐤑𐤃𐤄	hand
 140:7:3	𐤓𐤅𐤌𐤌𐤅𐤕	H7319->H7426	exact:𐤓𐤅𐤌𐤌𐤅𐤕 -> root: 𐤓𐤅𐤌𐤌 𐤅𐤕	auto
 140:7:3	𐤓𐤅𐤌𐤌𐤅𐤕	H7319->H7426	exact:𐤓𐤅𐤌𐤌𐤅𐤕 -> root: 𐤓𐤅𐤌𐤌 𐤅𐤕	auto
@@ -11417,6 +11429,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 147:2:6	𐤔𐤁𐤏	H7651->H7646	exact:𐤔𐤁𐤏 -> exact:𐤔𐤁𐤏	auto
 147:2:8	𐤌𐤒𐤁𐤓	H6912->H6913	exact:𐤌𐤒𐤁𐤓 -> proclitic:𐤌+𐤒𐤁𐤓	auto
 147:2:10	𐤄𐤌𐤈𐤄	H4294->H4296	exact:𐤄𐤌𐤈𐤄 -> exact:𐤄𐤌𐤈𐤄	auto
+147:2:10	𐤕𐤔𐤍𐤀	H8133->H8130	exact:𐤕𐤔𐤍𐤀 -> exact:𐤕𐤔𐤍𐤀	auto
 147:2:13	𐤅𐤏𐤅𐤋𐤋	H5953->H5768	exact:𐤅𐤏𐤅𐤋𐤋 -> proclitic:𐤅+𐤏𐤅𐤋𐤋	auto
 147:2:14	𐤔𐤌𐤌	H8034->H8076	exact:𐤔𐤌𐤌 -> exact:𐤔𐤌𐤌	auto
 147:2:15	𐤋𐤓𐤒𐤁	H7538->H7537	proclitic:𐤋+𐤓𐤒𐤁 -> root:𐤋 𐤓𐤒𐤁 	auto
@@ -11775,7 +11788,6 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 150:12:5	𐤁𐤃𐤌𐤅𐤕	H1823->H1819	proclitic:𐤁+𐤃𐤌𐤅𐤕 -> affixed:𐤁+𐤃𐤌𐤅+𐤕	auto
 150:12:7	𐤍𐤔𐤊	H5392->H5391	exact:𐤍𐤔𐤊 -> exact:𐤍𐤔𐤊	hand
 150:12:7	𐤄𐤌𐤅𐤔𐤌	H8034->H7760	proclitic:𐤄+𐤌+𐤅𐤔𐤌 -> proclitic:𐤄+𐤌+𐤅𐤔𐤌	auto
-150:12:9	𐤌𐤔𐤓𐤔𐤉𐤌	H7560->H8328	proclitic:𐤌+𐤔+𐤓𐤔𐤉𐤌 -> suffix:𐤌𐤔𐤓𐤔+𐤉𐤌	auto
 150:12:10	𐤅𐤁𐤃𐤌𐤅𐤕	H1818->H1823	affixed:𐤅+𐤁+𐤃𐤌+𐤅𐤕 -> proclitic:𐤅+𐤁𐤃𐤌𐤅𐤕	auto
 150:12:10	𐤁𐤉𐤓𐤀	H1254->H3373	plene:𐤁𐤓𐤀 -> proclitic:𐤁+𐤉𐤓𐤀	auto
 150:12:10	𐤌𐤓𐤌𐤕	H7433->H4820	proclitic:𐤌+𐤓𐤌𐤕 -> plene:𐤌𐤓𐤌𐤅𐤕	auto
@@ -11816,7 +11828,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 150:16:7	𐤔𐤃𐤉𐤌	H7699->H7700	exact:𐤔𐤃𐤉𐤌 -> bhs:𐤔𐤃𐤉𐤌	hand
 150:16:8	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
 150:16:8	𐤇𐤃𐤔𐤉𐤌	H2320->H2319	exact:𐤇𐤃𐤔𐤉𐤌 -> exact:𐤇𐤃𐤔𐤉𐤌	auto
-150:16:8	𐤁𐤍𐤅	H1121->H1129	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+150:16:8	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
 150:16:9	𐤉𐤐𐤕𐤇	H3316->H6605	exact:𐤉𐤐𐤕𐤇 -> exact:𐤉𐤐𐤕𐤇	hand
 150:16:10	𐤋𐤄𐤅𐤔𐤏	H1954->H3467	exact:𐤋𐤄𐤅𐤔𐤏 -> proclitic:𐤋+𐤄𐤅𐤔𐤏	auto
 150:16:10	𐤅𐤄𐤌𐤃𐤁𐤓	H4057->H1696	proclitic:𐤅+𐤄𐤌𐤃𐤁𐤓 -> proclitic:𐤅+𐤄𐤌𐤃𐤁𐤓	auto
@@ -11825,6 +11837,8 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 150:17:2	𐤁𐤌𐤔𐤋𐤉𐤌	H4910->H4912	proclitic:𐤁+𐤌𐤔𐤋𐤉𐤌 -> proclitic:𐤁+𐤌𐤔𐤋𐤉𐤌	auto
 150:18:1	𐤅𐤌𐤌𐤔𐤋𐤄	H7887->H4474	proclitic:𐤅+𐤌+𐤌𐤔𐤋𐤄 -> affixed:𐤅+𐤌𐤌𐤔𐤋+𐤄	auto
 150:18:1	𐤋𐤌𐤀𐤅𐤓𐤉𐤌	H4519->H3974	affixed:𐤋+𐤌+𐤀𐤅𐤓+𐤉𐤌 -> suffix:𐤋𐤌𐤀𐤅𐤓+𐤉𐤌	auto
+150:19:2	𐤕𐤔𐤍𐤀	H8133->H8130	exact:𐤕𐤔𐤍𐤀 -> exact:𐤕𐤔𐤍𐤀	auto
+150:19:2	𐤕𐤔𐤍𐤀	H8133->H8130	exact:𐤕𐤔𐤍𐤀 -> exact:𐤕𐤔𐤍𐤀	auto
 150:19:5	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
 150:19:5	𐤅𐤌𐤁𐤕𐤊	H1004->H1323	plene:𐤅𐤌𐤁𐤕𐤉𐤊 -> proclitic:𐤅+𐤌+𐤁𐤕𐤊	auto
 150:19:5	𐤌𐤍𐤏𐤅𐤓𐤉𐤄𐤌	H4519->H5271	affixed:𐤌+𐤍𐤏𐤅𐤓𐤉𐤄+𐤌 -> affixed:𐤌+𐤍𐤏𐤅𐤓𐤉𐤄+𐤌	auto
@@ -11836,6 +11850,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 150:19:9	𐤄𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤄𐤌𐤃𐤁𐤓 -> exact:𐤄𐤌𐤃𐤁𐤓	auto
 150:19:11	𐤌𐤔𐤋𐤌	H4918->H7999	exact:𐤌𐤔𐤋𐤌 -> exact:𐤌𐤔𐤋𐤌	hand
 150:19:11	𐤄𐤔𐤊𐤓	H7941->H7938	proclitic:𐤄+𐤔𐤊𐤓 -> proclitic:𐤄+𐤔𐤊𐤓	auto
+150:19:11	𐤕𐤔𐤍𐤀	H8133->H8130	exact:𐤕𐤔𐤍𐤀 -> exact:𐤕𐤔𐤍𐤀	auto
 150:20:1	𐤋𐤁𐤁𐤅𐤕	H3834->H3824	exact:𐤋𐤁𐤁𐤅𐤕 -> exact:𐤋𐤁𐤁𐤅𐤕	auto
 150:20:1	𐤒𐤎𐤌	H7081->H7080	exact:𐤒𐤎𐤌 -> bhs:𐤒𐤎𐤌	hand
 150:20:1	𐤇𐤎𐤓	H2638->H2640	exact:𐤇𐤎𐤓 -> bhs:𐤇𐤎𐤓	auto
@@ -11959,7 +11974,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 151:3:80	𐤌𐤏𐤍𐤉𐤉𐤌	H4586->H6040	plene:𐤌𐤏𐤉𐤍𐤉𐤌 -> suffix:𐤌𐤏𐤍𐤉+𐤉𐤌	auto
 151:3:84	𐤊𐤐𐤉	H3709->H6310	exact:𐤊𐤐𐤉 -> exact:𐤊𐤐𐤉	auto
 151:3:91	𐤁𐤌𐤏𐤔𐤉𐤄𐤍	H4641->H4639	affixed:𐤁+𐤌𐤏𐤔𐤉𐤄+𐤍 -> affixed:𐤁+𐤌𐤏𐤔𐤉𐤄+𐤍	auto
-151:3:91	𐤌𐤔𐤊𐤍𐤅	H3653->H4908	proclitic:𐤌+𐤔+𐤊𐤍𐤅 -> exact:𐤌𐤔𐤊𐤍𐤅	auto
+151:3:91	𐤌𐤔𐤊𐤍𐤅	H3653->H7932	proclitic:𐤌+𐤔+𐤊𐤍𐤅 -> affixed:𐤌+𐤔𐤊𐤍+𐤅	auto
 151:3:95	𐤌𐤇𐤋𐤄	H4244->H4245	exact:𐤌𐤇𐤋𐤄 -> exact:𐤌𐤇𐤋𐤄	hand
 151:3:96	𐤅𐤓𐤏𐤄	H7462->H7451	exact:𐤅𐤓𐤏𐤄 -> exact:𐤅𐤓𐤏𐤄	auto
 151:3:96	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
@@ -12141,6 +12156,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 152:11:12	𐤅𐤄𐤀𐤌𐤍	H543->H539	proclitic:𐤅+𐤄+𐤀𐤌𐤍 -> exact:𐤅𐤄𐤀𐤌𐤍	hand
 152:11:15	𐤄𐤁𐤍	H1121->H995	exact:𐤄𐤁𐤍 -> exact:𐤄𐤁𐤍	auto
 152:11:15	𐤁𐤌𐤔𐤋	H4910->H4912	proclitic:𐤁+𐤌𐤔𐤋 -> exact:𐤁𐤌𐤔𐤋	hand
+152:12:1	𐤕𐤔𐤍𐤀	H8133->H8130	exact:𐤕𐤔𐤍𐤀 -> exact:𐤕𐤔𐤍𐤀	auto
 152:12:3	𐤄𐤕𐤀𐤅𐤄	H6914->H183	exact:𐤄𐤕𐤀𐤅𐤄 -> exact:𐤄𐤕𐤀𐤅𐤄	hand
 152:12:3	𐤄𐤕𐤀𐤅𐤄	H6914->H183	exact:𐤄𐤕𐤀𐤅𐤄 -> exact:𐤄𐤕𐤀𐤅𐤄	hand
 152:12:4	𐤅𐤔𐤊𐤓𐤅𐤕	H7941->H7937	affixed:𐤅+𐤔𐤊𐤓+𐤅𐤕 -> plene:𐤅𐤔𐤊𐤓𐤕	auto
@@ -12454,7 +12470,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 153:9:45	𐤁𐤁𐤍𐤉𐤍	H1121->H1146	affixed:𐤁+𐤁𐤍𐤉+𐤍 -> proclitic:𐤁+𐤁𐤍𐤉𐤍	auto
 153:9:48	𐤋𐤁𐤇𐤍	H2580->H974	proclitic:𐤋+𐤁+𐤇𐤍 -> proclitic:𐤋+𐤁𐤇𐤍	auto
 153:9:50	𐤁𐤁𐤍𐤉𐤍	H1121->H1146	affixed:𐤁+𐤁𐤍𐤉+𐤍 -> proclitic:𐤁+𐤁𐤍𐤉𐤍	auto
-153:9:50	𐤁𐤍𐤅	H1121->H1129	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+153:9:50	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
 153:9:50	𐤓𐤑𐤅	H7521->H7323	exact:𐤓𐤑𐤅 -> exact:𐤓𐤑𐤅	auto
 153:9:52	𐤔𐤇𐤅𐤓𐤅𐤕	H2354->H7838	affixed:𐤔+𐤇𐤅𐤓+𐤅𐤕 -> plene:𐤔𐤇𐤓𐤅𐤕	auto
 153:9:52	𐤔𐤏𐤉𐤓𐤉𐤌	H8184->H8163	plene:𐤔𐤏𐤓𐤉𐤌 -> suffix:𐤔𐤏𐤉𐤓+𐤉𐤌	hand
@@ -12647,6 +12663,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 153:9:218	𐤍𐤇𐤔𐤉𐤌	H5173->H5175	exact:𐤍𐤇𐤔𐤉𐤌 -> exact:𐤍𐤇𐤔𐤉𐤌	hand
 153:9:222	𐤋𐤀𐤃𐤍𐤉𐤄	H138->H113	proclitic:𐤋+𐤀𐤃𐤍𐤉𐤄 -> exact:𐤋𐤀𐤃𐤍𐤉𐤄	hand
 153:9:222	𐤅𐤉𐤇𐤋𐤅	H2490->H3176	exact:𐤅𐤉𐤇𐤋𐤅 -> exact:𐤅𐤉𐤇𐤋𐤅	auto
+153:9:226	𐤌𐤏𐤅𐤓𐤁𐤉𐤌	H4519->H6151	affixed:𐤌+𐤏𐤅𐤓𐤁+𐤉𐤌 -> root:𐤌 𐤏𐤅𐤓𐤁 𐤉𐤌	auto
 153:9:227	𐤇𐤌𐤕	H2574->H2534	exact:𐤇𐤌𐤕 -> exact:𐤇𐤌𐤕	hand
 153:9:228	𐤄𐤌𐤉𐤍	H2001->H4327	plene:𐤄𐤌𐤍 -> root:𐤄 𐤌𐤉𐤍 	auto
 153:9:231	𐤄𐤅𐤐𐤒𐤃𐤅	H6485->H6496	plene:𐤄𐤐𐤒𐤉𐤃 -> plene:𐤄𐤐𐤒𐤉𐤃	auto
@@ -13108,6 +13125,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 202:9:1	𐤔𐤋𐤌𐤅𐤕	H8013->H8003	exact:𐤔𐤋𐤌𐤅𐤕 -> exact:𐤔𐤋𐤌𐤅𐤕	auto
 202:10:3	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
 202:10:3	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+202:10:4	𐤒𐤃𐤌𐤕	H6926->H6925	exact:𐤒𐤃𐤌𐤕 -> suffix:𐤒𐤃𐤌+𐤕	auto
 202:10:6	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
 202:10:8	𐤉𐤋𐤃	H3205->H3206	exact:𐤉𐤋𐤃 -> exact:𐤉𐤋𐤃	auto
 202:10:10	𐤅𐤋𐤌𐤈𐤄	H4294->H4295	exact:𐤅𐤋𐤌𐤈𐤄 -> exact:𐤅𐤋𐤌𐤈𐤄	auto
@@ -13899,7 +13917,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 203:24:32	𐤄𐤅𐤔𐤌	H8034->H7760	plene:𐤄𐤔𐤌 -> plene:𐤄𐤔𐤌	auto
 203:24:32	𐤄𐤅𐤔𐤌	H8034->H7760	plene:𐤄𐤔𐤌 -> plene:𐤄𐤔𐤌	auto
 203:24:33	𐤋𐤇𐤕𐤌	H2845->H2856	affixed:𐤋+𐤇𐤕+𐤌 -> proclitic:𐤋+𐤇𐤕𐤌	auto
-203:25:2	𐤌𐤒𐤃𐤌	H6924->H6923	exact:𐤌𐤒𐤃𐤌 -> root:𐤌 𐤒𐤃𐤌 	auto
+203:25:2	𐤌𐤒𐤃𐤌	H6924->H6925	exact:𐤌𐤒𐤃𐤌 -> proclitic:𐤌+𐤒𐤃𐤌	auto
 203:25:2	𐤌𐤃𐤁𐤓	H4057->H1697	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
 203:25:3	𐤋𐤃𐤁𐤓	H1696->H1697	exact:𐤋𐤃𐤁𐤓 -> exact:𐤋𐤃𐤁𐤓	auto
 203:25:3	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
@@ -14191,6 +14209,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 204:10:7	𐤁𐤌𐤏𐤃𐤍𐤉𐤌	H4519->H4574	affixed:𐤁+𐤌+𐤏𐤃𐤍+𐤉𐤌 -> proclitic:𐤁+𐤌𐤏𐤃𐤍𐤉𐤌	auto
 204:10:7	𐤁𐤌𐤏𐤃𐤍𐤉𐤌	H4519->H4574	affixed:𐤁+𐤌+𐤏𐤃𐤍+𐤉𐤌 -> proclitic:𐤁+𐤌𐤏𐤃𐤍𐤉𐤌	auto
 204:10:7	𐤄𐤌𐤏𐤃𐤍𐤉𐤌	H4519->H4574	affixed:𐤄+𐤌+𐤏𐤃𐤍+𐤉𐤌 -> proclitic:𐤄+𐤌𐤏𐤃𐤍𐤉𐤌	auto
+204:10:7	𐤌𐤏𐤓𐤁𐤕	H6160->H6151	exact:𐤌𐤏𐤓𐤁𐤕 -> suffix:𐤌𐤏𐤓𐤁+𐤕	auto
 204:10:9	𐤊𐤐𐤉	H3709->H6310	exact:𐤊𐤐𐤉 -> exact:𐤊𐤐𐤉	auto
 204:10:11	𐤅𐤀𐤉𐤁𐤕	H342->H178	proclitic:𐤅+𐤀𐤉𐤁𐤕 -> root:𐤅 𐤀𐤉𐤁 𐤕	auto
 204:10:12	𐤀𐤉𐤁𐤕	H342->H341	exact:𐤀𐤉𐤁𐤕 -> suffix:𐤀𐤉𐤁+𐤕	hand
@@ -14298,7 +14317,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 204:17:4	𐤄𐤔𐤏𐤄	H8159->H8160	proclitic:𐤄+𐤔𐤏𐤄 -> root:𐤄 𐤔𐤏𐤄 	hand
 204:17:5	𐤋𐤃𐤁𐤓	H1696->H1697	exact:𐤋𐤃𐤁𐤓 -> exact:𐤋𐤃𐤁𐤓	auto
 204:18:1	𐤄𐤉𐤍𐤇𐤋𐤅	H5158->H5157	plene:𐤄𐤍𐤇𐤋 -> proclitic:𐤄+𐤉𐤍𐤇𐤋𐤅	auto
-204:18:2	𐤌𐤔𐤊𐤍𐤅	H3653->H4908	proclitic:𐤌+𐤔+𐤊𐤍𐤅 -> exact:𐤌𐤔𐤊𐤍𐤅	auto
+204:18:2	𐤌𐤔𐤊𐤍𐤅	H3653->H7932	proclitic:𐤌+𐤔+𐤊𐤍𐤅 -> affixed:𐤌+𐤔𐤊𐤍+𐤅	auto
 204:18:2	𐤋𐤇𐤉𐤉	H2416->H3895	exact:𐤋𐤇𐤉𐤉 -> exact:𐤋𐤇𐤉𐤉	auto
 204:18:6	𐤉𐤒𐤓𐤄	H3368->H7136	exact:𐤉𐤒𐤓𐤄 -> exact:𐤉𐤒𐤓𐤄	auto
 204:18:7	𐤄𐤔𐤏𐤄	H8159->H8160	proclitic:𐤄+𐤔𐤏𐤄 -> root:𐤄 𐤔𐤏𐤄 	hand
@@ -14479,7 +14498,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 205:7:15	𐤄𐤓𐤔𐤏𐤄	H7563->H7564	exact:𐤄𐤓𐤔𐤏𐤄 -> exact:𐤄𐤓𐤔𐤏𐤄	auto
 205:7:16	𐤅𐤁𐤔𐤏𐤄	H8159->H8160	proclitic:𐤅+𐤁+𐤔𐤏𐤄 -> root:𐤅+𐤁 𐤔𐤏𐤄 	hand
 205:7:16	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
-205:7:18	𐤁𐤍𐤅	H1121->H1129	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+205:7:18	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
 205:7:20	𐤇𐤕𐤉𐤌𐤕	H2844->H2856	suffix:𐤇𐤕𐤉𐤌+𐤕 -> root: 𐤇𐤕𐤉𐤌 𐤕	auto
 205:7:20	𐤄𐤇𐤅𐤕𐤌	H2850->H2856	plene:𐤄𐤇𐤕𐤉𐤌 -> plene:𐤄𐤇𐤕𐤉𐤌	auto
 205:7:20	𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤉𐤔𐤁𐤅 -> bhs:𐤉𐤔𐤁𐤅	auto
@@ -14643,7 +14662,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 205:19:2	𐤅𐤌𐤔𐤓𐤕𐤉	H8334->H8269	proclitic:𐤅+𐤌𐤔𐤓𐤕𐤉 -> root:𐤅 𐤌𐤔𐤓 𐤕+𐤉	auto
 205:19:6	𐤉𐤎𐤅𐤓𐤅	H5493->H3256	exact:𐤉𐤎𐤅𐤓𐤅 -> root: 𐤉𐤎𐤅𐤓 𐤅	auto
 205:19:7	𐤉𐤎𐤅𐤓𐤉	H3249->H3256	exact:𐤉𐤎𐤅𐤓𐤉 -> root: 𐤉𐤎𐤅𐤓 𐤉	auto
-205:19:7	𐤀𐤁𐤉𐤅𐤕	H1->H935	plene:𐤀𐤁𐤕𐤉 -> suffix:𐤀𐤁𐤉+𐤅𐤕	auto
+205:19:7	𐤀𐤁𐤉𐤅𐤕	H1->H956	plene:𐤀𐤁𐤕𐤉 -> root:𐤀 𐤁𐤉𐤅𐤕 	auto
 205:19:7	𐤄𐤌𐤒𐤁𐤋𐤉𐤌	H4519->H6902	affixed:𐤄+𐤌+𐤒𐤁𐤋+𐤉𐤌 -> affixed:𐤄+𐤌+𐤒𐤁𐤋+𐤉𐤌	auto
 205:19:8	𐤁𐤉𐤎𐤅𐤓𐤉𐤅	H3249->H3256	affixed:𐤁+𐤉𐤎𐤅𐤓𐤉+𐤅 -> root:𐤁 𐤉𐤎𐤅𐤓 𐤉+𐤅	auto
 205:19:10	𐤋𐤍𐤒𐤌	H5359->H5358	proclitic:𐤋+𐤍𐤒𐤌 -> exact:𐤋𐤍𐤒𐤌	hand
@@ -14762,6 +14781,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 206:1:14	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
 206:1:14	𐤁𐤓𐤇𐤌𐤅	H1280->H7355	plene:𐤁𐤓𐤉𐤇𐤌 -> affixed:𐤁+𐤓𐤇𐤌+𐤅	auto
 206:1:15	𐤇𐤃𐤔	H2320->H2319	exact:𐤇𐤃𐤔 -> exact:𐤇𐤃𐤔	auto
+206:1:15	𐤌𐤏𐤉𐤋𐤅	H4598->H4606	exact:𐤌𐤏𐤉𐤋𐤅 -> root: 𐤌𐤏𐤉𐤋 𐤅	auto
 206:1:15	𐤁𐤒𐤍𐤅𐤕	H7064->H7069	affixed:𐤁+𐤒𐤍+𐤅𐤕 -> affixed:𐤁+𐤒𐤍𐤅+𐤕	auto
 206:1:15	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
 206:1:15	𐤊𐤓𐤏	H3766->H7453	exact:𐤊𐤓𐤏 -> exact:𐤊𐤓𐤏	auto
@@ -14774,6 +14794,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 206:1:17	𐤕𐤏𐤍𐤄	H6030->H6031	exact:𐤕𐤏𐤍𐤄 -> exact:𐤕𐤏𐤍𐤄	auto
 206:1:17	𐤕𐤏𐤍𐤄	H6030->H6031	exact:𐤕𐤏𐤍𐤄 -> exact:𐤕𐤏𐤍𐤄	auto
 206:1:17	𐤀𐤌𐤕	H571->H519	exact:𐤀𐤌𐤕 -> bhs:𐤀𐤌𐤕	auto
+206:1:17	𐤌𐤏𐤉𐤋𐤅	H4598->H4606	exact:𐤌𐤏𐤉𐤋𐤅 -> root: 𐤌𐤏𐤉𐤋 𐤅	auto
 206:1:17	𐤏𐤈𐤓𐤕𐤅	H5852->H5850	plene:𐤏𐤈𐤓𐤅𐤕 -> plene:𐤏𐤈𐤓𐤅𐤕	auto
 206:1:18	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
 206:1:18	𐤔𐤁𐤄	H3427->H7725	exact:𐤔𐤁𐤄 -> exact:𐤔𐤁𐤄	auto
@@ -14972,7 +14993,11 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 208:1:150	𐤄𐤂𐤉𐤃𐤉𐤌	H5046->H1517	suffix:𐤄𐤂𐤉𐤃+𐤉𐤌 -> affixed:𐤄+𐤂𐤉𐤃+𐤉𐤌	auto
 208:1:150	𐤄𐤔𐤕	H8359->H8357	plene:𐤄𐤔𐤕𐤉 -> proclitic:𐤄+𐤔𐤕	auto
 208:1:150	𐤄𐤊𐤋𐤉𐤄	H3627->H3629	proclitic:𐤄+𐤊𐤋𐤉𐤄 -> root:𐤄 𐤊𐤋𐤉𐤄 	auto
+208:1:150	𐤄𐤁𐤓𐤊	H1288->H1291	proclitic:𐤄+𐤁𐤓𐤊 -> root:𐤄 𐤁𐤓𐤊 	auto
+208:1:150	𐤄𐤁𐤓𐤊	H1288->H1291	proclitic:𐤄+𐤁𐤓𐤊 -> root:𐤄 𐤁𐤓𐤊 	auto
 208:1:152	𐤄𐤏𐤓𐤅𐤄	H5892->H6172	plene:𐤄𐤏𐤉𐤓𐤄 -> proclitic:𐤄+𐤏𐤓𐤅𐤄	auto
+208:1:152	𐤄𐤁𐤓𐤊	H1288->H1291	proclitic:𐤄+𐤁𐤓𐤊 -> root:𐤄 𐤁𐤓𐤊 	auto
+208:1:152	𐤄𐤁𐤓𐤊	H1288->H1291	proclitic:𐤄+𐤁𐤓𐤊 -> root:𐤄 𐤁𐤓𐤊 	auto
 208:1:155	𐤄𐤇𐤌	H2416->H2525	plene:𐤄𐤇𐤉𐤉𐤌 -> proclitic:𐤄+𐤇𐤌	auto
 208:1:157	𐤄𐤇𐤌	H2416->H2525	plene:𐤄𐤇𐤉𐤉𐤌 -> proclitic:𐤄+𐤇𐤌	auto
 208:1:158	𐤅𐤀𐤌𐤌	H538->H517	proclitic:𐤅+𐤀𐤌𐤌 -> proclitic:𐤅+𐤀𐤌𐤌	auto
@@ -15312,7 +15337,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 216:6:4	𐤏𐤈𐤓𐤕𐤅	H5852->H5850	plene:𐤏𐤈𐤓𐤅𐤕 -> plene:𐤏𐤈𐤓𐤅𐤕	auto
 216:6:4	𐤏𐤌𐤒𐤉𐤌	H6010->H5994	exact:𐤏𐤌𐤒𐤉𐤌 -> root: 𐤏𐤌𐤒 𐤉𐤌	auto
 216:6:5	𐤔𐤀𐤋𐤕𐤉	H7596->H7592	exact:𐤔𐤀𐤋𐤕𐤉 -> exact:𐤔𐤀𐤋𐤕𐤉	auto
-216:6:5	𐤔𐤋𐤅𐤌𐤄	H8010->H7965	plene:𐤔𐤋𐤌𐤄 -> suffix:𐤔𐤋𐤅𐤌+𐤄	auto
+216:6:5	𐤔𐤋𐤅𐤌𐤄	H8010->H8001	plene:𐤔𐤋𐤌𐤄 -> root: 𐤔𐤋𐤅𐤌 𐤄	auto
 216:6:6	𐤏𐤈𐤓𐤅𐤕	H5852->H5850	exact:𐤏𐤈𐤓𐤅𐤕 -> exact:𐤏𐤈𐤓𐤅𐤕	hand
 216:6:6	𐤄𐤇𐤋𐤍𐤅	H2474->H2490	plene:𐤄𐤇𐤋𐤅𐤍 -> suffix:𐤄𐤇𐤋+𐤍𐤅	auto
 216:6:7	𐤄𐤌𐤋𐤀	H4407->H4392	plene:𐤄𐤌𐤋𐤅𐤀 -> proclitic:𐤄+𐤌𐤋𐤀	auto
@@ -15430,7 +15455,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 216:12:6	𐤀𐤃𐤍𐤉𐤄	H138->H113	exact:𐤀𐤃𐤍𐤉𐤄 -> exact:𐤀𐤃𐤍𐤉𐤄	hand
 216:12:6	𐤌𐤏𐤓𐤁	H6153->H4628	exact:𐤌𐤏𐤓𐤁 -> bhs:𐤌𐤏𐤓𐤁	hand
 216:12:8	𐤒𐤑𐤓	H7116->H7114	exact:𐤒𐤑𐤓 -> exact:𐤒𐤑𐤓	auto
-216:12:8	𐤄𐤋𐤁𐤍𐤄	H3842->H1129	exact:𐤄𐤋𐤁𐤍𐤄 -> proclitic:𐤄+𐤋+𐤁𐤍𐤄	auto
+216:12:8	𐤄𐤋𐤁𐤍𐤄	H3842->H1124	exact:𐤄𐤋𐤁𐤍𐤄 -> proclitic:𐤄+𐤋+𐤁𐤍𐤄	auto
 216:13:4	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
 216:13:5	𐤄𐤂𐤀𐤅𐤄	H1342->H1344	plene:𐤄𐤉𐤂𐤀𐤄 -> root:𐤄 𐤂𐤀𐤅𐤄 	auto
 216:13:7	𐤀𐤃𐤍𐤉𐤄	H138->H113	exact:𐤀𐤃𐤍𐤉𐤄 -> exact:𐤀𐤃𐤍𐤉𐤄	hand
@@ -15492,10 +15517,11 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 216:15:16	𐤉𐤅𐤕𐤓	H3498->H3148	exact:𐤉𐤅𐤕𐤓 -> exact:𐤉𐤅𐤕𐤓	auto
 216:15:16	𐤓𐤏	H7451->H7453	exact:𐤓𐤏 -> exact:𐤓𐤏	auto
 216:15:16	𐤄𐤏𐤍𐤅𐤄	H5869->H6038	plene:𐤄𐤏𐤉𐤍𐤄 -> proclitic:𐤄+𐤏𐤍𐤅𐤄	auto
+216:15:17	𐤌𐤏𐤅𐤓𐤁	H6153->H6151	plene:𐤌𐤏𐤓𐤁 -> plene:𐤌𐤏𐤓𐤁	auto
 216:15:17	𐤅𐤁𐤁𐤑𐤏	H1215->H1214	proclitic:𐤅+𐤁+𐤁𐤑𐤏 -> proclitic:𐤅+𐤁+𐤁𐤑𐤏	auto
 216:15:17	𐤄𐤍𐤎𐤉𐤊	H5262->H5257	plene:𐤄𐤍𐤎𐤊 -> root:𐤄 𐤍𐤎𐤉𐤊 	auto
 216:15:17	𐤍𐤇𐤕𐤌	H5183->H2856	suffix:𐤍𐤇𐤕+𐤌 -> bhs:𐤍𐤇𐤕𐤌	auto
-216:16:1	𐤁𐤒𐤓𐤄	H7135->H1240	exact:𐤁𐤒𐤓𐤄 -> root: 𐤁𐤒𐤓 𐤄	auto
+216:16:1	𐤁𐤒𐤓𐤄	H7135->H1239	exact:𐤁𐤒𐤓𐤄 -> root: 𐤁𐤒𐤓 𐤄	auto
 216:16:1	𐤋𐤌𐤋𐤊𐤄	H3212->H4428	proclitic:𐤋+𐤌+𐤋𐤊𐤄 -> exact:𐤋𐤌𐤋𐤊𐤄	hand
 216:16:1	𐤅𐤊𐤁𐤓	H3529->H3528	proclitic:𐤅+𐤊𐤁𐤓 -> proclitic:𐤅+𐤊𐤁𐤓	auto
 216:16:1	𐤅𐤏𐤃𐤍	H5731->H5719	exact:𐤅𐤏𐤃𐤍 -> root:𐤅 𐤏𐤃𐤍 	auto
@@ -15651,6 +15677,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 216:20:5	𐤉𐤅𐤕𐤓	H3498->H3148	exact:𐤉𐤅𐤕𐤓 -> exact:𐤉𐤅𐤕𐤓	auto
 216:20:6	𐤅𐤄𐤍𐤎𐤉𐤊	H3071->H5257	affixed:𐤅+𐤄+𐤍𐤎𐤉+𐤊 -> root:𐤅+𐤄 𐤍𐤎𐤉𐤊 	auto
 216:20:7	𐤄𐤍𐤎𐤉𐤊	H5262->H5257	plene:𐤄𐤍𐤎𐤊 -> root:𐤄 𐤍𐤎𐤉𐤊 	auto
+216:20:7	𐤊𐤌𐤏𐤉𐤋	H4598->H4606	exact:𐤊𐤌𐤏𐤉𐤋 -> root:𐤊 𐤌𐤏𐤉𐤋 	auto
 216:20:7	𐤆𐤊𐤓	H2145->H2142	exact:𐤆𐤊𐤓 -> exact:𐤆𐤊𐤓	auto
 216:20:10	𐤌𐤔𐤋𐤄	H7887->H4915	exact:𐤌𐤔𐤋𐤄 -> root: 𐤌𐤔𐤋 𐤄	auto
 216:20:10	𐤔𐤏𐤓	H8179->H8178	exact:𐤔𐤏𐤓 -> exact:𐤔𐤏𐤓	auto
@@ -15881,7 +15908,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 216:27:22	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
 216:27:22	𐤌𐤂𐤍	H4043->H1588	exact:𐤌𐤂𐤍 -> exact:𐤌𐤂𐤍	auto
 216:27:22	𐤄𐤁𐤓𐤉𐤀𐤄	H1277->H1254	exact:𐤄𐤁𐤓𐤉𐤀𐤄 -> root:𐤄 𐤁𐤓𐤉𐤀 𐤄	auto
-216:27:24	𐤌𐤔𐤊𐤍𐤅	H3653->H4908	proclitic:𐤌+𐤔+𐤊𐤍𐤅 -> exact:𐤌𐤔𐤊𐤍𐤅	auto
+216:27:24	𐤌𐤔𐤊𐤍𐤅	H3653->H7932	proclitic:𐤌+𐤔+𐤊𐤍𐤅 -> affixed:𐤌+𐤔𐤊𐤍+𐤅	auto
 216:27:24	𐤊𐤌𐤌𐤔𐤋𐤕	H4519->H4911	affixed:𐤊+𐤌+𐤌𐤔𐤋+𐤕 -> affixed:𐤊+𐤌𐤌𐤔𐤋+𐤕	auto
 216:27:24	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
 216:27:25	𐤄𐤌𐤓𐤃	H4778->H4776	proclitic:𐤄+𐤌𐤓𐤃 -> root:𐤄 𐤌𐤓𐤃 	auto
@@ -16275,7 +16302,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 216:30:34	𐤄𐤁𐤓𐤒	H1301->H1300	proclitic:𐤄+𐤁𐤓𐤒 -> proclitic:𐤄+𐤁𐤓𐤒	auto
 216:30:34	𐤁𐤔𐤌𐤉𐤅	H1314->H8064	exact:𐤁𐤔𐤌𐤉𐤅 -> proclitic:𐤁+𐤔𐤌𐤉𐤅	auto
 216:30:34	𐤓𐤁	H7227->H7378	exact:𐤓𐤁 -> exact:𐤓𐤁	auto
-216:30:34	𐤁𐤍𐤅	H1121->H1129	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+216:30:34	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
 216:30:34	𐤁𐤏𐤌𐤒𐤉	H6012->H6009	exact:𐤁𐤏𐤌𐤒𐤉 -> root:𐤁 𐤏𐤌𐤒 𐤉	auto
 216:30:34	𐤀𐤌𐤅𐤕	H520->H4191	exact:𐤀𐤌𐤅𐤕 -> exact:𐤀𐤌𐤅𐤕	auto
 216:30:35	𐤁𐤍𐤅𐤉	H1131->H1129	exact:𐤁𐤍𐤅𐤉 -> exact:𐤁𐤍𐤅𐤉	hand
@@ -16290,7 +16317,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 216:30:38	𐤒𐤓	H7023->H7119	exact:𐤒𐤓 -> bhs:𐤒𐤓	hand
 216:30:38	𐤄𐤃𐤅𐤌𐤌	H1818->H1748	plene:𐤄𐤃𐤌𐤉𐤌 -> proclitic:𐤄+𐤃𐤅𐤌𐤌	auto
 216:30:38	𐤄𐤀𐤋𐤌	H197->H483	proclitic:𐤄+𐤀𐤋𐤌 -> proclitic:𐤄+𐤀𐤋𐤌	auto
-216:30:38	𐤁𐤍𐤅	H1121->H1129	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+216:30:38	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
 216:30:38	𐤒𐤌𐤅𐤕	H6967->H6966	plene:𐤒𐤌𐤕𐤅 -> suffix:𐤒𐤌𐤅+𐤕	auto
 216:30:39	𐤉𐤅𐤕𐤓	H3498->H3148	exact:𐤉𐤅𐤕𐤓 -> exact:𐤉𐤅𐤕𐤓	auto
 216:30:39	𐤅𐤄𐤁𐤓𐤒	H1301->H1300	proclitic:𐤅+𐤄+𐤁𐤓𐤒 -> proclitic:𐤅+𐤄+𐤁𐤓𐤒	auto
@@ -16555,6 +16582,7 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 220:8:202	𐤔𐤏𐤄	H8159->H8160	exact:𐤔𐤏𐤄 -> bhs:𐤔𐤏𐤄	hand
 220:8:348	𐤔𐤁𐤔𐤏𐤄	H8159->H8160	proclitic:𐤔+𐤁+𐤔𐤏𐤄 -> root:𐤔+𐤁 𐤔𐤏𐤄 	hand
 220:8:414	𐤔𐤏𐤄	H8159->H8160	exact:𐤔𐤏𐤄 -> bhs:𐤔𐤏𐤄	hand
+220:11:65	𐤁𐤄𐤅𐤄	H3068->H1933	plene:𐤁𐤉𐤄𐤅𐤄 -> proclitic:𐤁+𐤄𐤅𐤄	hand
 220:11:250	𐤄𐤔𐤏𐤄	H8159->H8160	proclitic:𐤄+𐤔𐤏𐤄 -> root:𐤄 𐤔𐤏𐤄 	hand
 220:12:104	𐤄𐤔𐤏𐤄	H8159->H8160	proclitic:𐤄+𐤔𐤏𐤄 -> root:𐤄 𐤔𐤏𐤄 	hand
 220:12:144	𐤌𐤔𐤇𐤓𐤓𐤉𐤌	H2788->H2715a	proclitic:𐤌+𐤔+𐤇𐤓𐤓𐤉𐤌 -> root:𐤌 𐤇𐤓𐤓 𐤉𐤌	hand

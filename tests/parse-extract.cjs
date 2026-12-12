@@ -15,7 +15,7 @@ const CHAR_MAP = {
 };
 
 const GRAMMAR_MAP = {
-    prep: { '𐤁': 'in', '𐤋': 'to', '𐤌': 'from', '𐤊': 'as', '𐤀𐤕': 'entirety/whole', '𐤏𐤋': 'upon', '𐤀𐤋': 'toward',
+    prep: { '𐤁': 'in', '𐤋': 'to/towards', '𐤌': 'from', '𐤊': 'as', '𐤀𐤕': 'entirety/whole', '𐤏𐤋': 'upon', '𐤀𐤋': 'toward',
         '𐤋𐤊': 'you', '𐤏𐤌': 'with' , '𐤌𐤍': 'from',
     },
     conj: { '𐤅': 'And' },
@@ -696,6 +696,40 @@ function getTranslit(paleoStr) {
     return translit.charAt(0).toUpperCase() + translit.slice(1);
 }
 
+// ── READING-FORM RULES (fieldy, 2026-10-03) ──────────────────────────────────────────────
+// "corpus wide i want 'our father' to be 'Abanaw' - not 'Abayanaw' which means 'my&our' the
+// my particle is a token that does not add context" / "i want the yod removed from the
+// tokens for the word, not just the transliteraton. The letters need to be 𐤀𐤁𐤍𐤅 (father
+// [our])". lexicon/reading-form-rules.json: the component named by `drop` (𐤉 nme-j
+// [My/Of]) is REMOVED when it stands between the root and the `before` suffix (𐤍𐤅 prs-1cp
+// [Our]): the chips are 𐤀𐤁 + 𐤍𐤅. A deliberate exception to "no eliding" — his word, his
+// spelling. build-surface-index.js bakes this (same function there, KEEP IN SYNC, and
+// modform-lib.mjs applyFormRules for the reading text); the calls here cover the live
+// parser and an index baked before the rule. wordRaws: the block's corpus words — one must
+// spell root + dropped letter as written (𐤌𐤀𐤉𐤁𐤉𐤍𐤅 "from our enemies" is not "our father").
+// The corpus word_raw itself (sourceTokens, the surface explorer's key) is not rewritten.
+let _readingFormRules = null;
+function readingFormRules() {
+    if (!_readingFormRules) {
+        try { _readingFormRules = (JSON.parse(fs.readFileSync(path.join(__dirname, 'lexicon', 'reading-form-rules.json'), 'utf8')).rules || []).filter(r => r && r.root && r.drop && r.before); }
+        catch { _readingFormRules = []; }
+    }
+    return _readingFormRules;
+}
+function applyReadingFormRules(comps, wordRaws) {
+    let n = 0;
+    for (const R of readingFormRules()) {
+        const i = comps.findIndex(c => c && c.css === 'root' && c.paleo === R.root && (!R.sn || !c.sn || ('H' + String(c.sn).replace(/^H+/i, '')) === R.sn));
+        if (i < 0) continue;
+        const a = comps[i + 1], b = comps[i + 2];
+        if (!a || !b || a.css !== R.drop || b.css !== R.before || !a.paleo || !b.paleo) continue;
+        if (wordRaws && wordRaws.length && !wordRaws.some(w => String(w || '').includes(R.root + a.paleo))) continue;
+        comps.splice(i + 1, 1);
+        n++;
+    }
+    return n;
+}
+
 function transliterateBlock(components) {
     // A maqaf component (isMaqaf) splits the block into words joined by a dash.
     // Each word's LAST letter must take its FINAL form, so transliterate per
@@ -926,7 +960,14 @@ function applyFlatLabels(comps) {
         for (const i of idx) {
             const c = comps[i];
             if (i === r || !c || c.isMark || !c.paleo) continue;
-            if (c.css === 'vbs-hit' || c.css === 'vbs-hif') continue;
+            // the Niphal 𐤍 is the PASSIVE stem letter, not "We" (fieldy 2026-10-31, John 4:44 nikhbad "is honored":
+            // "I want my tokens accurate to what the tokens mean"); only the imperfect 𐤍 (pfm-1cp) reads We
+            if (c.css === 'vbs-hit' || c.css === 'vbs-hif' || c.css === 'vbs-nif') continue;
+            // Proclitic particles fused onto a HEB-edition word (𐤋 to, 𐤁 in, 𐤄 the, 𐤅 and)
+            // keep their particle gloss — the flat table's 𐤋 "He/it" is the Aramaic
+            // imperfect prefix, not the preposition (fieldy, 2026-09-24: LaYahawah's
+            // lamad "is supposed to be 'to/towards'").
+            if (c.css === 'mod-prep' || c.css === 'mod-conj' || c.css === 'mod-art' || c.css === 'mod-inrg') continue;
             if (c.css === 'uvf-dir' || c.css === 'uvf-conn') continue;   // directional 𐤄 [Toward], paragogic 𐤍/𐤄/𐤉 [Emphatic] keep their own label (fieldy, 2026-09-24)   // 𐤄 Causing, 𐤄𐤕/𐤕 Reflexive keep their stem label; Nifal 𐤍 reads 'We' (fieldy: "𐤍- prefix → we will")
             let label;
             if (c.infixed) label = 'Reflexive';
@@ -985,6 +1026,9 @@ function guessPrefixGloss(paleoStr, pos) {
     // NOUNS/ADJECTIVES: same tokenisation argument — a fused leading 𐤌 is the
     // noun-forming preformative (𐤌𐤔𐤊𐤉𐤋 maskil, 𐤌𐤔𐤇𐤉𐤕 mashchit), not "from".
     if ((pos === 'subs' || pos === 'adjv') && paleoStr === '𐤌') return [{ paleo: '𐤌', css: 'mod-nom', trans: 'Noun-forming' }];
+    // A written 𐤍 ahead of a restored noun root (𐤍𐤔𐤉𐤌 nashim = 𐤍 + 𐤀𐤉𐤔𐤄 + 𐤉𐤌,
+    // "NaAyashahayam") reads [Emphatic] — fieldy, 2026-09-29.
+    if ((pos === 'subs' || pos === 'adjv') && paleoStr === '𐤍') return [{ paleo: '𐤍', css: 'uvf-conn', trans: 'Emphatic' }];
     for (const ch of paleoStr) {
         if (GRAMMAR_MAP.art[ch])       parts.push({ paleo: ch, css: 'mod-art',  trans: GRAMMAR_MAP.art[ch] });
         else if (GRAMMAR_MAP.conj[ch]) parts.push({ paleo: ch, css: 'mod-conj', trans: GRAMMAR_MAP.conj[ch] });
@@ -1064,6 +1108,29 @@ function isRootSubsequence(sub, full) {
 // for the 2-letter case it was accidentally foreclosing. Leviticus 24:12's Peh
 // now merges to 𐤐𐤄𐤉 (Pahay) — canonical root + kept surface Yod, per the rule.
 // `surface`/`canonical` are arrays of Paleo code points.
+// A written letter INSIDE the aligned root span that is neither a root letter nor
+// a mater (𐤉/𐤅, quiescent 𐤀 as in 𐤓𐤀𐤔 for 𐤓𐤅𐤔) nor the hitpael infix 𐤕 means the surface is not this root plus
+// modifications — it is a different stem (suppletive plural). 𐤀𐤍𐤔𐤉𐤌 anashim
+// "men" (H376, root 𐤀𐤉𐤔) aligned as 𐤀·𐤔 with 𐤍 between, and the merge produced
+// 𐤀𐤉𐤍𐤔 "Ayanash" — a word that exists nowhere (4,528 occurrences). 2026-09-28,
+// kept in sync between server.js and build-surface-index.js.
+let _interiorRejected = false;   // set by the merges; read + reset per token by the parser
+function _interiorForeign(pairs, S, C) {
+    const rootSet = new Set(C);
+    const MATER = new Set(['\u{10909}', '\u{10905}']);
+    for (let k = 1; k < pairs.length; k++) {
+        // Only between two RADICAL anchors: an alignment anchored on a 𐤉/𐤅 is
+        // often a tie the LCS broke the wrong way (a prefix 𐤅 standing in for
+        // the root's 𐤅 in 𐤅𐤄𐤌𐤎𐤓), not evidence of a foreign stem.
+        if (MATER.has(C[pairs[k - 1][1]]) || MATER.has(C[pairs[k][1]])) continue;
+        for (let si = pairs[k - 1][0] + 1; si < pairs[k][0]; si++) {
+            const ch = S[si];
+            if (!rootSet.has(ch) && ch !== '\u{10909}' && ch !== '\u{10905}' && ch !== '\u{10900}' && ch !== '\u{10915}') return true;
+        }
+    }
+    return false;
+}
+
 function mergeRootDisplay(surface, canonical) {
     const S = surface, C = canonical, m = S.length, n = C.length;
     if (n < 2) return null;
@@ -1112,7 +1179,7 @@ function mergeRootDisplay(surface, canonical) {
 // the length heuristic vouches for it, at most one root letter may be absent;
 // a suppletive form (𐤍𐤔𐤉𐤌 for 𐤀𐤉𐤔𐤄) shares too little with
 // its root to align and keeps the old behaviour (flagged, not guessed).
-function fullMergeRootDisplay(surface, canonical, minLcs) {
+function fullMergeRootDisplay(surface, canonical, minLcs, surfaceFirst) {
     const S = surface, C = canonical, m = S.length, n = C.length;
     if (n < 2 || m < 1) return null;
     const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
@@ -1131,6 +1198,9 @@ function fullMergeRootDisplay(surface, canonical, minLcs) {
     const out = [];   // [letter, 'S' surface-only | 'C' canonical]
     let si = 0, ci = 0;
     for (const [pi, pj] of pairs) {
+        // surfaceFirst: written letters that precede a matched root letter come
+        // BEFORE the restored ones (𐤍 + 𐤀𐤉𐤔𐤄, not 𐤀𐤉 + 𐤍 + 𐤔𐤄).
+        if (surfaceFirst) { while (si < pi) { out.push([S[si], 'S']); si++; } }
         while (ci < pj) { out.push([C[ci], 'C']); ci++; }
         while (si < pi) { out.push([S[si], 'S']); si++; }
         out.push([C[pj], 'C']); ci = pj + 1; si = pi + 1;
@@ -1153,7 +1223,7 @@ function splitTrailResidue(trail, pos, attributes, trueRoot) {
     if (!trail) return [];
     const chip = (paleo, g) => ({
         paleo, translit: '',
-        translation: g ? `[${g.trans}]` : `[${getTranslit(paleo)}]`,
+        translation: g ? `[${g.trans}]` : `[? ${getTranslit(paleo)}]`,
         css: g ? (g.css || 'mod-suff-unk') : 'mod-suff-unk',
         bakedSplit: true,
     });
@@ -1241,21 +1311,13 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
     const flushWordBlock = () => {
         if (pendingComponents.length === 0) return;
         applyFlatLabels(pendingComponents);
+        applyReadingFormRules(pendingComponents, pendingSegments.map(sg => sg.surface));   // "our father" is 𐤀𐤁 + 𐤍𐤅
         transliterateBlock(pendingComponents);
 
         // Suffixes (nme-*, prs-*, vbe-*, and the hardened baked-addition fallback
         // mod-suff-unk) render lowercase — trailing morphemes. Every other
         // component (prefix, root) uppercases its first character.
-        const SUFFIX_CSS_PREFIX = ['nme-', 'prs-', 'vbe-', 'uvf-', 'mod-suff-unk'];
-        pendingComponents.forEach(comp => {
-            if (!comp.translit) return;
-            const isSuffix = SUFFIX_CSS_PREFIX.some(p => comp.css && comp.css.startsWith(p));
-            if (isSuffix) {
-                comp.translit = comp.translit.toLowerCase();
-            } else {
-                comp.translit = comp.translit.charAt(0).toUpperCase() + comp.translit.slice(1);
-            }
-        });
+        caseComponentTranslits(pendingComponents);
 
         if (wordCounter === 1) {
             const first = pendingComponents[0];
@@ -1536,6 +1598,21 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
         const isStandalonePos = (['conj', 'prep', 'art'].includes(pos) && !hasAffix) || isInterrogHe;
         const isStandaloneException = STANDALONE_WORDS.includes(rawPaleo);
 
+        // ARAMAIC "THE" (emphatic 𐤀, its own BHS row after a st=d noun) closes the word BEFORE it — kept in sync with
+        // groupSurfaceTokens (fieldy 2026-12-12, Daniel 2:35: it had been glued onto the next word, "ADayMachaath").
+        if (pos === 'art' && rawPaleo === '𐤀' && !hasAffix) {
+            const emph = { paleo: '𐤀', translit: 'a', translation: 'The (Aramaic)', css: 'nme-emph', token_ordinal: tokenOrdinal };
+            if (pendingHasRoot) { pendingComponents.push(emph); return; }
+            const last = output[output.length - 1];
+            if (!pendingComponents.length && last && last.verse === currentVerse) {
+                last.components.push(emph);
+                transliterateBlock(last.components);
+                caseComponentTranslits(last.components);
+                (last.sourceTokens || (last.sourceTokens = [])).push({ token_ordinal: tokenOrdinal, word_raw: rawPaleo, strongs: null });
+                return;
+            }
+        }
+
         if (isStandalonePos) {
             let translation = `[${rawPaleo}]`;
 
@@ -1546,11 +1623,11 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
             // keeping the table as a safety net (per "keep tables as fallback").
             //   Priority: homographs[<paleo>_<pos>]  →  lexicon[<paleo>]  →  GRAMMAR_MAP  →  [paleo]
             if (pos === 'prep') {
-                translation = homographs[`${rawPaleo}_preposition`] || lexicon[rawPaleo] || GRAMMAR_MAP.prep[rawPaleo] || `[${rawPaleo}]`;
+                translation = homographs[`${rawPaleo}_preposition`] || _lexMine(lexicon, rawPaleo, strongs) || GRAMMAR_MAP.prep[rawPaleo] || `[${rawPaleo}]`;
             } else if (pos === 'conj') {
-                translation = homographs[`${rawPaleo}_conjunction`] || lexicon[rawPaleo] || GRAMMAR_MAP.conj[rawPaleo] || `[${rawPaleo}]`;
+                translation = homographs[`${rawPaleo}_conjunction`] || _lexMine(lexicon, rawPaleo, strongs) || GRAMMAR_MAP.conj[rawPaleo] || `[${rawPaleo}]`;
             } else if (pos === 'art') {
-                translation = homographs[`${rawPaleo}_article`] || lexicon[rawPaleo] || GRAMMAR_MAP.art[rawPaleo] || `[${rawPaleo}]`;
+                translation = homographs[`${rawPaleo}_article`] || _lexMine(lexicon, rawPaleo, strongs) || GRAMMAR_MAP.art[rawPaleo] || `[${rawPaleo}]`;
             } else if (pos === 'inrg') {
                 // NO bare lexicon[rawPaleo] fallback: lexicon['𐤄'] is the ARTICLE
                 // gloss, and letting it answer here is exactly what rendered the
@@ -1891,7 +1968,10 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
             // what now ends displayRoot is not the suffix (the III-he 𐤉 of 𐤓𐤀𐤉𐤕 was
             // being peeled as the 1cs 𐤉 and re-appended after the 𐤕).
             const _vbeWritten = !!(vbeObj && vbeObj.paleo && !vbeObj.synthetic);
-            const _prsPeeled = !!(_prsInfo && _prsInfo.paleo && !_vbeWritten && rootZone.endsWith(_prsInfo.paleo));
+            // A bare preposition letter whose letter IS the suffix's (𐤌 "from" + 3mp, corpus word_raw 𐤌 for מֵהֶם) is the
+            // preposition, not the suffix — peeling it left "from" with no letter and the word read "m" (fieldy, 2026-12-10).
+            const _wholeIsSuffix = !!(_prsInfo && _prsInfo.paleo && rootZone === _prsInfo.paleo && attributes['sp'] === 'prep');
+            const _prsPeeled = !!(_prsInfo && _prsInfo.paleo && !_vbeWritten && !_wholeIsSuffix && rootZone.endsWith(_prsInfo.paleo));
             if (_prsPeeled) {
                 rootZone = rootZone.slice(0, rootZone.length - _prsInfo.paleo.length);
             }
@@ -1900,6 +1980,12 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
                 prsObj = { paleo: _prsInfo.paleo, translit: '',
                            translation: `[${_prsInfo.trans}]`, css: _prsInfo.css,
                            reconstructed: !_prsPeeled };
+
+                // 𐤌 "from" + them: מֵהֶם / מֵהֶן — the suffix is written 𐤄𐤌 / 𐤄𐤍 after min ("MaHam", fieldy 2026-12-10)
+                if (_wholeIsSuffix && rootZone === '𐤌' && (attributes['prs'] === '3mp' || attributes['prs'] === '3fp')) prsObj.paleo = '𐤄' + _prsInfo.paleo;
+                // The ending as the verse writes it, recorded per occurrence by restore-prep-suffix-spelling.py (prsw=, Paleo):
+                // 𐤋𐤄𐤌 LaHam vs 𐤋𐤌𐤅 Lamaw vs 𐤁𐤌 Bam — never one default for all (fieldy, 2026-12-10).
+                if (attributes['prsw'] && attributes['sp'] === 'prep' && /^[\u{10900}-\u{10915}]+$/u.test(attributes['prsw'])) { prsObj.paleo = attributes['prsw']; prsObj.reconstructed = false; }
             }
             const _rootZoneLen = [...rootZone].length;
             const pdp = attributes['pdp'] || '';
@@ -2047,6 +2133,7 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
                 // rootDisplay (reader only) uses rootZone — the suffix has been
                 // peeled off so the merge shows canonical + root-zone modifications
                 // (mutated radical, mater) WITHOUT the suffix; the suffix is a chip.
+                _interiorRejected = false;
                 const rzMerged = mergeRootDisplay([...rootZone], [..._canonicalRoot]);
                 const rzFirst  = [...rootZone][0];
                 // NMPR GUARD (kept in sync with build-surface-index.js). FIRST CUT
@@ -2087,6 +2174,42 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
                 rootDisplay = MUTATED_ROOTS[rootZone] || rootZone;
             }
 
+            // (kept in sync with build-surface-index.js)
+            // ── WRITTEN LETTERS ARE NEVER DROPPED (2026-09-28) ──────────────────
+            // Restoration is additive: the canonical root may ADD letters the
+            // orthography elided, but every letter actually written must survive.
+            // The _lengthTrusted fallback above painted the bare canonical root over
+            // any surface of similar length — suppletive plurals lost their own
+            // letters entirely: 𐤍𐤔𐤉𐤌 nashim (H802) rendered 𐤀𐤉𐤔𐤄 "Ayashah" (its
+            // 𐤍 and 𐤌 gone, an 𐤀 and 𐤄 invented), 567 occurrences; also names whose
+            // Strong's is a different name (𐤁𐤕 Bath -> 𐤁𐤍). Reordering is fine (the
+            // hitpael 𐤄𐤔𐤕𐤇𐤅𐤄 -> 𐤄𐤕𐤔𐤇𐤅𐤄 keeps every letter); losing one is not.
+            // The root / lemma / gloss still come from the Strong's (trueRoot).
+            {
+                const _have = new Map();
+                for (const ch of [..._fmLead, ...(rootDisplay || ''), ..._fmTrail]) _have.set(ch, (_have.get(ch) || 0) + 1);
+                const _drops = [...rootZone].some(ch => { const n = _have.get(ch) || 0; if (!n) return true; _have.set(ch, n - 1); return false; });
+                if (rootDisplay && rootZone && _drops && pos !== 'nmpr') {
+                    // Additive, never subtractive: the whole Strong's root with every written
+                    // letter kept around it — letters before it lead, letters after it trail
+                    // (𐤍𐤔𐤉𐤌 -> 𐤍 [Emphatic] + 𐤀𐤉𐤔𐤄 + 𐤉𐤌 [Plural], "NaAyashahayam"). Only a
+                    // word sharing no letter with the root at all (a name half, a wrong
+                    // Strong's) keeps its written spelling.
+                    const _sfm = _canonicalRoot ? fullMergeRootDisplay([...rootZone], [..._canonicalRoot], 1, true) : null;
+                    if (_sfm) { rootDisplay = _sfm.core; _fmLead = _sfm.lead; _fmTrail = _sfm.trail; trueRoot = _canonicalRoot; }
+                    else { rootDisplay = rootZone; _interiorRejected = true; _fmLead = ''; _fmTrail = ''; }
+                }
+                // The display fell back to the written stem, so the grouping root must not
+                // claim the canonical one either (verify-no-eliding: true_root and paleo
+                // never disagree). 𐤀𐤍𐤔𐤉𐤌 anashim groups under 𐤀𐤍𐤔; its Strong's (H376)
+                // and its gloss (looked up by the canonical root) are unchanged.
+                if (_interiorRejected && trueRoot === _canonicalRoot) {
+                    const _shown = [..._fmLead, ...(rootDisplay || ''), ..._fmTrail];
+                    let _k = 0; for (const ch of _shown) if (ch === [..._canonicalRoot][_k]) _k++;
+                    if (_k < [..._canonicalRoot].length) trueRoot = MUTATED_ROOTS[displayRoot] || displayRoot;
+                }
+            }
+
             // ── HARDEN: NO BAKED MODIFICATION MAY LOOK LIKE A BARE ROOT ─────────
             // mergeRootDisplay deliberately tolerates up to 2 surface letters that
             // are not part of the canonical root, so it can preserve a mid-word
@@ -2107,18 +2230,13 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
             // can't. NME_EXCLUSIONS words (Alahayam, Shamayam, …) are untouched by
             // this: for those, trueRoot itself already contains the trailing
             // letters, so rootDisplay === trueRoot and nothing here fires.
-            let bakedModObj = null;
+            let bakedModComps = [];
             if (rootDisplay && trueRoot && rootDisplay !== trueRoot && rootDisplay.startsWith(trueRoot)) {
                 const bakedExtra = rootDisplay.slice(trueRoot.length);
                 if (bakedExtra) {
-                    const guess = classifyResidue(bakedExtra, pos, attributes, trueRoot) || guessSuffixGloss(bakedExtra);
-                    bakedModObj = {
-                        paleo: bakedExtra,
-                        translit: '',
-                        translation: guess ? `[${guess.trans}]` : `[${getTranslit(bakedExtra)}]`,
-                        css: guess ? (guess.css || 'mod-suff-unk') : 'mod-suff-unk',
-                        bakedSplit: true,  // see reGlossOne guard — never re-look-up by bare paleo
-                    };
+                    // Kept in sync with build-surface-index.js: split the tail
+                    // (𐤉𐤅 = 𐤉 [My/Of] + 𐤅 [His]) instead of one unlabelled chip.
+                    bakedModComps = splitTrailResidue(bakedExtra, pos, attributes, trueRoot);
                     rootDisplay = trueRoot;
                 }
             }
@@ -2285,6 +2403,8 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
             const lookupKeys = [
                 ...buildKeys(trueRoot),
                 ...buildKeys(displayRoot),
+                // the Strong's own canonical root — see build-surface-index.js
+                ...(typeof _canonicalRoot === 'string' && _canonicalRoot && pos !== 'nmpr' ? buildKeys(_canonicalRoot) : []),
             ];
 
             let finalTranslation = null;
@@ -2341,13 +2461,15 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
                     // `"𐤉𐤔𐤁": "inhabit/dwell"` matched the surface, printing
                     // yashab's gloss under an H7725 badge. Same chain as the
                     // bake, so the two paths cannot disagree.
-                    lexicon[trueRoot]         ||   // the Strong's root
-                    lexicon[rootPlene]        ||   // matres-collapsed root
-                    lexicon[displayRoot]      ||
+                    // (a spelling shared by several Strong's answers only for its owner:
+                    // lex-owner-lib.cjs — 𐤀𐤌 "mother" is H517's, never H518's)
+                    _lexMine(lexicon, trueRoot, strongs)    ||   // the Strong's root
+                    _lexMine(lexicon, rootPlene, strongs)   ||   // matres-collapsed root
+                    _lexMine(lexicon, displayRoot, strongs) ||
                     // curated HEB-edition lexicon — the bake reads it, so this
                     // path must too or the same word reads differently depending
                     // on whether the index or the parser served the chapter
-                    hebExtra[trueRoot] || hebExtra[displayRoot] ||
+                    _lexMine(hebExtra, trueRoot, strongs) || _lexMine(hebExtra, displayRoot, strongs) ||
                     // PLACEHOLDER = THE ROOT'S OWN PALEO, unbracketed. Nothing
                     // curated covers this word yet. An EMPTY gloss reads as "this
                     // word was ignored"; the root letters read as "no entry yet,
@@ -2393,7 +2515,7 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
             // Maqaf halves render their own raw displayRoot (untrimmed) above, so
             // the baked-addition split must not also fire there — it would print
             // the same letters twice (once inside displayRoot, once as this chip).
-            if (bakedModObj && !_inMaqafCompound) pendingComponents.push({...bakedModObj, token_ordinal: tokenOrdinal});
+            if (!_inMaqafCompound) for (const bc of bakedModComps) pendingComponents.push({...bc, token_ordinal: tokenOrdinal});
             if (!_inMaqafCompound) for (const fc of fmTrailComps) pendingComponents.push({...fc, token_ordinal: tokenOrdinal});
 
             if (vbeObj) pendingComponents.push({...vbeObj, token_ordinal: tokenOrdinal});

@@ -1686,7 +1686,7 @@ const GRAMMAR_MAP = {
         '𐤋𐤊': 'you', '𐤏𐤌': 'with' , '𐤌𐤍': 'from',
     },
     conj: { '𐤅': 'And' },
-    art:  { '𐤄': 'The' },
+    art:  { '𐤄': 'The', '𐤀': 'The (Aramaic)' },   // 𐤀 = the Aramaic emphatic (st=d), written after its noun
     // INTERROGATIVE HE — homograph of the article: same letter 𐤄, different POS.
     // It PREFIXES the following word (𐤄+𐤋𐤅𐤀 = "is it not?"), is never a suffix,
     // and must not inherit the article's "The" gloss.
@@ -2635,6 +2635,7 @@ function applyFlatLabels(comps) {
             // imperfect prefix, not the preposition (fieldy, 2026-09-24: LaYahawah's
             // lamad "is supposed to be 'to/towards'").
             if (c.css === 'mod-prep' || c.css === 'mod-conj' || c.css === 'mod-art' || c.css === 'mod-inrg') continue;
+            if (c.css === 'mod-dbl') continue;   // a doubled root letter is [Doubled], never the letter's suffix meaning (𐤏𐤌𐤌𐤉𐤀 read 𐤌 [Their], 2026-12-12)
             if (c.css === 'uvf-dir' || c.css === 'uvf-conn') continue;   // directional 𐤄 [Toward], paragogic 𐤍/𐤄/𐤉 [Emphatic] keep their own label (fieldy, 2026-09-24)   // 𐤄 Causing, 𐤄𐤕/𐤕 Reflexive keep their stem label; Nifal 𐤍 reads 'We' (fieldy: "𐤍- prefix → we will")
             let label;
             if (c.infixed) label = 'Reflexive';
@@ -2798,8 +2799,81 @@ function _interiorForeign(pairs, S, C) {
     return false;
 }
 
+// ── ARAMAIC (AND LATE) 𐤀 / 𐤄 AT THE END OF A ROOT ARE ONE LETTER (fieldy 2026-12-12) ────────────
+// Kept in sync between server.js and build-surface-index.js. Daniel 2:16 𐤁𐤏𐤄 "he sought" drew 𐤁𐤏𐤀 + 𐤄 [Hers · feminine]
+// (a letter the word does not have, then its real letter as an "ending"); 𐤂𐤋𐤀 drew 𐤂𐤋𐤄 + 𐤀 [The]. The Strong's root ends in
+// one of the pair and the text writes the other: the written letter IS that root letter (the Psalm 119:33 rule — the
+// Strong's root shows, a substituted letter is never a chip of its own). Only when the partner stands right after the
+// root's second-to-last letter and the root's own final letter does not follow (𐤌𐤑𐤀𐤄 "found her" keeps its 𐤄).
+let _aramaicToken = false;   // set per token by the parser (isAramaicSN): Aramaic III-he roots also write their 𐤄 as 𐤉 (𐤄𐤂𐤋𐤉 "he exiled")
+function alephHeSwap(S, C) {
+    const n = C.length;
+    if (n < 2 || !S || !S.length) return S;
+    const X = C[n - 1];
+    const Ys = X === '𐤀' ? ['𐤄'] : X === '𐤄' ? (_aramaicToken ? ['𐤀', '𐤉'] : ['𐤀']) : [];
+    if (!Ys.length) return S;
+    const p = S.lastIndexOf(C[n - 2]);
+    if (p < 0 || !Ys.includes(S[p + 1]) || S.slice(p + 2).includes(X)) return S;
+    const out = S.slice(); out[p + 1] = X;
+    return out;
+}
+
+// ── ARAMAIC LABELS: WHAT THE TAGS SAY THE LETTER IS (fieldy 2026-12-12: "my app needs to be correct") ──────────
+// Kept in sync between server.js and build-surface-index.js. Runs AFTER applyFlatLabels. The one-letter-one-meaning
+// labels were written for Hebrew; in Biblical Aramaic the same letters do other jobs the BHS tags name exactly:
+//   𐤉 on a determined (st=d) plural = the plural (-ayya), not "My/Of"; 𐤍 on a feminine plural absolute / f.pl participle =
+//   the plural, not "Their (f)"; the verbal ending 𐤅𐤍 = the plural (they / you all), not "His"; 𐤌 / 𐤄 / 𐤅𐤕 / 𐤀 on an
+//   infinitive = the infinitive; a final 𐤀 = "The" only on a determined word (st=d), "Feminine" on a feminine absolute,
+//   else a vowel letter; 𐤍𐤄 on a 1cp verb = "Our" (as 𐤍𐤀); 𐤉𐤕 on a 1cs perfect = "My/Of" (as Hebrew 𐤕𐤉, fieldy Sep 7).
+// Only chips of the token itself are touched (tags are per token); particles and the root never.
+let _aramSN = null;   // Strong's numbers the dictionary marks Aramaic (BHS tags Aramaic words with them: 4,679 of 4,730)
+function isAramaicSN(sn) {
+    if (!sn) return false;
+    if (!_aramSN) {
+        _aramSN = new Set();
+        try {
+            const d = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'strongs-hebrew-paleo.json'), 'utf8'));
+            for (const [k, v] of Object.entries(d)) if (v && /aramaic/i.test(`${v.derivation || ''} ${v.strongs_def || ''}`)) _aramSN.add(k);
+        } catch { }
+    }
+    return _aramSN.has('H' + String(sn).replace(/^H+/i, '').replace(/[a-z]$/, ''));
+}
+function aramaicLabels(comps, tagsOf) {
+    if (!comps || !comps.length) return;
+    const byTok = new Map();
+    comps.forEach((c, i) => { const k = c.token_ordinal === undefined ? 0 : c.token_ordinal; (byTok.get(k) || byTok.set(k, []).get(k)).push(i); });
+    for (const idx of byTok.values()) {
+        const r = idx.find(i => comps[i] && Object.prototype.hasOwnProperty.call(comps[i], 'lemmaTranslit'));
+        if (r === undefined) continue;
+        const t = tagsOf(comps[r]) || {};
+        const aram = t.st === 'd' || isAramaicSN(t.sn);   // the tag-reading rules are for Aramaic; Hebrew keeps the letter labels (fieldy, Sep 7)
+        const verb = t.pos === 'verb', infc = aram && t.vt === 'infc';
+        for (const i of idx) {
+            const c = comps[i];
+            if (i === r || !c || c.isMark || !c.paleo) continue;
+            if (/^mod-(prep|conj|art|inrg|nega|advb|prde|prps|prin|intj|nmpr)$/.test(c.css || '') && c.css !== 'mod-art') continue;
+            if (/^prs-/.test(c.css || '') && t.prs) continue;   // a real pronoun suffix ("to possess IT", tagged prs=) is never relabelled
+            let label = null;
+            if (i < r) {
+                if (c.paleo === '𐤌' && infc) label = 'Infinitive';
+            } else {
+                const p = c.paleo;
+                if (p === '𐤉' && t.st === 'd' && t.nu === 'pl') label = 'Plural';
+                else if (!aram && p !== '𐤀') continue;
+                else if (p === '𐤍' && t.nu === 'pl' && t.gn === 'f' && (t.nme === 'WT' || t.st === 'a' || /^ptc/.test(t.vt || ''))) label = 'Plural (f)';
+                else if (p === '𐤅𐤍' && verb) label = 'Plural';
+                else if (infc && (p === '𐤄' || p === '𐤅𐤕' || p === '𐤀' || p === '𐤉𐤄')) label = 'Infinitive';
+                else if (p === '𐤀') label = t.st === 'd' ? 'The (Aramaic)' : (t.gn === 'f' ? 'Feminine' : 'Vowel letter');
+                else if (p === '𐤍𐤄' && verb && t.ps === 'p1' && t.nu === 'pl') label = 'Our';
+                else if (p === '𐤉𐤕' && verb && t.ps === 'p1' && t.nu === 'sg') label = 'My/Of';
+            }
+            if (label) c.translation = `[${label}]`;
+        }
+    }
+}
+
 function mergeRootDisplay(surface, canonical) {
-    const S = surface, C = canonical, m = S.length, n = C.length;
+    const C = canonical, S = alephHeSwap(surface, C), m = S.length, n = C.length;
     if (n < 2) return null;
     const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
     for (let i = 1; i <= m; i++)
@@ -2847,7 +2921,7 @@ function mergeRootDisplay(surface, canonical) {
 // a suppletive form (𐤍𐤔𐤉𐤌 for 𐤀𐤉𐤔𐤄) shares too little with
 // its root to align and keeps the old behaviour (flagged, not guessed).
 function fullMergeRootDisplay(surface, canonical, minLcs, surfaceFirst) {
-    const S = surface, C = canonical, m = S.length, n = C.length;
+    const C = canonical, S = alephHeSwap(surface, C), m = S.length, n = C.length;
     if (n < 2 || m < 1) return null;
     const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
     for (let i = 1; i <= m; i++)
@@ -2978,6 +3052,8 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
     const flushWordBlock = () => {
         if (pendingComponents.length === 0) return;
         applyFlatLabels(pendingComponents);
+        aramaicLabels(pendingComponents, c => c._tags);   // tags say what an Aramaic letter is (2026-12-12)
+        for (const c of pendingComponents) delete c._tags;
         applyReadingFormRules(pendingComponents, pendingSegments.map(sg => sg.surface));   // "our father" is 𐤀𐤁 + 𐤍𐤅
         transliterateBlock(pendingComponents);
 
@@ -3263,7 +3339,23 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
         // standalone words. Only the bare letter 𐤄 is the interrogative prefix.
         const isInterrogHe = (pos === 'inrg' && rawPaleo === '𐤄');
         const isStandalonePos = (['conj', 'prep', 'art'].includes(pos) && !hasAffix) || isInterrogHe;
+        _aramaicToken = pos === 'verb' && isAramaicSN(strongs);   // alephHeSwap (verbs only): Aramaic III-he roots write 𐤄 as 𐤉 too
         const isStandaloneException = STANDALONE_WORDS.includes(rawPaleo);
+
+        // ARAMAIC "THE" (emphatic 𐤀, its own BHS row after a st=d noun) closes the word BEFORE it — kept in sync with
+        // groupSurfaceTokens (fieldy 2026-12-12, Daniel 2:35: it had been glued onto the next word, "ADayMachaath").
+        if (pos === 'art' && rawPaleo === '𐤀' && !hasAffix) {
+            const emph = { paleo: '𐤀', translit: 'a', translation: 'The (Aramaic)', css: 'nme-emph', token_ordinal: tokenOrdinal };
+            if (pendingHasRoot) { pendingComponents.push(emph); return; }
+            const last = output[output.length - 1];
+            if (!pendingComponents.length && last && last.verse === currentVerse) {
+                last.components.push(emph);
+                transliterateBlock(last.components);
+                caseComponentTranslits(last.components);
+                (last.sourceTokens || (last.sourceTokens = [])).push({ token_ordinal: tokenOrdinal, word_raw: rawPaleo, strongs: null });
+                return;
+            }
+        }
 
         if (isStandalonePos) {
             let translation = `[${rawPaleo}]`;
@@ -3274,7 +3366,12 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
             // lexicon the single source of truth for particle glosses while
             // keeping the table as a safety net (per "keep tables as fallback").
             //   Priority: homographs[<paleo>_<pos>]  →  lexicon[<paleo>]  →  GRAMMAR_MAP  →  [paleo]
-            if (pos === 'prep') {
+            // His Strong's-keyed homograph ("𐤃𐤉_H1768") answers first: one spelling, several particles
+            // (Aramaic 𐤃𐤉 "which" vs Hebrew 𐤃𐤉 "enough"), and this path used to see the spelling only.
+            const _snHomo = strongs ? homographs[`${rawPaleo}_H${String(strongs).replace(/^H+/, '')}`] : null;
+            if (_snHomo && pos !== 'inrg') {
+                translation = _snHomo;
+            } else if (pos === 'prep') {
                 translation = homographs[`${rawPaleo}_preposition`] || _lexMine(lexicon, rawPaleo, strongs) || GRAMMAR_MAP.prep[rawPaleo] || `[${rawPaleo}]`;
             } else if (pos === 'conj') {
                 translation = homographs[`${rawPaleo}_conjunction`] || _lexMine(lexicon, rawPaleo, strongs) || GRAMMAR_MAP.conj[rawPaleo] || `[${rawPaleo}]`;
@@ -3319,6 +3416,7 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
                 translit: '',
                 translation,
                 css: getCssClass(pos),
+                ...(strongs ? { sn: 'H' + String(strongs).replace(/^H+/, '') } : {}),
                 token_ordinal: tokenOrdinal
             });
         } else {
@@ -3840,7 +3938,7 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
             {
                 const _have = new Map();
                 for (const ch of [..._fmLead, ...(rootDisplay || ''), ..._fmTrail]) _have.set(ch, (_have.get(ch) || 0) + 1);
-                const _drops = [...rootZone].some(ch => { const n = _have.get(ch) || 0; if (!n) return true; _have.set(ch, n - 1); return false; });
+                const _drops = (_canonicalRoot ? alephHeSwap([...rootZone], [..._canonicalRoot]) : [...rootZone]).some(ch => { const n = _have.get(ch) || 0; if (!n) return true; _have.set(ch, n - 1); return false; });
                 if (rootDisplay && rootZone && _drops && pos !== 'nmpr') {
                     // Additive, never subtractive: the whole Strong's root with every written
                     // letter kept around it — letters before it lead, letters after it trail
@@ -4187,6 +4285,7 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
             if (nmeObj && !_endingAbsorbed) pendingComponents.push({...nmeObj, token_ordinal: tokenOrdinal});
             if (uvfObj) pendingComponents.push({...uvfObj, token_ordinal: tokenOrdinal});
             if (prsObj) pendingComponents.push({...prsObj, token_ordinal: tokenOrdinal});
+            for (const c of pendingComponents) if (c.token_ordinal === tokenOrdinal && !c._tags) c._tags = { pos, ...attributes, sn: strongs };   // aramaicLabels at flush
 
             // Hold the chip OPEN if a maqaf token follows, so the joined word renders
             // as one chip with a dash (Malakay-Tzadaq) instead of two separate chips.
@@ -9000,6 +9099,25 @@ function groupSurfaceTokens(rows, lexicon, homographs, opts = {}) {
         const forcedCss = POS_TO_CSS[row.pos];
         if (forcedCss && comps.length === 1 && comps[0].css === 'root') {
             comps[0].css = forcedCss;
+        }
+
+        // ARAMAIC "THE" COMES AFTER ITS NOUN (fieldy 2026-12-12, Daniel 2:35 "ADayMachaath" / "AWaKal" / "AHawaath").
+        // BHS writes the emphatic state of an Aramaic noun as its own row: 𐤀𐤁𐤍 (st=d) + 𐤀 (art) = 𐤀𐤁𐤍𐤀 abna "the stone".
+        // As an article it counted as a particle and waited for the NEXT word. It closes the word BEFORE it, as a
+        // suffix chip [The (Aramaic)] — the same join the reading text makes (modform-lib, nme-emph).
+        if (row.pos === 'art' && row.word_raw === '𐤀' && !HAS_AFFIX.test(row.morph || '')) {
+            const prevRow = rows[rowIdx - 1];
+            const host = pendingHasRoot ? { components: pending, sourceTokens: pendingSources }
+                : (!pending.length && output.length && output[output.length - 1].verse === currentVerse
+                   && prevRow && prevRow.pos !== 'punct' && !isParticle(prevRow.pos, prevRow.morph, prevRow.word_raw)
+                   ? output[output.length - 1] : null);
+            if (host) {
+                host.components.push({ paleo: '𐤀', translit: 'a', translation: 'The (Aramaic)', css: 'nme-emph',
+                                       token_ordinal: row.token_ordinal });
+                if (!pendingHasRoot) { transliterateBlock(host.components); caseComponentTranslits(host.components); }   // pending: flush() does it
+                host.sourceTokens.push({ token_ordinal: row.token_ordinal, word_raw: row.word_raw, strongs: row.strongs, pos: row.pos });
+                continue;
+            }
         }
 
         if (isParticle(row.pos, row.morph, row.word_raw)) {
