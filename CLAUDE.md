@@ -61,6 +61,35 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## NOTHING STANDS UNGLOSSED; THE BASELINE JOINS WHAT THE HEBREW JOINS, NAMES TOO (2026-12-11)
+fieldy (Deut 1:1 "Yashar-Al Balbar", "WaDay (And Day) Zahab ()"): "lets gloss every name including Yashar-Al (Israel)" / "zahab ...
+this is a name possibly 'Dayazahab'" / "my baseline english to connect linked terms based on the underlying hebrew ... Al-Kal-Yashar-Al
+(to every israel)" / "nothing should not be glossed, in fact lets also gloss Yahawah (Yahawah)".
+- modform-lib mechanicalPairs: a particle / maqaf now joins a NAME too (the `!b.isName` stop is gone): "Al-Kal-Yashar-Al",
+  "MawalaSawap", "Bayan-Paaran", "Hayakal-Yahawah". Words of ONE compound name written as two+ words (same Strong's, in
+  compound-hyphenation.json, one of them a name) are one unit glossed once: "WaDay-Zahab (And Dizahab)", "Qadash-Baranai",
+  "Bail-Chanan", "LaBayath-Al" (the unit is written as the first word's prefixes + the allowlist's `to`; the BHS chip of the
+  first part already holds the whole restored name, "LaBayathaal" + "Al"). A word's compound name is hyphenated in place
+  (`hyphenatedForm`) — the gate's hyphenRe cannot fire after a hyphen. "Yahawah Yahawah" (Ex 34:6, not in the allowlist) stays two.
+- merge-modforms mechHead: the name key is the hyphenated / compound form (nameCands had "Yashar-Al", the head said
+  "Yasharaal" -> no English); a candidate that is the name's own spelling is skipped ("Yashar-Al (Yashar-Al)" in John);
+  a name with no English is glossed with ITSELF ("Mahayatab-Al (Mehetabel)" when known, else "Nabal (Nabal)"), never "()";
+  a gloss that was only the transliteration keeps it instead of leaving "()".
+- name-form-rules.json glossed: "Yahawah": "Yahawah" -> fix-name-forms writes "Yahawah (Yahawah)" on every row (saved verses
+  with a history row, Gen 1-2 included); verify-name-forms fails a bare one.
+- name-form-lib: selfGloss with no English keeps/writes "X (X)" (was: stripped to bare); dahRe skips the end of a joined word.
+  divine-name-lib WORD_RE counts a divine name at the end of a joined word ("AthaYahawah", "Hayakal-Yahawah"), lead kept.
+- merge-modforms `--show` (test aid) prints every mechanical verse written.
+Tested dry (node:sqlite shim) on Exodus, Deuteronomy, Joshua, 2 Samuel, Ezekiel, John, Hebrews (5,940 verses): 0 empty "()",
+checkText 0 violations, FORM heads = mechanical heads for all, divine check 0 rewrites; 1,313 names glossed with themselves
+(1,255 Yahawah). Whole corpus not run (the VM disk filled). Run: `node render-all.mjs --surface`, restart, Rebake.
+Not changed: the word-by-word table still shows Zahab's chip as "gold" / Gen 2:11 (a homograph "𐤆𐤄𐤁_H1774" would change it).
+
+## SEARCH BOX: one field in the bar, "𐤉𐤋𐤊 (Go)" in an arrow (2026-12-11)
+fieldy: "make the text white ... feel more integrated with the page" / "𐤉𐤋𐤊 Go within an arrow pointing right". PassageSearch.css:
+the box + button are one field on the bar's dark surface (--pr-bg-raise, --pr-rule hairline, gold focus ring), white text; the
+button is a right-pointing arrow (clip-path) with a faint gold fill. esbuild only; not seen in a browser.
+
 ## EVERY PRESENTED VERSE HAS ENGLISH, HEBREW AND PALEO — verify-presented-verses.mjs (2026-12-10)
 fieldy (2 Adam and Eve's English written in Hebrew-word form while its Hebrew tab said "no Hebrew source text"; Book of
 Melchizedek's verse page with no Hebrew/Paleo tabs): "If Im presenting it I need consistent English/Hebrew/Paleo no exceptions".

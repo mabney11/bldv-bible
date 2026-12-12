@@ -48,7 +48,9 @@ export const hebDivine = (tokens) => tokens.map(t => hebKind(t.word_raw)).filter
 // never counted or touched. Adanay / Yahawah may carry glued proclitic syllables (WaAdanay) and a
 // straight-quote possessive ("Adanay's"); Adanayah / Yahawadah etc. are other words.
 const TOK = /[A-Za-zÀ-ɏ'-]+|\(|\)/g;
-const WORD_RE = /^((?:Wa|Ha|Ba|La|Ma|Ka|Sha)*)(Adanay|Yahawah)((?:'s)?)$/;
+// …and the end of a word the baseline joins (2026-12-11: a particle or a maqaf joins a name too — "AthaYahawah",
+// "Hayakal-Yahawah"): whatever capitalised syllables / hyphens stand before the name are kept as its lead
+const WORD_RE = /^((?:Wa|Ha|Ba|La|Ma|Ka|Sha)*|(?:[A-Z][a-z]*-?)+?)(Adanay|Yahawah)((?:'s)?)$/;
 const kindOf = (name) => (name === 'Yahawah' ? 'Y' : 'A');
 const nameOf = (k) => (k === 'Y' ? 'Yahawah' : 'Adanay');
 

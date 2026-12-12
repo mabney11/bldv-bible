@@ -80,7 +80,7 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
   return (
     <div className={`ps-root ${mobileOpen ? 'ps-mobile-open' : ''}`} ref={rootRef}>
       {/* phones: the box folds to a magnifier button (fieldy 2026-12-11: "the chaqar can be the search icon on mobile");
-          the open box still says "𐤇𐤒𐤓 (Search)" */}
+          the open box goes with "𐤉𐤋𐤊 (Go)" in an arrow, fieldy 2026-12-11) */}
       <button type="button" className="rd-bar-btn ps-icon" aria-label="Search" title="Search verses or words"
               onClick={() => { setMobileOpen(o => !o); setTimeout(() => inputRef.current?.focus(), 0); }}>
         <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
@@ -91,8 +91,9 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
                aria-label="Search for a verse, verses, or a word"
                onChange={e => setQ(e.target.value)}
                onFocus={() => { if (res) setOpen(true); }} />
-        <button type="submit" className="ps-go" disabled={busy} title="Search verses or words">
-          {busy ? <span className="ps-busy" aria-hidden="true" /> : null}<span className="ps-go-paleo" dir="rtl" lang="phn">𐤇𐤒𐤓</span> <span className="ps-go-en">(Search)</span>
+        {/* "𐤉𐤋𐤊 (Go)" in an arrow pointing right (fieldy 2026-12-11; was "𐤇𐤒𐤓 (Search)" on a gold button) */}
+        <button type="submit" className="ps-go" disabled={busy} title="Search verses or words" aria-label="Go">
+          {busy ? <span className="ps-busy" aria-hidden="true" /> : null}<span className="ps-go-paleo" dir="rtl" lang="phn">𐤉𐤋𐤊</span> <span className="ps-go-en">(Go)</span>
         </button>
       </form>
 

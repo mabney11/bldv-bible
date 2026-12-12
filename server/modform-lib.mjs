@@ -1239,30 +1239,90 @@ export function chipLabel(c, labels = loadBaselineLabels()) {
   return inner ? `[${inner.toLowerCase().replace(/\bi\b/g, 'I')}]` : '';
 }
 export const headOf = w => w.comps.find(x => isRootCss(x.css)) || w.comps.find(x => x.true_root) || (/prep/.test(w.pos || '') && w.comps.find(x => x.css === 'mod-prep')) || w.comps[w.comps.length - 1];
-/** [{form, words, gloss}] — the verse's words grouped as drawn. headGloss(word, headChip) -> string. */
+// COMPOUND NAMES (lexicon/compound-hyphenation.json, the live entries): "Yasharaal" -> "Yashar-Al" (behind any proclitics),
+// and the Strong's numbers whose name the text may write as two words (H1774 𐤃𐤉 𐤆𐤄𐤁 "Day-Zahab")
+let _CMP = null;
+function compounds() {
+  if (_CMP) return _CMP;
+  _CMP = { re: null, to: new Map(), sns: new Map() };
+  try {
+    const allow = JSON.parse(readFileSync(path.join(__dirname, 'lexicon', 'compound-hyphenation.json'), 'utf8'));
+    const live = Object.values(allow).filter(r => r && r.to && r.from && !r.skip);
+    for (const r of live) { _CMP.to.set(r.from, r.to); if (r.sn) _CMP.sns.set(String(r.sn), r.to); }
+    const esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (live.length) _CMP.re = new RegExp(`^((?:Wa|Ha|La|Ba|Ka|Ma|Sha|Mi)*)(${live.map(r => esc(r.from)).sort((a, b) => b.length - a.length).join('|')})$`);
+  } catch { /* no allowlist */ }
+  return _CMP;
+}
+/** A word's spelling with its compound name hyphenated as fix-name-forms writes it ("LaYasharaal" -> "LaYashar-Al"). */
+export function hyphenatedForm(f) {
+  const C = compounds();
+  return C.re ? String(f).replace(C.re, (m, pre, name) => pre + (C.to.get(name) || name)) : f;
+}
+/** The name of a compound written as several words of one Strong's ("Day-Zahab"), from each word's head. */
+const headForm = w => formOf([{ ...headOf(w), css: 'root' }]);
+/** [{form, words, gloss}] — the verse's words grouped as drawn. headGloss(word, headChip) -> string.
+ *  (fieldy 2026-12-11, Deut 1:1: "connect linked terms based on the underlying hebrew ... Al-Kal-Yashar-Al (to every
+ *  Israel)" / "Zahab ... this is a name possibly 'Dayazahab'") — a particle or a maqaf joins the next word, a NAME too;
+ *  the words of one compound name (one Strong's, written as two words: 𐤃𐤉 𐤆𐤄𐤁 H1774) are one name, "WaDay-Zahab". */
 export function mechanicalPairs(words, headGloss, labels = loadBaselineLabels()) {
+  const C = compounds();
   const glossOfWord = w => {
     const head = headOf(w);
     return w.comps.map(c => c === head ? headGloss(w, head) : chipLabel(c, labels)).filter(Boolean).join(' ');
   };
-  const groups = [];
+  const sameName = (a, b) => !!(a.sn && a.sn === b.sn && C.sns.has(a.sn) && (a.isName || b.isName));
+  // one unit = one word, or the words of one compound name (glossed once, with the compound's name)
+  const units = [];
   for (let k = 0; k < words.length; k++) {
-    const g = [words[k]];
-    // a particle or a maqaf joins the next word ("Kal-Mashawashah") — never onto a NAME: the display draws a name as
-    // its own block, and the name passes know a name only on its own or after Wa/Ha/La/Ba/Ka/Ma (Haggai 2:18
-    // "Hayakal-Yahawah" came out "Hayakal-Hayakal")
-    while (k < words.length - 1) {
-      const a = words[k], b = words[k + 1];
-      if ((a.maqafAfter || a.joinMaqaf || a.joinNext) && !b.isName) { g.push(b); k++; continue; }
+    const u = [words[k]];
+    while (k < words.length - 1 && sameName(words[k], words[k + 1]) && !(words[k].joinNext && !words[k].maqafAfter)) { u.push(words[k + 1]); k++; }
+    units.push(u);
+  }
+  // a compound unit is written as its name (the allowlist's spelling, "Bayath-Al" — the first word's chip may already
+  // hold the whole restored name, "LaBayathaal" + "Al") behind the first word's prefixes; a word after the name's own
+  // head (a suffix on the last part) keeps the words as they are, hyphenated
+  const unitName = u => {
+    const last = u[u.length - 1], lh = headOf(last);
+    if (last.comps[last.comps.length - 1] !== lh) return null;
+    const first = u[0], pre = first.comps.slice(0, first.comps.indexOf(headOf(first)));
+    return (pre.length ? medialForm(pre) : '') + (C.sns.get(first.sn) || u.map(headForm).join('-'));
+  };
+  const unitForm = u => u.length === 1 ? hyphenatedForm(u[0].form) : (unitName(u) || u.map(w => w.form).join('-'));
+  const unitMedial = u => u.length === 1 ? medialForm(u[0].comps) : unitForm(u) + '-';
+  const glossOfUnit = u => {
+    if (u.length === 1) return glossOfWord(u[0]);
+    // the compound's own name: one head for all its words, their modifications around it
+    const heads = u.map(headOf);
+    const name = C.sns.get(u[0].sn) || hyphenatedForm(u.map(headForm).join('-'));
+    const merged = { ...u[u.length - 1], isName: true, compoundForm: name, comps: u.flatMap(w => w.comps) };
+    const out = [];
+    u.forEach((w, i) => {
+      for (const c of w.comps) {
+        if (c === heads[i]) { if (i === u.length - 1) out.push(headGloss(merged, c)); }
+        else out.push(chipLabel(c, labels));
+      }
+    });
+    return out.filter(Boolean).join(' ');
+  };
+  const groups = [];
+  for (let k = 0; k < units.length; k++) {
+    const g = [units[k]];
+    // a particle or a maqaf joins the next word ("Kal-Mashawashah", "Al-Kal-Yashar-Al") — a name included (it was
+    // kept apart until 2026-12-11: Haggai 2:18 "Hayakal-Yahawah" had come out "Hayakal-Hayakal" in the name passes —
+    // a divine head glossed "(Temple)"; every name now carries a gloss of its own and those passes skip a joined word)
+    while (k < units.length - 1) {
+      const a = units[k][units[k].length - 1];
+      if (a.maqafAfter || a.joinMaqaf || a.joinNext) { g.push(units[k + 1]); k++; continue; }
       break;
     }
     let form = '';
     for (let i = 0; i < g.length; i++) {
-      const w = g[i];
-      if (i === g.length - 1) form += w.form;
-      else form += (w.maqafAfter || w.joinMaqaf) ? w.form + '-' : medialForm(w.comps);
+      const u = g[i], last = u[u.length - 1];
+      if (i === g.length - 1) form += unitForm(u);
+      else form += (last.maqafAfter || last.joinMaqaf) ? unitForm(u) + '-' : unitMedial(u);
     }
-    groups.push({ form, words: g, gloss: g.map(glossOfWord).filter(Boolean).join(' ') });
+    groups.push({ form, words: g.flat(), gloss: g.map(glossOfUnit).filter(Boolean).join(' ') });
   }
   return groups;
 }

@@ -15,7 +15,7 @@ export function loadRules() {
   const dah = rules.divineAsHuman || {};
   const heads = dah.heads || [];
   const divineGl = new Set(dah.divineGlosses || []);
-  const dahRe = heads.length ? new RegExp(`\\b(${heads.map(esc).join('|')}) \\(([A-Z][a-z][A-Za-z'\\-]*)\\)`, 'g') : null;
+  const dahRe = heads.length ? new RegExp(`(?<![A-Za-z'\\-])(${heads.map(esc).join('|')}) \\(([A-Z][a-z][A-Za-z'\\-]*)\\)`, 'g') : null;   // not the end of a joined word ("Hayakal-Yahawah (Temple)", Haggai 2:18)
   const forbidden = (rules.forbidden || []).map(f => ({ re: new RegExp(f.pattern, 'g'), why: f.why }));
   // replace: a plain rewrite — YHWH / Jehovah / the LORD → "Yahawah ()". One word for one
   // word plus the "()" marker, which the link tokeniser (/[A-Za-z…'-]+/) does not count.
@@ -205,7 +205,9 @@ export function checkText(text, R) {
   if (R.selfGloss) {
     fixed = fixed.replace(R.selfGloss, (m, to) => {
       const en = R.selfGlossEn.get(to);
-      const out = en ? `${to} (${en})` : to;
+      // no English on file: a name is glossed with itself, never left bare (fieldy 2026-12-11: "nothing should not be glossed")
+      const out = en ? `${to} (${en})` : `${to} (${to})`;
+      if (out === m) return m;
       violations.push({ text: m, fix: out, why: en ? `a transliteration glossed with itself — the gloss is the English, ${en}` : 'a transliteration glossed with its own joined spelling' });
       return out;
     });

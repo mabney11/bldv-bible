@@ -1,24 +1,38 @@
 /* PassageSearch — the search box in the Reader / Detailed Verse bar (Reader.css --pr-* tokens). */
 .ps-root { position: relative; flex: 0 1 380px; min-width: 0; display: flex; align-items: center; }
 .ps-root .ps-icon { display: none; }
-.ps-form { position: relative; flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 6px; }
+/* one field that sits in the bar like the book / chapter pickers (fieldy 2026-12-11: "make the text white ... feel more
+   integrated with the page"): the bar's dark surface and hairline, white text, the gold only as a focus ring and on the arrow */
+.ps-form {
+  position: relative; flex: 1 1 auto; min-width: 0; height: 36px; display: flex; align-items: stretch;
+  background: var(--pr-bg-raise); border: 1px solid var(--pr-rule); border-radius: 10px; overflow: hidden;
+  transition: border-color .15s, box-shadow .15s;
+}
+.ps-form:focus-within { border-color: color-mix(in srgb, var(--pr-accent) 55%, var(--pr-rule));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--pr-accent) 14%, transparent); }
 .ps-input {
-  width: 100%; height: 36px; padding: 0 10px;
-  background: #fff; border: 1px solid #fff; border-radius: 10px;
-  color: #1b1408; font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 14px;
+  flex: 1 1 auto; width: 100%; min-width: 0; padding: 0 10px 0 12px;
+  background: transparent; border: none; color: #fff;
+  font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 14px;
 }
-.ps-input::placeholder { color: #8a8378; }
-.ps-input:focus { outline: none; border-color: color-mix(in srgb, var(--pr-accent) 60%, transparent); }
-/* "Chaqar (Search)" — to the right of the box */
+.ps-input::placeholder { color: var(--pr-faint); }
+.ps-input:focus { outline: none; }
+.ps-input::-webkit-search-cancel-button { filter: invert(1) opacity(.5); }
+/* "𐤉𐤋𐤊 (Go)" — an arrow pointing right, at the end of the field */
 .ps-go {
-  flex: 0 0 auto; height: 36px; padding: 0 12px; display: inline-flex; align-items: center; gap: 6px;
-  background: var(--pr-accent); color: #1b1408;
-  border: 1px solid var(--pr-accent); border-radius: 10px;
-  font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap;
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px;
+  margin: 4px 4px 4px 0; padding: 0 20px 0 11px; border: none; border-radius: 6px 0 0 6px;
+  clip-path: polygon(0 0, calc(100% - 11px) 0, 100% 50%, calc(100% - 11px) 100%, 0 100%);
+  background: color-mix(in srgb, var(--pr-accent) 26%, transparent); color: #fff;
+  font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap;
+  transition: background .15s;
 }
-.ps-go:hover { filter: brightness(1.08); }
-.ps-go-paleo { font-size: 16px; font-weight: 700; }
-.ps-go .ps-busy { border-color: rgba(27,20,8,.25); border-top-color: #1b1408; }
+.ps-go:hover, .ps-form:focus-within .ps-go { background: color-mix(in srgb, var(--pr-accent) 45%, transparent); }
+.ps-go-paleo { font-size: 15px; font-weight: 700; }
+.ps-go-en { font-weight: 500; letter-spacing: .02em; }
+.ps-go .ps-busy { border-color: rgba(255,255,255,.25); border-top-color: #fff; }
+.ps-go:disabled { opacity: .7; cursor: default; }
+.ps-busy { border-color: rgba(27,20,8,.25); border-top-color: #1b1408; }
 .ps-go:disabled { opacity: .7; cursor: default; }
 .ps-go-en { color: #1b1408; font-weight: 500; }
 .ps-busy { width: 12px; height: 12px; border-radius: 50%;
@@ -68,7 +82,7 @@
   .ps-root .ps-icon { display: inline-flex; align-items: center; justify-content: center; }
   .ps-form { display: none; }
   .ps-mobile-open .ps-form { display: flex; position: absolute; left: 10px; right: 10px; top: calc(100% + 6px); z-index: 46; }
-  .ps-mobile-open .ps-input { height: 42px; font-size: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
-  .ps-mobile-open .ps-go { height: 42px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+  .ps-mobile-open .ps-form { height: 44px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+  .ps-mobile-open .ps-input { font-size: 16px; }
   .ps-panel { position: absolute; left: 10px; right: 10px; width: auto; top: calc(100% + 56px); }
 }

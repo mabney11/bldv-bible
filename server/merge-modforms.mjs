@@ -402,17 +402,20 @@ if (CORPUS) {
   let mechEng = '';   // the verse's original English: which English a name with several takes (Yawasap -> Joseph)
   const mechHead = (w, head) => {
     const hf = MF.formOf([{ ...head, css: 'root' }]);
-    // his name-form rules first: Alahayam (God), Yashawai (Jesus) …, then a name's English as its verse says it
-    if (NR.glossed && NR.glossed.has(hf)) return NR.glossed.get(hf);
-    if (w.isName || head.css === 'mod-nmpr') {
-      const cands = (NR.nameCands && NR.nameCands.get(hf)) || [];
+    // the name as the text spells it: a compound written as several words ("Day-Zahab"), a compound hyphenated
+    // ("Yasharaal" -> "Yashar-Al") — the key his name lists use
+    const nf = w.compoundForm || MF.hyphenatedForm(hf);
+    // his name-form rules first: Alahayam (God), Yashawai (Jesus), Yahawah (Yahawah) …, then a name's English as its verse says it
+    if (NR.glossed && (NR.glossed.has(nf) || NR.glossed.has(hf))) return NR.glossed.get(nf) || NR.glossed.get(hf);
+    if (w.isName || head.css === 'mod-nmpr' || w.compoundForm) {
+      // its English names, never its own spelling (name-glosses.json lists "Yasharaal" for Yashar-Al: John 1:49 read "Yashar-Al (Yashar-Al)")
+      const cands = ((NR.nameCands && (NR.nameCands.get(nf) || NR.nameCands.get(hf))) || []).filter(c => ![nf, hf, w.form].some(x => lettersOf(x) === lettersOf(c)));
       const pick = cands.find(c => new RegExp(`(^|[^A-Za-z])${c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![a-z])`).test(mechEng)) || cands[0];
-      const en = pick || MF.nameEnglish(w.rootTr) || '';
-      // a name carrying a modification shows the name in its gloss: "BaYahawah (in Yahawah)", "MaGath (from Gath)"
-      // (fieldy 2026-11-24: "BaYahawah () and any other modification to a name, id like to see it"); alone, a name with
-      // no English keeps its gold "()" (Yahawah ())
-      if (!en && w.comps.length > 1) return hf;
-      return en;
+      const en = pick || (NR.selfGlossEn && NR.selfGlossEn.get(nf)) || MF.nameEnglish(w.rootTr) || '';
+      // NOTHING STANDS UNGLOSSED (fieldy 2026-12-11: "lets gloss every name including Yashar-Al (Israel)" / "nothing
+      // should not be glossed, in fact lets also gloss Yahawah (Yahawah)"): a name with no English is glossed with
+      // itself — "Mahayatab-Al (Mahayatab-Al)", "MaGath (from Gath)" — never the empty gold "()"
+      return en || nf;
     }
     // HIS LEXICON AS IT STANDS NOW, before the chip baked into surface-index.db (fieldy 2026-11-22, Gen 29:35
     // "AYawadah ([I] 𐤉𐤃𐤄)" after he set 𐤉𐤃𐤄 "Confess"): the chip holds whatever the lexicon said at the last
@@ -423,7 +426,7 @@ if (CORPUS) {
     const real = g => { const t = tidy(g); return t && !isPaleo(t) && !/^\[.*\]$/.test(t) ? t : ''; };
     const src = homoOf(w) || (w.sn && real(HOMO[w.sn])) || real(LEX[rk]) || real(XLEX[rk]) || real(head.translation);
     if (!src) return rk || '';   // his placeholder
-    return dropTranslit(src, w, head);   // a gloss that was only the transliteration leaves an empty slot
+    return dropTranslit(src, w, head) || tidy(src);   // a gloss that was only the transliteration keeps it — never an empty slot (2026-12-11)
   };
   // ONE PASS FROM CLEAN TEXT (2026-10-30). The OT's text here is apply-web-strongs' output as loaded —
   // but this pass rewrote it in place, so every `--surface` run (which does not reload the OT) ran it
@@ -446,6 +449,7 @@ if (CORPUS) {
     // any time, without the rest of render-all — the other paths start from text render-corpus left)
     const ONLY_HEB = argv.includes('--only-heb') ? new Set(JSON.parse(readFileSync(val('--only-heb'), 'utf8'))) : null;
     const MECH_ONLY = argv.includes('--mechanical-only');
+    const SHOW = argv.includes('--show');
     const TJ = argv.includes('--text-json') ? JSON.parse(readFileSync(val('--text-json'), 'utf8')) : null;
     for (const r of rows) {
       if (ONLY && !ONLY.has(`${r.c}:${r.ch}:${r.v}`)) continue;
@@ -481,6 +485,7 @@ if (CORPUS) {
         if (NR.unhyphenRe) t = t.replace(NR.unhyphenRe, (m, pre, name) => pre + (NR.unhyphenTo.get(name) || name));
         if (NR.hyphenRe) t = t.replace(NR.hyphenRe, (m, pre, name) => pre + (NR.hyphenTo.get(name) || name));
         mechN++;
+        if (SHOW) console.log(`  ${r.c}:${r.ch}:${r.v}  ${t}`);   // test aid: --show prints every verse written
         if (t === dbText) continue;
         changed++; pairs += ws.length;
         if (samples.length < (ONLY ? 99 : 12) && (ONLY || (r.c <= 66 && (r.c > 39 || samples.length < 4)))) samples.push(`${r.c}:${r.ch}:${r.v}  ${t}`);
