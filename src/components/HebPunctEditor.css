@@ -9,7 +9,7 @@
   background: transparent; color: var(--text2, #bbb); border: 1px solid var(--border, #444);
 }
 .hpe-btn:hover { color: var(--accent, #c9a227); border-color: var(--accent, #c9a227); }
-.hpe-save { background: var(--accent, #c9a227); color: #1b1408; border-color: var(--accent, #c9a227); font-weight: 600; }
+.hpe-save { background: #a87b22; color: #fff; border-color: #a87b22; font-weight: 600; }   /* white text on a deeper gold (2026-12-11) */
 .hpe-save:disabled { opacity: .5; cursor: default; }
 .hpe-edit { border-left: 3px solid var(--accent, #c9a227); padding: 6px 0 6px 10px; }
 .hpe-input {

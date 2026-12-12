@@ -1,17 +1,25 @@
 /* Close vs remove — components/CloseRemove.jsx. A close button reads "𐤎𐤂𐤓 (close)"; a remove button is a red minus.
    The button classes override each dialog's own small round "×" button sizing so the words fit. */
 .x-close-btn {
-  width: auto !important; min-width: 0 !important; height: auto !important; min-height: 28px;
-  padding: 3px 10px !important; border-radius: 8px !important;
-  font-size: 13px !important; line-height: 1.2 !important; white-space: nowrap;
+  width: auto !important; min-width: 0 !important; height: auto !important; min-height: 26px;
+  padding: 2px 10px !important; border-radius: 999px !important;
+  font-size: 12.5px !important; line-height: 1.2 !important; white-space: nowrap;
   display: inline-flex !important; align-items: center; justify-content: center;
-  /* white with black text everywhere (fieldy, 2026-12-10) */
-  background: #fff !important; color: #111 !important; border: 1px solid #fff !important; opacity: 1 !important;
+  /* a quiet light pill (fieldy 2026-12-11: "less poppy ... a lighter color to draw eyes to know this will exit the menu";
+     was solid white with black text, 2026-12-10): light text and hairline on a faint light wash, brighter on hover */
+  background: rgba(255, 255, 255, .07) !important; color: #f1ece2 !important;
+  border: 1px solid rgba(255, 255, 255, .28) !important; opacity: 1 !important; box-shadow: none !important;
+  transition: background .15s, border-color .15s, color .15s;
 }
-.x-close-btn:hover { background: #e9e6df !important; border-color: #e9e6df !important; color: #000 !important; }
-.x-close-btn .x-close-en { opacity: 1; color: #333; }
+.x-close-btn:hover, .x-close-btn:focus-visible {
+  background: rgba(255, 255, 255, .15) !important; border-color: rgba(255, 255, 255, .55) !important; color: #fff !important;
+}
+.x-close-btn .x-close-en { opacity: .7; color: inherit; }
+/* light pages: the same quiet pill, dark ink */
+[data-theme="light"] .x-close-btn { background: rgba(0, 0, 0, .04) !important; color: #2a2620 !important; border-color: rgba(0, 0, 0, .22) !important; }
+[data-theme="light"] .x-close-btn:hover, [data-theme="light"] .x-close-btn:focus-visible { background: rgba(0, 0, 0, .09) !important; border-color: rgba(0, 0, 0, .45) !important; color: #000 !important; }
 .x-close { display: inline-flex; align-items: baseline; gap: 4px; }
-.x-close-paleo { font-family: 'BLD Paleo', system-ui, sans-serif; font-weight: 700; font-size: 1.1em; unicode-bidi: isolate; }
+.x-close-paleo { font-family: 'BLD Paleo', system-ui, sans-serif; font-weight: 600; font-size: 1.05em; unicode-bidi: isolate; }
 .x-close-en { opacity: .75; font-weight: 500; }
 
 .x-remove-btn {

@@ -28,9 +28,8 @@
 /* Save buttons by colour (fieldy, 2026-12-10): built-from / other saves blue, main root value green, homograph gold */
 .rae-btn-blue  { background: #2f6fd6; border-color: #2f6fd6; color: #fff; }
 .rae-btn-green { background: #2e9e57; border-color: #2e9e57; color: #fff; }
-.rae-btn-gold  { background: var(--gold, #d4a640); border-color: var(--gold, #d4a640); color: #1b1408; }
-.rae-btn-blue small, .rae-btn-green small { color: rgba(255, 255, 255, .8); }
-.rae-btn-gold small { color: rgba(27, 20, 8, .75); }
+.rae-btn-gold  { background: #a87b22; border-color: #a87b22; color: #fff; }   /* white text (fieldy 2026-12-11: "I dont like having black text") — a deeper gold so white reads on it */
+.rae-btn-blue small, .rae-btn-green small, .rae-btn-gold small { color: rgba(255, 255, 255, .8); }
 .rae-btn-blue:hover:not(:disabled), .rae-btn-green:hover:not(:disabled), .rae-btn-gold:hover:not(:disabled) { filter: brightness(1.08); border-color: transparent; }
 
 /* Built-from editor rows stay inside the card on every width */

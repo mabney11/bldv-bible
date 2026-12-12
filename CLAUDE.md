@@ -85,6 +85,16 @@ checkText 0 violations, FORM heads = mechanical heads for all, divine check 0 re
 (1,255 Yahawah). Whole corpus not run (the VM disk filled). Run: `node render-all.mjs --surface`, restart, Rebake.
 Not changed: the word-by-word table still shows Zahab's chip as "gold" / Gen 2:11 (a homograph "𐤆𐤄𐤁_H1774" would change it).
 
+## CLOSE BUTTON IS A QUIET LIGHT PILL (2026-12-11)
+fieldy: "less poppy -- I want a lighter color to draw eyes to know this will exit the menu ... make it more presentable".
+styles/close-remove.css .x-close-btn: rounded pill, faint white wash + light hairline, cream text, "(close)" softer; hover
+brightens; [data-theme="light"] gets the same pill in dark ink. Was solid white with black text (2026-12-10). Every close
+button on the site uses it. Not seen in a browser.
+
+## GOLD SAVE BUTTONS TAKE WHITE TEXT (2026-12-11)
+fieldy: "I dont like having black text, the setting of homographs can have white text". RootAdminEdit.css .rae-btn-gold and
+HebPunctEditor.css .hpe-save: white text (and white small line) on a deeper gold #a87b22 so it reads. Blue / green unchanged.
+
 ## SEARCH BOX: one field in the bar, "𐤉𐤋𐤊 (Go)" in an arrow (2026-12-11)
 fieldy: "make the text white ... feel more integrated with the page" / "𐤉𐤋𐤊 Go within an arrow pointing right". PassageSearch.css:
 the box + button are one field on the bar's dark surface (--pr-bg-raise, --pr-rule hairline, gold focus ring), white text; the
