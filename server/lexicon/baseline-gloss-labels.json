@@ -5,5 +5,11 @@
   "nme-wtj|[Plural (f) · of]": "[plural f] of",
   "prs-1cs|[My/Of]": "my",
   "mod-prep|[𐤔]": "who",
-  "mod-prep|[to/towards]": "to/towards"
+  "mod-prep|[to/towards]": "to/towards",
+  "mod-art|The (Aramaic)": "the",
+  "mod-art|[The (Aramaic)]": "the",
+  "mod-art|[𐤀]": "the",
+  "nme-emph|The (Aramaic)": "the",
+  "nme-emph|[The (Aramaic)]": "the",
+  "mod-suff-unk|[The (Aramaic)]": "the"
 }
