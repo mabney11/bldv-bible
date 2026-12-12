@@ -145,9 +145,10 @@
     ]
   },
   "glossed": {
-    "_note": "fieldy 2026-10-01: \"lets go ahead and gloss Alahayam (God), Yashawai (Jesus) Mashayach (Christ / Anointed One)\". These words are no longer bare / gold \"()\": wherever one stands without a gloss (or with the empty gold marker) it reads 'Word (gloss)'. fix-name-forms writes it on every row (saved ones with a history row), verify-name-forms fails on a survivor, merge-modforms writes it before the modification forms so prefixes join: 'LaAlahayam (to God)'. 2026-10-29: Mashayach is glossed 'Messiah / Anointed One' (was 'Christ / Anointed One'), and the replace rules turn every Christ into Messiah.",
+    "_note": "fieldy 2026-10-01: \"lets go ahead and gloss Alahayam (God), Yashawai (Jesus) Mashayach (Christ / Anointed One)\". These words are no longer bare / gold \"()\": wherever one stands without a gloss (or with the empty gold marker) it reads 'Word (gloss)'. fix-name-forms writes it on every row (saved ones with a history row), verify-name-forms fails on a survivor, merge-modforms writes it before the modification forms so prefixes join: 'LaAlahayam (to God)'. 2026-10-29: Mashayach is glossed 'Messiah / Anointed One' (was 'Christ / Anointed One'), and the replace rules turn every Christ into Messiah. 2026-12-11 (fieldy, Deut 1:1: \"nothing should not be glossed, in fact lets also gloss Yahawah (Yahawah)\"): Yahawah reads 'Yahawah (Yahawah)'.",
     "Alahayam": "God",
     "Yashawai": "Jesus",
-    "Mashayach": "Messiah / Anointed One"
+    "Mashayach": "Messiah / Anointed One",
+    "Yahawah": "Yahawah"
   }
 }
