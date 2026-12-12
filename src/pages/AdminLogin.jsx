@@ -86,6 +86,7 @@ export default function AdminLogin() {
             <Link to="/book-manager" style={{ color: 'inherit' }}>Book manager</Link>
             <Link to="/gloss-studio" style={{ color: 'inherit' }}>Gloss Studio</Link>
             <Link to="/admin/lexicon" style={{ color: 'inherit' }}>Lexicon Admin</Link>
+            <Link to="/admin/books" style={{ color: 'inherit' }}>Books &amp; covers (print)</Link>
           </div>
           <div style={{ display: 'flex', gap: 12 }}>
             <Link to="/landing" style={{ color: 'inherit' }}>← Back to the app</Link>

@@ -37,6 +37,7 @@ const Search           = lazy(() => import('./pages/Search.jsx'));
 const StrongsOverrides = lazy(() => import('./pages/StrongsOverrides.jsx'));
 const GlossStudio      = lazy(() => import('./pages/GlossStudio.jsx'));
 const LexiconAdmin     = lazy(() => import('./pages/LexiconAdmin.jsx'));
+const BooksAdmin       = lazy(() => import('./pages/BooksAdmin.jsx'));
 const VersePage        = lazy(() => import('./pages/VersePage.jsx'));
 const PreceptStudio    = lazy(() => import('./pages/PreceptStudio.jsx'));
 const Models           = lazy(() => import('./pages/Models.jsx'));
@@ -415,6 +416,7 @@ export default function App() {
         <Route path="/admin/strongs-overrides" element={<StrongsOverrides />} />
         <Route path="/gloss-studio"   element={<GlossStudio />} />
         <Route path="/admin/lexicon"  element={<LexiconAdmin />} />
+        <Route path="/admin/books"    element={<BooksAdmin />} />
         <Route path="/read"           element={<ReadRedirect />} />
         <Route path="/lexicon-source" element={<LexiconSourceRedirect />} />
         {/* Clean per-verse URL — /genesis/1/1 — exposing the verse-level content

@@ -43,6 +43,9 @@ scripts
 # the COPY failed, and GitHub Actions published no image from 3de3344 onward —
 # deploy-blue-green.sh then gave up waiting for ghcr.io/...:<sha>.
 !scripts/verify-reader-back-scroll.mjs
+# the print exporter's helpers (Dockerfile: Admin -> Books)
+!scripts/books
+!scripts/books/**
 tests
 
 # Misc large text/log artifacts sitting at repo root and in server/ from
@@ -54,3 +57,6 @@ tests
 server/.surface-index-cache.json
 server/.render-all-timings.json
 server/backups/
+
+# Printed books made locally (gitignored, large)
+books

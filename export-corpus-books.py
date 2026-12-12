@@ -40,7 +40,12 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT_DIR = os.path.join(HERE, 'books')
+# On the server (admin dashboard -> Books, 2026-12-12) the script lives in /app/bookexport with its assets beside it and writes to
+# the data volume: BOOKS_ASSET_DIR (fonts, morphColors.css, the pre-bundled extractor) and BOOKS_OUT_DIR. Locally both default here.
+ASSETS = os.environ.get('BOOKS_ASSET_DIR') or HERE
+OUT_DIR = os.environ.get('BOOKS_OUT_DIR') or os.path.join(HERE, 'books')
+sys.path.insert(0, os.path.join(ASSETS, 'scripts', 'books'))
+from book_glosses import BookGlosses   # the printed lexicon's fill for entries without his gloss (server/book-glosses.json)
 BUILD = os.path.join(OUT_DIR, '.build')
 FONT_DIR = os.path.join(OUT_DIR, '.fonts')
 
@@ -89,9 +94,11 @@ def _paleo_print_font():
     into a print copy so the PDF carries the real characters (copy/paste gives the marks, nothing is converted)."""
     from fontTools.ttLib import TTFont as FT
     from fontTools.pens.ttGlyphPen import TTGlyphPen
-    ttf = os.path.join(HERE, 'public', 'fonts', 'BLDPaleo-Regular.ttf')
-    woff2 = os.path.join(HERE, 'public', 'fonts', 'BLDPaleo-Regular.woff2')
+    ttf = os.path.join(ASSETS, 'public', 'fonts', 'BLDPaleo-Regular.ttf')
+    woff2 = os.path.join(ASSETS, 'public', 'fonts', 'BLDPaleo-Regular.woff2')
     if not os.path.exists(ttf) or (os.path.exists(woff2) and os.path.getmtime(woff2) > os.path.getmtime(ttf) + 5):
+        if not os.access(os.path.dirname(ttf), os.W_OK):
+            ttf = os.path.join(FONT_DIR, 'BLDPaleo-Regular.ttf')
         try:
             _woff_to_ttf(woff2, ttf)   # the web font changed (build-paleo-font.py) - needs brotli
         except Exception as e:
@@ -149,7 +156,7 @@ def _paleo_print_font():
 
 def register_fonts():
     os.makedirs(FONT_DIR, exist_ok=True)
-    fs = os.path.join(HERE, 'node_modules', '@fontsource', 'alegreya', 'files')
+    fs = os.path.join(ASSETS, 'node_modules', '@fontsource', 'alegreya', 'files')
     faces = {'Text': '400-normal', 'Text-It': '400-italic', 'Text-Bd': '700-normal', 'Text-BdIt': '700-italic'}
     for name, face in faces.items():
         src = os.path.join(fs, f'alegreya-latin-{face}.woff')
@@ -197,7 +204,7 @@ def load_colours(ink):
     """The site's morpheme colours for paper: html[data-theme="light"] rules of src/lib/morphColors.css."""
     if ink == 'black':
         return lambda css: '#000000'
-    css = open(os.path.join(HERE, 'src', 'lib', 'morphColors.css'), encoding='utf-8').read()
+    css = open(os.path.join(ASSETS, 'src', 'lib', 'morphColors.css'), encoding='utf-8').read()
     light = {}
     for sel, body in re.findall(r'html\[data-theme="light"\]\s*([^{]+)\{([^}]*)\}', css):
         m = re.search(r'--mc:\s*(#[0-9a-fA-F]{3,6})', body)
@@ -262,16 +269,20 @@ def extract_lines(base, books, jobs):
     """Bundle scripts/books/extract-corpus-lines.mjs (it imports .jsx) and run it."""
     os.makedirs(BUILD, exist_ok=True)
     bundle = os.path.join(BUILD, 'extract-corpus-lines.bundle.mjs')
-    entry = os.path.join(HERE, 'scripts', 'books', 'extract-corpus-lines.mjs')
-    js = ("require('esbuild').buildSync({entryPoints:[%s],bundle:true,platform:'node',format:'esm',"
-          "outfile:%s,loader:{'.css':'empty','.jsx':'jsx'},jsx:'automatic',logLevel:'warning'})"
-          % (json.dumps(entry), json.dumps(bundle)))
-    subprocess.run(['node', '-e', js], cwd=HERE, check=True)
+    entry = os.path.join(ASSETS, 'scripts', 'books', 'extract-corpus-lines.mjs')
+    prebuilt = os.path.join(ASSETS, 'scripts', 'books', 'extract-corpus-lines.bundle.mjs')   # made at image build (no esbuild on the box)
+    if os.path.exists(prebuilt) and not os.path.exists(entry):
+        bundle = prebuilt
+    else:
+        js = ("require('esbuild').buildSync({entryPoints:[%s],bundle:true,platform:'node',format:'esm',"
+              "outfile:%s,loader:{'.css':'empty','.jsx':'jsx'},jsx:'automatic',logLevel:'warning'})"
+              % (json.dumps(entry), json.dumps(bundle)))
+        subprocess.run(['node', '-e', js], cwd=ASSETS, check=True)
     out = os.path.join(BUILD, 'corpus-lines.jsonl')
     cmd = ['node', bundle, '--base', base, '--out', out, '--jobs', str(jobs)]
     if books:
         cmd += ['--books', books]
-    subprocess.run(cmd, cwd=HERE, check=True)
+    subprocess.run(cmd, cwd=ASSETS, check=True)
     return out
 
 
@@ -288,6 +299,16 @@ def read_lines(path):
     return books
 
 
+def trim_size(trim):
+    """'6x9', 'letter' or any 'WxH' in inches ('6.14x9.21')."""
+    if trim in TRIM:
+        return TRIM[trim]
+    m = re.fullmatch(r'\s*(\d+(?:\.\d+)?)\s*[x×]\s*(\d+(?:\.\d+)?)\s*', str(trim))
+    if not m:
+        raise SystemExit(f'--trim: {trim!r} is not a size (use 6x9, letter or WxH in inches)')
+    return float(m.group(1)), float(m.group(2))
+
+
 def chapter_name(name):
     return 'Psalm' if name == 'Psalms' else name   # "Psalm 23", the book "Psalms" (site rule, lib/bookName.js)
 
@@ -295,7 +316,7 @@ def chapter_name(name):
 # ---------------------------------------------------------------------------- page geometry
 class Geometry:
     def __init__(self, trim, inside, outside, top, bottom):
-        w, h = TRIM[trim]
+        w, h = trim_size(trim)
         self.W, self.H = w * inch, h * inch
         self.inside, self.outside = inside * inch, outside * inch
         self.top, self.bottom = top * inch, bottom * inch
@@ -477,6 +498,8 @@ def styles(base):
     st['title'] = ParagraphStyle('ti', fontName='Text-Bd', fontSize=30, leading=36, alignment=TA_CENTER)
     st['sub'] = ParagraphStyle('su', fontName='Text-It', fontSize=13, leading=18, alignment=TA_CENTER,
                                textColor='#6b6257')
+    st['note'] = ParagraphStyle('nt', fontName='Text-It', fontSize=11.5, leading=16,
+                                alignment=TA_CENTER, textColor='#6b6257', leftIndent=30, rightIndent=30)
     st['toc'] = ParagraphStyle('toc', fontName='Text', fontSize=10.5, leading=15)
     st['tochead'] = ParagraphStyle('th', fontName='Text-Bd', fontSize=16, leading=22, spaceAfter=10, alignment=TA_CENTER)
     return st
@@ -568,6 +591,9 @@ def fmt_ref(loc):
     return f"{chapter_name(loc.get('book_name') or '')} {loc.get('chapter')}:{loc.get('verse')}"
 
 
+FILL = None      # BookGlosses, or None with --no-fill
+
+
 def lexicon_flowables(entries, ink, st, base):
     gold = GOLD if ink != 'black' else '#000000'
     grey = '#6b6257' if ink != 'black' else '#000000'
@@ -590,7 +616,7 @@ def lexicon_flowables(entries, ink, st, base):
         translit = root.get('lemmaTranslit') or ana.get('translit') or ''
         paleo_show = (ana.get('paleo') if ana.get('hyphenated') else None) or rp
         d = root.get('definition') or {}
-        gloss = (d.get('text') or '').strip()
+        gloss = (d.get('text') or '').strip() or (FILL.get(sn) if FILL else '')
         total = root.get('total', r.get('count'))
         head = (paleo_word(paleo_show, base * 1.55) +
                 f' <b>{html.escape(translit)}</b>'
@@ -620,7 +646,7 @@ def lexicon_flowables(entries, ink, st, base):
         if others:
             items = []
             for h in others:
-                hd = ((h.get('definition') or {}).get('text') or '').strip()
+                hd = ((h.get('definition') or {}).get('text') or '').strip() or (FILL.get(h['sn']) if FILL else '')
                 it = f'<font color="{gold}">{html.escape(h["sn"])}</font> ' + (mixed(hd) if hd else '<i>not yet glossed</i>')
                 if h.get('first'):
                     it += f' ({html.escape(fmt_ref(h["first"]))})'
@@ -724,6 +750,10 @@ def ingram_finish(w, geo, title):
     w._ID = ArrayObject([ByteStringObject(h), ByteStringObject(h)])
 
 
+def a_trim(geo):
+    return f'{geo.W / inch:g}x{geo.H / inch:g}'
+
+
 # ---------------------------------------------------------------------------- volume assembly
 def front_matter(path, geo, kind, toc, st, ink, stamp):
     """Title page + contents (roman folios). toc = [(title, page)]."""
@@ -747,6 +777,8 @@ def front_matter(path, geo, kind, toc, st, ink, stamp):
           Paragraph(html.escape(TITLE[kind]), st['title']),
           Spacer(1, 14)] + ([Paragraph(html.escape(VOLUME_LINE), st['sub']), Spacer(1, 10)] if VOLUME_LINE else []) + [
           Paragraph(f'bldbible.com · made {stamp}' + (' · black ink' if ink == 'black' else ''), st['sub']),
+          Spacer(1, geo.text_h * 0.10),
+          Paragraph('An English reading edition is available online at bldbible.com, where it is being translated and expanded live (as of December 2026). There, any book, chapter, or verse can also be exported as a PDF.', st['note']),
           PageBreak(),
           Paragraph('Contents', st['tochead'])]
     for title, page in toc:
@@ -813,7 +845,8 @@ def build_volume(kind, args, colour, st, books=None, entries=None):
                 parent = w.add_outline_item(title=title, page_number=idx)
             else:
                 w.add_outline_item(title=title, page_number=idx, parent=parent)
-    w.add_metadata({'/Title': f'The BLD Bible - {TITLE[kind]}', '/Author': 'MaAratz - bldbible.com'})
+    w.add_metadata({'/Title': f'The BLD Bible - {TITLE[kind]}', '/Author': 'MaAratz - bldbible.com',
+                    '/Subject': VOLUME_LINE or TITLE[kind]})          # the cover maker reads the volume line from here
     if args.ingram:
         ingram_finish(w, geo, f'The BLD Bible - {TITLE[kind]}' + (f' - {VOLUME_LINE}' if VOLUME_LINE else ''))
     out = os.path.join(OUT_DIR, f'{FILE[kind]}{tag}{args.out_suffix}{"-IngramSpark" if args.ingram else ""}.pdf')
@@ -821,7 +854,8 @@ def build_volume(kind, args, colour, st, books=None, entries=None):
     with open(tmp, 'wb') as f:
         w.write(f)
     os.replace(tmp, out)
-    log(f'{TITLE[kind]}: {len(w.pages)} pages -> {os.path.relpath(out, HERE)} ({time.time() - t0:.0f} s)')
+    log(f'{TITLE[kind]}: {len(w.pages)} pages -> {os.path.relpath(out, OUT_DIR)} ({time.time() - t0:.0f} s)')
+    log(f'@@result {json.dumps({"file": os.path.basename(out), "pages": len(w.pages), "trim": a_trim(geo), "kind": kind, "volume": VOLUME_LINE})}')
     return out
 
 
@@ -831,7 +865,9 @@ def main():
     ap.add_argument('what', choices=['translit', 'paleo', 'lexicon', 'all'])
     ap.add_argument('--base-url', default='http://localhost:3000')
     ap.add_argument('--ink', choices=['colour', 'black'], default='colour')
-    ap.add_argument('--trim', choices=sorted(TRIM), default='6x9')
+    ap.add_argument('--trim', default='6x9', help='6x9, 8.5x11, letter … or any WxH in inches (6.14x9.21)')
+    ap.add_argument('--title', default='', help='the book title on the title page and in the PDF (default: the book\'s own)')
+    ap.add_argument('--no-fill', action='store_true', help='lexicon: leave an entry with no gloss of yours "not yet glossed" instead of using server/book-glosses.json')
     ap.add_argument('--size', type=float, default=10.5, help='body text size in points')
     ap.add_argument('--inside', type=float, default=0.8, help='binding-side margin, inches')
     ap.add_argument('--outside', type=float, default=0.55)
@@ -853,7 +889,13 @@ def main():
         for k, v in dict(trim='8.5x11', columns=2, size=9.5, paleo_scale=1.3, paleo_leading=1.4, inside=0.9, outside=0.6,
                          volumes='ingram3').items():
             if k not in set_: setattr(a, k, v)
-    global PALEO_SCALE, PALEO_LEADING
+    global PALEO_SCALE, PALEO_LEADING, FILL
+    trim_size(a.trim)
+    if a.title:
+        for k in TITLE:
+            TITLE[k] = a.title
+    if not a.no_fill:
+        FILL = BookGlosses()
     if a.ingram:
         use_cmyk()
     PALEO_SCALE, PALEO_LEADING = a.paleo_scale, a.paleo_leading

@@ -61,6 +61,34 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## PRINT BOOKS + COVERS FROM THE ADMIN DASHBOARD; THE PRINTED LEXICON GLOSSES EVERY ENTRY (2026-12-12)
+fieldy: "this book needs to have glosses for every entry ... this shouldnt step on my existing lexicon expansions" / "lets make the book
+and cover exports a part of the admin dashboard that way I dont have to run a local server ... including setting dimensions".
+- **server/book-glosses.json** (BOOK ONLY — the site never reads it): `reviewed` (written by hand, kept) + `drafted` (from the Strong's
+  dictionary by scripts/books/book_glosses.py `draft()`: names = their KJV English name, words = the dictionary's main sense in his style
+  "Know / Perceive"). The printed lexicon uses HIS gloss first (homographs/lexicon/hebrew-extra, same as the Root page) and this file
+  only where he has none (also the "Same letters" items); a number added later gets a fresh draft at export time. `--no-fill` turns it off.
+  Measured 2026-12-12: 7,151 of 8,636 Root Explorer entries had no gloss of his; ~2,200 are names; 338 hand-reviewed (every non-name
+  entry with >= ~150 occurrences + the drafts that came out garbled), the rest drafted. Redraft: `python scripts/books/book_glosses.py`.
+- **/admin/books** (src/pages/BooksAdmin.jsx, linked from /admin-login) + **server/books-admin.js** (routes /api/admin/books/*, owner only):
+  "editions" = named book settings + cover settings saved in <books>/profiles.json; Make the book / Make the cover run as ONE background
+  job at a time (state in <books>/.jobs/*.json|.log|.exit, so any cluster worker answers; a deploy kills a running job -> "interrupted");
+  files listed with Open / Download / remove; cover pictures uploaded to <books>/.assets. <books> = /data/books in the container (survives
+  deploys), else <repo>/books. Locally set BOOKS_PYTHON (e.g. `py`) if `python` is not the one with reportlab.
+- **export-book-cover.py** (new): full-wrap cover, vector, Alegreya + BLD Paleo, look of his 2026-12-12 covers (dark ground, gold frame,
+  title lines, 𐤀𐤕 mark, arch picture, author Paleo + name, volume range/label read from the interior's /Subject, spine title + number,
+  back series/text/site/closing, barcode box). Size = interior TrimBox + pages x caliper (0.002252" white/standard colour) or the spine
+  typed from IngramSpark's template; paperback bleed or case wrap/hinge/board; --ingram = CMYK + PDF/X-1a + TrimBox; a -guides copy
+  draws trim / folds / safe lines. Output <books>/covers/.
+- export-corpus-books.py: BOOKS_ASSET_DIR / BOOKS_OUT_DIR, any `--trim WxH`, `--title`, `--no-fill`, uses the pre-bundled
+  extract-corpus-lines.bundle.mjs when src/ is absent, writes the volume line to /Subject and a `@@result {json}` line per file.
+- Dockerfile: frontend stage bundles scripts/books/extract-corpus-lines.mjs; runtime has /opt/bookenv (reportlab fonttools pypdf brotli
+  pillow) and /app/bookexport (the two scripts, book_glosses.py, Alegreya woffs, BLD Paleo, morphColors.css). .dockerignore lets
+  scripts/books in and keeps the root books/ out.
+Tested in the device VM: cover maker on his Vol-1 and Lexicon PDFs (paperback + case, with a picture), lexicon fill on mock entries,
+books-admin.js through a stub express app (state, cover job end to end, second job refused 409, profiles). esbuild of the page. NOT built
+as an image, NOT seen in a browser, NOT run on the box.
+
 ## NOTHING STANDS UNGLOSSED; THE BASELINE JOINS WHAT THE HEBREW JOINS, NAMES TOO (2026-12-11)
 fieldy (Deut 1:1 "Yashar-Al Balbar", "WaDay (And Day) Zahab ()"): "lets gloss every name including Yashar-Al (Israel)" / "zahab ...
 this is a name possibly 'Dayazahab'" / "my baseline english to connect linked terms based on the underlying hebrew ... Al-Kal-Yashar-Al

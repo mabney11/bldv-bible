@@ -35,6 +35,13 @@ COPY scripts/verify-reader-back-scroll.mjs ./scripts/
 # the built bundle straight there — there is no dist/ folder in this repo.
 RUN npm run build
 
+# Admin dashboard -> Books (2026-12-12): the print exporter reads every verse's two reading lines with
+# scripts/books/extract-corpus-lines.mjs, which imports src/ .js/.jsx — bundled HERE (esbuild comes with vite) so
+# the runtime image needs neither src/ nor esbuild.
+COPY scripts/books ./scripts/books
+RUN npx esbuild scripts/books/extract-corpus-lines.mjs --bundle --platform=node --format=esm \
+      --outfile=scripts/books/extract-corpus-lines.bundle.mjs --loader:.css=empty --loader:.jsx=jsx --jsx=automatic --log-level=warning
+
 # ---- Stage 2: runtime ----
 FROM node:22-slim AS runtime
 WORKDIR /app/server
@@ -45,8 +52,18 @@ WORKDIR /app/server
 # but python3/make/g++ are here as a fallback in case npm has to compile
 # from source instead of fetching the prebuilt one.
 RUN apt-get update && apt-get install -y --no-install-recommends \
-      python3 make g++ \
+      python3 python3-venv make g++ \
     && rm -rf /var/lib/apt/lists/*
+
+# The print books + covers (export-corpus-books.py, export-book-cover.py), run from the admin dashboard's Books page
+# (server/books-admin.js). Their python packages live in their own venv; their files in /app/bookexport, laid out the
+# way the scripts expect a repo (fonts, morphColors.css, the pre-bundled verse reader). Output goes to /data/books.
+RUN python3 -m venv /opt/bookenv && /opt/bookenv/bin/pip install --no-cache-dir reportlab fonttools pypdf brotli pillow
+COPY export-corpus-books.py export-book-cover.py /app/bookexport/
+COPY scripts/books/book_glosses.py /app/bookexport/scripts/books/
+COPY public/fonts/BLDPaleo-Regular.ttf public/fonts/BLDPaleo-Regular.woff2 /app/bookexport/public/fonts/
+COPY src/lib/morphColors.css /app/bookexport/src/lib/
+ENV BOOKS_ASSET_DIR=/app/bookexport
 
 COPY server/package.json server/package-lock.json ./
 RUN npm ci --omit=dev
@@ -79,6 +96,9 @@ COPY --from=frontend-build /app/server/public ./public
 # of the CommonJS server code relies on staying as-is.
 COPY --from=frontend-build /app/src/lib/books.js ./vendor/books.js
 RUN printf '{"type":"module"}\n' > ./vendor/package.json
+
+COPY --from=frontend-build /app/scripts/books/extract-corpus-lines.bundle.mjs /app/bookexport/scripts/books/
+COPY --from=frontend-build /app/node_modules/@fontsource/alegreya/files /app/bookexport/node_modules/@fontsource/alegreya/files
 
 COPY entrypoint.sh /app/entrypoint.sh
 RUN chmod +x /app/entrypoint.sh

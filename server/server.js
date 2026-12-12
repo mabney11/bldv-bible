@@ -13507,6 +13507,10 @@ function sendCompareVersions(req, res) {
     const covers = _versionsCover.get(book);
     res.json({ versions: _versionsStmts.list.all().map(v => ({ ...v, covers: covers.has(v.id), text: texts.get(v.id) || '' })) });
 }
+// Admin dashboard -> Books (2026-12-12): make the printed books + their covers on the server (books-admin.js).
+try { require('./books-admin.js')(app, { isAdminRequest, express, port: PORT }); }
+catch (e) { console.error('[books] admin book exports not installed:', e.message); }
+
 app.get('/api/admin/compare-versions', (req, res) => {
     if (ADMIN_KEY && !isAdminRequest(req)) return res.status(404).end();
     res.setHeader('Cache-Control', 'private, no-store');

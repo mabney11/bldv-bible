@@ -1,4 +1,4 @@
-HEB-edition readings against their verse's sources (text_src + versions.db + Greek NT glosses), 2026-12-12T04:06:45.942Z
+HEB-edition readings against their verse's sources (text_src + versions.db + Greek NT glosses), 2026-12-12T04:20:27.260Z
 
 book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	blank	confirmed% of judgeable
 40 Matthew	6357	1835	231	302	4324	686	143	0	0	290	90.8
@@ -50,10 +50,10 @@ book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	
 86 Psalm 154	0	0	0	0	0	1	0	0	145	1	0.0
 87 2 Meqabyan	0	3072	65	351	3283	630	119	0	1	101	80.4
 88 3 Meqabyan	0	1585	25	130	1755	373	66	0	1	39	78.3
-89 4 Baruch	0	1045	15	204	1336	350	62	0	0	20	71.7
+89 4 Baruch	0	1046	15	204	1336	350	61	0	0	20	71.8
 100 Jasher	0	38514	727	16756	69111	36545	5572	0	0	2595	47.8
 101 1 Adam and Eve	0	6865	81	477	9319	1895	336	0	0	217	75.5
-102 2 Adam and Eve	0	2835	28	270	3222	781	143	0	0	70	75.4
+102 2 Adam and Eve	0	2837	28	270	3222	781	141	0	0	70	75.5
 103 Testament of Reuben	0	356	3	44	504	166	29	0	0	15	64.6
 104 Testament of Simeon	0	286	7	58	335	100	24	0	0	7	69.8
 105 Testament of Levi	0	888	8	136	822	222	49	0	0	23	76.6
@@ -83,12 +83,12 @@ book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	
 129 Jannes and Jambres	0	285	6	28	422	143	18	0	0	28	63.9
 130 History of the Rechabites	0	1028	11	47	1076	264	61	0	0	42	76.0
 131 Book of Giants	0	334	17	13	368	160	24	0	0	26	64.5
-132 Genesis Apocryphon	0	1210	16	207	1231	416	55	0	0	36	72.0
+132 Genesis Apocryphon	0	1212	16	207	1231	416	53	0	0	36	72.1
 133 Wisdom of Ahikar	0	2461	62	155	2700	1095	314	0	0	118	63.6
 134 Words of Gad the Seer	0	2145	28	479	1962	525	77	0	0	46	78.1
 135 Odes of Solomon	0	1749	39	126	1948	616	117	0	0	44	70.5
 136 2 Enoch	0	2234	55	146	2667	1672	232	0	2061	454	54.0
-137 3 Baruch	0	860	29	55	1080	305	60	0	0	33	70.2
+137 3 Baruch	0	861	29	55	1080	305	59	0	0	33	70.3
 138 2 Baruch	0	2598	58	240	4600	2481	403	0	21	325	47.4
 139 2 Esdras / 4 Ezra	0	3815	76	320	5622	2788	482	0	3	303	53.8
 140 Songs of the Sabbath Sacrifice	0	1081	25	8	555	611	29	0	0	43	62.8
@@ -107,14 +107,14 @@ book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	
 153 Shepherd of Hermas III	0	4050	59	111	6129	1752	379	0	0	198	65.5
 154 Greek Esther	0	629	5	85	662	225	24	0	0	17	71.6
 200 Gospel of Thomas	0	984	33	128	1519	310	89	0	0	32	71.1
-201 Gospel of Philip	0	1924	32	79	2755	571	155	0	0	31	72.6
+201 Gospel of Philip	0	1925	32	79	2755	571	154	0	0	31	72.6
 202 Pistis Sophia I	0	5578	81	412	6966	2308	524	0	0	430	66.3
 203 Pistis Sophia II	0	5123	82	281	8338	2791	641	0	0	391	59.9
 204 Pistis Sophia III	0	2649	49	143	5041	1333	532	0	0	148	58.7
 205 Pistis Sophia IV	0	3368	59	302	4869	1531	349	0	0	309	64.2
 206 Acts of Paul and Thecla	0	1206	9	70	1450	439	72	0	0	153	70.2
 207 Third Corinthians	0	267	6	36	443	104	16	0	0	27	69.0
-208 Secret Book of John	0	1531	41	81	1994	916	113	0	2	192	59.8
+208 Secret Book of John	0	1532	41	81	1994	916	112	0	2	192	59.8
 209 Gospel of Peter	0	343	10	19	434	100	21	0	0	27	73.9
 210 Acts of Barnabas	0	536	11	42	768	204	53	0	0	124	67.6
 211 Melchizedek	0	362	8	28	641	260	53	0	1	23	53.6
