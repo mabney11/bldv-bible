@@ -61,6 +61,32 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## MODIFICATION LABELS COME FROM THE TAGS — grammar-labels.cjs (2026-12-12)
+fieldy (Ezek 23:45 𐤄𐤌𐤄 "they" showed 𐤄 [Hers · feminine]): "I need all modifications to be correct otherwise how can I look at is as
+a source of truth" / "all labels need to be double checked" / "yes lets fix the labels -- i see my earlier mistake". SUPERSEDES the
+one-letter-one-meaning labels (applyFlatLabels, 2026-09-07) AND the list of his labels kept on 2026-12-12 ([His] on the plural 𐤅,
+[Feminine] on the 2ms 𐤕, [My/Of] on an imperative 𐤉, [Hers · feminine] on any 𐤄) wherever a word carries Masoretic tags.
+Audit before the change (server/audit-labels.py -> label-audit-report.txt): 36,584 of 121,226 BHS ending labels + ~9,800 prefixes
+contradicted the tags (𐤅 [His] on "they" 9,910; 𐤕𐤉 [My/Of] on "I" 3,055; 𐤕 [Feminine] on "you" 1,914 …).
+- server/grammar-labels.cjs (ONE copy): `grammarLabels(comps, tagsOf)` runs after applyFlatLabels, before aramaicLabels (Aramaic keeps
+  its rules) in BOTH parsers (build-surface-index parseToken, server.js parseHebrewData flush), and as a builder pass over every surface
+  (BHS + HEB, etched heb-settled records too) — log "labels from the tags: …". Verb prefix = the whole subject (He/it, She/it, They,
+  They (f), You, You (f), You all, You all (f), I, We); after a prefix the ending = Plural / Plural (f) / Feminine, a lengthening 𐤄 =
+  Emphatic; with no prefix (perfect, imperative) the ending = the subject; cohortative 𐤄 = Let me / Let us; a pronoun suffix on a verb
+  or particle = object (Him, Her, Them, Me, Us, You …), on a noun / participle / infinitive = owner (His, Her, Their, My, Our, Your …);
+  noun endings Plural / Plural (f) / Dual / Feminine / Of / Plural · of; an infinitive's ending = Infinitive; hemmah's 𐤄 = Emphatic.
+- A letter that is the word's own (the 𐤉 of 𐤀𐤋𐤉𐤅 / 𐤀𐤇𐤓𐤉, of 𐤀𐤁𐤉𐤅 "his father", a verb's 𐤉 for a final 𐤄 before its ending
+  𐤀𐤁𐤉𐤕𐤉, the 𐤄 of a masculine qasheh, endings inside names / adverbs) = css `nme-own`, no label, drawn in the root's colour
+  (morphColors.css), not listed. A chip that only carries an ending on (𐤅𐤕 + 𐤉 + 𐤍𐤅 "our fathers") keeps its colour, no 2nd label.
+- HEB words carry the tags of the BHS word they were read as, sometimes another form (𐤑𐤃𐤒𐤕𐤊𐤌 with "your (sg)" tags):
+  `grammarLabelsChecked` relabels only when the chips agree (no label twice, nothing after the suffix, no ending on a 3ms perfect);
+  else letter labels kept, listed in server/grammar-labels-kept.txt (2,445). Words with no tags keep letter labels.
+- lexicon/baseline-gloss-labels.json: "nme-j|[Of]" of, "nme-j|[Plural · of]" [plural] of, "prs-1cs|[My]" my (old keys kept).
+- Simulated on the current index (node:sqlite): 61,060 chips on 48,023 surfaces change. Known left: a 𐤄 / 𐤕 ending on a singular noun
+  whose gender the tags leave unknown (~60) keeps its letter label; pronoun roots still restore the headword's letters (𐤀𐤕𐤌 attem shows
+  𐤀𐤕𐤄 + 𐤌, 𐤄𐤉𐤀 "she" shows 𐤄𐤅𐤉𐤀) — a separate question, the gloss lookup is keyed on those letters.
+Run: `node build-surface-index.js`, `node render-all.mjs --surface` (machine glosses use the chip labels), restart, Rebake, deploy.
+
 ## ARAMAIC "THE" (EMPHATIC 𐤀) CLOSES THE WORD BEFORE IT IN THE WORD DISPLAY (2026-12-12)
 fieldy, Daniel 2:35 (reader "WaAbanaa (and the stone) Day-Machaath", word table "WaAban" + "ADayMachaath" with an unlabelled 𐤀 chip):
 "Is the 'a' a suffix for 'aban' or prefix for the following word? ... I thought all modifiers were accounted for?" BHS writes an Aramaic

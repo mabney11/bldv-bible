@@ -64,5 +64,6 @@ const out = [
   (hyphenPathDecl > 0 && nameTranslitFn > 0 && nameTranslitEnd > 0) ? slc(hyphenPathDecl, nameTranslitEnd) : '',
   'module.exports = { parseHebrewData };',
 ].join('\n');
-fs.writeFileSync(path.join(__dirname, 'parse-extract.cjs'), out);
+// server.js requires its siblings by ./name; the extract lives in tests/
+fs.writeFileSync(path.join(__dirname, 'parse-extract.cjs'), out.split("require('./grammar-labels.cjs')").join("require('../server/grammar-labels.cjs')"));
 console.log('Wrote tests/parse-extract.cjs from server/server.js');

@@ -2838,6 +2838,7 @@ function isAramaicSN(sn) {
     }
     return _aramSN.has('H' + String(sn).replace(/^H+/i, '').replace(/[a-z]$/, ''));
 }
+const GL_LABELS = require('./grammar-labels.cjs');
 function aramaicLabels(comps, tagsOf) {
     if (!comps || !comps.length) return;
     const byTok = new Map();
@@ -3052,6 +3053,7 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
     const flushWordBlock = () => {
         if (pendingComponents.length === 0) return;
         applyFlatLabels(pendingComponents);
+        GL_LABELS.grammarLabels(pendingComponents, c => c._tags);   // labels from the tags (grammar-labels.cjs, 2026-12-12)
         aramaicLabels(pendingComponents, c => c._tags);   // tags say what an Aramaic letter is (2026-12-12)
         for (const c of pendingComponents) delete c._tags;
         applyReadingFormRules(pendingComponents, pendingSegments.map(sg => sg.surface));   // "our father" is 𐤀𐤁 + 𐤍𐤅

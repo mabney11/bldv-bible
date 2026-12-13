@@ -224,3 +224,10 @@ html[data-theme="light"] .uvf-conn    { --mc: #003355; --mb: #a0cae8; }
 html[data-theme="light"] .divine-title.divine-title,
 html[data-theme="light"] .w span.divine-title { --mc: #775500; --mb: #ffee98; }
 html[data-theme="light"] .mod-suff-unk { --mc: #007c8c; --mb: #c8f0f4; }
+
+/* A letter that is the word's own spelling, not a modification (grammar-labels.cjs 'nme-own', 2026-12-12): the 𐤉 of
+   𐤀𐤋𐤉𐤅 "to him", the 𐤄 of a masculine qasheh, an ending inside a name. Drawn as the root; no label. Double-classed so it
+   beats the nme- colours and [data-alt]. */
+.nme-own.nme-own, .nme-own.nme-own[data-alt] { --mc: var(--text); --mb: transparent; }
+.w .nme-own.nme-own { --mc: var(--text2); }
+html[data-theme="light"] .nme-own.nme-own, html[data-theme="light"] .nme-own.nme-own[data-alt] { --mc: #1a1612; }

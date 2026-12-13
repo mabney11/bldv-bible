@@ -1,40 +1,43 @@
 /* PassageSearch — the search box in the Reader / Detailed Verse bar (Reader.css --pr-* tokens). */
 .ps-root { position: relative; flex: 0 1 380px; min-width: 0; display: flex; align-items: center; }
 .ps-root .ps-icon { display: none; }
-/* one field that sits in the bar like the book / chapter pickers (fieldy 2026-12-11: "make the text white ... feel more
-   integrated with the page"): the bar's dark surface and hairline, white text, the gold only as a focus ring and on the arrow */
+/* The field is made like the book / chapter / verse pickers beside it (PassagePicker.css .pp-btn): raised box, the same
+   outline and shadow, cream text. "𐤉𐤋𐤊 (Go)" is the field's right end, split off by a hairline, and lights gold like a
+   picker does on hover (fieldy 2026-12-12: "re-imagine it, colors and all, make it align with my app"). */
 .ps-form {
-  position: relative; flex: 1 1 auto; min-width: 0; height: 36px; display: flex; align-items: stretch;
-  background: var(--pr-bg-raise); border: 1px solid var(--pr-rule); border-radius: 10px; overflow: hidden;
-  transition: border-color .15s, box-shadow .15s;
+  position: relative; flex: 1 1 auto; min-width: 0; height: 38px; display: flex; align-items: stretch;
+  background: var(--pr-bg-raise); border: 1px solid color-mix(in srgb, var(--pr-ink) 22%, var(--pr-rule)); border-radius: 9px;
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--pr-ink) 8%, transparent) inset, 0 1px 3px rgba(0,0,0,.25);
+  overflow: hidden; transition: border-color .15s, box-shadow .15s;
 }
-.ps-form:focus-within { border-color: color-mix(in srgb, var(--pr-accent) 55%, var(--pr-rule));
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--pr-accent) 14%, transparent); }
+.ps-form:focus-within { border-color: var(--pr-accent);
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--pr-ink) 8%, transparent) inset, 0 0 0 3px color-mix(in srgb, var(--pr-accent) 16%, transparent); }
 .ps-input {
   flex: 1 1 auto; width: 100%; min-width: 0; padding: 0 10px 0 12px;
-  background: transparent; border: none; color: #fff;
+  background: transparent; border: none; color: var(--pr-ink);
   font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 14px;
 }
 .ps-input::placeholder { color: var(--pr-faint); }
 .ps-input:focus { outline: none; }
 .ps-input::-webkit-search-cancel-button { filter: invert(1) opacity(.5); }
-/* "𐤉𐤋𐤊 (Go)" — an arrow pointing right, at the end of the field */
 .ps-go {
-  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px;
-  margin: 4px 4px 4px 0; padding: 0 20px 0 11px; border: none; border-radius: 6px 0 0 6px;
-  clip-path: polygon(0 0, calc(100% - 11px) 0, 100% 50%, calc(100% - 11px) 100%, 0 100%);
-  background: color-mix(in srgb, var(--pr-accent) 26%, transparent); color: #fff;
-  font-family: 'BLD Paleo', system-ui, sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap;
-  transition: background .15s;
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; padding: 0 12px 0 13px;
+  background: transparent; border: none; border-left: 1px solid color-mix(in srgb, var(--pr-ink) 16%, var(--pr-rule));
+  color: var(--pr-ink); font-family: 'BLD Paleo', system-ui, sans-serif; cursor: pointer; white-space: nowrap;
+  transition: background .15s, color .15s, border-color .15s;
 }
-.ps-go:hover, .ps-form:focus-within .ps-go { background: color-mix(in srgb, var(--pr-accent) 45%, transparent); }
-.ps-go-paleo { font-size: 15px; font-weight: 700; }
-.ps-go-en { font-weight: 500; letter-spacing: .02em; }
-.ps-go .ps-busy { border-color: rgba(255,255,255,.25); border-top-color: #fff; }
-.ps-go:disabled { opacity: .7; cursor: default; }
-.ps-busy { border-color: rgba(27,20,8,.25); border-top-color: #1b1408; }
-.ps-go:disabled { opacity: .7; cursor: default; }
-.ps-go-en { color: #1b1408; font-weight: 500; }
+.ps-go-paleo { font-size: 16px; font-weight: 700; line-height: 1; }
+.ps-go-en { font-size: 12px; font-weight: 500; letter-spacing: .03em; color: var(--pr-faint); transition: color .15s; }
+.ps-go-arrow { font-size: 15px; line-height: 1; color: var(--pr-accent); transition: transform .15s; }
+.ps-go:hover:not(:disabled), .ps-form:focus-within .ps-go {
+  color: var(--pr-accent); border-left-color: color-mix(in srgb, var(--pr-accent) 45%, var(--pr-rule));
+  background: color-mix(in srgb, var(--pr-accent) 10%, var(--pr-bg-raise));
+}
+.ps-go:hover:not(:disabled) .ps-go-en, .ps-form:focus-within .ps-go-en { color: var(--pr-ink-soft); }
+.ps-go:hover:not(:disabled) .ps-go-arrow { transform: translateX(2px); }
+.ps-go:active:not(:disabled) { background: color-mix(in srgb, var(--pr-accent) 18%, var(--pr-bg-raise)); }
+.ps-go:focus-visible { outline: 2px solid var(--pr-accent); outline-offset: -3px; }
+.ps-go:disabled { cursor: default; }
 .ps-busy { width: 12px; height: 12px; border-radius: 50%;
   border: 2px solid var(--pr-rule); border-top-color: var(--pr-accent); animation: ps-spin .8s linear infinite; }
 @keyframes ps-spin { to { transform: rotate(360deg); } }

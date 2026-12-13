@@ -93,7 +93,7 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
                onFocus={() => { if (res) setOpen(true); }} />
         {/* "𐤉𐤋𐤊 (Go)" in an arrow pointing right (fieldy 2026-12-11; was "𐤇𐤒𐤓 (Search)" on a gold button) */}
         <button type="submit" className="ps-go" disabled={busy} title="Search verses or words" aria-label="Go">
-          {busy ? <span className="ps-busy" aria-hidden="true" /> : null}<span className="ps-go-paleo" dir="rtl" lang="phn">𐤉𐤋𐤊</span> <span className="ps-go-en">(Go)</span>
+          <span className="ps-go-paleo" dir="rtl" lang="phn">𐤉𐤋𐤊</span><span className="ps-go-en">(Go)</span>{busy ? <span className="ps-busy" aria-hidden="true" /> : <span className="ps-go-arrow" aria-hidden="true">→</span>}
         </button>
       </form>
 

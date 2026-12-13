@@ -22,6 +22,7 @@
 const path    = require('path');
 const fs      = require('fs');
 const Database = require('better-sqlite3');
+const GL = require('./grammar-labels.cjs');   // labels from the tags (2026-12-12)
 const { progress, fmtDur } = require('./progress.cjs');
 
 // ── CLI args ─────────────────────────────────────────────────────────────────
@@ -1681,6 +1682,7 @@ function parseToken(wordRaw, pos, morph, strongs) {
     }
 
     applyFlatLabels(components);
+    GL.grammarLabels(components, () => ({ pos, ...attributes, sn: strongs }));   // labels from the tags (2026-12-12)
     aramaicLabels(components, () => ({ pos, ...attributes, sn: strongs }));   // tags say what an Aramaic letter is (2026-12-12)
     transliterateBlock(components);
     const SUFFIX_CSS = ['nme-','prs-','vbe-','uvf-','mod-suff-unk'];
@@ -2791,6 +2793,29 @@ for (const v of surfaceMap.values()) labelUnknownSuffixes(v);
 if (hebResult) for (const v of hebResult.surfaces.values()) labelUnknownSuffixes(v);
 console.log(`  endings: ${unkStat.surfaces.toLocaleString()} surfaces had an unlabelled ending split into ${unkStat.chips.toLocaleString()} labelled chips` +
             (unkStat.ex.length ? ` (${unkStat.ex.join(', ')})` : ''));
+// LABELS FROM THE TAGS (fieldy 2026-12-12: "I need all modifications to be correct" / "yes lets fix the labels") —
+// grammar-labels.cjs on every surface (BHS + HEB, etched records too): a chip says what the word's own Masoretic tags
+// (its morph; an HEB word carries the tags of the BHS word it was read as) say the letter does. Aramaic words keep
+// aramaicLabels' decisions. A word with no tags keeps its letter labels. Letters and Strong's never change.
+{
+    const glStat = { surfaces: 0, chips: 0 };
+    const kept = [];
+    const relabel = (v, heb) => {
+        if (!v.morph) return;
+        const t = GL.parseTags(v.pos, v.morph, v.strongs);
+        if (t.st === 'd' || isAramaicSN(v.strongs)) return;
+        let comps; try { comps = JSON.parse(v.components_json || '[]'); } catch { return; }
+        const n = heb ? GL.grammarLabelsChecked(comps, t) : GL.grammarLabels(comps, () => t);
+        if (n < 0) { glStat.kept = (glStat.kept || 0) + 1; kept.push(`${v.word_raw}\t${v.strongs}\t${v.morph}\t${comps.map(c => `${c.paleo || ''} ${c.translation || ''}`).join(' + ')}`); return; }
+        if (n) { v.components_json = JSON.stringify(comps); glStat.surfaces++; glStat.chips += n; }
+    };
+    for (const v of surfaceMap.values()) relabel(v, false);
+    if (hebResult) for (const v of hebResult.surfaces.values()) relabel(v, true);
+    try { require('fs').writeFileSync(require('path').join(__dirname, 'grammar-labels-kept.txt'),
+        '# HEB-edition words whose chips disagree with the tags they borrowed: letter labels kept (word, SN, tags, chips)\n' + kept.join('\n') + '\n'); } catch { }
+    console.log(`  labels from the tags: ${glStat.chips.toLocaleString()} chips on ${glStat.surfaces.toLocaleString()} surfaces; ` +
+                `${(glStat.kept || 0).toLocaleString()} HEB words kept their letter labels (chips disagree with the tags) — server/grammar-labels-kept.txt`);
+}
 for (const v of surfaceMap.values()) fixBareChipTranslits(v);
 if (hebResult) for (const v of hebResult.surfaces.values()) fixBareChipTranslits(v);
 { const exs = (formRuleStat.last || []).slice(0, 4).map(v => { const cs = JSON.parse(v.components_json); return `${v.word_raw} → ${cs.map(c => c.paleo || '').join('')} ${cs.map(c => c.translit || '').join('')}`; });
