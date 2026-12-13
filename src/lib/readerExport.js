@@ -13,8 +13,9 @@
  *   printHref('genesis', 1)                 one chapter
  *   printHref('genesis', 1, 3)              one verse
  *   printHref('genesis', 1, [3, 4, 5, 9])   a set of verses (the Reader's highlighted ones)
+ *   printHref('genesis', 1, null, 'mirror') the common-English mirror instead of the BLD text (2026-12-13)
  */
-export function printHref(bookSlug, chapter, verses) {
+export function printHref(bookSlug, chapter, verses, edition) {
   const q = new URLSearchParams();
   q.set('book', String(bookSlug));
   if (chapter != null) q.set('chapter', String(chapter));
@@ -24,6 +25,7 @@ export function printHref(bookSlug, chapter, verses) {
   } else if (verses != null && !Array.isArray(verses)) {
     q.set('verse', String(verses));
   }
+  if (edition === 'mirror') q.set('ed', 'mirror');
   return `/print?${q.toString()}`;
 }
 

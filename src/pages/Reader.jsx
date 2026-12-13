@@ -28,6 +28,11 @@ import VerseImageDialog from '../components/VerseImageDialog.jsx';
 import PassagePicker from '../components/PassagePicker.jsx';
 import PassageSearch from '../components/PassageSearch.jsx';
 import { printHref } from '../lib/readerExport.js';
+// BLD | ≡ — the BLD translation or the common-English mirror beside it (fieldy, 2026-12-13); and the
+// chapter / highlighted verses as plain "[1] …" text or one large picture.
+import { apiMirrorChapter, apiMirrorBook } from '../lib/api.js';
+import { readEdition, saveEdition, mirrorSafe, chapterVerses, MIRROR_NOTICE, MIRROR_NOTICE_HEAD } from '../lib/edition.js';
+import PassageExportDialog from '../components/PassageExportDialog.jsx';
 import { RD_SCROLL_KEY, RD_RETURN_VERSE_KEY, readSession, writeSession, removeSession,
          stampArrival, captureView, encodeView, decodeView, planRestore, applyView } from '../lib/readerScrollMemory.js';
 
@@ -1242,6 +1247,23 @@ export default function Reader() {
   const firstCh   = meta?.first || 1;
   const lastCh    = meta?.last  || chapter;
 
+  // ── edition: 'bld' (his translation) | 'mirror' (common English, a cross-reference) ─────────
+  // Remembered (localStorage) and shareable (?ed=mirror). The mirror is English only, so choosing
+  // it turns the script back to English (below, once `script` exists).
+  const [edition, setEdition] = useState(() => readEdition(sp));
+  const [mirrorSources, setMirrorSources] = useState([]);
+  const [mirrorMissing, setMirrorMissing] = useState([]);
+  useEffect(() => { saveEdition(edition); }, [edition]);
+  useEffect(() => {
+    const want = edition === 'mirror' ? 'mirror' : null;
+    if ((sp.get('ed') || null) === want) return;
+    setSp(prev => {
+      const p = new URLSearchParams(prev);
+      if (want) p.set('ed', want); else p.delete('ed');
+      return p;
+    }, { replace: true });
+  }, [edition, setSp, sp]);
+
   // ── chapter text ───────────────────────────────────────────────────────────
   const [verses, setVerses]   = useState([]);
   const [loading, setLoading] = useState(true);
@@ -1253,11 +1275,17 @@ export default function Reader() {
     if (!bookReady) return;
     let cancelled = false;
     setLoading(true);
-    apiTransChapter(book, chapter)
-      .then(d => { if (cancelled) return; setVerses((d && d.verses) || []); setLoading(false); setChapKey(`${book}-${chapter}-${Date.now()}`); })
+    const fetchChapter = edition === 'mirror'
+      ? apiMirrorChapter(book, chapter).then(d => {
+          if (!cancelled) { setMirrorSources(d?.sources || []); setMirrorMissing(d?.missing || []); }
+          return { verses: (d?.verses || []).map(v => ({ ...v, text: mirrorSafe(v.text) })) };
+        })
+      : apiTransChapter(book, chapter);
+    fetchChapter
+      .then(d => { if (cancelled) return; setVerses((d && d.verses) || []); setLoading(false); setChapKey(`${book}-${chapter}-${edition}-${Date.now()}`); })
       .catch(() => { if (cancelled) return; setVerses([]); setLoading(false); });
     return () => { cancelled = true; };
-  }, [book, chapter, bookReady]);
+  }, [book, chapter, bookReady, edition]);
 
   // Whole-book English text, fetched once per BOOK (not per chapter — chapter
   // navigation within the same book reuses this) — feeds the cross-chapter
@@ -1271,11 +1299,13 @@ export default function Reader() {
     // just not consume it below when the plain-quote system doesn't apply.
     if (!bookReady) return;
     let cancelled = false;
-    apiTransBookText(book)
+    (edition === 'mirror'
+      ? apiMirrorBook(book).then(d => (d && d.chapters ? { ...d, chapters: d.chapters.map(c => ({ ...c, verses: c.verses.map(v => ({ ...v, text: mirrorSafe(v.text) })) })) } : d))
+      : apiTransBookText(book))
       .then(d => { if (!cancelled) setBookText(d && d.chapters ? d : null); })
       .catch(() => { if (!cancelled) setBookText(null); });
     return () => { cancelled = true; };
-  }, [book, bookReady]);
+  }, [book, bookReady, edition]);
 
   // ── precepts ("precept upon precept") ──────────────────────────────────────
   // Every other passage in the corpus that a verse of this chapter quotes or is
@@ -1547,11 +1577,15 @@ export default function Reader() {
   // 'english' script with genuinely nothing to show — it never overrides a
   // script you picked yourself (Hebrew/Ge'ez's own "no source text" state
   // already offers a manual "Read in English" button for that direction).
+  // the mirror is English: picking it reads in English; picking Hebrew / Ge'ez reads the BLD side
+  const chooseEdition = useCallback(ed => { setEdition(ed); if (ed === 'mirror') setScript('english'); }, []);
+  useEffect(() => { if (script !== 'english' && edition === 'mirror') setEdition('bld'); }, [script, edition]);
   useEffect(() => {
+    if (edition === 'mirror') return;   // an empty mirror chapter says so; it never jumps to the Hebrew
     if (script !== 'english' || loading || verses.length > 0) return;
     if (hebTried && !hebLoading && Object.keys(hebWordsByVerse).length > 0) { setScript('hebrew'); return; }
     if (gzTried && !gzLoading && Object.keys(gzWordsByVerse).length > 0) setScript('geez');
-  }, [script, loading, verses.length, hebTried, hebLoading, hebWordsByVerse, gzTried, gzLoading, gzWordsByVerse]);
+  }, [edition, script, loading, verses.length, hebTried, hebLoading, hebWordsByVerse, gzTried, gzLoading, gzWordsByVerse]);
 
   // ── chapter headings: superscriptions and acrostic stanza letters ──────────
   // Neither is verse text. A superscription ("A Psalm of David") lives at verse 0 in
@@ -1788,6 +1822,10 @@ export default function Reader() {
   const [switchOpen, setSwitchOpen] = useState(false);
   const [saveOpen, setSaveOpen] = useState(false);
   const [imageVerse, setImageVerse] = useState(null); // verse number whose image dialog is open
+  // the ⤓ menu's own choice of text (starts as the one being read), and the text/image dialog
+  const [saveEdition_, setSaveEdition_] = useState(edition);
+  useEffect(() => { if (saveOpen) setSaveEdition_(edition); }, [saveOpen, edition]);
+  const [exportOf, setExportOf] = useState(null);   // { scope: 'chapter' | 'marked', tab }
 
   const openNav  = () => { setBookQuery(''); setAaOpen(false); setSwitchOpen(false); setNavOpen(true); };
   const closeAll = () => { setAaOpen(false); setSwitchOpen(false); setSaveOpen(false); };
@@ -2128,6 +2166,26 @@ export default function Reader() {
     return raw ? renderVerseNodesWithQuotes(raw, glossMode) : null;
   }, [renderVerseNums, script, srcWordsByVerse, hebGlossMode, versesByNum, glossMode]);
 
+  // ── the text / image dialog: this chapter, or the highlighted verses, in either text ──────────
+  const closeExport = useCallback(() => setExportOf(null), []);
+  const exportMarked = exportOf?.scope === 'marked' ? markedHere : null;
+  const exportTitle = exportMarked
+    ? `${chapterBookName} ${chapter}:${exportMarked.length === 1 ? exportMarked[0] : `${exportMarked[0]}–${exportMarked[exportMarked.length - 1]}`}`
+    : `${chapterBookName} ${chapter}`;
+  const exportChTitle = (chapterTitleHeadings || []).find(h => h.title)?.title || '';
+  const exportHeading = useMemo(() => ({
+    book: chapterBookName, number: exportMarked ? null : chapter,
+    title: exportMarked ? exportTitle : exportChTitle,
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }), [chapterBookName, chapter, !!exportMarked, exportTitle, exportChTitle]);
+  const exportLoad = useCallback(async ed => {
+    const d = await chapterVerses(book, chapter, ed);
+    const want = exportMarked ? new Set(exportMarked) : null;
+    const vs = d.verses.filter(v => v.verse > 0 && (!want || want.has(v.verse)));
+    return { sections: [{ title: exportTitle, verses: vs }], sources: d.sources };
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [book, chapter, exportTitle, exportMarked && exportMarked.join(',')]);
+
   return (
     <div className="reader-root" data-typeface={typeface}
          style={{ '--reader-size': `${fontPx}px`, '--pr-reading': typefaceStack, '--pr-measure': `${measureRem}rem` }}>
@@ -2154,6 +2212,12 @@ export default function Reader() {
           onVerse={v => go(book, chapter, v)} />
 
         <div className="rd-bar-right">
+          <div className="rd-edition" role="group" aria-label="Which English">
+            <button type="button" className={`rd-edition-btn ${edition === 'bld' ? 'on' : ''}`} aria-pressed={edition === 'bld'}
+                    onClick={() => chooseEdition('bld')} title="The BLD translation">BLD</button>
+            <button type="button" className={`rd-edition-btn ${edition === 'mirror' ? 'on' : ''}`} aria-pressed={edition === 'mirror'}
+                    onClick={() => chooseEdition('mirror')} title="Common English (KJV and other public-domain English) — a cross-reference, not the BLD translation">≡</button>
+          </div>
           <button className={`rd-bar-btn rd-save-btn ${saveOpen ? 'on' : ''}`} onClick={() => { setSaveOpen(o => !o); setSwitchOpen(false); setAaOpen(false); }}
                   title="Save as PDF or image" aria-label="Save as PDF or image" aria-haspopup="menu" aria-expanded={saveOpen}>⤓</button>
           <button className={`rd-bar-btn ${switchOpen ? 'on' : ''}`} onClick={() => { setSwitchOpen(o => !o); setAaOpen(false); setSaveOpen(false); }}
@@ -2177,30 +2241,46 @@ export default function Reader() {
         {saveOpen && (
           <div className="rd-menu rd-menu-switch" role="menu">
             <div className="rd-menu-head">Save</div>
+            <div className="rd-save-ed" role="group" aria-label="Which text to save">
+              <button type="button" className={`rd-save-ed-btn ${saveEdition_ === 'bld' ? 'on' : ''}`} onClick={() => setSaveEdition_('bld')}>BLD</button>
+              <button type="button" className={`rd-save-ed-btn ${saveEdition_ === 'mirror' ? 'on' : ''}`} onClick={() => setSaveEdition_('mirror')}>≡ Common English</button>
+            </div>
+            <button type="button" className="rd-menu-item" role="menuitem"
+                    onClick={() => { closeAll(); setExportOf({ scope: 'chapter', tab: 'text' }); }}>
+              <span className="rd-menu-item-label">This chapter — text or image</span>
+              <span className="rd-menu-item-hint">Copyable “[1] …” text, or one large picture you can zoom into</span>
+            </button>
+            {markedHere.length > 0 && (
+              <button type="button" className="rd-menu-item" role="menuitem"
+                      onClick={() => { closeAll(); setExportOf({ scope: 'marked', tab: 'text' }); }}>
+                <span className="rd-menu-item-label">Highlighted {markedHere.length === 1 ? 'verse' : 'verses'} — text or image</span>
+                <span className="rd-menu-item-hint">{chapterBookName} {chapter}:{markedHere.length === 1 ? markedHere[0] : `${markedHere[0]}…${markedHere[markedHere.length - 1]}`}</span>
+              </button>
+            )}
             {markedHere.length > 0 && (
               <Link className="rd-menu-item" role="menuitem" onClick={closeAll}
-                    to={printHref(bookToParam(book, idToSlug), chapter, markedHere)}>
+                    to={printHref(bookToParam(book, idToSlug), chapter, markedHere, saveEdition_)}>
                 <span className="rd-menu-item-label">Highlighted {markedHere.length === 1 ? 'verse' : 'verses'} — PDF</span>
                 <span className="rd-menu-item-hint">{chapterBookName} {chapter}:{markedHere.length === 1 ? markedHere[0] : `${markedHere[0]}…${markedHere[markedHere.length - 1]}`}</span>
               </Link>
             )}
-            {script === 'english' && (markedHere.length > 0 ? markedHere.slice(0, 3) : verse != null ? [verse] : []).filter(v => versesByNum[v]?.text).map(v => (
+            {script === 'english' && saveEdition_ === edition && (markedHere.length > 0 ? markedHere.slice(0, 3) : verse != null ? [verse] : []).filter(v => versesByNum[v]?.text).map(v => (
               <button type="button" key={`img-${v}`} className="rd-menu-item" role="menuitem"
                       onClick={() => { closeAll(); setImageVerse(v); }}>
                 <span className="rd-menu-item-label">Image of verse {v}</span>
                 <span className="rd-menu-item-hint">A picture of {chapter}:{v} with the bldbible.com mark</span>
               </button>
             ))}
-            <Link className="rd-menu-item" role="menuitem" onClick={closeAll} to={printHref(bookToParam(book, idToSlug), chapter)}>
+            <Link className="rd-menu-item" role="menuitem" onClick={closeAll} to={printHref(bookToParam(book, idToSlug), chapter, null, saveEdition_)}>
               <span className="rd-menu-item-label">This chapter — PDF</span>
               <span className="rd-menu-item-hint">{chapterBookName} {chapter}</span>
             </Link>
-            <Link className="rd-menu-item" role="menuitem" onClick={closeAll} to={printHref(bookToParam(book, idToSlug))}>
+            <Link className="rd-menu-item" role="menuitem" onClick={closeAll} to={printHref(bookToParam(book, idToSlug), null, null, saveEdition_)}>
               <span className="rd-menu-item-label">The whole book — PDF</span>
               <span className="rd-menu-item-hint">{bookName}</span>
             </Link>
             {markedHere.length === 0 && (
-              <div className="rd-menu-note">Tap verse numbers to highlight verses, then save just those — or make an image of one.</div>
+              <div className="rd-menu-note">Tap verse numbers to highlight verses, then save just those — or make an image of one.{saveEdition_ !== edition ? ' (A one-verse image follows the text you are reading.)' : ''}</div>
             )}
           </div>
         )}
@@ -2313,10 +2393,15 @@ export default function Reader() {
       <VerseImageDialog open={imageVerse != null} onClose={() => setImageVerse(null)}
                         bookName={chapterBookName} chapter={chapter} verse={imageVerse}
                         text={imageVerse != null ? (versesByNum[imageVerse]?.text || '') : ''}
-                        typeface={typeface} glossMode={glossMode}
-                        translated={imageVerse != null && !!(versesByNum[imageVerse]?.verified || versesByNum[imageVerse]?.status === 'done')}
+                        typeface={typeface} glossMode={glossMode} edition={edition}
+                        translated={edition === 'bld' && imageVerse != null && !!(versesByNum[imageVerse]?.verified || versesByNum[imageVerse]?.status === 'done')}
                         theme={theme === 'light' ? 'parchment' : 'night'}
                         shareUrl={imageVerse != null ? `https://www.bldbible.com/${bookToParam(book, idToSlug)}/${chapter}/${imageVerse}` : ''} />
+
+      <PassageExportDialog open={!!exportOf} onClose={closeExport}
+                           title={exportTitle} heading={exportHeading} load={exportLoad}
+                           edition={saveEdition_} glossMode={glossMode} typeface={typeface}
+                           theme={theme === 'light' ? 'parchment' : 'night'} initialTab={exportOf?.tab || 'text'} />
 
       {/* ── reading surface ─────────────────────────────────────────────────── */}
       <main className="rd-scroll" ref={scrollRef} onScroll={handleReaderScroll} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}>
@@ -2334,7 +2419,15 @@ export default function Reader() {
           ) : renderVerseNums.length === 0 ? (
             <div className="rd-state rd-state-untranslated">
               <div className="rd-state-icon">𐤀𐤁</div>
-              {isForeignScript ? (
+              {edition === 'mirror' && !isForeignScript ? (
+                <>
+                  <p className="rd-state-title">{chapterBookName} {chapter} has no common English yet.</p>
+                  <p className="rd-state-sub">{MIRROR_NOTICE}</p>
+                  <div className="rd-state-actions">
+                    <button className="rd-state-btn rd-state-btn-primary" onClick={() => chooseEdition('bld')}>Read the BLD translation</button>
+                  </div>
+                </>
+              ) : isForeignScript ? (
                 <>
                   <p className="rd-state-title">{bookName} has no {srcLabel} source text.</p>
                   <p className="rd-state-sub">
@@ -2395,6 +2488,19 @@ export default function Reader() {
                   <div className="rd-chapter-title" key={`ct-${h.id}`}>{h.title}</div>
                 ))}
               </header>
+              {edition === 'mirror' && !isForeignScript && (
+                <aside className="rd-mirror-note" role="note">
+                  <span className="rd-mirror-tag">≡ {MIRROR_NOTICE_HEAD}</span>
+                  <span className="rd-mirror-text">{MIRROR_NOTICE}</span>
+                  {mirrorSources.length > 0 && (
+                    <span className="rd-mirror-src">English here: {mirrorSources.map(s => s.label).join(' · ')}</span>
+                  )}
+                  {mirrorMissing.length > 0 && (
+                    <span className="rd-mirror-src">No common English yet for verse{mirrorMissing.length === 1 ? '' : 's'} {mirrorMissing.join(', ')}{mirrorMissing.length > 1 ? ' — they are skipped below' : ' — it is skipped below'}.</span>
+                  )}
+                  <button type="button" className="rd-mirror-back" onClick={() => chooseEdition('bld')}>Back to the BLD translation</button>
+                </aside>
+              )}
               {/* superscription — a title, not verse 1. Folds together the
                   BHS-derived Paleo heading (when build-headings.mjs has one)
                   and the verse-0 translation itself (once someone's entered

@@ -25,7 +25,7 @@ const GLOSSES = [
 ];
 const loadPrefs = () => { try { return JSON.parse(localStorage.getItem(PREF_KEY) || '{}') || {}; } catch { return {}; } };
 
-export default function VerseImageDialog({ open, onClose, bookName, chapter, verse, text, typeface, glossMode: glossDefault, theme: themeDefault, shareUrl, translated = false }) {
+export default function VerseImageDialog({ open, onClose, bookName, chapter, verse, text, typeface, glossMode: glossDefault, theme: themeDefault, shareUrl, translated = false, edition = 'bld' }) {
   const canvasRef = useRef(null);
   const saved = useRef(loadPrefs()).current;
   const [size, setSize] = useState(CARD_SIZES.some(s => s.id === saved.size) ? saved.size : 'square');
@@ -62,8 +62,8 @@ export default function VerseImageDialog({ open, onClose, bookName, chapter, ver
       name: `${TRANSLATOR.name} ${TRANSLATOR.surname}`,
       line: [[TRANSLATE_WORD.translit, true], [` (${TRANSLATE_WORD.gloss}) `, false], ['yad', true], [' (hand)', false]],
     } : null;
-    drawVerseCard(canvasRef.current, { bookName, chapter, verse, text, size, theme, family, glossMode, align, credit });
-  }, [open, fontsReady, bookName, chapter, verse, text, size, theme, family, glossMode, align, translated]);
+    drawVerseCard(canvasRef.current, { bookName, chapter, verse, text, size, theme, family, glossMode: edition === 'mirror' ? 'both' : glossMode, align, credit, edition });
+  }, [open, fontsReady, bookName, chapter, verse, text, size, theme, family, glossMode, align, translated, edition]);
 
   useEffect(() => {
     if (!open) return;
@@ -144,7 +144,9 @@ export default function VerseImageDialog({ open, onClose, bookName, chapter, ver
             ))}</div>
           </div>
         </div>
-        <p className="vi-credit-note">{translated
+        <p className="vi-credit-note">{edition === 'mirror'
+          ? <>Common English — marked on the picture as a cross-reference, not the BLD translation.</>
+          : translated
           ? <>Carries your <b>{TRANSLATOR.mark}</b> mark — this verse is marked verified and proofread.</>
           : <>No translator mark — this verse isn't marked “Hebrew (English) verified and proofread” in Translation Studio yet.</>}</p>
         <div className="vi-actions">

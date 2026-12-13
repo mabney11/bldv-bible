@@ -1472,3 +1472,49 @@
 /* item / group / review styles live in components/Precepts.css (shared with VersePage) */
 .rd-precept-more { display: block; margin: 10px 4px 4px; padding: 8px 0; color: var(--pr-faint); font-size: 13px; text-decoration: none; border-top: 1px solid var(--pr-rule, rgba(0,0,0,.08)); }
 .rd-precept-more:hover { color: inherit; }
+
+/* ── BLD | ≡ — which English (fieldy, 2026-12-13): his BLD translation, or the common-English mirror
+   (KJV and other public-domain English) kept beside it as a cross-reference. Sits right after the
+   Book ▾ Ch ▾ : Verse ▾ picker, the ⤓ ⇄ Aa buttons stay at the far right. ── */
+.rd-bar-3 > .rd-bar-right { width: 100%; justify-content: flex-end; align-items: center; }
+.rd-edition {
+  margin-right: auto;
+  display: inline-flex; flex: 0 0 auto;
+  border: 1px solid var(--pr-rule); border-radius: 10px; overflow: hidden;
+  height: 34px;
+}
+.rd-edition-btn {
+  font: 600 13px/1 'BLD Paleo', system-ui, sans-serif; letter-spacing: .06em;
+  padding: 0 12px; min-width: 40px;
+  color: var(--pr-ink-soft); background: transparent; border: 0; cursor: pointer;
+}
+.rd-edition-btn + .rd-edition-btn { border-left: 1px solid var(--pr-rule); font-size: 17px; letter-spacing: 0; }
+.rd-edition-btn:hover { color: var(--pr-ink); background: var(--pr-bg-raise); }
+.rd-edition-btn.on { color: #1a140b; background: var(--pr-accent); }
+@media (max-width: 700px) { .rd-edition { height: 32px; } .rd-edition-btn { padding: 0 9px; min-width: 34px; } }
+
+/* the ⤓ menu's "which text" choice */
+.rd-save-ed { display: flex; margin: 2px 10px 8px; border: 1px solid var(--pr-rule); border-radius: 9px; overflow: hidden; }
+.rd-save-ed-btn { flex: 1; font: 13px/1 'BLD Paleo', system-ui, sans-serif; padding: 8px 6px; color: var(--pr-ink-soft); background: transparent; border: 0; cursor: pointer; }
+.rd-save-ed-btn + .rd-save-ed-btn { border-left: 1px solid var(--pr-rule); }
+.rd-save-ed-btn.on { color: #1a140b; background: var(--pr-accent); font-weight: 600; }
+
+/* the notice on every mirror chapter: not the BLD translation, not maintained by its author */
+.rd-mirror-note {
+  display: flex; flex-direction: column; gap: 6px;
+  max-width: var(--pr-measure, 40rem); margin: 0 auto 1.6em;
+  padding: 12px 14px;
+  border: 1px solid var(--pr-rule); border-left: 3px solid var(--pr-accent); border-radius: 10px;
+  background: color-mix(in srgb, var(--pr-accent) 6%, transparent);
+  font: 14px/1.5 'BLD Paleo', system-ui, sans-serif; color: var(--pr-ink-soft);
+}
+.rd-mirror-tag { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--pr-accent); }
+.rd-mirror-src { font-size: 12.5px; color: var(--pr-faint); }
+.rd-mirror-back {
+  align-self: flex-start; margin-top: 2px;
+  font: 13px/1 'BLD Paleo', system-ui, sans-serif; padding: 7px 11px; border-radius: 8px;
+  color: var(--pr-ink); background: transparent; border: 1px solid var(--pr-rule); cursor: pointer;
+}
+.rd-mirror-back:hover { border-color: var(--pr-accent); color: var(--pr-accent); }
+.pp-mirror-note { margin-bottom: 2em; }
+@media print { .pp-mirror-note .rd-mirror-back { display: none; } }

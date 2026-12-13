@@ -3,13 +3,16 @@
 // One verse → goes straight there. A chapter / a book name → opens it. Anything else → a results panel under the box:
 // the verses with their reading text (the searched word lit), each opening that verse.
 // Server: GET /api/reader/search (server.js), verse numbers are the site's.
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { apiReaderSearch } from '../lib/api.js';
 import { chapterName } from '../lib/bookName.js';
 import NovelText from './NovelText.jsx';
 import './PassageSearch.css';
 import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
+// the verses found, as "[1] …" text or one picture, BLD or common English (fieldy, 2026-12-13)
+import PassageExportDialog from './PassageExportDialog.jsx';
+import { refSections, readEdition } from '../lib/edition.js';
 
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -28,6 +31,21 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
   const [mobileOpen, setMobileOpen] = useState(false);
   const rootRef = useRef(null);
   const inputRef = useRef(null);
+  const [exportRefs, setExportRefs] = useState(null);   // the results handed to the text / image dialog
+  const exportLoad = useCallback(ed => {
+    const names = new Map((exportRefs || []).map(v => [v.book_id, chapterName(v.book_name)]));
+    return refSections(exportRefs || [], ed, id => names.get(id) || '');
+  }, [exportRefs]);
+  const exportTitle = (() => {
+    const r = exportRefs || [];
+    if (!r.length) return '';
+    const first = `${chapterName(r[0].book_name)} ${r[0].chapter}:${r[0].verse}`;
+    return r.length === 1 ? first : `${first} and ${r.length - 1} more`;
+  })();
+  const exportBtn = list => (list?.length ? (
+    <button type="button" className="ps-export" onClick={() => { setExportRefs(list.slice()); setOpen(false); setMobileOpen(false); }}
+            title="Copy these verses as text, or save them as one picture">Text / image</button>
+  ) : null);
 
   useEffect(() => {
     if (!open && !mobileOpen) return;
@@ -103,6 +121,7 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
             <>
               <div className="ps-head">
                 <span>{res.results.length ? `${res.results.length} verse${res.results.length === 1 ? '' : 's'}` : 'No verses found'}</span>
+                {exportBtn(res.results)}
                 <button type="button" className="ps-x x-close-btn" onClick={close} aria-label="Close"><CloseLabel /></button>
               </div>
               {res.chapters?.map(c => (
@@ -129,6 +148,7 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
             <>
               <div className="ps-head">
                 <span>{res.total ? `${res.total.toLocaleString()} verse${res.total === 1 ? '' : 's'} with “${res.q}”` : `No verse has “${res.q}”`}</span>
+                {exportBtn(res.results)}
                 <button type="button" className="ps-x x-close-btn" onClick={close} aria-label="Close"><CloseLabel /></button>
               </div>
               {res.books?.length > 1 && (
@@ -152,6 +172,8 @@ export default function PassageSearch({ goVerse, goChapter, verseHref, chapterHr
           )}
         </div>
       )}
+      <PassageExportDialog open={!!exportRefs} onClose={() => setExportRefs(null)} rootTokens
+                           title={exportTitle} heading={null} load={exportLoad} edition={readEdition()} />
     </div>
   );
 }

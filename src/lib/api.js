@@ -129,6 +129,12 @@ export const apiPreceptReview = (from, to, status, note = '') => jsonFetch('/api
 });
 export const apiTransBookText = async (book) =>
   jsonFetch(`/api/translate/book?book=${book}`).catch(() => ({ book_id: book, chapters: [] }));
+// The common-English mirror (KJV where it lines up, else the public-domain English a book was loaded
+// with) — a cross-reference beside the BLD text, not part of it (server: /api/mirror/*, 2026-12-13).
+export const apiMirrorChapter = async (book, ch) =>
+  jsonFetch(`/api/mirror/chapter?book=${book}&chapter=${ch}`).catch(() => ({ verses: [], sources: [] }));
+export const apiMirrorBook = async (book) =>
+  jsonFetch(`/api/mirror/book?book=${book}`).catch(() => ({ book_id: book, chapters: [], sources: [] }));
 // Named sections spanning a chapter range within one book (e.g. Book of
 // Melchizedek's 3 originally-separate parts) — empty array for a book with none,
 // which is the normal case; this is an opt-in per-book feature.

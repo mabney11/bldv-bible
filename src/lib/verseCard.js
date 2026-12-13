@@ -77,7 +77,7 @@ function toWords(runs) {
     const parts = r.text.split(/( )/);
     for (const p of parts) {
       if (p === ' ') { if (cur.length) { words.push(cur); cur = []; } continue; }
-      if (p) cur.push({ text: p, root: r.root, paleo: r.paleo });
+      if (p) cur.push({ text: p.replace(/\u2060/g, ''), root: r.root, paleo: r.paleo });
     }
   }
   if (cur.length) words.push(cur);
@@ -188,6 +188,13 @@ export function drawVerseCard(canvas, o) {
   ctx.fillText(`${o.chapter}:${o.verse}`, x0, y);
   const refW = ctx.measureText(`${o.chapter}:${o.verse}`).width;
   ctx.textAlign = 'left';
+  if (o.edition === 'mirror') {   // the common-English mirror is marked as a cross-reference (2026-12-13)
+    const mp = Math.round(26 * unit);
+    ctx.fillStyle = th.faint;
+    ctx.font = `700 ${mp}px ${family}`;
+    y += Math.round(mp * 1.9);
+    spaced(ctx, 'COMMON ENGLISH · CROSS-REFERENCE', x0, y, mp * 0.2, center ? 'center' : 'left');
+  }
   const headBottom = y + Math.round(44 * unit);
   const headW = Math.max(bookW, refW);
   const headRight = center ? W / 2 + headW / 2 : padX + headW;

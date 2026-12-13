@@ -89,3 +89,11 @@
   .ps-mobile-open .ps-input { font-size: 16px; }
   .ps-panel { position: absolute; left: 10px; right: 10px; width: auto; top: calc(100% + 56px); }
 }
+/* "Text / image" — the verses found, copied as "[1] …" text or saved as one picture (2026-12-13) */
+.ps-export {
+  margin-left: auto; margin-right: 8px;
+  font: 12px/1 'BLD Paleo', system-ui, sans-serif; padding: 6px 9px; border-radius: 8px;
+  color: var(--pr-accent, #d7a54c); background: transparent;
+  border: 1px solid color-mix(in srgb, var(--pr-accent, #d7a54c) 45%, transparent); cursor: pointer;
+}
+.ps-export:hover { background: color-mix(in srgb, var(--pr-accent, #d7a54c) 12%, transparent); }

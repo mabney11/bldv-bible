@@ -61,6 +61,40 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## BLD | ≡ — THE COMMON-ENGLISH MIRROR; CHAPTER TEXT + IMAGE EXPORTS (2026-12-13)
+fieldy: "toggle between my authentic and ongoing bld translations on the left side, and on the right, just one option that has the
+equivalent english verses and generated english (kjv-ish) translation" / "marked that this is not maintained or translated by the author
+... only available as a cross reference" / exports in either text / "a chapter as an image ... Ezekiel 23 ... possible to be read even if
+the reader must zoom in" / "raw copyable text that uses [1] verse numbers ... any chapter or verse or collection of verses".
+- **Data:** `python scripts/build-english-mirror.py [server]` writes tables `mirror` (canon_id, chapter, verse, text, source) +
+  `mirror_sources` INTO server/versions.db (build-compare-versions.py drops only its own tables — re-run the mirror after it). Site
+  numbering. Per verse: KJV 1769 (+Apocrypha) for books 1-66; an Apocrypha chapter only when its loaded English shares words with the KJV
+  verse (>=70% of verses); Letter of Jeremiah = KJV Baruch 6; else corpus.db ENG text_src cleaned back to English ("translit (English)"
+  pairs unwrapped — every short pair in a book with >=1 pair per 3 verses —, transliterated names reversed through name-map-expanded.json
+  with the KJV's spelling, older joined compounds "Achaab" too, term pins reversed); else lexicon/english-mirror-fill.json
+  ({"verses": {"b:c:v": text}}, source 'claude'); else a gap, listed in server/english-mirror-gaps.txt.
+  **2026-12-13, same day (fieldy: "yes, please do"):** all 1,201 gap verses written into english-mirror-fill.json by Claude from each
+  verse's own Hebrew, KJV style (thee/thou, "the LORD" for the divine name); fragmentary Hebrew lines (2 Enoch, 2 Esdras 7, T. Job,
+  Assumption of Moses) are translated as the fragments they are, and duplicated Hebrew verses (2 Esdras 7:90/91, 107/108 …) repeat their
+  English. Rebuilt: 71,629 verses, 0 gaps. A new Hebrew-only verse -> add it to the fill file and re-run the bake.
+  Measured: 70,428 verses (KJV 36,736 · loaded PD 18,932 · Whiston 12,422 · AI Ge'ez 1,389 · WEB 949), 1,201 gaps (Jubilees 453,
+  2 Enoch 256, 2 Macc 105, Sirach 81, 2 Esdras 70, Judith 48, 1 Macc 40, T. Job 37, Assumption of Moses 33, Psalm 154 20, Ps Sol 17,
+  Susanna 12, Psalm 151 10 …) — the Hebrew-only verses. Residue ~700 old spellings (Corah, Phraates …) and ~1k real or leftover
+  parentheticals in Josephus.
+- **Server:** GET /api/mirror/chapter?book&chapter -> {verses, missing (site verses with no mirror row), sources}; /api/mirror/book.
+  noindex, cache 3600, read only. Deploy: `DB=versions.db bash scripts/sync-corpus-to-prod.sh mirror` + deploy (server.js).
+- **Reader:** `BLD | ≡` after the picker (src/lib/edition.js: readEdition/saveEdition, localStorage reader-edition, ?ed=mirror — ignored
+  by the canonical). ≡ = English script; Hebrew/Ge'ez read the BLD side. Every mirror chapter shows the notice (MIRROR_NOTICE), the
+  sources used, and the verse numbers with no common English. Mirror text goes through `mirrorSafe` (a U+2060 before " (") so a real
+  English aside never reads as a "root (gloss)" pair; stripJoiners for text output.
+- **Exports:** ⤓ menu has a BLD / ≡ choice for everything; /print?…&ed=mirror (runhead + notice); verse image draws "COMMON ENGLISH ·
+  CROSS-REFERENCE" (no 𐤌 mark). New components/PassageExportDialog.jsx: plain text "[n] …" (Copy / .txt; Both / Hebrew only / English
+  only) or one big PNG (lib/chapterCard.js: Tall / Page / Poster columns, Night / Parchment / White, Standard / Sharp / Sharpest = 1 /
+  1.5 / 2x; capped at 32,000 px a side / 120 Mpx). Opened from the ⤓ menu (this chapter, highlighted verses) and the search panel's
+  "Text / image" (any set of references or found verses; dialog portals to <body>). Ezekiel 23 BLD, Page, Sharp = 5115 x 9464 px.
+- Tested: mirror bake on fieldy's DBs, the routes in a harness on the real versions.db, plainText in node, chapterCard + the Reader /
+  /print / search dialog in Chromium against a mock API (esbuild bundle). NOT run on his server; vite build not run (rollup binary).
+
 ## MODIFICATION LABELS COME FROM THE TAGS — grammar-labels.cjs (2026-12-12)
 fieldy (Ezek 23:45 𐤄𐤌𐤄 "they" showed 𐤄 [Hers · feminine]): "I need all modifications to be correct otherwise how can I look at is as
 a source of truth" / "all labels need to be double checked" / "yes lets fix the labels -- i see my earlier mistake". SUPERSEDES the

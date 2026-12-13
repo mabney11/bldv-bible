@@ -21,7 +21,8 @@
 import { chapterName } from '../lib/bookName.js';
 import { useState, useEffect, useMemo, Fragment } from 'react';
 import { Link, useSearchParams, useNavigate } from 'react-router-dom';
-import { apiBookOrder, apiTransBookText, apiHeadings } from '../lib/api.js';
+import { apiBookOrder, apiTransBookText, apiHeadings, apiMirrorBook } from '../lib/api.js';
+import { mirrorSafe, MIRROR_NOTICE, MIRROR_NOTICE_HEAD } from '../lib/edition.js';
 import { buildBookSlugs, resolveBookParam, bookToParam } from '../lib/bookSlug.js';
 import { TYPEFACES } from '../lib/typefaces.js';
 import { parseVerseList, readerPrefs } from '../lib/readerExport.js';
@@ -146,7 +147,11 @@ function loadPrefs() {
 
 export default function PrintView() {
   usePaleoMode();
-  const [sp] = useSearchParams();
+  const [sp, setSp] = useSearchParams();
+  // ?ed=mirror: the common-English mirror instead of the BLD text (fieldy, 2026-12-13)
+  const edition = sp.get('ed') === 'mirror' ? 'mirror' : 'bld';
+  const setEdition = ed => setSp(prev => { const p = new URLSearchParams(prev); if (ed === 'mirror') p.set('ed', 'mirror'); else p.delete('ed'); return p; }, { replace: true });
+  const [sources, setSources] = useState([]);
   const navigate = useNavigate();
   const reader = useMemo(() => readerPrefs(), []);
   const saved = useMemo(() => loadPrefs(), []);
@@ -194,11 +199,13 @@ export default function PrintView() {
     if (!book) return;
     let live = true;
     setData(null); setFailed(false);
-    apiTransBookText(book)
+    (edition === 'mirror' ? apiMirrorBook(book) : apiTransBookText(book))
       .then(d => {
         if (!live) return;
+        setSources(d?.sources || []);
         const chapters = (d?.chapters || []).slice().sort((a, b) => a.chapter - b.chapter)
-          .map(c => ({ chapter: c.chapter, verses: (c.verses || []).slice().sort((a, b) => a.verse - b.verse) }));
+          .map(c => ({ chapter: c.chapter, verses: (c.verses || []).slice().sort((a, b) => a.verse - b.verse)
+            .map(v => (edition === 'mirror' ? { ...v, text: mirrorSafe(v.text) } : v)) }));
         setData({ chapters });
         if (!chapters.length) setFailed(true);
       })
@@ -206,7 +213,7 @@ export default function PrintView() {
     apiHeadings(book).then(h => { if (live) setHeadingsList(h || []); }).catch(() => {});
     fetch('/headings.json').then(r => (r.ok ? r.json() : {})).then(j => { if (live) setPsHeads(j || {}); }).catch(() => {});
     return () => { live = false; };
-  }, [book]);
+  }, [book, edition]);
 
   const scan = useMemo(() => (data ? buildQuoteScan(data.chapters) : null), [data]);
   const shown = useMemo(() => {
@@ -224,9 +231,9 @@ export default function PrintView() {
   // The PDF's file name comes from the document title in every browser.
   useEffect(() => {
     const prev = document.title;
-    document.title = `${titleRef} — BLD Bible`;
+    document.title = `${titleRef} — ${edition === 'mirror' ? 'Common English (cross-reference)' : 'BLD Bible'}`;
     return () => { document.title = prev; };
-  }, [titleRef]);
+  }, [titleRef, edition]);
 
   // Paper colour reaches the edge of every printed sheet: html/body take it too.
   useEffect(() => {
@@ -363,6 +370,10 @@ export default function PrintView() {
           <span className="pp-tb-ref">{titleRef}</span>
           <span className="pp-tb-hint">{scope === 'book' ? 'Whole book' : scope === 'chapter' ? 'Chapter' : single ? 'Verse' : 'Selected verses'} · PDF</span>
         </div>
+        <div className="pp-tb-group" aria-label="Text">
+          <button className={`pp-chip ${edition === 'bld' ? 'on' : ''}`} onClick={() => setEdition('bld')}>BLD</button>
+          <button className={`pp-chip ${edition === 'mirror' ? 'on' : ''}`} onClick={() => setEdition('mirror')} title="KJV and other public-domain English — a cross-reference">≡ Common English</button>
+        </div>
         <div className="pp-tb-group" aria-label="Paper">
           {PAPERS.map(p => (
             <button key={p.id} className={`pp-chip ${paper === p.id ? 'on' : ''}`} onClick={() => setPaper(p.id)} title={p.note || ''}>{p.label}</button>
@@ -376,17 +387,17 @@ export default function PrintView() {
         <select className="pp-select" value={typeface} onChange={e => setTypeface(e.target.value)} aria-label="Typeface">
           {TYPEFACES.map(f => <option key={f.id} value={f.id}>{f.label}</option>)}
         </select>
-        <div className="pp-tb-group" aria-label="Glosses">
+        {edition === 'bld' && <div className="pp-tb-group" aria-label="Glosses">
           {GLOSSES.map(g => (
             <button key={g.id} className={`pp-chip ${glossMode === g.id ? 'on' : ''}`} onClick={() => setGlossMode(g.id)}>{g.label}</button>
           ))}
-        </div>
+        </div>}
         <button className="pp-save" disabled={!ready} onClick={() => window.print()}>Save as PDF</button>
         <p className="pp-tb-note">In the print window, choose <b>Save as PDF</b> as the destination. Turn off “Headers and footers” for a clean page.</p>
       </div>
 
       <table className="pp-sheet">
-        <thead><tr><td><div className="pp-runhead"><span>{runHead}</span><span>BLD Bible</span></div></td></tr></thead>
+        <thead><tr><td><div className="pp-runhead"><span>{runHead}</span><span>{edition === 'mirror' ? 'Common English · cross-reference' : 'BLD Bible'}</span></div></td></tr></thead>
         <tfoot><tr><td><div className="pp-runfoot">BLDBIBLE.COM</div></td></tr></tfoot>
         <tbody><tr><td>
           <article className="pp-page" data-scope={scope} style={{ fontSize: 'var(--pp-size)' }}>
@@ -396,17 +407,28 @@ export default function PrintView() {
               <div className="rd-state">That book isn't recognized. <Link to="/bible">Open the reader</Link></div>
             ) : failed || !shown.length ? (
               <div className="rd-state">{titleRef} has no English text yet.</div>
-            ) : single ? renderSingleVerse() : (
+            ) : (
+              <>
+              {edition === 'mirror' && (
+                <aside className="rd-mirror-note pp-mirror-note" role="note">
+                  <span className="rd-mirror-tag">≡ {MIRROR_NOTICE_HEAD}</span>
+                  <span className="rd-mirror-text">{MIRROR_NOTICE}</span>
+                  {sources.length > 0 && <span className="rd-mirror-src">English here: {sources.map(x => x.label).join(' · ')}</span>}
+                </aside>
+              )}
+              {single ? renderSingleVerse() : (
               <>
                 {scope === 'book' && (
                   <div className="pp-title-page">
-                    <div className="pp-title-mark">BLD Bible</div>
+                    <div className="pp-title-mark">{edition === 'mirror' ? 'Common English · cross-reference' : 'BLD Bible'}</div>
                     <h1 className="pp-title-book">{bookName}</h1>
                     <div className="pp-title-rule" />
                     <div className="pp-title-site">BLDBIBLE.COM</div>
                   </div>
                 )}
                 {shown.map(ch => renderChapter(ch, { showHead: true }))}
+              </>
+            )}
               </>
             )}
           </article>

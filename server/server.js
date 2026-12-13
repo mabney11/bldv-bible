@@ -13645,6 +13645,63 @@ app.get('/api/versions', production.cache(3600), (req, res) => {
     sendCompareVersions(req, res);
 });
 
+// ── THE COMMON-ENGLISH MIRROR (2026-12-13) ───────────────────────────────────────────
+// fieldy: "on the right, just one option that has the equivalent english verses and generated
+// english (kjv-ish) translation ... only available as a cross reference". Baked offline by
+// scripts/build-english-mirror.py into versions.db (tables mirror + mirror_sources): KJV 1769 where
+// it lines up, else the public-domain English the book was loaded with, cleaned. Keyed by the SITE's
+// (canon_id, chapter, verse). Read by the Reader's "≡" side, /print?ed=mirror and the exports.
+// Not in the prerender, sitemap or search (noindex). Nothing is converted here — it is read as stored.
+let _mirrorStmts = null, _mirrorFor = null;
+function mirrorStmts() {
+    const db = versionsDb();
+    if (!db) return null;
+    if (_mirrorFor === db) return _mirrorStmts;
+    _mirrorFor = db; _mirrorStmts = null;
+    try {
+        _mirrorStmts = {
+            chapter: db.prepare(`SELECT verse, text, source FROM mirror WHERE canon_id=? AND chapter=? ORDER BY verse`),
+            book: db.prepare(`SELECT chapter, verse, text, source FROM mirror WHERE canon_id=? ORDER BY chapter, verse`),
+            sources: db.prepare(`SELECT id, label, note FROM mirror_sources`),
+        };
+    } catch (e) { console.warn('[mirror] versions.db has no mirror table (scripts/build-english-mirror.py):', e.message); }
+    return _mirrorStmts;
+}
+function mirrorSourcesUsed(rows) {
+    const used = new Set(rows.map(r => r.source));
+    return _mirrorStmts.sources.all().filter(s => used.has(s.id));
+}
+app.get('/api/mirror/chapter', production.cache(3600), (req, res) => {
+    res.setHeader('X-Robots-Tag', 'noindex');
+    const book = +req.query.book, chapter = +req.query.chapter;
+    if (!(book > 0 && chapter >= 0)) return res.status(400).json({ error: 'book, chapter required' });
+    const st = mirrorStmts();
+    if (!st) return res.status(503).json({ error: 'mirror not built (scripts/build-english-mirror.py)', verses: [] });
+    const rows = st.chapter.all(book, chapter);
+    // the site's verses of this chapter the mirror has no English for (the reader marks the gap)
+    let missing = [];
+    try {
+        const have = new Set(rows.map(r => r.verse));
+        missing = translationDb.stmts.chapterProgress.all(book, chapter).map(r => r.verse)
+            .filter(v => v > 0 && !have.has(v)).sort((a, b) => a - b);
+    } catch { /* translation.db unavailable: no gap list */ }
+    res.json({ book_id: book, chapter, verses: rows, missing, sources: mirrorSourcesUsed(rows) });
+});
+app.get('/api/mirror/book', production.cache(3600), (req, res) => {
+    res.setHeader('X-Robots-Tag', 'noindex');
+    const book = +req.query.book;
+    if (!(book > 0)) return res.status(400).json({ error: 'book required' });
+    const st = mirrorStmts();
+    if (!st) return res.status(503).json({ error: 'mirror not built (scripts/build-english-mirror.py)', chapters: [] });
+    const rows = st.book.all(book);
+    const byCh = new Map();
+    for (const r of rows) {
+        if (!byCh.has(r.chapter)) byCh.set(r.chapter, []);
+        byCh.get(r.chapter).push({ verse: r.verse, text: r.text, source: r.source });
+    }
+    res.json({ book_id: book, chapters: [...byCh].map(([chapter, verses]) => ({ chapter, verses })), sources: mirrorSourcesUsed(rows) });
+});
+
 // PUT /api/translate/verse
 // ── PRECEPTS — "precept upon precept" (Isaiah 28:10): where else in the corpus
 // does this verse's wording appear? ────────────────────────────────────────────

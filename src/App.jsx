@@ -200,7 +200,7 @@ const IGNORED_PARAM_PREFIXES = ['utm_'];
 // ~31,000 /bible verse pages. Ignoring it here keeps the hydrated canonical
 // identical to prerender.js's, the same class of fix 'verse' already got for
 // VERSE_AGNOSTIC_ROUTES below.
-const IGNORED_PARAMS = new Set(['fbclid', 'gclid', 'gbraid', 'wbraid', 'igshid', 'ig_mid', 'mc_cid', 'mc_eid', 'ref', 'script']);
+const IGNORED_PARAMS = new Set(['fbclid', 'gclid', 'gbraid', 'wbraid', 'igshid', 'ig_mid', 'mc_cid', 'mc_eid', 'ref', 'script', 'ed']);
 function RootDispatcher() {
   const [sp] = useSearchParams();
   const meaningfulKeys = [...sp.keys()].filter(
