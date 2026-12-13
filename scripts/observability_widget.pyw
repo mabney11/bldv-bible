@@ -109,6 +109,7 @@ ICON_PATH = os.path.join(SCRIPT_DIR, 'paleo-studio.ico')
 ACTIONS_LOG = os.path.join(USERPROFILE, 'paleo-widget-actions.log')
 DEPLOY_LOG = os.path.join(USERPROFILE, 'deploy.log')
 REBAKE_LOG = os.path.join(USERPROFILE, 'rebake.log')
+VERSIONS_LOG = os.path.join(USERPROFILE, 'versions-push.log')
 BOX_LOG = os.path.join(USERPROFILE, 'box.log')
 BOX_HISTORY = os.path.join(USERPROFILE, '.paleo-box-history')
 
@@ -395,6 +396,11 @@ def main():
     deploy_btn = make_button(actions_grid, "Deploy",
         "Swap prod's live containers to the latest deployed CODE (not the databases -- that's Rebake). "
         "Zero downtime. Click again to confirm. Dot: orange blinking = running, green = done, red = failed.")
+    versions_btn = make_button(actions_grid, "Versions",
+        "Push your local server/versions.db (the other English versions + the reader's common-English mirror) "
+        "to prod: DB=versions.db bash scripts/sync-corpus-to-prod.sh mirror. Backs up prod's copy, checks the size, "
+        "swaps it in; the site reads it on the next request. Run scripts/build-english-mirror.py first after "
+        "changing the mirror. Click again to confirm.")
     logs_btn = make_button(actions_grid, "Logs",
         "Open the folder holding every log these actions and the background watchers write to")
     restart_btn = make_button(actions_grid, "Restart",
@@ -402,7 +408,7 @@ def main():
         "every ~20s and feeds this widget")
 
     buttons_in_order = [pull_btn, push_btn, lex_btn, stu_btn, catchup_btn,
-                         locks_btn, rebake_btn, deploy_btn, logs_btn, restart_btn]
+                         locks_btn, rebake_btn, deploy_btn, versions_btn, logs_btn, restart_btn]
     for i, b in enumerate(buttons_in_order):
         r, c = divmod(i, 3)
         b.grid(row=r, column=c, sticky='ew', padx=3, pady=3)
@@ -951,6 +957,10 @@ def main():
 
     make_armed_action(deploy_btn, "Deploy", DEPLOY_LOG, "Deploy", deploy_command, "Deploying...")
     make_armed_action(rebake_btn, "Rebake", REBAKE_LOG, "Rebake", rebake_command, "Rebaking...")
+    # Versions (fieldy, 2026-12-13): push versions.db (other English versions + the common-English mirror).
+    # Runs HERE, not on the box: it uploads this machine's file (the ON THE BOX field cannot see it).
+    make_armed_action(versions_btn, "Versions", VERSIONS_LOG, "Push versions.db",
+                      lambda target: "DB=versions.db bash scripts/sync-corpus-to-prod.sh mirror", "Pushing...")
 
     # ── ON THE BOX wiring ──────────────────────────────────────────────
     BOX_PREAMBLE = r"""cd @RREPO@ || { echo "no checkout at @RREPO@"; exit 1; }
