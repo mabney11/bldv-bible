@@ -1,4 +1,4 @@
-SOURCES gate 2026-12-13T00:50:25.778Z — PASS
+SOURCES gate 2026-12-13T22:20:05.833Z — PASS
 
 book	judgeable	weak% now	weak% baseline
 40	9252	9.0	9.0

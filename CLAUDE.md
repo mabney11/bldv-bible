@@ -61,6 +61,12 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## THE TOP BAR ON PHONES IS TWO ROWS (2026-12-13)
+fieldy: "i love the way the bar looks and works on desktop but mobile must be reimagined" (BLD|≡ under Chapter, ⤓ under Verse).
+Reader.css, end of file, `@media (max-width: 860px)` on .rd-bar-3 (Reader + Detailed Verse): row 1 = home + search ⌕ left, buttons
+right; row 2 = Book ▾ (takes the rest) Chapter ▾ : Verse ▾ full width. Picker panels pinned at 112px under the bar on phones; Chapter/
+Verse grids open leftward at 561-860px. Desktop (>860px) unchanged. Checked in Chromium on a static mock at 390/700/1270 px.
+
 ## BLD | ≡ — THE COMMON-ENGLISH MIRROR; CHAPTER TEXT + IMAGE EXPORTS (2026-12-13)
 fieldy: "toggle between my authentic and ongoing bld translations on the left side, and on the right, just one option that has the
 equivalent english verses and generated english (kjv-ish) translation" / "marked that this is not maintained or translated by the author

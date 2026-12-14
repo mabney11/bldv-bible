@@ -1518,3 +1518,46 @@
 .rd-mirror-back:hover { border-color: var(--pr-accent); color: var(--pr-accent); }
 .pp-mirror-note { margin-bottom: 2em; }
 @media print { .pp-mirror-note .rd-mirror-back { display: none; } }
+
+/* ── Phones / narrow windows: TWO ROWS (fieldy, 2026-12-13: "mobile must be reimagined" — the three-column bar
+   pushed BLD|≡ and ⤓ under Chapter / Verse). Row 1: home + search on the left, buttons on the right.
+   Row 2: Book ▾ Chapter ▾ : Verse ▾ across the whole width, the book taking the room left over.
+   Desktop (wider than 860px) keeps the centred one-row bar. Used by Reader and Detailed Verse. ── */
+@media (max-width: 860px) {
+  .rd-bar.rd-bar-3 {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "left right" "pick pick";
+    column-gap: 8px; row-gap: 8px;
+    padding-bottom: 10px;
+  }
+  .rd-bar-3 > .rd-bar-left  { grid-area: left; width: auto; gap: 4px; }
+  .rd-bar-3 > .rd-bar-right { grid-area: right; width: auto; min-width: 0; justify-self: end; gap: 4px; }
+  .rd-bar-3 > .pp-root, .rd-bar-3 > .rd-ref { grid-area: pick; justify-self: stretch; width: 100%; }
+  .rd-bar-3 .rd-edition { margin-right: 6px; }
+
+  /* the picker: one even row of buttons, the book name gets what's left */
+  .rd-bar-3 .pp-root { justify-content: stretch; gap: 6px; }
+  .rd-bar-3 .pp-slot-book { flex: 1 1 auto; }
+  .rd-bar-3 .pp-slot-book .pp-btn { width: 100%; justify-content: space-between; }
+  .rd-bar-3 .pp-slot:not(.pp-slot-book) .pp-btn { min-width: 58px; justify-content: center; }
+  .rd-bar-3 .pp-btn { height: 40px; }
+
+  /* menus open under the taller bar; leave them room to scroll */
+  .rd-bar-3 .rd-menu {
+    max-height: calc(100vh - 160px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    max-height: calc(100dvh - 160px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+  }
+}
+@media (max-width: 560px) {
+  /* the picker's panels are pinned under the bar on phones — the bar is two rows now */
+  .rd-bar-3 .pp-panel, .rd-bar-3 .pp-slot-book .pp-panel {
+    top: calc(env(safe-area-inset-top, 0px) + 112px);
+    max-height: calc(100dvh - 124px - env(safe-area-inset-top, 0px));
+  }
+  .rd-bar-3 .rd-menu { left: 10px; right: 10px; min-width: 0; }
+  .rd-bar.rd-bar-3 { padding-left: 10px; padding-right: 10px; }
+}
+@media (min-width: 561px) and (max-width: 860px) {
+  /* Chapter / Verse sit at the right edge now: open their grids leftward so they stay on screen */
+  .rd-bar-3 .pp-slot:not(.pp-slot-book) .pp-panel { left: auto; right: 0; transform: none; animation-name: pp-pop-l; }
+}
