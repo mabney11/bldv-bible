@@ -4908,8 +4908,59 @@ headings.json and copied assets to the archive on every refresh). Measured with 
 (was >= 40 s + entrypoint). refresh-lexicon-glosses.mjs exits 75 when a gloss file is not valid JSON (read as {} it would have
 put the whole corpus back to placeholders); the watcher retries on the next poll instead of marking a failure.
 
-## PALEO BOOK VERSE NUMBERS NEAR GLYPH SIZE (2026-12-14)
-fieldy (IngramSpark eproof): "verse numbers to be bigger for easy navigation. About the same size or slightly smaller than the paleo".
-export-corpus-books.py paleo_tokens: verse number = Paleo glyph size x PALEO_VNUM (0.95; `--paleo-verse-scale`), was body x 0.62 (about half
-the glyph height). Alegreya digits ~0.59 em vs BLD Paleo glyphs 0.72 em, so 0.95 sits just under the glyphs. Gap before it 0.4x glyph size.
-Transliteration book unchanged. Re-export the Paleo volumes (and redo the covers: page counts / spine may move); the admin dashboard needs a deploy.
+
+## PRINT BOOKS: FRONT MATTER LIKE THE COVERS, GUIDE SHEET, RUNNING HEADS (2026-12-14)
+fieldy (eProof of Paleo Vol I): "the inside title needs to be what my cover is" / "a sheet with my transliteration guide for the
+paleo, transliterations, and lexicon" / "table of contents look more bible-like" / "remove all chinks and make my books as
+professional as possible". Verse number size NOT changed for the first edition (fieldy).
+- export-corpus-books.py front matter: i half-title, ii blank, iii title page = the cover's wording (BLOODLINE / DESCENDANT /
+  BIBLE, "(Paleo)" / "(Transliterations)" / "(Lexicon)", rule with 𐤀𐤕, author in Paleo 𐤌𐤀𐤓𐤑 𐤀𐤋𐤇𐤆𐤉𐤍𐤃𐤓 𐤉𐤄𐤅𐤁𐤍 + name, range +
+  VOLUME I, imprint "Bloodline Descendant · bldbible.com"), iv copyright (ISBN, publisher, first edition 2026; no export date),
+  v contents (Book / Chapters / Page with dot leaders, two columns past 30 books, shrunk to stay on one page; "The Volumes"
+  list; lexicon = the 22 letters), then the guide sheet on a recto + its verso (alphabet table from TRANSLIT_DATA / CHAR_MAP,
+  capitals at part boundaries, dash vs hyphen, colour key from morphColors.css, and per book "Reading this book" / "Reading
+  an entry"; Paleo marks ׃ ־ ׀). Text opens on page 1, a recto. Half-title/title/copyright carry no folio.
+- Edition data in the script: ISBN by (kind, first canon id), VOLUME_RANGE, AUTHOR / AUTHOR_PALEO / PUBLISHER — from
+  books/ingramspark-covers/_ingramspark-metadata.md. Preset 'ingram4' = 1,11,136,217 (the registered set) is now the --print
+  default. A split with no registered ISBN logs a warning and prints no ISBN line.
+- Interior: running head = book + the chapters on the page ("Genesis 2–3"), none on a book's opening page; transliteration
+  set ragged-right (justified lines opened wide gaps); a word ending in a maqaf and the next word print as one unit, no space
+  (both books); doubled trailing punctuation cleaned in print only (",," ".," ",:" "?”,") — the reading text is unchanged.
+- ingram_finish: an unused unembedded font is dropped only when no page sharing that font dictionary uses it (pages shared
+  one dictionary; dropping per page left pages naming a missing font).
+Tested in the cloud on a sample of the real verse lines (Genesis 1-4, Exodus 1-2, 2 Samuel 1-3, Psalms 21-25), colour and
+black ink, letter and 6x9, and a mock lexicon: all fonts embedded, no missing fonts. NOT run on the full corpus. Front matter
+is now 8 pages (was 2): page counts and spine widths change — remake the covers from the new interiors.
+
+## TWO-WORD NAMES OF ONE STRONG'S ARE ONE WORD IN THE READING TEXT, WHATEVER THEIR TAG (2026-12-14)
+fieldy (Judges 6:11 "Abay (𐤀𐤁𐤉𐤄𐤏𐤆𐤓𐤉) Haizaray (𐤄𐤏𐤆𐤓𐤉)"): "I dont want any english glosses treated as two or more words when
+there is only one strongs number for it. They should be combined by dash and correctly glossed".
+- modform-lib mechanicalPairs sameName: adjacent words of one Strong's number on the compound list
+  (lexicon/compound-hyphenation.json, live entries) are one unit whether or not either is tagged nmpr — אבי העזרי H33
+  "Abiezrite" is adjv (gentilic) and stayed two words. Repetitions of one number not on the list stay apart (H4191 "dying
+  you shall die", H6944 "holy of holies", H894 "Babylon … to Babylon", H505 "thousand thousands").
+- compound list +5 names the Hebrew writes as two words and the list lacked: H6307 Padan-Aram, H1120 Bamawath-Bail,
+  H6005 Imanaw-Al (Isaiah 7:14 / 8:8; the joined "Imanawaal" elsewhere is now hyphenated by fix-name-forms — undo with
+  hyphenate-compound-names.mjs --remove H6005), H3430 Yashabaw-Banab, H2899 Tawab-Adawanayah. name-map-expanded.json:
+  Padan-Aram / Paddan Aram -> Padan-Aram (was "Padan"), Bamoth(-| )Baal -> Bamawath-Bail (was "Bamawath"), Immanuel ->
+  Imanaw-Al, Tob(-| )Adonijah -> Tawab-Adawanayah, Ishbibenob -> Yashabaw-Banab; name-glosses.json rebuilt.
+- Names keep the English name of their verse as gloss ("Abay-Haizaray (Abiezrite)"), not his homograph: many name homographs
+  read "Dawad/(David) - Patriarch", "Adam(Patriarch)".
+- Dry run (merge-modforms --corpus --dry --only-heb, node:sqlite in /tmp/run): Judges 6:11 / 6:24 "Abay-Haizaray
+  (Abiezrite)", Gen 25:20 "MaPadan-Aram (from Paddan Aram)", Num 22:41 "Bamawath-Bail (Bamoth Baal)", Isa 7:14
+  "Imanaw-Al (Immanuel)", 2 Sam 21:16 "WaYashabaw-Banab (And Ishbibenob)", 2 Chr 17:8 "WaTawab-Adawanayah (And Tob
+  Adonijah)". Gates not run. Run: node render-all.mjs (full: rebuilds name-glosses and the OT), restart, Rebake.
+- The word-by-word display keeps the two Hebrew words as two blocks (the text writes two); each block reads the number's gloss.
+
+## TITLE PAGE: BLDBIBLE.COM AS A GOLD BUTTON; COPYRIGHT PAGE SAYS WHAT IS HIS (2026-12-14)
+fieldy: "BLDBIBLE.COM (no 'bloodline descendant') ... big and bold ... a gold button with a black outline ... white text
+(black outline of text)" / "I dont own the words but I suppose my work (color coordination), root restoration would be what
+I am copyrighting? The underlying text is for anyone even if they copy it from me". export-corpus-books.py site_button()
+(BUTTON_GOLD #c99a2e, black outline; black-ink edition: white button, black text); copyright page: the Scriptures' words free
+to copy and share as printed; the edition's work (colour coding, restored roots, design and guide; lexicon: selection,
+arrangement, his glosses, restored roots, design) © 2026 the author. No "All rights reserved" / no-reproduction line.
+
+## BOOKS: PUBLISHED BY MAARATZ, THE SITE IN CAPITALS (2026-12-14)
+fieldy: "Published By: MaAratz / BLDBIBLE.COM" / "all references to my site, lets make it all caps". export-corpus-books.py
+PUBLISHER = MaAratz, SITE = BLDBIBLE.COM (copyright page, living-edition line, the lexicon guide, PDF author metadata, the
+title-page button). Melchizedek keeps its name as gloss ("WaMalakay-Tzadaq (And Melchizedek)"), its meaning stays on the lexicon page.

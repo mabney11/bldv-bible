@@ -1271,7 +1271,11 @@ export function mechanicalPairs(words, headGloss, labels = loadBaselineLabels())
     const head = headOf(w);
     return w.comps.map(c => c === head ? headGloss(w, head) : chipLabel(c, labels)).filter(Boolean).join(' ');
   };
-  const sameName = (a, b) => !!(a.sn && a.sn === b.sn && C.sns.has(a.sn) && (a.isName || b.isName));
+  // (fieldy 2026-12-14, Judges 6:11 "Abay (𐤀𐤁𐤉𐤄𐤏𐤆𐤓𐤉) Haizaray (𐤄𐤏𐤆𐤓𐤉)": "I dont want any english glosses treated as two or
+  // more words when there is only one strongs number for it") — the compound list vouches for the number, whatever the
+  // words are tagged: אבי העזרי "Abiezrite" is a gentilic (adjv), not nmpr, and was left as two words. Repetitions of one
+  // number ("Babylon, to Babylon", "dying you shall die") are not on the list and stay apart.
+  const sameName = (a, b) => !!(a.sn && a.sn === b.sn && C.sns.has(a.sn));
   // one unit = one word, or the words of one compound name (glossed once, with the compound's name)
   const units = [];
   for (let k = 0; k < words.length; k++) {

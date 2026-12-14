@@ -1870,7 +1870,10 @@
  ],
  "Bamawath": [
   "Bamoth",
-  "Bamowth",
+  "Bamowth"
+ ],
+ "Bamawath-Bail": [
+  "Bamoth Baal",
   "Bamoth-Baal"
  ],
  "Ban": [
@@ -4168,8 +4171,10 @@
  "Imalaqay": [
   "Amalekites"
  ],
+ "Imanaw-Al": [
+  "Immanuel"
+ ],
  "Imanawaal": [
-  "Immanuel",
   "Immanuwel"
  ],
  "Imarah": [
@@ -6825,8 +6830,11 @@
   "Padahatzawar"
  ],
  "Padan": [
-  "Paddan",
-  "Padan-Aram"
+  "Paddan"
+ ],
+ "Padan-Aram": [
+  "Paddan Aram",
+  "Paddan-Aram"
  ],
  "Padawan": [
   "Padon",
@@ -9010,9 +9018,12 @@
   "Tob",
   "Towb"
  ],
+ "Tawab-Adawanayah": [
+  "Tob Adonijah",
+  "Tob-Adonijah"
+ ],
  "Tawabaadanayahaw": [
   "Tob Adoniahu",
-  "Tob-Adonijah",
   "Towb Adoniyahuw"
  ],
  "Tawabayah": [
@@ -10711,6 +10722,9 @@
  "Yashabaq": [
   "Ishbak",
   "Yishbaq"
+ ],
+ "Yashabaw-Banab": [
+  "Ishbibenob"
  ],
  "Yashabay-Lacham": [
   "Jashubi-Lehem",
