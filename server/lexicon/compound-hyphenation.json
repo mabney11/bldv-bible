@@ -4569,5 +4569,60 @@
     "to": "Zar-Babal",
     "meaning": null,
     "def": "Zerubbabel, an Israelite"
+  },
+  "H6307": {
+    "sn": "H6307",
+    "he": "𐤐𐤃𐤍 𐤀𐤓𐤌",
+    "paleo": "𐤐𐤃𐤍-𐤀𐤓𐤌",
+    "from": "Padanaaram",
+    "to": "Padan-Aram",
+    "meaning": null,
+    "def": "Paddan or Paddan-Aram, a region of Syria",
+    "en": "Paddan Aram",
+    "why": "2026-12-14: a name the Hebrew writes as two words of one Strong's number - one word in the reading text"
+  },
+  "H1120": {
+    "sn": "H1120",
+    "he": "𐤁𐤌𐤅𐤕 𐤁𐤏𐤋",
+    "paleo": "𐤁𐤌𐤅𐤕-𐤁𐤏𐤋",
+    "from": "Bamawathabail",
+    "to": "Bamawath-Bail",
+    "meaning": null,
+    "def": "Bamoth or Bamoth-Baal, a place East of the Jordan",
+    "en": "Bamoth Baal",
+    "why": "2026-12-14: a name the Hebrew writes as two words of one Strong's number - one word in the reading text"
+  },
+  "H6005": {
+    "sn": "H6005",
+    "he": "𐤏𐤌𐤍𐤅 𐤀𐤋",
+    "paleo": "𐤏𐤌𐤍𐤅-𐤀𐤋",
+    "from": "Imanawaal",
+    "to": "Imanaw-Al",
+    "meaning": null,
+    "def": "Immanuel, a type name of Isaiah's son",
+    "en": "Immanuel",
+    "why": "2026-12-14: a name the Hebrew writes as two words of one Strong's number - one word in the reading text"
+  },
+  "H3430": {
+    "sn": "H3430",
+    "he": "𐤉𐤔𐤁𐤅 𐤁𐤍𐤁",
+    "paleo": "𐤉𐤔𐤁𐤅-𐤁𐤍𐤁",
+    "from": "Yashabawabanab",
+    "to": "Yashabaw-Banab",
+    "meaning": null,
+    "def": "Jishbo-be-Nob, a Philistine",
+    "en": "Ishbibenob",
+    "why": "2026-12-14: a name the Hebrew writes as two words of one Strong's number - one word in the reading text"
+  },
+  "H2899": {
+    "sn": "H2899",
+    "he": "𐤈𐤅𐤁 𐤀𐤃𐤅𐤍𐤉𐤄",
+    "paleo": "𐤈𐤅𐤁-𐤀𐤃𐤅𐤍𐤉𐤄",
+    "from": "Tawabaadawanayah",
+    "to": "Tawab-Adawanayah",
+    "meaning": null,
+    "def": "Tob-Adonijah, an Israelite",
+    "en": "Tob Adonijah",
+    "why": "2026-12-14: a name the Hebrew writes as two words of one Strong's number - one word in the reading text"
   }
 }
