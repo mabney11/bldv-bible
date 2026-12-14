@@ -61,6 +61,7 @@ VOLUME_PRESETS = {
 }
 VOLUME_STARTS = '1,81,40,220'   # Genesis, 1 Esdras, Matthew, Antiquities (reader order) — measured 2026-12-11: translit ~773/~792/767/480 pages (Lulu caps at 800)
 VOLUME_LINE = ''      # 'Volume 2 of 4 · Joshua – Odes' on a volume's title page
+PALEO_VNUM = 0.95   # Paleo book verse number size, x the Paleo glyph size (digits ~0.59 em vs glyphs 0.72 em -> just under glyph height); --paleo-verse-scale
 PALEO_SCALE, PALEO_LEADING = 1.45, 1.75   # Paleo glyph size (x body size) and line spacing (x glyph size); --paleo-scale / --paleo-leading
 TITLE = {
     'translit': 'Paleo Hebrew Transliteration',
@@ -532,7 +533,7 @@ def translit_flowables(book, colour, ink, st, base):
 
 def paleo_tokens(verses, colour, base, ink):
     size = base * PALEO_SCALE
-    vsize = base * 0.62
+    vsize = size * PALEO_VNUM
     vcol = GOLD if ink != 'black' else '#000000'
     toks = []
     for v, _heb, pal in verses:
@@ -544,7 +545,7 @@ def paleo_tokens(verses, colour, base, ink):
             for css, _alt, paleo, is_mark in reversed(glyphs):
                 segs.append(('Paleo', size, MARK_GREY if (is_mark and ink != 'black') else colour(css), paleo[::-1]))
             if first:   # the verse number stands to the right of its first word, never alone at a line's end
-                segs.append(('Text', size * 0.25, vcol, ' '))
+                segs.append(('Text', size * 0.4, vcol, ' '))
                 segs.append(('Text-Bd', vsize, vcol, str(v)))
                 first = False
             toks.append(segs)
@@ -874,6 +875,7 @@ def main():
     ap.add_argument('--top', type=float, default=0.7)
     ap.add_argument('--bottom', type=float, default=0.7)
     ap.add_argument('--out-suffix', default='', help='added to the file name (keeps a test run from replacing the full book)')
+    ap.add_argument('--paleo-verse-scale', type=float, default=0.95, help='Paleo book verse number size as a multiple of the Paleo glyph size')
     ap.add_argument('--paleo-scale', type=float, default=1.45, help='Paleo glyph size as a multiple of --size')
     ap.add_argument('--paleo-leading', type=float, default=1.75, help='Paleo line spacing as a multiple of the glyph size')
     ap.add_argument('--volumes', default='', help="split into volumes: 'ingram3' (IngramSpark, the --print default), 'reader4' (Genesis–Nehemiah / 1 Esdras–Odes / Matthew–Jewish War / Antiquities) or the canon ids that open each volume, e.g. 1,81,40,220")
@@ -889,7 +891,7 @@ def main():
         for k, v in dict(trim='8.5x11', columns=2, size=9.5, paleo_scale=1.3, paleo_leading=1.4, inside=0.9, outside=0.6,
                          volumes='ingram3').items():
             if k not in set_: setattr(a, k, v)
-    global PALEO_SCALE, PALEO_LEADING, FILL
+    global PALEO_SCALE, PALEO_LEADING, PALEO_VNUM, FILL
     trim_size(a.trim)
     if a.title:
         for k in TITLE:
@@ -899,6 +901,7 @@ def main():
     if a.ingram:
         use_cmyk()
     PALEO_SCALE, PALEO_LEADING = a.paleo_scale, a.paleo_leading
+    PALEO_VNUM = a.paleo_verse_scale
     os.makedirs(BUILD, exist_ok=True)
     register_fonts()
     colour = load_colours(a.ink)
