@@ -4907,3 +4907,9 @@ now polls every 2 s (a stat per file; content hashed only when a stat moved; set
 headings.json and copied assets to the archive on every refresh). Measured with a stand-in command: edit -> refresh start 3 s
 (was >= 40 s + entrypoint). refresh-lexicon-glosses.mjs exits 75 when a gloss file is not valid JSON (read as {} it would have
 put the whole corpus back to placeholders); the watcher retries on the next poll instead of marking a failure.
+
+## PALEO BOOK VERSE NUMBERS NEAR GLYPH SIZE (2026-12-14)
+fieldy (IngramSpark eproof): "verse numbers to be bigger for easy navigation. About the same size or slightly smaller than the paleo".
+export-corpus-books.py paleo_tokens: verse number = Paleo glyph size x PALEO_VNUM (0.95; `--paleo-verse-scale`), was body x 0.62 (about half
+the glyph height). Alegreya digits ~0.59 em vs BLD Paleo glyphs 0.72 em, so 0.95 sits just under the glyphs. Gap before it 0.4x glyph size.
+Transliteration book unchanged. Re-export the Paleo volumes (and redo the covers: page counts / spine may move); the admin dashboard needs a deploy.
