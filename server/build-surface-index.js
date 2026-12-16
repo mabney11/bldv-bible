@@ -1997,6 +1997,7 @@ console.log(`${allOccurrences.length.toLocaleString()} occurrences fetched in ${
 // Runs BEFORE src.close() because it reads verses + tokens_bhs. See heb-align.js
 // for why alignment (not surface matching) is the right instrument for the OT.
 let hebResult = null;
+let _energicEnglishOf = null;   // the witness English of a HEB verse (energic-nun pass below)
 if (WITH_HEB) {
     const { buildHebSurfaces } = require('./heb-align.js');
     let pins = new Map();
@@ -2114,6 +2115,7 @@ if (WITH_HEB) {
         const ks = (_verseMap && _verseMap.get(k)) || [k];
         return ks.map(x => (_engSrc.get(x) || '') + (_witness.get(x) || '')).join(' \n ');
     };
+    _energicEnglishOf = englishSrcOf;
     console.log(`  witnesses: ${witnessNote}`);
     // GREEK WITNESS (build-greek-witness.py -> greek-witness.json): per NT verse, the Hebrew numbers its Greek words are
     // LXX equivalents of (Abbott-Smith, public domain). --no-greek turns it off.
@@ -2815,6 +2817,58 @@ console.log(`  endings: ${unkStat.surfaces.toLocaleString()} surfaces had an unl
         '# HEB-edition words whose chips disagree with the tags they borrowed: letter labels kept (word, SN, tags, chips)\n' + kept.join('\n') + '\n'); } catch { }
     console.log(`  labels from the tags: ${glStat.chips.toLocaleString()} chips on ${glStat.surfaces.toLocaleString()} surfaces; ` +
                 `${(glStat.kept || 0).toLocaleString()} HEB words kept their letter labels (chips disagree with the tags) — server/grammar-labels-kept.txt`);
+}
+// THE ENERGIC NUN STANDS ON ITS OWN (fieldy 2026-12-16, Rev 2:17 𐤀𐤀𐤊𐤉𐤋𐤍𐤅 "I will feed him", read
+// "[I] … 𐤍𐤅 [Our]": "'naw' should not be a 'him' suffix, the waw should be used like other places in the same
+// verse" -> option 3, "that is what my corpus should have been doing all along"). An imperfect verb's object
+// suffix -ennu is the energic 𐤍 + the 3ms 𐤅: the 𐤍 becomes its own chip [Emphatic] and the 𐤅 reads [Him], like
+// 𐤋𐤅. Letters never change. 𐤍𐤅 on a verb is also plain "us", so only a word whose verses' English (every
+// version) says him/it and never us/our is split; the rest are listed in server/energic-nun-review.txt.
+// HEB edition only: the BHS writes no suffix letters in its tokens (the parser restores the default ending).
+{
+    const st = { split: 0, occ: 0, ex: [], review: [] };
+    if (hebResult && _energicEnglishOf) {
+        const occBy = new Map();
+        for (const o of hebResult.occurrences) {
+            if (o.source !== 'HEB') continue;
+            const k = `${o.word_raw}\u0000${o.strongs}\u0000${o.pos}\u0000${o.morph}`;
+            if (!occBy.has(k)) occBy.set(k, []);
+            occBy.get(k).push(o);
+        }
+        const HIM = /\b(him|it|himself|itself)\b/i, US = /\b(us|our|ours|ourselves|we)\b/i;
+        for (const v of hebResult.surfaces.values()) {
+            let comps; try { comps = JSON.parse(v.components_json || '[]'); } catch { continue; }
+            const last = comps.length - 1, r = comps.findIndex(c => c && c.css === 'root');
+            if (r < 0 || last <= r) continue;
+            const c = comps[last];
+            if (!c || c.paleo !== '𐤍𐤅' || !/^(prs-|mod-suff-unk)/.test(c.css || '')) continue;
+            if (!comps.slice(0, r).some(x => x && /^pfm-/.test(x.css || ''))) continue;   // an imperfect: a subject prefix
+            if (/𐤍$/.test(comps[r].paleo || '')) continue;                                 // a root ending in nun: its own letter
+            // the tags it borrowed decide first: prs=1cp is "us"; a perfect / participle / infinitive takes no energic nun
+            const prs = (/(?:^|\|)prs=([^|]+)/.exec(v.morph || '') || [])[1] || '';
+            const vt = (/(?:^|\|)vt=([^|]+)/.exec(v.morph || '') || [])[1] || '';
+            if (prs && prs !== 'absent' && prs !== '3ms') continue;
+            if (vt && !/^(impf|juss|wayq|impv)$/.test(vt)) continue;
+            const occ = occBy.get(`${v.word_raw}\u0000${v.strongs}\u0000${v.pos}\u0000${v.morph}`) || [];
+            if (!occ.length) continue;
+            // no tag: every verse's English (all versions) must say him/it somewhere and none say us/our/we
+            let him = 0, us = 0;
+            for (const o of occ) { const e = _energicEnglishOf(o.book_id, o.chapter, o.verse) || ''; if (HIM.test(e)) him++; if (US.test(e)) us++; }
+            const refs = occ.slice(0, 6).map(o => `${o.book_id}:${o.chapter}:${o.verse}`).join(' ');
+            if (prs !== '3ms' && (!him || us)) { st.review.push(`${v.word_raw}\t${v.strongs}\thim ${him} / us ${us}\t${refs}`); continue; }
+            const tok = c.token_ordinal !== undefined ? { token_ordinal: c.token_ordinal } : {};
+            comps.splice(last, 1,
+                { paleo: '𐤍', translit: '', translation: '[Emphatic]', css: 'nme-emph', energic: true, ...tok },
+                { paleo: '𐤅', translit: '', translation: '[Him]', css: 'prs-3ms', ...tok });
+            v.components_json = JSON.stringify(comps);
+            st.split++; st.occ += occ.length;
+            if (st.ex.length < 4) st.ex.push(v.word_raw);
+        }
+    }
+    try { require('fs').writeFileSync(require('path').join(__dirname, 'energic-nun-review.txt'),
+        '# HEB verbs ending 𐤍𐤅 after a subject prefix where some verse says "us" and not "him" (or none says him) — left as one ending. word, SN, votes, refs\n' + st.review.join('\n') + '\n'); } catch { }
+    console.log(`  energic nun: ${st.split.toLocaleString()} surfaces (${st.occ.toLocaleString()} occurrences) split 𐤍 [Emphatic] + 𐤅 [Him]` +
+                (st.ex.length ? ` (${st.ex.join(', ')})` : '') + `; ${st.review.length.toLocaleString()} left as one ending — server/energic-nun-review.txt`);
 }
 for (const v of surfaceMap.values()) fixBareChipTranslits(v);
 if (hebResult) for (const v of hebResult.surfaces.values()) fixBareChipTranslits(v);

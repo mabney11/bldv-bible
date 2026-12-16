@@ -4975,3 +4975,15 @@ editionAnchorRef; the restore effect puts that verse back (the next verse the ot
 verseCard.js loadCardFonts loaded only the FIRST quoted face, and every typeface stack starts with 'BLD Paleo' — so no English
 face was ever loaded before the first draw (verse image, passage export, root card); it now loads every named face.
 esbuild only; not seen in a browser.
+
+## THE ENERGIC NUN IS ITS OWN CHIP: 𐤍 [Emphatic] + 𐤅 [Him] (2026-12-16)
+fieldy, Rev 2:17 𐤀𐤀𐤊𐤉𐤋𐤍𐤅 "I will feed him" (blank, then pinned H398; its 𐤍𐤅 would read [Our]): "'naw' should not be a 'him'
+suffix, the waw should be used like other places in the same verse" -> chose: keep the letter, split it — "that is what my corpus
+should have been doing all along". build-surface-index.js pass after the grammar labels (HEB surfaces only, etched records too):
+a last chip 𐤍𐤅 (prs-* / mod-suff-unk) after a root with a subject prefix (pfm-*), root not ending in 𐤍, becomes 𐤍 [Emphatic]
+(css nme-emph, energic:true) + 𐤅 [Him] (prs-3ms). Tags first: prs=3ms -> split; prs=1cp or a perfect/participle/infinitive -> left;
+no tag / prs=absent -> every verse's witness English must say him/it and none us/our/we. Left ones: server/energic-nun-review.txt.
+Estimate on the 2026-12 index: ~45 surfaces split (Luke 23:16 "chastise him", John 2:19 "raise it up", John 6:37, Matt 3:12 …).
+The BHS edition cannot show the energic nun: its tokens hold no suffix letters (the parser restores the default ending).
+Not done: 3fs -ennah (𐤍𐤄), 1cs -enni (𐤍𐤍𐤉); server.js live parser (fallback only). Also 2026-12-16: Rev 2:17 overrides — 𐤄𐤌𐤍𐤑𐤇
+-> H5329 (19), 𐤄𐤌𐤒𐤁𐤋 -> H6901 (22), 𐤄𐤂𐤍𐤅𐤆 -> H1595 (3), 7 "feed" words -> H398. Run: build-surface-index --freeze, render-all --surface.

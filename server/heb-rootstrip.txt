@@ -1,2 +1,6 @@
 ref	word	witness	prefixes [preformative] stem tails	SN	stem is
-
+66:2:17	𐤀𐤀𐤊𐤉𐤋𐤍𐤅	hand	[𐤀] 𐤀𐤊𐤉𐤋 𐤍𐤅	H398	matres
+66:2:17	𐤄𐤂𐤍𐤅𐤆	hand	𐤄 𐤂𐤍𐤅𐤆 	H1595	matres
+146:11:0	𐤄𐤂𐤍𐤅𐤆	hand	𐤄 𐤂𐤍𐤅𐤆 	H1595	matres
+146:23:0	𐤄𐤂𐤍𐤅𐤆	hand	𐤄 𐤂𐤍𐤅𐤆 	H1595	matres
+220:3:253	𐤋𐤀𐤊𐤉𐤋𐤕	hand	𐤋 𐤀𐤊𐤉𐤋 𐤕	H398	matres
