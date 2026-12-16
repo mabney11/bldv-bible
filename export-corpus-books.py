@@ -1519,6 +1519,7 @@ def main():
     ap.add_argument('--print', action='store_true', help='the printable set: US Letter, two columns, 9.5 pt, tighter Paleo, the four registered IngramSpark volumes (overridable)')
     ap.add_argument('--ingram', action='store_true', help='IngramSpark-ready files: CMYK (black text in black ink only, total ink <= 240%%), PDF/X-1a:2001 marks, 0.125" bleed, even page count -> *-IngramSpark.pdf')
     ap.add_argument('--columns', type=int, choices=[1, 2], default=1, help='text columns for the transliteration / Paleo books')
+    ap.add_argument('--only-volume', default='', help='build only these volume numbers of the split, e.g. 2 or 2,3 (the others are skipped)')
     ap.add_argument('--books', default='', help='comma-separated canon ids, for a test run')
     ap.add_argument('--jobs', type=int, default=6, help='parallel API requests')
     ap.add_argument('--reuse-lines', action='store_true', help='use books/.build/corpus-lines.jsonl from the last run')
@@ -1568,6 +1569,7 @@ def main():
         for kind in ('translit', 'paleo'):
             if kind not in want: continue
             for vi, (vtag, g) in enumerate(groups, 1):
+                if a.only_volume and vtag and str(vi) not in a.only_volume.split(','): continue
                 VOLUME_LINE = (f'Volume {vi} of {len(groups)} · {g[0]["name"]} – {g[-1]["name"]}' if vtag else '')
                 set_edition(kind, g, vi if vtag else 0, [gg for _t, gg in groups] if vtag else [])
                 a.out_suffix = suffix0 + vtag

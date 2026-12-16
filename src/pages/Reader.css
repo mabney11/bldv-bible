@@ -1488,7 +1488,7 @@
   padding: 0 12px; min-width: 40px;
   color: var(--pr-ink-soft); background: transparent; border: 0; cursor: pointer;
 }
-.rd-edition-btn + .rd-edition-btn { border-left: 1px solid var(--pr-rule); font-size: 17px; letter-spacing: 0; }
+.rd-edition-btn + .rd-edition-btn { border-left: 1px solid var(--pr-rule); }
 .rd-edition-btn:hover { color: var(--pr-ink); background: var(--pr-bg-raise); }
 .rd-edition-btn.on { color: #1a140b; background: var(--pr-accent); }
 @media (max-width: 700px) { .rd-edition { height: 32px; } .rd-edition-btn { padding: 0 9px; min-width: 34px; } }

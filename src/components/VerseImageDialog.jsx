@@ -14,6 +14,8 @@ import { readerPrefs } from '../lib/readerExport.js';
 import '@fontsource/alegreya/600.css';
 import '@fontsource/alegreya/800.css';
 import '@fontsource/ysabeau/800.css';
+import '@fontsource/opendyslexic/400.css';
+import '@fontsource/opendyslexic/700.css';
 import './VerseImageDialog.css';
 import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 

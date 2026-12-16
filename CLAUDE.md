@@ -4964,3 +4964,14 @@ arrangement, his glosses, restored roots, design) © 2026 the author. No "All ri
 fieldy: "Published By: MaAratz / BLDBIBLE.COM" / "all references to my site, lets make it all caps". export-corpus-books.py
 PUBLISHER = MaAratz, SITE = BLDBIBLE.COM (copyright page, living-edition line, the lexicon guide, PDF author metadata, the
 title-page button). Melchizedek keeps its name as gloss ("WaMalakay-Tzadaq (And Melchizedek)"), its meaning stays on the lexicon page.
+
+## BLD | KJV — THE MIRROR BUTTON NAMES ITS ENGLISH; SWITCHING KEEPS YOUR VERSE; IMAGE FONTS LOAD FIRST TIME (2026-12-16)
+fieldy: "instead of a hamburger menu, provide whatever version I have of that text, KJV if KJV, ASV if ASV, AIT" / "when tabbing
+back and forth between 'BLD' and the common, I want to generally stay in the same verse location" / OpenDyslexic was the image
+default but the first export came out in another face. edition.js `mirrorLabel(verses, sources)` + MIRROR_SHORT (kjv KJV, web WEB,
+whiston Whiston, ai-geez/claude AIT, pd PD): the button reads the source most of the chapter's mirror verses use (title lists the
+rest); Reader fetches /api/mirror/chapter on either side for it. chooseEdition captures the top verse (captureView) into
+editionAnchorRef; the restore effect puts that verse back (the next verse the other side has, if it lacks it) instead of the top.
+verseCard.js loadCardFonts loaded only the FIRST quoted face, and every typeface stack starts with 'BLD Paleo' — so no English
+face was ever loaded before the first draw (verse image, passage export, root card); it now loads every named face.
+esbuild only; not seen in a browser.

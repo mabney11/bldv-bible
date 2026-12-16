@@ -28,6 +28,22 @@ export const MIRROR_NOTICE =
   'generally the same things in every verse.';
 export const MIRROR_NOTICE_SHORT = `Common English cross-reference — not the BLD translation, not maintained by ${TRANSLATOR.name}.`;
 
+// The mirror button names the English it shows (fieldy, 2026-12-16: "BLD | KJV ... ASV if ASV, AIT").
+// A chapter can mix sources (KJV with an AI-filled gap); the button names the one most of its verses use.
+export const MIRROR_SHORT = { kjv: 'KJV', asv: 'ASV', web: 'WEB', whiston: 'Whiston', 'ai-geez': 'AIT', claude: 'AIT', pd: 'PD' };
+export function mirrorLabel(verses, sources) {
+  const n = new Map();
+  for (const v of verses || []) if (v && v.source && (v.text || '').trim()) n.set(v.source, (n.get(v.source) || 0) + 1);
+  if (!n.size) return { short: '≡', title: 'Common English — a cross-reference, not the BLD translation' };
+  const top = [...n.entries()].sort((a, b) => b[1] - a[1])[0][0];
+  const long = id => (sources || []).find(s => s.id === id)?.label || MIRROR_SHORT[id] || id;
+  const others = [...n.keys()].filter(id => id !== top).map(long);
+  return {
+    short: MIRROR_SHORT[top] || 'Eng',
+    title: `${long(top)}${others.length ? ` (also ${others.join(', ')})` : ''} — a cross-reference, not the BLD translation`,
+  };
+}
+
 export function readEdition(sp) {
   const u = sp?.get?.('ed');
   if (u === 'mirror' || u === 'bld') return u;

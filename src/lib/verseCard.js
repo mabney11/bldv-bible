@@ -117,14 +117,15 @@ export function spaced(ctx, text, x, y, tracking, align = 'left') {
 /** Make sure the faces the card uses are loaded before drawing (canvas won't wait). */
 export async function loadCardFonts(family) {
   if (!document.fonts?.load) return;
-  const first = (family.match(/'([^']+)'/) || [])[1] || 'Alegreya';
+  // Every named face in the stack: each typeface's stack opens with 'BLD Paleo' (for the Paleo letters),
+  // so loading only the first name left the English face (OpenDyslexic …) unloaded on the first draw —
+  // the image came out in a fallback face until the font was picked again (fieldy, 2026-12-16).
+  const names = [...String(family).matchAll(/'([^']+)'/g)].map(m => m[1]).filter(n => n !== 'BLD Paleo');
+  if (!names.length) names.push('Alegreya');
   await Promise.all([
-    document.fonts.load(`400 40px '${first}'`),
-    document.fonts.load(`700 40px '${first}'`),
-    document.fonts.load(`${TEXT_WEIGHT} 40px '${first}'`),
-    document.fonts.load(`${ROOT_WEIGHT} 40px '${first}'`),
-    document.fonts.load(`400 40px 'BLD Paleo'`, '𐤀'),
-  ]).catch(() => {});
+    ...names.flatMap(n => [400, 700, TEXT_WEIGHT, ROOT_WEIGHT].map(w => document.fonts.load(`${w} 40px '${n}'`).catch(() => {}))),
+    document.fonts.load(`400 40px 'BLD Paleo'`, '𐤀').catch(() => {}),
+  ]);
 }
 
 /**

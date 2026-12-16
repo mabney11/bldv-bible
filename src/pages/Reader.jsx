@@ -31,7 +31,7 @@ import { printHref } from '../lib/readerExport.js';
 // BLD | ≡ — the BLD translation or the common-English mirror beside it (fieldy, 2026-12-13); and the
 // chapter / highlighted verses as plain "[1] …" text or one large picture.
 import { apiMirrorChapter, apiMirrorBook } from '../lib/api.js';
-import { readEdition, saveEdition, mirrorSafe, chapterVerses, MIRROR_NOTICE, MIRROR_NOTICE_HEAD } from '../lib/edition.js';
+import { readEdition, saveEdition, mirrorLabel, mirrorSafe, chapterVerses, MIRROR_NOTICE, MIRROR_NOTICE_HEAD } from '../lib/edition.js';
 import PassageExportDialog from '../components/PassageExportDialog.jsx';
 import { RD_SCROLL_KEY, RD_RETURN_VERSE_KEY, readSession, writeSession, removeSession,
          stampArrival, captureView, encodeView, decodeView, planRestore, applyView } from '../lib/readerScrollMemory.js';
@@ -1253,6 +1253,8 @@ export default function Reader() {
   const [edition, setEdition] = useState(() => readEdition(sp));
   const [mirrorSources, setMirrorSources] = useState([]);
   const [mirrorMissing, setMirrorMissing] = useState([]);
+  // the verse at the top of the view when BLD <-> mirror is switched: the other text opens there, not at the top
+  const editionAnchorRef = useRef(null);
   useEffect(() => { saveEdition(edition); }, [edition]);
   useEffect(() => {
     const want = edition === 'mirror' ? 'mirror' : null;
@@ -1286,6 +1288,17 @@ export default function Reader() {
       .catch(() => { if (cancelled) return; setVerses([]); setLoading(false); });
     return () => { cancelled = true; };
   }, [book, chapter, bookReady, edition]);
+
+  // The mirror button names the English this chapter has there (KJV / WEB / AIT …), on either side.
+  const [mirrorLbl, setMirrorLbl] = useState({ short: '≡', title: 'Common English — a cross-reference, not the BLD translation' });
+  useEffect(() => {
+    if (!bookReady) return;
+    let cancelled = false;
+    apiMirrorChapter(book, chapter)
+      .then(d => { if (!cancelled) setMirrorLbl(mirrorLabel(d?.verses, d?.sources)); })
+      .catch(() => { if (!cancelled) setMirrorLbl(mirrorLabel([], [])); });
+    return () => { cancelled = true; };
+  }, [book, chapter, bookReady]);
 
   // Whole-book English text, fetched once per BOOK (not per chapter — chapter
   // navigation within the same book reuses this) — feeds the cross-chapter
@@ -1578,7 +1591,13 @@ export default function Reader() {
   // script you picked yourself (Hebrew/Ge'ez's own "no source text" state
   // already offers a manual "Read in English" button for that direction).
   // the mirror is English: picking it reads in English; picking Hebrew / Ge'ez reads the BLD side
-  const chooseEdition = useCallback(ed => { setEdition(ed); if (ed === 'mirror') setScript('english'); }, []);
+  const chooseEdition = useCallback(ed => {
+    if (ed !== edition && scrollRef.current) {
+      const view = captureView(scrollRef.current);
+      editionAnchorRef.current = view && view.v ? view : null;
+    }
+    setEdition(ed); if (ed === 'mirror') setScript('english');
+  }, [edition]);
   useEffect(() => { if (script !== 'english' && edition === 'mirror') setEdition('bld'); }, [script, edition]);
   useEffect(() => {
     if (edition === 'mirror') return;   // an empty mirror chapter says so; it never jumps to the Hebrew
@@ -1699,6 +1718,31 @@ export default function Reader() {
 
   useEffect(() => {
     if (loading) return;
+    // BLD <-> mirror: open the other text at the verse you were reading (a verse the other side
+    // lacks -> the next one it has). Re-applied while late content settles, until the reader moves.
+    const anchor = editionAnchorRef.current;
+    if (anchor) {
+      editionAnchorRef.current = null;
+      const scroller = scrollRef.current;
+      if (!scroller) return;
+      let v = anchor.v;
+      for (let d = 0; d < 12 && !scroller.querySelector(`#rv-${v}`); d++) v = anchor.v + d + 1;
+      if (!scroller.querySelector(`#rv-${v}`)) v = anchor.v;
+      const view = { top: anchor.top, v, off: v === anchor.v ? anchor.off : 0 };
+      let touched = false;
+      const onUser = () => { touched = true; };
+      const evs = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+      evs.forEach(e => window.addEventListener(e, onUser, { passive: true, capture: true }));
+      const again = () => { if (!touched) applyView(scroller, view); };
+      again();
+      const raf = requestAnimationFrame(again);
+      const timers = [120, 400, 900].map(ms => setTimeout(again, ms));
+      timers.push(setTimeout(() => evs.forEach(e => window.removeEventListener(e, onUser, { capture: true })), 1500));
+      return () => {
+        cancelAnimationFrame(raf); touched = true; timers.forEach(clearTimeout);
+        evs.forEach(e => window.removeEventListener(e, onUser, { capture: true }));
+      };
+    }
     // A Back to a ?verse= URL still returns to the view you LEFT, not to the
     // cited verse — the ?verse= jump is for arriving, not for returning.
     const arrivedByBack = (arrivalRef.current ? arrivalRef.current.navType : navigationType) === 'POP';
@@ -2216,7 +2260,7 @@ export default function Reader() {
             <button type="button" className={`rd-edition-btn ${edition === 'bld' ? 'on' : ''}`} aria-pressed={edition === 'bld'}
                     onClick={() => chooseEdition('bld')} title="The BLD translation">BLD</button>
             <button type="button" className={`rd-edition-btn ${edition === 'mirror' ? 'on' : ''}`} aria-pressed={edition === 'mirror'}
-                    onClick={() => chooseEdition('mirror')} title="Common English (KJV and other public-domain English) — a cross-reference, not the BLD translation">≡</button>
+                    onClick={() => chooseEdition('mirror')} title={mirrorLbl.title}>{mirrorLbl.short}</button>
           </div>
           <button className={`rd-bar-btn rd-save-btn ${saveOpen ? 'on' : ''}`} onClick={() => { setSaveOpen(o => !o); setSwitchOpen(false); setAaOpen(false); }}
                   title="Save as PDF or image" aria-label="Save as PDF or image" aria-haspopup="menu" aria-expanded={saveOpen}>⤓</button>
@@ -2243,7 +2287,7 @@ export default function Reader() {
             <div className="rd-menu-head">Save</div>
             <div className="rd-save-ed" role="group" aria-label="Which text to save">
               <button type="button" className={`rd-save-ed-btn ${saveEdition_ === 'bld' ? 'on' : ''}`} onClick={() => setSaveEdition_('bld')}>BLD</button>
-              <button type="button" className={`rd-save-ed-btn ${saveEdition_ === 'mirror' ? 'on' : ''}`} onClick={() => setSaveEdition_('mirror')}>≡ Common English</button>
+              <button type="button" className={`rd-save-ed-btn ${saveEdition_ === 'mirror' ? 'on' : ''}`} onClick={() => setSaveEdition_('mirror')}>{mirrorLbl.short} Common English</button>
             </div>
             <button type="button" className="rd-menu-item" role="menuitem"
                     onClick={() => { closeAll(); setExportOf({ scope: 'chapter', tab: 'text' }); }}>
