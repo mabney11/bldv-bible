@@ -12448,7 +12448,8 @@ app.get('/sitemap-passages.xml', production.cache(3600), (req, res) => {
 // index position. Strong's number is the exact identity; the Paleo string is a
 // best-effort fallback for old bookmarks (first entry with that form).
 function resolveRootIdx(req) {
-    const sn   = (req.query.sn || '').trim();
+    // a typed number in any case finds its root: h1151B -> H1151b (the letter suffixes are lower case)
+    const sn   = (req.query.sn || '').trim().replace(/^h/, 'H').replace(/^(H\d+)([A-Z])$/, (m, n, l) => n + l.toLowerCase());
     const root = (req.query.root || '').trim();
     const index = getRootNavIndex();
     if (sn)   return { index, idx: getRootIndexBySN(sn) };

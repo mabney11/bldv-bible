@@ -272,7 +272,7 @@ function WordRow({ entry, tab, lang, src }) {
     } else {
       // a homograph row keyed "<letters>_H518" names its own number
       const hm = /^H\d+[a-z]?$/i.exec((entry.pos || '').trim());
-      href = rootHref(sn || (hm ? hm[0].toUpperCase() : ''), paleo);
+      href = rootHref(sn || (hm ? hm[0].replace(/^h/, 'H').replace(/[A-Z]$/, c => c.toLowerCase()) : ''), paleo);   // H1151b, never H1151B (the server's number is case-exact)
     }
   } else {
     href = null;
