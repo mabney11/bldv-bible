@@ -1,0 +1,378 @@
+# canon 66 chapter 12 — read heb-ai/GUIDE.md; write heb-ai/slices/66-12.out.txt
+
+## 66:12:1
+KJV: And there appeared a great wonder in heaven; a woman clothed with the sun, and the moon under her feet, and upon her head a crown of twelve stars:
+WEB: A great sign was seen in heaven: a woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars.
+GRK: και[G2532 CONJ "and"] σημειον[G4592 N-NSN "a sign"] μεγα[G3173 A-NSN "large"] ωφθη[G3708 V-API-3S "I see"] εν[G1722 PREP "in"] τω[G3588 T-DSM "the"] ουρανω[G3772 N-DSM "the sky"] γυνη[G1135 N-NSF "a woman"] περιβεβλημενη[G4016 V-RPP-NSF "I cast around"] τον[G3588 T-ASM "the"] ηλιον[G2246 N-ASM "the sun"] και[G2532 CONJ "and"] η[G3588 T-NSF "the"] σεληνη[G4582 N-NSF "the moon"] υποκατω[G5270 ADV "underneath"] των[G3588 T-GPM "the"] ποδων[G4228 N-GPM "the foot"] αυτης[G846 P-GSF "he"] και[G2532 CONJ "and"] επι[G1909 PREP "on"] της[G3588 T-GSF "the"] κεφαλης[G2776 N-GSF "the head"] αυτης[G846 P-GSF "he"] στεφανος[G4735 N-NSM "a crown"] αστερων[G792 N-GPM "a star"] δωδεκα[G1427 A-NUI "twelve"]
+GEZ: በእንተ፡ ክልኤቱ፡ ተአምራት
+HEB:
+  1 𐤅𐤀𐤅𐤕  (old: H226)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H176 𐤀𐤅 "or"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H335 𐤀𐤉 "Where"
+  2 𐤂𐤃𐤅𐤋𐤄  (old: H1419)  fits: H1419 𐤂𐤃𐤅𐤋 "very great/important/mighty"; H1431 𐤂𐤃𐤋 to be (causatively make) lar; H1436 𐤂𐤃𐤋𐤉𐤄 Gedaljah; H1433 𐤂𐤃𐤋 magnitude (literally or figu; H1420 𐤂𐤃𐤅𐤋𐤄 greatness
+  3 𐤍𐤓𐤀𐤕𐤄  (old: H7200)  fits: H3372 𐤉𐤓𐤀 "Fear / Be Afraid"; H3373 𐤉𐤓𐤀 fearing; H7210 𐤓𐤀𐤉 sight; H7209 𐤓𐤀𐤉 a mirror (as seen); H7212 𐤓𐤀𐤉𐤕 sight
+  4 𐤁𐤔𐤌𐤉𐤌  (old: H8064)  fits: H3117 𐤉𐤅𐤌 "day"; H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H4325 𐤌𐤉𐤌 "Waters"
+  5 𐤀𐤔𐤄  (old: H802)  fits: H376 𐤀𐤉𐤔 "Man"; H802 𐤀𐤉𐤔𐤄 "woman"; H784 𐤀𐤔 "fire"; H801 𐤀𐤔𐤄 "fire / offering made by fire"; H2977 𐤉𐤀𐤔𐤉𐤄 Joshijah
+  6 𐤀𐤔𐤓  (old: H834)  fits: H834 𐤀𐤔𐤓 "who/that"; H8269 𐤔𐤓 "prince / ruler"; H804 𐤀𐤔𐤅𐤓 "Assyria"; H3477 𐤉𐤔𐤓 "upright"; H7892 𐤔𐤉𐤓 "song"
+  7 𐤄𐤔𐤌𐤔  (old: H8121)  fits: H8121 𐤔𐤌𐤔 "sun"; H4185 𐤌𐤅𐤔 to withdraw (both literally ; H4187 𐤌𐤅𐤔𐤉 Mushi; H8124 𐤔𐤌𐤔𐤉 Shimshai; H4184 𐤌𐤅𐤔 to touch
+  8 𐤋𐤁𐤅𐤔𐤄  (old: H3830)  fits: H3426 𐤉𐤔 "Exist"; H954 𐤁𐤅𐤔 "ashamed / disappointed"; H3847 𐤋𐤁𐤔 "cloth / covering"; H3001 𐤉𐤁𐤔 "dry land"; H7716 𐤔𐤄 "Lamb"
+  9 𐤅𐤄𐤉𐤓𐤇  (old: H3394)  fits: H7307 𐤓𐤅𐤇 "spirit / wind"; H7381 𐤓𐤉𐤇 "smell"; H3405 𐤉𐤓𐤉𐤇𐤅 Jericho or Jerecho; H3394 𐤉𐤓𐤇 the moon; H3391 𐤉𐤓𐤇 a lunation
+  10 𐤕𐤇𐤕  (old: H8478)  fits: H8478 𐤕𐤇𐤕 "under"; H2850 𐤇𐤕𐤉 a Chittite; H8482 𐤕𐤇𐤕𐤉 lowermost; H2845 𐤇𐤕 Cheth; H3189 𐤉𐤇𐤕 Jachath
+  11 𐤓𐤂𐤋𐤉𐤄  (old: H7272)  fits: H7272 𐤓𐤂𐤋 "feet / foot"; H7270 𐤓𐤂𐤋 to walk along; H7273 𐤓𐤂𐤋𐤉 a footman (soldier); H7271 𐤓𐤂𐤋 {a foot
+  12 𐤅𐤏𐤋  (old: H5921)  fits: H5921 𐤏𐤋 "over"; H5922 𐤏𐤋 "over"; H5766 𐤏𐤅𐤋 (moral) evil; H5923 𐤏𐤋 "over"; H5941 𐤏𐤋𐤉 "went up"
+  13 𐤓𐤀𐤔𐤄  (old: H7218)  fits: H7218 𐤓𐤀𐤔 "head"; H7217 𐤓𐤀𐤔 "head"; H7219 𐤓𐤀𐤔 "head"; H7220 𐤓𐤀𐤔 "head"; H7221 𐤓𐤀𐤔𐤄 a beginning
+  14 𐤏𐤈𐤓𐤕  (old: H5850)  fits: H5849 𐤏𐤈𐤓 to encircle (for attack or p; H5852 𐤏𐤈𐤓𐤅𐤕 Ataroth
+  15 𐤔𐤍𐤉𐤌  (old: H8147)  fits: H3117 𐤉𐤅𐤌 "day"; H8147 𐤔𐤍𐤉𐤌 "two"; H4310 𐤌𐤉 "Who"; H3220 𐤉𐤌 "sea/waters"; H8145 𐤔𐤍𐤉 "second"
+  16 𐤏𐤔𐤓  (old: H6240)  fits: H6240 𐤏𐤔𐤓 "ten"; H6235 𐤏𐤔𐤓 "ten"; H6239 𐤏𐤔𐤓 "wealth / riches"; H6224 𐤏𐤔𐤉𐤓𐤉 tenth; H6223 𐤏𐤔𐤉𐤓 "Rich"
+  17 𐤊𐤅𐤊𐤁𐤉𐤌  (old: H3556)  fits: H3556 𐤊𐤅𐤊𐤁 "star"; H994 𐤁𐤉 oh that!; H1119 𐤁𐤌𐤅 in; H2992 𐤉𐤁𐤌 to marry a (deceased) brothe; H2993 𐤉𐤁𐤌 a brotherin-law
+
+## 66:12:2
+KJV: And she being with child cried, travailing in birth, and pained to be delivered.
+WEB: She was with child. She cried out in pain, laboring to give birth.
+GRK: και[G2532 CONJ "and"] εν[G1722 PREP "in"] γαστρι[G1064 N-DSF "the womb"] εχουσα[G2192 V-PAP-NSF "I have"] εκραζεν[G2896 V-IAI-3S "I cry aloud"] ωδινουσα[G5605 V-PAP-NSF "I am in travail"] και[G2532 CONJ "and"] βασανιζομενη[G928 V-PPP-NSF "I torment"] τεκειν[G5088 V-2AAN "I bear"]
+GEZ: ወፅንስት፡ ይእቲ፡ ብእሲት፡ ወትግዕር፡ ወተሐምም፡ ለወሊድ።
+HEB:
+  1 𐤅𐤄𐤉𐤀  (old: H1931)  fits: H1931 𐤄𐤅𐤀 "which/who/that is"; H176 𐤀𐤅 "or"; H1934 𐤄𐤅𐤀 "be / become"; H3058 𐤉𐤄𐤅𐤀 Jehu; H335 𐤀𐤉 "Where"
+  2 𐤄𐤓𐤄  (old: H2030)  fits: H2022 𐤄𐤓 "mountain"; H3384 𐤉𐤓𐤄 properly; H2029 𐤄𐤓𐤄 "Conceive"; H2030 𐤄𐤓𐤄 "Pregnant"; H7301 𐤓𐤅𐤄 to slake the thirst (occasio
+  3 𐤅𐤕𐤆𐤏𐤒  (old: H2199)  fits: H2199 𐤆𐤏𐤒 to shriek (from anguish or d; H2201 𐤆𐤏𐤒 a shriek or outcry; H2200 𐤆𐤏𐤒 to make an outcry
+  4 𐤁𐤇𐤁𐤋𐤉𐤄  (old: H2256)  fits: H2256 𐤇𐤁𐤋 a rope (as twisted); H2254 𐤇𐤁𐤋 to wind tightly (as a rope); H2255 𐤇𐤁𐤋 to ruin; H2259 𐤇𐤁𐤋 a sailor; H2258 𐤇𐤁𐤋 a pawn (as security for debt
+  5 𐤅𐤕𐤒𐤔  (old: H7185)  fits: H7027 𐤒𐤉𐤔 Kish; H7179 𐤒𐤔 straw (as dry); H3369 𐤉𐤒𐤔 to ensnare (literally or fig; H3353 𐤉𐤒𐤅𐤔 properly; H3352 𐤉𐤒𐤅𐤔 properly
+  6 𐤁𐤋𐤃𐤕𐤄  (old: H3205)  fits: H3205 𐤉𐤋𐤃 "birth / begot"; H3206 𐤉𐤋𐤃 "young man"; H1881 𐤃𐤕 a royal edict or statute; H1882 𐤃𐤕 {a royal edict or statute}; H3211 𐤉𐤋𐤉𐤃 born
+
+## 66:12:3
+KJV: And there appeared another wonder in heaven; and behold a great red dragon, having seven heads and ten horns, and seven crowns upon his heads.
+WEB: Another sign was seen in heaven. Behold, a great red dragon, having seven heads and ten horns, and on his heads seven crowns.
+GRK: και[G2532 CONJ "and"] ωφθη[G3708 V-API-3S "I see"] αλλο[G243 A-NSN "other"] σημειον[G4592 N-NSN "a sign"] εν[G1722 PREP "in"] τω[G3588 T-DSM "the"] ουρανω[G3772 N-DSM "the sky"] και[G2532 CONJ "and"] ιδου[G3708 V-2AMM-2S "I see"] δρακων[G1404 N-NSM "a dragon or huge s"] πυρος[G4442 N-GSN "fire"] μεγας[G3173 A-NSM "large"] εχων[G2192 V-PAP-NSM "I have"] κεφαλας[G2776 N-APF "the head"] επτα[G2033 A-NUI "seven"] και[G2532 CONJ "and"] κερατα[G2768 N-APN "a horn"] δεκα[G1176 A-NUI "ten"] και[G2532 CONJ "and"] επι[G1909 PREP "on"] τας[G3588 T-APF "the"] κεφαλας[G2776 N-APF "the head"] αυτου[G846 P-GSM "he"] επτα[G2033 A-NUI "seven"] διαδηματα[G1238 N-APN "a head-wreath"]
+GEZ: ወአስተርአየ፡ ካልእ፡ ተኣምር፡ በውስተ፡ ሰማይ። አርዌ፡ ዐቢይ፡ ወቀይሕ፡ ዘሰብዐቱ፡ አርእስቲሁ፡ ወዐሠርቱ፡ አቅርንቲሁ። ወውስተ፡ አርእስቲሁ፡ ሰብዐቱ፡ ቀጸላ።
+HEB:
+  1 𐤅𐤕𐤓𐤀  (old: H7200)  fits: H3372 𐤉𐤓𐤀 "Fear / Be Afraid"; H3373 𐤉𐤓𐤀 fearing; H7210 𐤓𐤀𐤉 sight; H3501 𐤉𐤕𐤓𐤀 Jithra; H7209 𐤓𐤀𐤉 a mirror (as seen)
+  2 𐤀𐤅𐤕  (old: H226)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H176 𐤀𐤅 "or"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H335 𐤀𐤉 "Where"
+  3 𐤀𐤇𐤓𐤕  (old: H312)  fits: H310 𐤀𐤇𐤓 "other"; H312 𐤀𐤇𐤓 "other"; H319 𐤀𐤇𐤓𐤉𐤕 the last or end; H268 𐤀𐤇𐤅𐤓 the hinder part; H309 𐤀𐤇𐤓 "delay"
+  4 𐤁𐤔𐤌𐤉𐤌  (old: H8064)  fits: H3117 𐤉𐤅𐤌 "day"; H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H4325 𐤌𐤉𐤌 "Waters"
+  5 𐤅𐤄𐤍𐤄  (old: H2009)  fits: H2009 𐤄𐤍𐤄 "Behold"; H2005 𐤄𐤍 "behold"; H1945 𐤄𐤅𐤉 "Alas/Woe!"; H2008 𐤄𐤍𐤄 "here"; H3050 𐤉𐤄 "Yah / contracted form of Yahawah"
+  6 𐤕𐤍𐤉𐤍  (old: H8577)  fits: H3196 𐤉𐤉𐤍 wine (as fermented); H5126 𐤍𐤅𐤍 Nun or Non; H8577 𐤕𐤍𐤉𐤍 a marine or land monster; H3120 𐤉𐤅𐤍 Javan; H5209 𐤍𐤉𐤍 progeny
+  7 𐤂𐤃𐤅𐤋  (old: H1419)  fits: H1419 𐤂𐤃𐤅𐤋 "very great/important/mighty"; H1431 𐤂𐤃𐤋 to be (causatively make) lar; H1433 𐤂𐤃𐤋 magnitude (literally or figu; H1432 𐤂𐤃𐤋 large (literally or figurati; H1435 𐤂𐤃𐤋 Giddel
+  8 𐤀𐤃𐤌  (old: H120)  fits: H120 𐤀𐤃𐤌 ruddy i.e. a human being (an; H1818 𐤃𐤌 "Blood"; H123 𐤀𐤃𐤅𐤌 Edom; H343 𐤀𐤉𐤃 oppression; H130 𐤀𐤃𐤅𐤌𐤉 an Edomite
+  9 𐤊𐤀𐤔  (old: H784)  fits: H376 𐤀𐤉𐤔 "Man"; H784 𐤀𐤔 "fire"; H3101 𐤉𐤅𐤀𐤔 Joash; H2976 𐤉𐤀𐤔 to desist; H787 𐤀𐤔 "foundation"
+  10 𐤅𐤋𐤅  (old: H9005)  fits: H3881 𐤋𐤅𐤉𐤉 a Levite or descendant of Le; H3878 𐤋𐤅𐤉 Levi; H3879 𐤋𐤅𐤉 {something attached
+  11 𐤔𐤁𐤏𐤄  (old: H7651)  fits: H7651 𐤔𐤁𐤏 "seven"; H7650 𐤔𐤁𐤏 "swear / take oath"; H7637 𐤔𐤁𐤉𐤏𐤉 "seventh"; H7646 𐤔𐤁𐤏 to sate; H7621 𐤔𐤁𐤅𐤏𐤄 properly
+  12 𐤓𐤀𐤔𐤉𐤌  (old: H7218)  fits: H7218 𐤓𐤀𐤔 "head"; H7217 𐤓𐤀𐤔 "head"; H7219 𐤓𐤀𐤔 "head"; H7220 𐤓𐤀𐤔 "head"
+  13 𐤅𐤏𐤔𐤓  (old: H6235)  fits: H6240 𐤏𐤔𐤓 "ten"; H6235 𐤏𐤔𐤓 "ten"; H6239 𐤏𐤔𐤓 "wealth / riches"; H6224 𐤏𐤔𐤉𐤓𐤉 tenth; H6223 𐤏𐤔𐤉𐤓 "Rich"
+  14 𐤒𐤓𐤍𐤉𐤌  (old: H7161)  fits: H7161 𐤒𐤓𐤍 "horn"; H7023 𐤒𐤉𐤓 a wall (as built in a trench; H3368 𐤉𐤒𐤓 valuable (objectively or sub; H3366 𐤉𐤒𐤓 value; H7162 𐤒𐤓𐤍 a horn (literally or for sou
+  15 𐤅𐤏𐤋  (old: H5921)  fits: H5921 𐤏𐤋 "over"; H5922 𐤏𐤋 "over"; H5766 𐤏𐤅𐤋 (moral) evil; H5923 𐤏𐤋 "over"; H5941 𐤏𐤋𐤉 "went up"
+  16 𐤓𐤀𐤔𐤉𐤅  (old: H7218)  fits: H7218 𐤓𐤀𐤔 "head"; H7217 𐤓𐤀𐤔 "head"; H7219 𐤓𐤀𐤔 "head"; H7220 𐤓𐤀𐤔 "head"
+  17 𐤔𐤁𐤏𐤄  (old: H7651)  fits: H7651 𐤔𐤁𐤏 "seven"; H7650 𐤔𐤁𐤏 "swear / take oath"; H7637 𐤔𐤁𐤉𐤏𐤉 "seventh"; H7646 𐤔𐤁𐤏 to sate; H7621 𐤔𐤁𐤅𐤏𐤄 properly
+  18 𐤊𐤕𐤓𐤉𐤌  (old: H3804)  fits: H7311 𐤓𐤅𐤌 "will lift up"; H3498 𐤉𐤕𐤓 "remaining"; H3499 𐤉𐤕𐤓 "remaining"; H8446 𐤕𐤅𐤓 to meander (causatively; H3141 𐤉𐤅𐤓𐤌 Joram
+
+## 66:12:4
+KJV: And his tail drew the third part of the stars of heaven, and did cast them to the earth: and the dragon stood before the woman which was ready to be delivered, for to devour her child as soon as it was born.
+WEB: His tail drew one third of the stars of the sky, and threw them to the earth. The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child.
+GRK: και[G2532 CONJ "and"] η[G3588 T-NSF "the"] ουρα[G3769 N-NSF "a tail"] αυτου[G846 P-GSM "he"] συρει[G4951 V-PAI-3S "I draw"] το[G3588 T-ASN "the"] τριτον[G5154 A-ASN "third"] των[G3588 T-GPM "the"] αστερων[G792 N-GPM "a star"] του[G3588 T-GSM "the"] ουρανου[G3772 N-GSM "the sky"] και[G2532 CONJ "and"] εβαλεν[G906 V-2AAI-3S "I cast"] αυτους[G846 P-APM "he"] εις[G1519 PREP "into"] την[G3588 T-ASF "the"] γην[G1093 N-ASF "the earth"] και[G2532 CONJ "and"] ο[G3588 T-NSM "the"] δρακων[G1404 N-NSM "a dragon or huge s"] εστηκεν[G2476 V-RAI-3S "I cause to stand"] ενωπιον[G1799 PREP "before the face of"] της[G3588 T-GSF "the"] γυναικος[G1135 N-GSF "a woman"] της[G3588 T-GSF "the"] μελλουσης[G3195 V-PAP-GSF "I am about to"] τεκειν[G5088 V-2AAN "I bear"] ινα[G2443 CONJ "in order that"] οταν[G3752 CONJ "when"] τεκη[G5088 V-2AAS-3S "I bear"] το[G3588 T-ASN "the"] τεκνον[G5043 N-ASN "a child"] αυτης[G846 P-GSF "he"] καταφαγη[G2719 V-2AAS-3S "I eat till it is f"]
+GEZ: ወበዘነቡ፡ ይስሕብ፡ ሣልስተ፡ እዴሆሙ፡ ለከዋክብተ፡ ሰማይ። ወያወርዶሙ፡ ውስተ፡ ምድር። ወቆመ፡ ውእቱ፡ አርዌ፡ አንጻረ፡ ይእቲ፡ ብእሲት። ከመ፡ ሶበ፡ ወለደት፡ ይብላዕ፡ ሕፃና።
+HEB:
+  1 𐤅𐤆𐤍𐤁𐤅  (old: H2180)  fits: H2180 𐤆𐤍𐤁 the tail (literally or figur; H2179 𐤆𐤍𐤁 to curtail
+  2 𐤎𐤇𐤁  (old: H5498)  fits: H5498 𐤎𐤇𐤁 to trail along
+  3 𐤌𐤍  (old: H4480)  fits: H4480 𐤌𐤍 "from"; H3225 𐤉𐤌𐤉𐤍 "right hand"; H4481 𐤌𐤍 "from"; H3233 𐤉𐤌𐤍𐤉 right (i.e. at the right han; H4327 𐤌𐤉𐤍 "species"
+  4 𐤄𐤔𐤌𐤉𐤌  (old: H8064)  fits: H3117 𐤉𐤅𐤌 "day"; H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H4325 𐤌𐤉𐤌 "Waters"
+  5 𐤔𐤋𐤉𐤔𐤉𐤕  (old: H7992)  fits: H7969 𐤔𐤋𐤅𐤔 "three"; H3426 𐤉𐤔 "Exist"; H7992 𐤔𐤋𐤉𐤔𐤉 "third"; H7896 𐤔𐤉𐤕 "put / appoint / make"; H3448 𐤉𐤔𐤉 Jishai
+  6 𐤄𐤊𐤅𐤊𐤁𐤉𐤌  (old: H3556)  fits: H3556 𐤊𐤅𐤊𐤁 "star"; H3552 𐤊𐤅𐤁 Kub
+  7 𐤅𐤉𐤔𐤋𐤉𐤊𐤌  (old: H7993)  fits: H3212 𐤉𐤋𐤊 "Go / Move"; H3881 𐤋𐤅𐤉𐤉 a Levite or descendant of Le; H7993 𐤔𐤋𐤊 to throw out; H3878 𐤋𐤅𐤉 Levi; H7757 𐤔𐤅𐤋 a skirt
+  8 𐤀𐤓𐤑𐤄  (old: H776)  fits: H776 𐤀𐤓𐤑 "Earth/land"; H7323 𐤓𐤅𐤑 to run (for whatever reason; H7521 𐤓𐤑𐤄 "Accepted"; H7518 𐤓𐤑 a fragment
+  9 𐤅𐤉𐤕𐤉𐤑𐤁  (old: H3320)  fits: H3320 𐤉𐤑𐤁 to place (any thing so as to; H6643 𐤑𐤁𐤉 splendor (as conspicuous); H3330 𐤉𐤑𐤉𐤁 fixed; H6632 𐤑𐤁 a palanquin or canopy (as a ; H3321 𐤉𐤑𐤁 to be firm
+  10 𐤄𐤕𐤍𐤉𐤍  (old: H8577)  fits: H3196 𐤉𐤉𐤍 wine (as fermented); H5126 𐤍𐤅𐤍 Nun or Non; H8577 𐤕𐤍𐤉𐤍 a marine or land monster; H3120 𐤉𐤅𐤍 Javan; H5209 𐤍𐤉𐤍 progeny
+  11 𐤋𐤐𐤍𐤉  (old: H6440)  fits: H6435 𐤐𐤍 "or else"; H3942 𐤋𐤐𐤍𐤉 anterior; H6323 𐤐𐤅𐤍 be perplexed; H6324 𐤐𐤅𐤍𐤉 a Punite (collectively) or d; H6434 𐤐𐤍 "face"
+  12 𐤄𐤀𐤔𐤄  (old: H802)  fits: H376 𐤀𐤉𐤔 "Man"; H802 𐤀𐤉𐤔𐤄 "woman"; H784 𐤀𐤔 "fire"; H801 𐤀𐤔𐤄 "fire / offering made by fire"; H2977 𐤉𐤀𐤔𐤉𐤄 Joshijah
+  13 𐤄𐤇𐤋𐤄  (old: H2471)  fits: H2428 𐤇𐤉𐤋 "wealth / substance / capability / valor"; H2470 𐤇𐤋𐤄 "afflict"; H2342 𐤇𐤅𐤋 properly; H3176 𐤉𐤇𐤋 to wait; H2483 𐤇𐤋𐤉 malady
+  14 𐤋𐤋𐤃𐤕  (old: H3205)  fits: H3205 𐤉𐤋𐤃 "birth / begot"; H3206 𐤉𐤋𐤃 "young man"; H1881 𐤃𐤕 a royal edict or statute; H1882 𐤃𐤕 {a royal edict or statute}; H3211 𐤉𐤋𐤉𐤃 born
+  15 𐤋𐤌𐤏𐤍  (old: H4616)  fits: H5869 𐤏𐤉𐤍 "eye"; H4616 𐤌𐤏𐤍 "for the sake of"; H5771 𐤏𐤅𐤍 "guilt/iniquity"; H3282 𐤉𐤏𐤍 properly; H6041 𐤏𐤍𐤉 depressed
+  16 𐤁𐤋𐤏  (old: H1106)  fits: H1104 𐤁𐤋𐤏 to make away with (specifica; H1106 𐤁𐤋𐤏 Bela; H1105 𐤁𐤋𐤏 a gulp; H3886 𐤋𐤅𐤏 to gulp; H1108 𐤁𐤋𐤏𐤉 a Belaite (collectively) or 
+  17 𐤀𐤕  (old: H853)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H383 𐤀𐤉𐤕𐤉 "there is"; H863 𐤀𐤕𐤉 Ittai or Ithai
+  18 𐤁𐤍𐤄  (old: H1121)  fits: H1121 𐤁𐤍 "Son"; H996 𐤁𐤉𐤍 "between"; H1129 𐤁𐤍𐤄 "build"; H995 𐤁𐤉𐤍 "between"; H1141 𐤁𐤍𐤉𐤄 Benajah
+  19 𐤁𐤋𐤃𐤕𐤄  (old: H3205)  fits: H3205 𐤉𐤋𐤃 "birth / begot"; H3206 𐤉𐤋𐤃 "young man"; H1881 𐤃𐤕 a royal edict or statute; H1882 𐤃𐤕 {a royal edict or statute}; H3211 𐤉𐤋𐤉𐤃 born
+
+## 66:12:5
+KJV: And she brought forth a man child, who was to rule all nations with a rod of iron: and her child was caught up unto God, and to his throne.
+WEB: She gave birth to a son, a male child, who is to rule all the nations with a rod of iron. Her child was caught up to Alahayam, and to his throne.
+GRK: και[G2532 CONJ "and"] ετεκεν[G5088 V-2AAI-3S "I bear"] υιον[G5207 N-ASM "a son"] αρρενα[G730 A-ASM "male"] ος[G3739 R-NSM "who"] μελλει[G3195 V-PAI-3S "I am about to"] ποιμαινειν[G4165 V-PAN "I shepherd"] παντα[G3956 A-APN "all"] τα[G3588 T-APN "the"] εθνη[G1484 N-APN "a race"] εν[G1722 PREP "in"] ραβδω[G4464 N-DSF "a rod"] σιδηρα[G4603 A-DSF "made of iron"] και[G2532 CONJ "and"] ηρπασθη[G726 V-API-3S "I seize"] το[G3588 T-NSN "the"] τεκνον[G5043 N-NSN "a child"] αυτης[G846 P-GSF "he"] προς[G4314 PREP "to"] τον[G3588 T-ASM "the"] θεον[G2316 N-ASM "God"] και[G2532 CONJ "and"] προς[G4314 PREP "to"] τον[G3588 T-ASM "the"] θρονον[G2362 N-ASM "a throne"] αυτου[G846 P-GSM "he"]
+GEZ: ወወለደት፡ ወልደ፡ ተባዕተ፡ ዘውእቱ፡ ይርዕዮሙ፡ ለኵሉ፡ አሕዛብ፡ በበትረ፡ ኀጺን። ወመሰጥዎ፡ ለውእቱ፡ ሕፃን፡ ወወሰድዎ፡ ኀበ፡ እግዚአብሔር፡ ወኀበ፡ መንበሩ።
+HEB:
+  1 𐤅𐤕𐤋𐤃  (old: H3205)  fits: H3205 𐤉𐤋𐤃 "birth / begot"; H3206 𐤉𐤋𐤃 "young man"; H3211 𐤉𐤋𐤉𐤃 born; H3865 𐤋𐤅𐤃 Lud; H3209 𐤉𐤋𐤅𐤃 born
+  2 𐤁𐤍  (old: H1121)  fits: H1121 𐤁𐤍 "Son"; H996 𐤁𐤉𐤍 "between"; H995 𐤁𐤉𐤍 "between"; H1137 𐤁𐤍𐤉 "my son"; H1123 𐤁𐤍 "son"
+  3 𐤆𐤊𐤓  (old: H2145)  fits: H2142 𐤆𐤊𐤓 "remember"; H2145 𐤆𐤊𐤓 "male"; H2143 𐤆𐤊𐤓 "remember"; H2147 𐤆𐤊𐤓𐤉 Zicri; H2139 𐤆𐤊𐤅𐤓 "remember/recall"
+  4 𐤄𐤏𐤕𐤉𐤃  (old: H6264)  fits: H6260 𐤏𐤕𐤅𐤃 prepared; H6264 𐤏𐤕𐤉𐤃 prepared; H6257 𐤏𐤕𐤃 to prepare; H6259 𐤏𐤕𐤅𐤃 prepared; H6263 𐤏𐤕𐤉𐤃 prepared
+  5 𐤋𐤓𐤏𐤅𐤕  (old: H7462)  fits: H7451 𐤓𐤏 "evil / dysfunction"; H7453 𐤓𐤏 "neigbor/another person"; H7321 𐤓𐤅𐤏 to mar (especially by breaki; H7455 𐤓𐤏 "evil / dysfunction"; H7473 𐤓𐤏𐤉 pastoral
+  6 𐤊𐤋  (old: H3605)  fits: H3605 𐤊𐤋 "every"; H3627 𐤊𐤋𐤉 "every / bags of"; H3201 𐤉𐤊𐤋 to be able; H3606 𐤊𐤋 "every"; H3557 𐤊𐤅𐤋 "all"
+  7 𐤄𐤂𐤅𐤉𐤌  (old: H1471)  fits: H1571 𐤂𐤌 "indeed / moreover"; H1471 𐤂𐤅𐤉 "heathen / nation"; H1459 𐤂𐤅 the middle; H1460 𐤂𐤅 the back; H1458 𐤂𐤅 the back
+  8 𐤁𐤔𐤁𐤈  (old: H7626)  fits: H7626 𐤔𐤁𐤈 a scion; H7625 𐤔𐤁𐤈 a clan; H7627 𐤔𐤁𐤈 Shebat
+  9 𐤁𐤓𐤆𐤋  (old: H1270)  fits: H1270 𐤁𐤓𐤆𐤋 "Iron"; H1271 𐤁𐤓𐤆𐤋𐤉 Barzillai
+  10 𐤅𐤉𐤋𐤒𐤇  (old: H3947)  fits: H3947 𐤋𐤒𐤇 "take / seize"; H3948 𐤋𐤒𐤇 properly; H3949 𐤋𐤒𐤇𐤉 Likchi
+  11 𐤁𐤍𐤄  (old: H1121)  fits: H1121 𐤁𐤍 "Son"; H996 𐤁𐤉𐤍 "between"; H1129 𐤁𐤍𐤄 "build"; H995 𐤁𐤉𐤍 "between"; H1141 𐤁𐤍𐤉𐤄 Benajah
+  12 𐤀𐤋  (old: H413)  fits: H413 𐤀𐤋 "toward"; H408 𐤀𐤋 "not"; H410 𐤀𐤋 "Alahayam"; H352 𐤀𐤉𐤋 properly; H194 𐤀𐤅𐤋𐤉 "perhaps"
+  13 𐤄𐤀𐤋𐤄𐤉𐤌  (old: H430)  fits: H413 𐤀𐤋 "toward"; H430 𐤀𐤋𐤄𐤉𐤌 "God"; H428 𐤀𐤋𐤄 "these"; H408 𐤀𐤋 "not"; H1992 𐤄𐤌 "they / them"
+  14 𐤅𐤀𐤋  (old: H413)  fits: H413 𐤀𐤋 "toward"; H408 𐤀𐤋 "not"; H410 𐤀𐤋 "Alahayam"; H352 𐤀𐤉𐤋 properly; H194 𐤀𐤅𐤋𐤉 "perhaps"
+  15 𐤊𐤎𐤀𐤅  (old: H3678)  fits: H3678 𐤊𐤎𐤀 properly; H3677 𐤊𐤎𐤀 properly; H5471 𐤎𐤅𐤀 So
+
+## 66:12:6
+KJV: And the woman fled into the wilderness, where she hath a place prepared of God, that they should feed her there a thousand two hundred and threescore days.
+WEB: The woman fled into the wilderness, where she has a place prepared by Alahayam, that there they may nourish her one thousand two hundred sixty days.
+GRK: και[G2532 CONJ "and"] η[G3588 T-NSF "the"] γυνη[G1135 N-NSF "a woman"] εφυγεν[G5343 V-2AAI-3S "I flee"] εις[G1519 PREP "into"] την[G3588 T-ASF "the"] ερημον[G2048 A-ASF "deserted"] οπου[G3699 ADV "where"] εχει[G2192 V-PAI-3S "I have"] εκει[G1563 ADV "there"] τοπον[G5117 N-ASM "a place"] ητοιμασμενον[G2090 V-RPP-ASM "I make ready"] υπο[G5259 PREP "by"] του[G3588 T-GSM "the"] θεου[G2316 N-GSM "God"] ινα[G2443 CONJ "in order that"] εκει[G1563 ADV "there"] εκτρεφωσιν[G1625 V-PAS-3P "I nourish"] αυτην[G846 P-ASF "he"] ημερας[G2250 N-APF "a day"] χιλιας[G5507 A-APF "a thousand"] διακοσιας[G1250 A-APF "two hundred"] εξηκοντα[G1835 A-NUI "sixty"]
+GEZ: ወጐየት፡ ይእቲ፡ ብእሲት፡ ውስተ፡ ገዳም። ወውስተ፡ መካን፡ ዘአስተዳለወ፡ ላቲ፡ እግዚአብሔር። ከመ፡ ትትዐቀብ፡ በህየ፡ በኵሉ፡ መዋዕል፡ ዐሠርተ፡ ወክልኤተ፡ ምእተ፡ ወተስዓ፡ ዕለተ።
+HEB:
+  1 𐤅𐤄𐤀𐤔𐤄  (old: H802)  fits: H376 𐤀𐤉𐤔 "Man"; H802 𐤀𐤉𐤔𐤄 "woman"; H784 𐤀𐤔 "fire"; H801 𐤀𐤔𐤄 "fire / offering made by fire"; H2977 𐤉𐤀𐤔𐤉𐤄 Joshijah
+  2 𐤁𐤓𐤇𐤄  (old: H1272)  fits: H7307 𐤓𐤅𐤇 "spirit / wind"; H1272 𐤁𐤓𐤇 to bolt; H7381 𐤓𐤉𐤇 "smell"; H3405 𐤉𐤓𐤉𐤇𐤅 Jericho or Jerecho; H1280 𐤁𐤓𐤉𐤇 a bolt
+  3 𐤄𐤌𐤃𐤁𐤓𐤄  (old: H4057)  fits: H1697 𐤃𐤁𐤓 "word / matter"; H1696 𐤃𐤁𐤓 "Speaking"; H4057 𐤌𐤃𐤁𐤓 "Wilderness"; H1698 𐤃𐤁𐤓 "word / matter"; H1687 𐤃𐤁𐤉𐤓 the shrine or innermost part
+  4 𐤀𐤔𐤓  (old: H834)  fits: H834 𐤀𐤔𐤓 "who/that"; H8269 𐤔𐤓 "prince / ruler"; H804 𐤀𐤔𐤅𐤓 "Assyria"; H3477 𐤉𐤔𐤓 "upright"; H7892 𐤔𐤉𐤓 "song"
+  5 𐤔𐤌  (old: H8033)  fits: H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H7761 𐤔𐤅𐤌 "place / establish / appoint"; H8035 𐤔𐤌 "Sham/(Shem) - Patriarch"
+  6 𐤄𐤅𐤊𐤍  (old: H3559)  fits: H3588 𐤊𐤉 "surely"; H3651 𐤊𐤍 "for sure"; H3559 𐤊𐤅𐤍 properly; H1945 𐤄𐤅𐤉 "Alas/Woe!"; H3050 𐤉𐤄 "Yah / contracted form of Yahawah"
+  7 𐤋𐤄  (old: H9005)  fits: H3867 𐤋𐤅𐤄 properly; H3914 𐤋𐤉𐤄 a wreath; H3880 𐤋𐤅𐤉𐤄 something attached
+  8 𐤌𐤒𐤅𐤌  (old: H4725)  fits: H6965 𐤒𐤅𐤌 "rise up"; H4725 𐤌𐤒𐤅𐤌 "place"; H6966 𐤒𐤅𐤌 "rise up"; H6957 𐤒𐤅 a cord (as connecting); H3113 𐤉𐤅𐤉𐤒𐤉𐤌 Jojakim
+  9 𐤌𐤀𐤕  (old: H854)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H383 𐤀𐤉𐤕𐤉 "there is"; H863 𐤀𐤕𐤉 Ittai or Ithai
+  10 𐤀𐤋𐤄𐤉𐤌  (old: H430)  fits: H413 𐤀𐤋 "toward"; H430 𐤀𐤋𐤄𐤉𐤌 "God"; H3117 𐤉𐤅𐤌 "day"; H428 𐤀𐤋𐤄 "these"; H408 𐤀𐤋 "not"
+  11 𐤋𐤌𐤏𐤍  (old: H4616)  fits: H5869 𐤏𐤉𐤍 "eye"; H4616 𐤌𐤏𐤍 "for the sake of"; H5771 𐤏𐤅𐤍 "guilt/iniquity"; H3282 𐤉𐤏𐤍 properly; H6041 𐤏𐤍𐤉 depressed
+  12 𐤉𐤊𐤋𐤊𐤋𐤅𐤄  (old: H3557)  fits: H3605 𐤊𐤋 "every"; H3627 𐤊𐤋𐤉 "every / bags of"; H3615 𐤊𐤋𐤄 "complete / finish"; H3201 𐤉𐤊𐤋 to be able; H3606 𐤊𐤋 "every"
+  13 𐤔𐤌  (old: H8033)  fits: H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H7761 𐤔𐤅𐤌 "place / establish / appoint"; H8035 𐤔𐤌 "Sham/(Shem) - Patriarch"
+  14 𐤉𐤌𐤉𐤌  (old: H3117)  fits: H3117 𐤉𐤅𐤌 "day"; H4325 𐤌𐤉𐤌 "Waters"; H4310 𐤌𐤉 "Who"; H3220 𐤉𐤌 "sea/waters"; H3119 𐤉𐤅𐤌𐤌 "by day"
+  15 𐤀𐤋𐤐  (old: H505)  fits: H505 𐤀𐤋𐤐 "a thousand"; H441 𐤀𐤋𐤅𐤐 familiar; H504 𐤀𐤋𐤐 a family; H502 𐤀𐤋𐤐 hence; H506 𐤀𐤋𐤐 {hence (the ox's head being 
+  16 𐤅𐤌𐤀𐤕𐤉𐤌  (old: H3967)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H3490 𐤉𐤕𐤅𐤌 "Fatherless"; H3147 𐤉𐤅𐤕𐤌 Jotham
+  17 𐤅𐤔𐤔𐤉𐤌  (old: H8346)  fits: H3117 𐤉𐤅𐤌 "day"; H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H4310 𐤌𐤉 "Who"
+
+## 66:12:7
+KJV: And there was war in heaven: Michael and his angels fought against the dragon; and the dragon fought and his angels,
+WEB: There was war in the sky. Mayakaal and his angels made war on the dragon. The dragon and his angels made war.
+GRK: και[G2532 CONJ "and"] εγενετο[G1096 V-2ADI-3S "I come into being"] πολεμος[G4171 N-NSM "a war"] εν[G1722 PREP "in"] τω[G3588 T-DSM "the"] ουρανω[G3772 N-DSM "the sky"] ο[G3588 T-NSM "the"] μιχαηλ[G3413 N-PRI "Michael"] και[G2532 CONJ "and"] οι[G3588 T-NPM "the"] αγγελοι[G32 N-NPM "an angel"] αυτου[G846 P-GSM "he"] πολεμησαι[G4170 V-AAN "I make war"] μετα[G3326 PREP "with"] του[G3588 T-GSM "the"] δρακοντος[G1404 N-GSM "a dragon or huge s"] και[G2532 CONJ "and"] ο[G3588 T-NSM "the"] δρακων[G1404 N-NSM "a dragon or huge s"] επολεμησεν[G4170 V-AAI-3S "I make war"] και[G2532 CONJ "and"] οι[G3588 T-NPM "the"] αγγελοι[G32 N-NPM "an angel"] αυτου[G846 P-GSM "he"]
+GEZ: ወጸብእዎ፡ በሰማይ፡ ለውእቱ፡ አርዌ፡ ሚካኤል፡ ወመላእክቲሁ። ወተጻብኦሙ፡ ውእቱ፡ አርዌ፡ ምስለ፡ መላእክቲሁ።
+HEB:
+  1 𐤅𐤕𐤄𐤉  (old: H1961)  fits: H1945 𐤄𐤅𐤉 "Alas/Woe!"; H3050 𐤉𐤄 "Yah / contracted form of Yahawah"; H8414 𐤕𐤄𐤅 "formless / wilderness / waste"; H8420 𐤕𐤅 a mark; H1930 𐤄𐤅 oh!
+  2 𐤌𐤋𐤇𐤌𐤄  (old: H4421)  fits: H4421 𐤌𐤋𐤇𐤌𐤄 "War"; H3899 𐤋𐤇𐤌 "bread"; H3898 𐤋𐤇𐤌 "bread"; H2346 𐤇𐤅𐤌𐤄 "Wall"; H2534 𐤇𐤌𐤄 "wrath / heat"
+  3 𐤁𐤔𐤌𐤉𐤌  (old: H8064)  fits: H3117 𐤉𐤅𐤌 "day"; H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H4325 𐤌𐤉𐤌 "Waters"
+  4 𐤌𐤉𐤊𐤀𐤋  (old: H4317)  fits: H413 𐤀𐤋 "toward"; H408 𐤀𐤋 "not"; H410 𐤀𐤋 "Alahayam"; H352 𐤀𐤉𐤋 properly; H194 𐤀𐤅𐤋𐤉 "perhaps"
+  5 𐤅𐤌𐤋𐤀𐤊𐤉𐤅  (old: H4397)  fits: H3808 𐤋𐤀 "NOT"; H4390 𐤌𐤋𐤀 to fill or (intransitively) ; H4397 𐤌𐤋𐤀𐤊 "angel / messenger of Yah"; H389 𐤀𐤊 "Surely"; H349 𐤀𐤉𐤊 "How?"
+  6 𐤍𐤋𐤇𐤌𐤉𐤌  (old: H3898)  fits: H3899 𐤋𐤇𐤌 "bread"; H3898 𐤋𐤇𐤌 "bread"; H3871 𐤋𐤅𐤇 "Tablet"; H3895 𐤋𐤇𐤉 the cheek (from its fleshine; H2526 𐤇𐤌 Cham
+  7 𐤁𐤕𐤍𐤉𐤍  (old: H8577)  fits: H1004 𐤁𐤉𐤕 "house"; H3196 𐤉𐤉𐤍 wine (as fermented); H1005 𐤁𐤉𐤕 "house"; H5126 𐤍𐤅𐤍 Nun or Non; H8577 𐤕𐤍𐤉𐤍 a marine or land monster
+  8 𐤅𐤄𐤕𐤍𐤉𐤍  (old: H8577)  fits: H3196 𐤉𐤉𐤍 wine (as fermented); H5126 𐤍𐤅𐤍 Nun or Non; H8577 𐤕𐤍𐤉𐤍 a marine or land monster; H3120 𐤉𐤅𐤍 Javan; H5209 𐤍𐤉𐤍 progeny
+  9 𐤍𐤋𐤇𐤌  (old: H3898)  fits: H3899 𐤋𐤇𐤌 "bread"; H3898 𐤋𐤇𐤌 "bread"; H3871 𐤋𐤅𐤇 "Tablet"; H3895 𐤋𐤇𐤉 the cheek (from its fleshine; H2526 𐤇𐤌 Cham
+  10 𐤅𐤌𐤋𐤀𐤊𐤉𐤅  (old: H4397)  fits: H3808 𐤋𐤀 "NOT"; H4390 𐤌𐤋𐤀 to fill or (intransitively) ; H4397 𐤌𐤋𐤀𐤊 "angel / messenger of Yah"; H389 𐤀𐤊 "Surely"; H349 𐤀𐤉𐤊 "How?"
+
+## 66:12:8
+KJV: And prevailed not; neither was their place found any more in heaven.
+WEB: They didn’t prevail. No place was found for them any more in heaven.
+GRK: και[G2532 CONJ "and"] ουκ[G3756 PRT-N "no"] ισχυσεν[G2480 V-AAI-3S "I am strong"] ουδε[G3761 CONJ-N "neither"] τοπος[G5117 N-NSM "a place"] ευρεθη[G2147 V-API-3S "I find"] αυτω[G846 P-DSM "he"] ετι[G2089 ADV "still"] εν[G1722 PREP "in"] τω[G3588 T-DSM "the"] ουρανω[G3772 N-DSM "the sky"]
+GEZ: ወስእኖሙ፡ ወኢረከበ፡ እንከ፡ መካነ፡ በውስተ፡ ሰማይ።
+HEB:
+  1 𐤅𐤋𐤀  (old: H3808)  fits: H3808 𐤋𐤀 "NOT"; H3809 𐤋𐤀 "NOT"; H3863 𐤋𐤅𐤀 "do not"
+  2 𐤄𐤕𐤇𐤆𐤒𐤅  (old: H2388)  fits: H2388 𐤇𐤆𐤒 "Take hold / harden"; H2389 𐤇𐤆𐤒 "Take hold / harden"; H2392 𐤇𐤆𐤒 "Take hold / harden"; H2390 𐤇𐤆𐤒 "Take hold / harden"; H2391 𐤇𐤆𐤒 "Take hold / harden"
+  3 𐤅𐤂𐤌  (old: H1571)  fits: H1571 𐤂𐤌 "indeed / moreover"; H1471 𐤂𐤅𐤉 "heathen / nation"; H1459 𐤂𐤅 the middle; H1460 𐤂𐤅 the back; H1458 𐤂𐤅 the back
+  4 𐤌𐤒𐤅𐤌𐤌  (old: H4725)  fits: H6965 𐤒𐤅𐤌 "rise up"; H4725 𐤌𐤒𐤅𐤌 "place"; H6966 𐤒𐤅𐤌 "rise up"; H6957 𐤒𐤅 a cord (as connecting); H3113 𐤉𐤅𐤉𐤒𐤉𐤌 Jojakim
+  5 𐤋𐤀  (old: H3808)  fits: H3808 𐤋𐤀 "NOT"; H3809 𐤋𐤀 "NOT"; H3863 𐤋𐤅𐤀 "do not"
+  6 𐤍𐤌𐤑𐤀  (old: H4672)  fits: H3318 𐤉𐤑𐤀 "go out / come out"; H4672 𐤌𐤑𐤀 "find / discover"; H4161 𐤌𐤅𐤑𐤀 a going forth; H4162 𐤌𐤅𐤑𐤀 Motsa; H6674 𐤑𐤅𐤀 soiled (as if excrementitiou
+  7 𐤏𐤅𐤃  (old: H5750)  fits: H5704 𐤏𐤃 as far (or long; H5750 𐤏𐤅𐤃 "more/again"; H5707 𐤏𐤃 concretely; H5703 𐤏𐤃 properly; H5749 𐤏𐤅𐤃 "admonish/bear witness against"
+  8 𐤁𐤔𐤌𐤉𐤌  (old: H8064)  fits: H3117 𐤉𐤅𐤌 "day"; H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H4325 𐤌𐤉𐤌 "Waters"
+
+## 66:12:9
+KJV: And the great dragon was cast out, that old serpent, called the Devil, and Satan, which deceiveth the whole world: he was cast out into the earth, and his angels were cast out with him.
+WEB: The great dragon was thrown down, the old serpent, he who is called the devil and Satan, the deceiver of the whole world. He was thrown down to the earth, and his angels were thrown down with him.
+GRK: και[G2532 CONJ "and"] εβληθη[G906 V-API-3S "I cast"] ο[G3588 T-NSM "the"] δρακων[G1404 N-NSM "a dragon or huge s"] ο[G3588 T-NSM "the"] μεγας[G3173 A-NSM "large"] ο[G3588 T-NSM "the"] οφις[G3789 N-NSM "a serpent"] ο[G3588 T-NSM "the"] αρχαιος[G744 A-NSM "original"] ο[G3588 T-NSM "the"] καλουμενος[G2564 V-PPP-NSM "I call"] διαβολος[G1228 A-NSM "slanderous"] και[G2532 CONJ "and"] σατανας[G4567 N-NSM "an adversary"] ο[G3588 T-NSM "the"] πλανων[G4105 V-PAP-NSM "I lead astray"] την[G3588 T-ASF "the"] οικουμενην[G3625 N-ASF "the inhabited (Rom"] ολην[G3650 A-ASF "all"] εβληθη[G906 V-API-3S "I cast"] εις[G1519 PREP "into"] την[G3588 T-ASF "the"] γην[G1093 N-ASF "the earth"] και[G2532 CONJ "and"] οι[G3588 T-NPM "the"] αγγελοι[G32 N-NPM "an angel"] αυτου[G846 P-GSM "he"] μετ[G3326 PREP "with"] αυτου[G846 P-GSM "he"] εβληθησαν[G906 V-API-3P "I cast"]
+GEZ: ወወድቀ፡ ውስተ፡ ምድር፡ ውእቱ፡ አርዌ፡ ዐቢይ። ወአርዌሰ፡ ዐቢይ፡ ውእቱ፡ ቀዲሙ፡ ዘአስሐቶ፡ ለኵሉ፡ ዓለም፡ ዘስሙ፡ ሰይጣን። ወወድቀ፡ ውስተ፡ ምድር፡ ወመላእክቲሁ፡ ወድቁ፡ ምስሌሁ፡ ውስተ፡ ምድር።
+HEB:
+  1 𐤅𐤉𐤅𐤈𐤋  (old: H2904)  fits: H2919 𐤈𐤋 "dew"; H2904 𐤈𐤅𐤋 to pitch over or reel; H2920 𐤈𐤋 "dew"
+  2 𐤄𐤕𐤍𐤉𐤍  (old: H8577)  fits: H3196 𐤉𐤉𐤍 wine (as fermented); H5126 𐤍𐤅𐤍 Nun or Non; H8577 𐤕𐤍𐤉𐤍 a marine or land monster; H3120 𐤉𐤅𐤍 Javan; H5209 𐤍𐤉𐤍 progeny
+  3 𐤄𐤂𐤃𐤅𐤋  (old: H1419)  fits: H1419 𐤂𐤃𐤅𐤋 "very great/important/mighty"; H1431 𐤂𐤃𐤋 to be (causatively make) lar; H1433 𐤂𐤃𐤋 magnitude (literally or figu; H1432 𐤂𐤃𐤋 large (literally or figurati; H1435 𐤂𐤃𐤋 Giddel
+  4 𐤄𐤍𐤇𐤔  (old: H5175)  fits: H5175 𐤍𐤇𐤔 "serpent"; H3187 𐤉𐤇𐤔 to enroll by pedigree; H2363 𐤇𐤅𐤔 to hurry; H2365 𐤇𐤅𐤔𐤉 Chushai; H5172 𐤍𐤇𐤔 "Divination"
+  5 𐤄𐤒𐤃𐤌𐤅𐤍𐤉  (old: H6931)  fits: H6924 𐤒𐤃𐤌 "east"; H6921 𐤒𐤃𐤉𐤌 the fore or front part; H6925 𐤒𐤃𐤌 "before"; H6923 𐤒𐤃𐤌 "east"; H6931 𐤒𐤃𐤌𐤅𐤍𐤉 (of time) anterior or (of pl
+  6 𐤀𐤔𐤓  (old: H834)  fits: H834 𐤀𐤔𐤓 "who/that"; H8269 𐤔𐤓 "prince / ruler"; H804 𐤀𐤔𐤅𐤓 "Assyria"; H3477 𐤉𐤔𐤓 "upright"; H7892 𐤔𐤉𐤓 "song"
+  7 𐤍𐤒𐤓𐤀  (old: H7121)  fits: H7121 𐤒𐤓𐤀 "called"; H7122 𐤒𐤓𐤀 "called"; H7123 𐤒𐤓𐤀 "called"; H7149 𐤒𐤓𐤉𐤀 {building; H6981 𐤒𐤅𐤓𐤀 Kore
+  8 𐤔𐤌𐤅  (old: H8034)  fits: H3117 𐤉𐤅𐤌 "day"; H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H4310 𐤌𐤉 "Who"
+  9 𐤌𐤋𐤔𐤉𐤍  (old: H3960)  fits: H8145 𐤔𐤍𐤉 "second"; H3196 𐤉𐤉𐤍 wine (as fermented); H3426 𐤉𐤔 "Exist"; H3956 𐤋𐤔𐤅𐤍 "tongue / language"; H8127 𐤔𐤍 "tooth"
+  10 𐤅𐤔𐤈𐤍  (old: H7854)  fits: H7854 𐤔𐤈𐤍 an opponent; H7751 𐤔𐤅𐤈 properly; H7752 𐤔𐤅𐤈 a lash (literally or figurat; H7853 𐤔𐤈𐤍 to attack; H3447 𐤉𐤔𐤈 to extend
+  11 𐤄𐤌𐤃𐤉𐤇  (old: H1740)  fits: H1740 𐤃𐤅𐤇 to thrust away; H1762 𐤃𐤇𐤉 a push; H4065 𐤌𐤃𐤅𐤇 seduction
+  12 𐤕𐤁𐤋  (old: H8398)  fits: H1077 𐤁𐤋 properly; H1097 𐤁𐤋𐤉 properly; H8398 𐤕𐤁𐤋 the earth (as moist and ther; H3104 𐤉𐤅𐤁𐤋 "Jubal"; H2986 𐤉𐤁𐤋 "Jabal"
+  13 𐤊𐤋𐤄  (old: H3605)  fits: H3605 𐤊𐤋 "every"; H3627 𐤊𐤋𐤉 "every / bags of"; H3615 𐤊𐤋𐤄 "complete / finish"; H3201 𐤉𐤊𐤋 to be able; H3606 𐤊𐤋 "every"
+  14 𐤄𐤅𐤀  (old: H1931)  fits: H1931 𐤄𐤅𐤀 "which/who/that is"; H176 𐤀𐤅 "or"; H1934 𐤄𐤅𐤀 "be / become"; H3058 𐤉𐤄𐤅𐤀 Jehu; H335 𐤀𐤉 "Where"
+  15 𐤄𐤅𐤈𐤋  (old: H2919)  fits: H2919 𐤈𐤋 "dew"; H2904 𐤈𐤅𐤋 to pitch over or reel; H2920 𐤈𐤋 "dew"
+  16 𐤀𐤓𐤑𐤄  (old: H776)  fits: H776 𐤀𐤓𐤑 "Earth/land"; H7323 𐤓𐤅𐤑 to run (for whatever reason; H7521 𐤓𐤑𐤄 "Accepted"; H7518 𐤓𐤑 a fragment
+  17 𐤅𐤌𐤋𐤀𐤊𐤉𐤅  (old: H4397)  fits: H3808 𐤋𐤀 "NOT"; H4390 𐤌𐤋𐤀 to fill or (intransitively) ; H4397 𐤌𐤋𐤀𐤊 "angel / messenger of Yah"; H389 𐤀𐤊 "Surely"; H349 𐤀𐤉𐤊 "How?"
+  18 𐤏𐤌𐤅  (old: H5973)  fits: H5971 𐤏𐤌 "nation / people"; H5973 𐤏𐤌 "with"; H5974 𐤏𐤌 "with"; H5972 𐤏𐤌 "nation / people"; H5761 𐤏𐤅𐤉𐤌 Avvim (as inhabited by Avvit
+  19 𐤄𐤅𐤈𐤋𐤅  (old: H2904)  fits: H2919 𐤈𐤋 "dew"; H2904 𐤈𐤅𐤋 to pitch over or reel; H2920 𐤈𐤋 "dew"
+
+## 66:12:10
+KJV: And I heard a loud voice saying in heaven, Now is come salvation, and strength, and the kingdom of our God, and the power of his Christ: for the accuser of our brethren is cast down, which accused them before our God day and night.
+WEB: I heard a loud voice in heaven, saying, “Now the salvation, the power, and the Kingdom of our Alahayam, and the authority of his Mashayach has come; for the accuser of our brothers has been thrown down, who accuses them before our Alahayam day and night.
+GRK: και[G2532 CONJ "and"] ηκουσα[G191 V-AAI-1S "I hear"] φωνην[G5456 N-ASF "a sound"] μεγαλην[G3173 A-ASF "large"] εν[G1722 PREP "in"] τω[G3588 T-DSM "the"] ουρανω[G3772 N-DSM "the sky"] λεγουσαν[G3004 V-PAP-ASF "I say"] αρτι[G737 ADV "now"] εγενετο[G1096 V-2ADI-3S "I come into being"] η[G3588 T-NSF "the"] σωτηρια[G4991 N-NSF "deliverance"] και[G2532 CONJ "and"] η[G3588 T-NSF "the"] δυναμις[G1411 N-NSF "might"] και[G2532 CONJ "and"] η[G3588 T-NSF "the"] βασιλεια[G932 N-NSF "kingship"] του[G3588 T-GSM "the"] θεου[G2316 N-GSM "God"] ημων[G1473 P-1GP "I"] και[G2532 CONJ "and"] η[G3588 T-NSF "the"] εξουσια[G1849 N-NSF "power"] του[G3588 T-GSM "the"] χριστου[G5547 N-GSM "anointed"] αυτου[G846 P-GSM "he"] οτι[G3754 CONJ "that"] εβληθη[G906 V-API-3S "I cast"] ο[G3588 T-NSM "the"] κατηγορος[G2725 N-NSM "a prosecutor"] των[G3588 T-GPM "the"] αδελφων[G80 N-GPM "a brother"] ημων[G1473 P-1GP "I"] ο[G3588 T-NSM "the"] κατηγορων[G2723 V-PAP-NSM "I accuse"] αυτων[G846 P-GPM "he"] ενωπιον[G1799 PREP "before the face of"] του[G3588 T-GSM "the"] θεου[G2316 N-GSM "God"] ημων[G1473 P-1GP "I"] ημερας[G2250 N-GSF "a day"] και[G2532 CONJ "and"] νυκτος[G3571 N-GSF "the night"]
+GEZ: ወሰማዕኩ፡ ቃለ፡ ዐቢየ፡ በውስተ፡ ሰማይ፡ ዘይብል። ኮነት፡ መድኀኒት፡ ወኀይል፡ ወመንግሥት፡ ለአምላክነ፡ ወሥልጣን፡ ለመሲሑ። እስመ፡ ወድቀ፡ መስተዋዳይ፡ ዘአስተዋደዮሙ፡ ለአበዊነ፡ ቅድመ፡ እግዚአብሔር፡ መዓልተ፡ ወሌሊተ።
+HEB:
+  1 𐤅𐤀𐤔𐤌𐤏  (old: H8085)  fits: H8085 𐤔𐤌𐤏 "hearken / hear"; H8096 𐤔𐤌𐤏𐤉 Shimi; H8088 𐤔𐤌𐤏 something heard; H8086 𐤔𐤌𐤏 {to hear intelligently (ofte; H8051 𐤔𐤌𐤅𐤏 Shammua
+  2 𐤒𐤅𐤋  (old: H6963)  fits: H6963 𐤒𐤅𐤋 "sound / voice"; H7031 𐤒𐤋 light; H7032 𐤒𐤋 {a voice or sound}; H7039 𐤒𐤋𐤉 roasted ears of grain; H7040 𐤒𐤋𐤉 Kallai
+  3 𐤂𐤃𐤅𐤋  (old: H1419)  fits: H1419 𐤂𐤃𐤅𐤋 "very great/important/mighty"; H1431 𐤂𐤃𐤋 to be (causatively make) lar; H1433 𐤂𐤃𐤋 magnitude (literally or figu; H1432 𐤂𐤃𐤋 large (literally or figurati; H1435 𐤂𐤃𐤋 Giddel
+  4 𐤁𐤔𐤌𐤉𐤌  (old: H8064)  fits: H3117 𐤉𐤅𐤌 "day"; H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H4325 𐤌𐤉𐤌 "Waters"
+  5 𐤅𐤉𐤀𐤌𐤓  (old: H559)  fits: H559 𐤀𐤌𐤓 "said"; H567 𐤀𐤌𐤓𐤉 "Amaray / Amorite"; H560 𐤀𐤌𐤓 "said"; H561 𐤀𐤌𐤓 "said"; H4751 𐤌𐤓 "Bitter"
+  6 𐤏𐤕𐤄  (old: H6258)  fits: H6258 𐤏𐤕𐤄 "now / present moment"; H6256 𐤏𐤕 "Time"; H5791 𐤏𐤅𐤕 to wrest; H6262 𐤏𐤕𐤉 Attai; H5762 𐤏𐤅𐤉𐤕 Avvith (or Avvoth)
+  7 𐤁𐤀𐤄  (old: H935)  fits: H935 𐤁𐤅𐤀 "bring / come"; H346 𐤀𐤉𐤄 where?; H183 𐤀𐤅𐤄 to wish for; H185 𐤀𐤅𐤄 longing; H345 𐤀𐤉𐤄 Ajah
+  8 𐤉𐤔𐤅𐤏𐤕  (old: H3444)  fits: H6256 𐤏𐤕 "Time"; H3467 𐤉𐤔𐤏 "salvation"; H5857 𐤏𐤉 Ai; H3468 𐤉𐤔𐤏 "salvation"; H3442 𐤉𐤔𐤅𐤏 Jeshua
+  9 𐤀𐤋𐤄𐤉𐤍𐤅  (old: H430)  fits: H428 𐤀𐤋𐤄 "these"; H2005 𐤄𐤍 "behold"; H3196 𐤉𐤉𐤍 wine (as fermented); H426 𐤀𐤋𐤄 "God (Aramaic)"; H452 𐤀𐤋𐤉𐤄 Elijah
+  10 𐤅𐤏𐤆𐤅  (old: H5797)  fits: H5797 𐤏𐤆 "strength / might / refuge"; H5795 𐤏𐤆 a she-goat (as strong); H5794 𐤏𐤆 strong; H5813 𐤏𐤆𐤉 Uzzi; H5756 𐤏𐤅𐤆 to be strong
+  11 𐤅𐤌𐤋𐤊𐤅𐤕𐤅  (old: H4438)  fits: H3588 𐤊𐤉 "surely"; H4428 𐤌𐤋𐤊 "king"; H3212 𐤉𐤋𐤊 "Go / Move"; H4427 𐤌𐤋𐤊 "king"; H4430 𐤌𐤋𐤊 "king"
+  12 𐤅𐤌𐤌𐤔𐤋𐤕  (old: H4475)  fits: H4910 𐤌𐤔𐤋 "rule/have dominion"; H4912 𐤌𐤔𐤋 properly; H4911 𐤌𐤔𐤋 "speak in proverb/parable"; H7757 𐤔𐤅𐤋 a skirt; H7961 𐤔𐤋𐤅 tranquil
+  13 𐤌𐤔𐤉𐤇𐤅  (old: H4899)  fits: H2416 𐤇𐤉 "life"; H4886 𐤌𐤔𐤇 to rub with oil; H4899 𐤌𐤔𐤉𐤇 "anointed one"; H2340 𐤇𐤅𐤉 a Chivvite; H2425 𐤇𐤉𐤉 to live
+  14 𐤊𐤉  (old: H3588)  fits: H3588 𐤊𐤉 "surely"; H3551 𐤊𐤅 a window (as a perforation); H3587 𐤊𐤉 "surely"; H3197 𐤉𐤊 a hand or side
+  15 𐤄𐤅𐤓𐤃  (old: H3381)  fits: H3381 𐤉𐤓𐤃 to descend (literally; H3382 𐤉𐤓𐤃 Jered; H7300 𐤓𐤅𐤃 to tramp about; H7288 𐤓𐤃𐤉 Raddai
+  16 𐤔𐤅𐤈𐤍  (old: H7854)  fits: H7854 𐤔𐤈𐤍 an opponent; H7751 𐤔𐤅𐤈 properly; H7752 𐤔𐤅𐤈 a lash (literally or figurat; H7853 𐤔𐤈𐤍 to attack; H3447 𐤉𐤔𐤈 to extend
+  17 𐤀𐤇𐤉𐤍𐤅  (old: H251)  fits: H251 𐤀𐤇 "brother/kinsman"; H2416 𐤇𐤉 "life"; H2580 𐤇𐤍 "favor"; H2340 𐤇𐤅𐤉 a Chivvite; H2425 𐤇𐤉𐤉 to live
+  18 𐤄𐤏𐤌𐤃  (old: H5975)  fits: H5975 𐤏𐤌𐤃 "Stood"; H5982 𐤏𐤌𐤅𐤃 "pillar"; H5978 𐤏𐤌𐤃 "with"; H5977 𐤏𐤌𐤃 "Stand"; H5976 𐤏𐤌𐤃 "Stand"
+  19 𐤋𐤔𐤈𐤍𐤌  (old: H7854)  fits: H7854 𐤔𐤈𐤍 an opponent; H7751 𐤔𐤅𐤈 properly; H7752 𐤔𐤅𐤈 a lash (literally or figurat; H7853 𐤔𐤈𐤍 to attack; H3447 𐤉𐤔𐤈 to extend
+  20 𐤋𐤐𐤍𐤉  (old: H6440)  fits: H6435 𐤐𐤍 "or else"; H3942 𐤋𐤐𐤍𐤉 anterior; H6323 𐤐𐤅𐤍 be perplexed; H6324 𐤐𐤅𐤍𐤉 a Punite (collectively) or d; H6434 𐤐𐤍 "face"
+  21 𐤀𐤋𐤄𐤉𐤍𐤅  (old: H430)  fits: H428 𐤀𐤋𐤄 "these"; H2005 𐤄𐤍 "behold"; H3196 𐤉𐤉𐤍 wine (as fermented); H426 𐤀𐤋𐤄 "God (Aramaic)"; H452 𐤀𐤋𐤉𐤄 Elijah
+  22 𐤉𐤅𐤌𐤌  (old: H3119)  fits: H3117 𐤉𐤅𐤌 "day"; H4325 𐤌𐤉𐤌 "Waters"; H4310 𐤌𐤉 "Who"; H3220 𐤉𐤌 "sea/waters"; H3119 𐤉𐤅𐤌𐤌 "by day"
+  23 𐤅𐤋𐤉𐤋𐤄  (old: H3915)  fits: H3881 𐤋𐤅𐤉𐤉 a Levite or descendant of Le; H3915 𐤋𐤉𐤋 properly; H3878 𐤋𐤅𐤉 Levi; H3213 𐤉𐤋𐤋 to howl (with a wailing tone; H3867 𐤋𐤅𐤄 properly
+
+## 66:12:11
+KJV: And they overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death.
+WEB: They overcame him because of the Lamb’s blood, and because of the word of their testimony. They didn’t love their life, even to death.
+GRK: και[G2532 CONJ "and"] αυτοι[G846 P-NPM "he"] ενικησαν[G3528 V-AAI-3P "I conquer"] αυτον[G846 P-ASM "he"] δια[G1223 PREP "through"] το[G3588 T-ASN "the"] αιμα[G129 N-ASN "blood"] του[G3588 T-GSN "the"] αρνιου[G721 N-GSN "a lamb"] και[G2532 CONJ "and"] δια[G1223 PREP "through"] τον[G3588 T-ASM "the"] λογον[G3056 N-ASM "a word"] της[G3588 T-GSF "the"] μαρτυριας[G3141 N-GSF "witness"] αυτων[G846 P-GPM "he"] και[G2532 CONJ "and"] ουκ[G3756 PRT-N "no"] ηγαπησαν[G25 V-AAI-3P "I love"] την[G3588 T-ASF "the"] ψυχην[G5590 N-ASF "the soul"] αυτων[G846 P-GPM "he"] αχρι[G891 ADV "as far as"] θανατου[G2288 N-GSM "death"]
+GEZ: ወሞእዎ፡ እሙንቱ፡ በእንተ፡ ደመ፡ በግዑ፡ ወበእንተ፡ ቃለ፡ ጽድቆሙ። እስመ፡ ኢያብደሩ፡ ነፍሶሙ፡ እስከ፡ ለሞት።
+HEB:
+  1 𐤅𐤄𐤌  (old: H1992)  fits: H1992 𐤄𐤌 "they / them"; H1945 𐤄𐤅𐤉 "Alas/Woe!"; H3050 𐤉𐤄 "Yah / contracted form of Yahawah"; H1994 𐤄𐤌𐤅 "they / them"; H1949 𐤄𐤅𐤌 to make an uproar
+  2 𐤍𐤑𐤇𐤄𐤅  (old: H5331)  fits: H5329 𐤍𐤑𐤇 "Lead / Oversee"; H5331 𐤍𐤑𐤇 "Forever"; H6682 𐤑𐤅𐤇𐤄 a screech (of anguish); H6703 𐤑𐤇 dazzling; H5332 𐤍𐤑𐤇 "Life-force / Life-blood"
+  3 𐤁𐤃𐤌  (old: H1818)  fits: H1818 𐤃𐤌 "Blood"; H905 𐤁𐤃 "alone"; H906 𐤁𐤃 "alone"; H907 𐤁𐤃 "alone"; H1824 𐤃𐤌𐤉 quiet
+  4 𐤄𐤔𐤄  (old: H7716)  fits: H7716 𐤔𐤄 "Lamb"; H7737 𐤔𐤅𐤄 properly; H3449 𐤉𐤔𐤉𐤄 Jishshijah; H3438 𐤉𐤔𐤅𐤄 Jishvah; H7739 𐤔𐤅𐤄 to resemble
+  5 𐤅𐤁𐤃𐤁𐤓  (old: H1698)  fits: H1697 𐤃𐤁𐤓 "word / matter"; H1696 𐤃𐤁𐤓 "Speaking"; H1698 𐤃𐤁𐤓 "word / matter"; H1687 𐤃𐤁𐤉𐤓 the shrine or innermost part; H1688 𐤃𐤁𐤉𐤓 Debir
+  6 𐤏𐤃𐤅𐤕𐤌  (old: H5715)  fits: H5704 𐤏𐤃 as far (or long; H5750 𐤏𐤅𐤃 "more/again"; H5707 𐤏𐤃 concretely; H5715 𐤏𐤃𐤅𐤕 "Testimony / Witness"; H5703 𐤏𐤃 properly
+  7 𐤅𐤋𐤀  (old: H3808)  fits: H3808 𐤋𐤀 "NOT"; H3809 𐤋𐤀 "NOT"; H3863 𐤋𐤅𐤀 "do not"
+  8 𐤀𐤄𐤁𐤅  (old: H157)  fits: H157 𐤀𐤄𐤁 "love"; H3051 𐤉𐤄𐤁 to give (whether literal or ; H3052 𐤉𐤄𐤁 {to give (whether literal or; H994 𐤁𐤉 oh that!; H158 𐤀𐤄𐤁 "love"
+  9 𐤀𐤕  (old: H853)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H383 𐤀𐤉𐤕𐤉 "there is"; H863 𐤀𐤕𐤉 Ittai or Ithai
+  10 𐤍𐤐𐤔𐤌  (old: H5315)  fits: H5315 𐤍𐤐𐤔 "soul"; H6335 𐤐𐤅𐤔 to spread; H5305 𐤍𐤐𐤉𐤔 Naphish; H5314 𐤍𐤐𐤔 "soul"; H6580 𐤐𐤔 stupidity (as a result of gr
+  11 𐤏𐤃  (old: H5704)  fits: H5704 𐤏𐤃 as far (or long; H5750 𐤏𐤅𐤃 "more/again"; H5707 𐤏𐤃 concretely; H5703 𐤏𐤃 properly; H5749 𐤏𐤅𐤃 "admonish/bear witness against"
+  12 𐤋𐤌𐤅𐤕  (old: H4191)  fits: H3117 𐤉𐤅𐤌 "day"; H4191 𐤌𐤅𐤕 "death"; H4310 𐤌𐤉 "Who"; H3220 𐤉𐤌 "sea/waters"; H4194 𐤌𐤅𐤕 "death"
+
+## 66:12:12
+KJV: Therefore rejoice, ye heavens, and ye that dwell in them. Woe to the inhabiters of the earth and of the sea! for the devil is come down unto you, having great wrath, because he knoweth that he hath but a short time.
+WEB: Therefore rejoice, heavens, and you who dwell in them. Woe to the earth and to the sea, because the devil has gone down to you, having great wrath, knowing that he has but a short time.”
+GRK: δια[G1223 PREP "through"] τουτο[G3778 D-ASN "this"] ευφραινεσθε[G2165 V-PPM-2P "I cheer"] ουρανοι[G3772 N-NPM "the sky"] και[G2532 CONJ "and"] οι[G3588 T-NPM "the"] εν[G1722 PREP "in"] αυτοις[G846 P-DPM "he"] σκηνουντες[G4637 V-PAP-NPM "I dwell as in a te"] ουαι[G3759 INJ "woe!"] τη[G3588 T-DSF "the"] γη[G1093 N-DSF "the earth"] και[G2532 CONJ "and"] τη[G3588 T-DSF "the"] θαλασση[G2281 N-DSF "the sea"] οτι[G3754 CONJ "that"] κατεβη[G2597 V-2AAI-3S "I go down"] ο[G3588 T-NSM "the"] διαβολος[G1228 A-NSM "slanderous"] προς[G4314 PREP "to"] υμας[G4771 P-2AP "you"] εχων[G2192 V-PAP-NSM "I have"] θυμον[G2372 N-ASM "an outburst of pas"] μεγαν[G3173 A-ASM "large"] ειδως[G1492 V-RAP-NSM "I know"] οτι[G3754 CONJ "that"] ολιγον[G3641 A-ASM "small"] καιρον[G2540 N-ASM "fitting season"] εχει[G2192 V-PAI-3S "I have"]
+GEZ: ወበእንቲኣሆሙ፡ ተፈሥሑ፡ ሰማያት፡ ወእለ፡ ይነብሩ፡ ውስቴቶን። አሌላ፡ ለምድር፡ ወለባሕር፡ እስመ፡ ወረደ፡ ሰይጣን፡ ወስቴቶሙ፡ ምስለ፡ ዐቢይ፡ ሕምዙ። እስመ፡ የአምር፡ ከመ፡ ውኁድ፡ መዋዕል፡ ተርፎ።
+HEB:
+  1 𐤓𐤍𐤅  (old: H7442)  fits: H7438 𐤓𐤍 a shout (of deliverance)
+  2 𐤏𐤋  (old: H5921)  fits: H5921 𐤏𐤋 "over"; H5922 𐤏𐤋 "over"; H5766 𐤏𐤅𐤋 (moral) evil; H5923 𐤏𐤋 "over"; H5941 𐤏𐤋𐤉 "went up"
+  3 𐤆𐤀𐤕  (old: H2063)  fits: H2063 𐤆𐤀𐤕 "this"
+  4 𐤔𐤌𐤉𐤌  (old: H8064)  fits: H3117 𐤉𐤅𐤌 "day"; H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H4325 𐤌𐤉𐤌 "Waters"
+  5 𐤅𐤔𐤊𐤍𐤉𐤄𐤌  (old: H7931)  fits: H3651 𐤊𐤍 "for sure"; H3559 𐤊𐤅𐤍 properly; H3196 𐤉𐤉𐤍 wine (as fermented); H7931 𐤔𐤊𐤍 "place"; H5116 𐤍𐤅𐤄 "habitation"
+  6 𐤀𐤅𐤉  (old: H188)  fits: H176 𐤀𐤅 "or"; H335 𐤀𐤉 "Where"; H339 𐤀𐤉 "Island"; H188 𐤀𐤅𐤉 lamentation; H2053 𐤅𐤅 a hook (the name of the sixt
+  7 𐤋𐤉𐤔𐤁𐤉  (old: H3427)  fits: H3427 𐤉𐤔𐤁 "inhabit/dwell"; H7725 𐤔𐤅𐤁 "turn / return"; H7628 𐤔𐤁𐤉 exiled; H994 𐤁𐤉 oh that!; H7868 𐤔𐤉𐤁 {properly
+  8 𐤀𐤓𐤑  (old: H776)  fits: H776 𐤀𐤓𐤑 "Earth/land"; H7323 𐤓𐤅𐤑 to run (for whatever reason; H7518 𐤓𐤑 a fragment
+  9 𐤅𐤉𐤌  (old: H3220)  fits: H3117 𐤉𐤅𐤌 "day"; H4310 𐤌𐤉 "Who"; H3220 𐤉𐤌 "sea/waters"; H3118 𐤉𐤅𐤌 "day"; H2053 𐤅𐤅 a hook (the name of the sixt
+  10 𐤊𐤉  (old: H3588)  fits: H3588 𐤊𐤉 "surely"; H3551 𐤊𐤅 a window (as a perforation); H3587 𐤊𐤉 "surely"; H3197 𐤉𐤊 a hand or side
+  11 𐤉𐤓𐤃  (old: H3381)  fits: H3381 𐤉𐤓𐤃 to descend (literally; H3382 𐤉𐤓𐤃 Jered; H7300 𐤓𐤅𐤃 to tramp about; H7288 𐤓𐤃𐤉 Raddai
+  12 𐤀𐤋𐤉𐤊𐤌  (old: H413)  fits: H413 𐤀𐤋 "toward"; H3588 𐤊𐤉 "surely"; H3212 𐤉𐤋𐤊 "Go / Move"; H408 𐤀𐤋 "not"; H3881 𐤋𐤅𐤉𐤉 a Levite or descendant of Le
+  13 𐤄𐤌𐤋𐤔𐤉𐤍  (old: H3960)  fits: H8145 𐤔𐤍𐤉 "second"; H3426 𐤉𐤔 "Exist"; H3956 𐤋𐤔𐤅𐤍 "tongue / language"; H8127 𐤔𐤍 "tooth"; H3448 𐤉𐤔𐤉 Jishai
+  14 𐤁𐤇𐤌𐤄  (old: H2534)  fits: H2346 𐤇𐤅𐤌𐤄 "Wall"; H2534 𐤇𐤌𐤄 "wrath / heat"; H2526 𐤇𐤌 Cham; H2527 𐤇𐤌 heat; H3179 𐤉𐤇𐤌 probably to be hot
+  15 𐤂𐤃𐤅𐤋𐤄  (old: H1419)  fits: H1419 𐤂𐤃𐤅𐤋 "very great/important/mighty"; H1431 𐤂𐤃𐤋 to be (causatively make) lar; H1436 𐤂𐤃𐤋𐤉𐤄 Gedaljah; H1433 𐤂𐤃𐤋 magnitude (literally or figu; H1420 𐤂𐤃𐤅𐤋𐤄 greatness
+  16 𐤌𐤃𐤏𐤕𐤅  (old: H3045)  fits: H3045 𐤉𐤃𐤏 to know (properly; H1847 𐤃𐤏𐤕 "knowledge"; H4069 𐤌𐤃𐤅𐤏 "for what reason?"; H3046 𐤉𐤃𐤏 {to know (properly; H4093 𐤌𐤃𐤏 intelligence or consciousnes
+  17 𐤊𐤉  (old: H3588)  fits: H3588 𐤊𐤉 "surely"; H3551 𐤊𐤅 a window (as a perforation); H3587 𐤊𐤉 "surely"; H3197 𐤉𐤊 a hand or side
+  18 𐤒𐤑𐤓𐤄  (old: H7114)  fits: H7105 𐤒𐤑𐤉𐤓 "Harvest"; H7114 𐤒𐤑𐤓 "Reap"; H7116 𐤒𐤑𐤓 "small / few"; H7115 𐤒𐤑𐤓 "Anguish"
+  19 𐤏𐤕𐤅  (old: H6256)  fits: H6256 𐤏𐤕 "Time"; H5791 𐤏𐤅𐤕 to wrest; H6262 𐤏𐤕𐤉 Attai; H5762 𐤏𐤅𐤉𐤕 Avvith (or Avvoth); H5793 𐤏𐤅𐤕𐤉 Uthai
+
+## 66:12:13
+KJV: And when the dragon saw that he was cast unto the earth, he persecuted the woman which brought forth the man child.
+WEB: When the dragon saw that he was thrown down to the earth, he persecuted the woman who gave birth to the male child.
+GRK: και[G2532 CONJ "and"] οτε[G3753 ADV "when"] ειδεν[G3708 V-2AAI-3S "I see"] ο[G3588 T-NSM "the"] δρακων[G1404 N-NSM "a dragon or huge s"] οτι[G3754 CONJ "that"] εβληθη[G906 V-API-3S "I cast"] εις[G1519 PREP "into"] την[G3588 T-ASF "the"] γην[G1093 N-ASF "the earth"] εδιωξεν[G1377 V-AAI-3S "I pursue"] την[G3588 T-ASF "the"] γυναικα[G1135 N-ASF "a woman"] ητις[G3748 R-NSF "whosoever"] ετεκεν[G5088 V-2AAI-3S "I bear"] τον[G3588 T-ASM "the"] αρρενα[G730 A-ASM "male"]
+GEZ: ወሶበ፡ ርእየ፡ ዝክቱ፡ አርዌ፡ ከመ፡ ወድቀ፡ ውስተ፡ ምድር። ዴገና፡ ለእንታክቲ፡ ብእሲት፡ እንተ፡ ወለደት፡ ሕፃነ፡ ተባዕተ።
+HEB:
+  1 𐤅𐤉𐤄𐤉  (old: H1961)  fits: H1945 𐤄𐤅𐤉 "Alas/Woe!"; H3050 𐤉𐤄 "Yah / contracted form of Yahawah"; H2053 𐤅𐤅 a hook (the name of the sixt; H1930 𐤄𐤅 oh!; H1958 𐤄𐤉 "exist"
+  2 𐤊𐤀𐤔𐤓  (old: H834)  fits: H834 𐤀𐤔𐤓 "who/that"; H8269 𐤔𐤓 "prince / ruler"; H804 𐤀𐤔𐤅𐤓 "Assyria"; H3477 𐤉𐤔𐤓 "upright"; H7892 𐤔𐤉𐤓 "song"
+  3 𐤓𐤀𐤄  (old: H7200)  fits: H7200 𐤓𐤀𐤄 "saw"; H3372 𐤉𐤓𐤀 "Fear / Be Afraid"; H3373 𐤉𐤓𐤀 fearing; H3374 𐤉𐤓𐤀𐤄 fear (also used as infinitiv; H7203 𐤓𐤀𐤄 "saw"
+  4 𐤄𐤕𐤍𐤉𐤍  (old: H8577)  fits: H3196 𐤉𐤉𐤍 wine (as fermented); H5126 𐤍𐤅𐤍 Nun or Non; H8577 𐤕𐤍𐤉𐤍 a marine or land monster; H3120 𐤉𐤅𐤍 Javan; H5209 𐤍𐤉𐤍 progeny
+  5 𐤊𐤉  (old: H3588)  fits: H3588 𐤊𐤉 "surely"; H3551 𐤊𐤅 a window (as a perforation); H3587 𐤊𐤉 "surely"; H3197 𐤉𐤊 a hand or side
+  6 𐤄𐤅𐤈𐤋  (old: H2919)  fits: H2919 𐤈𐤋 "dew"; H2904 𐤈𐤅𐤋 to pitch over or reel; H2920 𐤈𐤋 "dew"
+  7 𐤀𐤓𐤑𐤄  (old: H776)  fits: H776 𐤀𐤓𐤑 "Earth/land"; H7323 𐤓𐤅𐤑 to run (for whatever reason; H7521 𐤓𐤑𐤄 "Accepted"; H7518 𐤓𐤑 a fragment
+  8 𐤅𐤉𐤓𐤃𐤐  (old: H7291)  fits: H7291 𐤓𐤃𐤐 to run after (usually with h
+  9 𐤀𐤕  (old: H853)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H383 𐤀𐤉𐤕𐤉 "there is"; H863 𐤀𐤕𐤉 Ittai or Ithai
+  10 𐤄𐤀𐤔𐤄  (old: H802)  fits: H376 𐤀𐤉𐤔 "Man"; H802 𐤀𐤉𐤔𐤄 "woman"; H784 𐤀𐤔 "fire"; H801 𐤀𐤔𐤄 "fire / offering made by fire"; H2977 𐤉𐤀𐤔𐤉𐤄 Joshijah
+  11 𐤀𐤔𐤓  (old: H834)  fits: H834 𐤀𐤔𐤓 "who/that"; H8269 𐤔𐤓 "prince / ruler"; H804 𐤀𐤔𐤅𐤓 "Assyria"; H3477 𐤉𐤔𐤓 "upright"; H7892 𐤔𐤉𐤓 "song"
+  12 𐤉𐤋𐤃𐤄  (old: H3205)  fits: H3205 𐤉𐤋𐤃 "birth / begot"; H3034 𐤉𐤃𐤄 "Confess"; H3206 𐤉𐤋𐤃 "young man"; H3211 𐤉𐤋𐤉𐤃 born; H1739 𐤃𐤅𐤄 sick (especially in menstrua
+  13 𐤀𐤕  (old: H853)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H383 𐤀𐤉𐤕𐤉 "there is"; H863 𐤀𐤕𐤉 Ittai or Ithai
+  14 𐤄𐤆𐤊𐤓  (old: H2145)  fits: H2142 𐤆𐤊𐤓 "remember"; H2145 𐤆𐤊𐤓 "male"; H2143 𐤆𐤊𐤓 "remember"; H2147 𐤆𐤊𐤓𐤉 Zicri; H2139 𐤆𐤊𐤅𐤓 "remember/recall"
+
+## 66:12:14
+KJV: And to the woman were given two wings of a great eagle, that she might fly into the wilderness, into her place, where she is nourished for a time, and times, and half a time, from the face of the serpent.
+WEB: Two wings of the great eagle were given to the woman, that she might fly into the wilderness to her place, so that she might be nourished for a time, and times, and half a time, from the face of the serpent.
+GRK: και[G2532 CONJ "and"] εδοθησαν[G1325 V-API-3P "I offer"] τη[G3588 T-DSF "the"] γυναικι[G1135 N-DSF "a woman"] δυο[G1417 A-NUI "two"] πτερυγες[G4420 N-NPF "a wing"] του[G3588 T-GSM "the"] αετου[G105 N-GSM "an eagle"] του[G3588 T-GSM "the"] μεγαλου[G3173 A-GSM "large"] ινα[G2443 CONJ "in order that"] πετηται[G4072 V-PNS-3S "I fly"] εις[G1519 PREP "into"] την[G3588 T-ASF "the"] ερημον[G2048 A-ASF "deserted"] εις[G1519 PREP "into"] τον[G3588 T-ASM "the"] τοπον[G5117 N-ASM "a place"] αυτης[G846 P-GSF "he"] οπως[G3704 ADV "how"] τρεφηται[G5142 V-PPS-3S "I feed"] εκει[G1563 ADV "there"] καιρον[G2540 N-ASM "fitting season"] και[G2532 CONJ "and"] καιρους[G2540 N-APM "fitting season"] και[G2532 CONJ "and"] ημισυ[G2255 A-ASN "half"] καιρου[G2540 N-GSM "fitting season"] απο[G575 PREP "from"] προσωπου[G4383 N-GSN "the face"] του[G3588 T-GSM "the"] οφεως[G3789 N-GSM "a serpent"]
+GEZ: ወተውህባ፡ ለይእቲ፡ ብእሲት፡ ክልኤ፡ ክንፍ፡ ከመ፡ ዘዐቢይ፡ ንስር። ከመ፡ ትስርር፡ ውስተ፡ ገዳም። ወውስተ፡ መካን፡ ኀበ፡ ትትዐቀብ፡ በኵሉ፡ መዋዕል። ዘመነ፡ ወአዝማነ፡ ወመንፈቀ፡ ዘመን፡ እምቅድመ፡ ገጹ፡ ለውእቱ፡ አርዌ። ወሰረረ፡ ወዴገና፡ ውእቱ፡ አርዌ።
+HEB:
+  1 𐤅𐤉𐤕𐤍𐤅  (old: H5414)  fits: H3196 𐤉𐤉𐤍 wine (as fermented); H2053 𐤅𐤅 a hook (the name of the sixt; H3120 𐤉𐤅𐤍 Javan; H8420 𐤕𐤅 a mark; H3121 𐤉𐤅𐤍 properly
+  2 𐤋𐤀𐤔𐤄  (old: H802)  fits: H376 𐤀𐤉𐤔 "Man"; H802 𐤀𐤉𐤔𐤄 "woman"; H784 𐤀𐤔 "fire"; H801 𐤀𐤔𐤄 "fire / offering made by fire"; H2977 𐤉𐤀𐤔𐤉𐤄 Joshijah
+  3 𐤔𐤕𐤉  (old: H8147)  fits: H7896 𐤔𐤉𐤕 "put / appoint / make"; H2060 𐤅𐤔𐤕𐤉 Vashti; H8359 𐤔𐤕𐤉 a fixture; H8352 𐤔𐤕 "Seth"; H7898 𐤔𐤉𐤕 scrub or trash
+  4 𐤊𐤍𐤐𐤉  (old: H3671)  fits: H3671 𐤊𐤍𐤐 an edge or extremity; H5130 𐤍𐤅𐤐 to quiver (i.e. vibrate up a; H3308 𐤉𐤐𐤉 beauty; H5297 𐤍𐤐 Noph; H3305 𐤉𐤐𐤅 Japho
+  5 𐤄𐤍𐤔𐤓  (old: H5404)  fits: H8269 𐤔𐤓 "prince / ruler"; H3477 𐤉𐤔𐤓 "upright"; H7892 𐤔𐤉𐤓 "song"; H7891 𐤔𐤉𐤓 to sing; H7794 𐤔𐤅𐤓 a bullock (as a traveller)
+  6 𐤄𐤂𐤃𐤅𐤋  (old: H1419)  fits: H1419 𐤂𐤃𐤅𐤋 "very great/important/mighty"; H1431 𐤂𐤃𐤋 to be (causatively make) lar; H1433 𐤂𐤃𐤋 magnitude (literally or figu; H1432 𐤂𐤃𐤋 large (literally or figurati; H1435 𐤂𐤃𐤋 Giddel
+  7 𐤋𐤏𐤅𐤐  (old: H5775)  fits: H5775 𐤏𐤅𐤐 "flying"; H5774 𐤏𐤅𐤐 "flying"; H5889 𐤏𐤉𐤐 "being tired / faint"; H3286 𐤉𐤏𐤐 to tire (as if from wearisom; H3287 𐤉𐤏𐤐 fatigued
+  8 𐤄𐤌𐤃𐤁𐤓𐤄  (old: H4057)  fits: H1697 𐤃𐤁𐤓 "word / matter"; H1696 𐤃𐤁𐤓 "Speaking"; H4057 𐤌𐤃𐤁𐤓 "Wilderness"; H1698 𐤃𐤁𐤓 "word / matter"; H1687 𐤃𐤁𐤉𐤓 the shrine or innermost part
+  9 𐤀𐤋  (old: H413)  fits: H413 𐤀𐤋 "toward"; H408 𐤀𐤋 "not"; H410 𐤀𐤋 "Alahayam"; H352 𐤀𐤉𐤋 properly; H194 𐤀𐤅𐤋𐤉 "perhaps"
+  10 𐤌𐤒𐤅𐤌𐤄  (old: H4725)  fits: H6965 𐤒𐤅𐤌 "rise up"; H4725 𐤌𐤒𐤅𐤌 "place"; H6967 𐤒𐤅𐤌𐤄 height; H6966 𐤒𐤅𐤌 "rise up"; H6957 𐤒𐤅 a cord (as connecting)
+  11 𐤀𐤔𐤓  (old: H834)  fits: H834 𐤀𐤔𐤓 "who/that"; H8269 𐤔𐤓 "prince / ruler"; H804 𐤀𐤔𐤅𐤓 "Assyria"; H3477 𐤉𐤔𐤓 "upright"; H7892 𐤔𐤉𐤓 "song"
+  12 𐤕𐤊𐤋𐤊𐤋  (old: H3557)  fits: H3605 𐤊𐤋 "every"; H3627 𐤊𐤋𐤉 "every / bags of"; H3201 𐤉𐤊𐤋 to be able; H3606 𐤊𐤋 "every"; H3557 𐤊𐤅𐤋 "all"
+  13 𐤔𐤌  (old: H8033)  fits: H8034 𐤔𐤌 "name"; H8033 𐤔𐤌 "there"; H7760 𐤔𐤅𐤌 "place / establish / appoint"; H7761 𐤔𐤅𐤌 "place / establish / appoint"; H8035 𐤔𐤌 "Sham/(Shem) - Patriarch"
+  14 𐤌𐤅𐤏𐤃  (old: H4150)  fits: H5704 𐤏𐤃 as far (or long; H5750 𐤏𐤅𐤃 "more/again"; H4150 𐤌𐤅𐤏𐤃 "Appointed Time for Meeting/Feast"; H5707 𐤏𐤃 concretely; H5703 𐤏𐤃 properly
+  15 𐤌𐤅𐤏𐤃𐤉𐤌  (old: H3259)  fits: H5704 𐤏𐤃 as far (or long; H5750 𐤏𐤅𐤃 "more/again"; H4150 𐤌𐤅𐤏𐤃 "Appointed Time for Meeting/Feast"; H5707 𐤏𐤃 concretely; H5703 𐤏𐤃 properly
+  16 𐤅𐤇𐤑𐤉  (old: H2677)  fits: H2351 𐤇𐤅𐤑 "outside"; H2677 𐤇𐤑𐤉 the half or middle; H2671 𐤇𐤑 "Arrow"; H2678 𐤇𐤑𐤉 an arrow; H2434 𐤇𐤉𐤑 a wall
+  17 𐤌𐤐𐤍𐤉  (old: H6440)  fits: H6435 𐤐𐤍 "or else"; H4644 𐤌𐤐 Moph; H6323 𐤐𐤅𐤍 be perplexed; H6324 𐤐𐤅𐤍𐤉 a Punite (collectively) or d; H6434 𐤐𐤍 "face"
+  18 𐤄𐤍𐤇𐤔  (old: H5175)  fits: H5175 𐤍𐤇𐤔 "serpent"; H3187 𐤉𐤇𐤔 to enroll by pedigree; H2363 𐤇𐤅𐤔 to hurry; H2365 𐤇𐤅𐤔𐤉 Chushai; H5172 𐤍𐤇𐤔 "Divination"
+
+## 66:12:15
+KJV: And the serpent cast out of his mouth water as a flood after the woman, that he might cause her to be carried away of the flood.
+WEB: The serpent spewed water out of his mouth after the woman like a river, that he might cause her to be carried away by the stream.
+GRK: και[G2532 CONJ "and"] εβαλεν[G906 V-2AAI-3S "I cast"] ο[G3588 T-NSM "the"] οφις[G3789 N-NSM "a serpent"] εκ[G1537 PREP "from out"] του[G3588 T-GSN "the"] στοματος[G4750 N-GSN "the mouth"] αυτου[G846 P-GSM "he"] οπισω[G3694 ADV "behind"] της[G3588 T-GSF "the"] γυναικος[G1135 N-GSF "a woman"] υδωρ[G5204 N-ASN "water"] ως[G5613 ADV "as"] ποταμον[G4215 N-ASM "a river"] ινα[G2443 CONJ "in order that"] αυτην[G846 P-ASF "he"] ποταμοφορητον[G4216 A-ASF "carried away by a "] ποιηση[G4160 V-AAS-3S "I do"]
+GEZ: ወአውፅአ፡ እምነ፡ አፉሁ፡ ውእቱ፡ አርዌ፡ ማየ፡ ብዙኀ። እንተ፡ ድኅሬሃ፡ ለይእቲ፡ ብእሲት። ከመ፡ ፈለግ፡ ዐቢይ፡ ከመ፡ ይንሥኣ፡ ውሒዙ።
+HEB:
+  1 𐤅𐤉𐤔𐤋𐤇  (old: H7971)  fits: H7971 𐤔𐤋𐤇 "send"; H3871 𐤋𐤅𐤇 "Tablet"; H3895 𐤋𐤇𐤉 the cheek (from its fleshine; H7972 𐤔𐤋𐤇 {to send away; H7974 𐤔𐤋𐤇 Shelach
+  2 𐤄𐤍𐤇𐤔  (old: H5175)  fits: H5175 𐤍𐤇𐤔 "serpent"; H3187 𐤉𐤇𐤔 to enroll by pedigree; H2363 𐤇𐤅𐤔 to hurry; H2365 𐤇𐤅𐤔𐤉 Chushai; H5172 𐤍𐤇𐤔 "Divination"
+  3 𐤍𐤄𐤓  (old: H5104)  fits: H2022 𐤄𐤓 "mountain"; H5104 𐤍𐤄𐤓 "river"; H5103 𐤍𐤄𐤓 "river"; H2023 𐤄𐤓 "mountain"; H5102 𐤍𐤄𐤓 "river"
+  4 𐤌𐤉𐤌  (old: H4325)  fits: H3117 𐤉𐤅𐤌 "day"; H4325 𐤌𐤉𐤌 "Waters"; H4310 𐤌𐤉 "Who"; H3220 𐤉𐤌 "sea/waters"; H3119 𐤉𐤅𐤌𐤌 "by day"
+  5 𐤌𐤐𐤉𐤅  (old: H6310)  fits: H3308 𐤉𐤐𐤉 beauty; H3305 𐤉𐤐𐤅 Japho; H4644 𐤌𐤐 Moph
+  6 𐤀𐤇𐤓𐤉  (old: H310)  fits: H310 𐤀𐤇𐤓 "other"; H312 𐤀𐤇𐤓 "other"; H268 𐤀𐤇𐤅𐤓 the hinder part; H309 𐤀𐤇𐤓 "delay"; H2354 𐤇𐤅𐤓 Chur
+  7 𐤄𐤀𐤔𐤄  (old: H802)  fits: H376 𐤀𐤉𐤔 "Man"; H802 𐤀𐤉𐤔𐤄 "woman"; H784 𐤀𐤔 "fire"; H801 𐤀𐤔𐤄 "fire / offering made by fire"; H2977 𐤉𐤀𐤔𐤉𐤄 Joshijah
+  8 𐤋𐤔𐤈𐤐𐤄  (old: H7858)  fits: H2945 𐤈𐤐 a family (mostly used collec; H7857 𐤔𐤈𐤐 to gush; H7858 𐤔𐤈𐤐 a deluge (literally or figur
+  9 𐤁𐤍𐤄𐤓  (old: H5104)  fits: H2022 𐤄𐤓 "mountain"; H5104 𐤍𐤄𐤓 "river"; H5103 𐤍𐤄𐤓 "river"; H2023 𐤄𐤓 "mountain"; H5102 𐤍𐤄𐤓 "river"
+
+## 66:12:16
+KJV: And the earth helped the woman, and the earth opened her mouth, and swallowed up the flood which the dragon cast out of his mouth.
+WEB: The earth helped the woman, and the earth opened its mouth and swallowed up the river which the dragon spewed out of his mouth.
+GRK: και[G2532 CONJ "and"] εβοηθησεν[G997 V-AAI-3S "I come to the resc"] η[G3588 T-NSF "the"] γη[G1093 N-NSF "the earth"] τη[G3588 T-DSF "the"] γυναικι[G1135 N-DSF "a woman"] και[G2532 CONJ "and"] ηνοιξεν[G455 V-AAI-3S "I open"] η[G3588 T-NSF "the"] γη[G1093 N-NSF "the earth"] το[G3588 T-ASN "the"] στομα[G4750 N-ASN "the mouth"] αυτης[G846 P-GSF "he"] και[G2532 CONJ "and"] κατεπιεν[G2666 V-2AAI-3S "I swallow"] τον[G3588 T-ASM "the"] ποταμον[G4215 N-ASM "a river"] ον[G3739 R-ASM "who"] εβαλεν[G906 V-2AAI-3S "I cast"] ο[G3588 T-NSM "the"] δρακων[G1404 N-NSM "a dragon or huge s"] εκ[G1537 PREP "from out"] του[G3588 T-GSN "the"] στοματος[G4750 N-GSN "the mouth"] αυτου[G846 P-GSM "he"]
+GEZ: ወረድአታ፡ ምድር፡ ለይእቲ፡ ብእሲት። ወአርኀወት፡ አፉሃ፡ ምድር፡ ወሰረበቶ፡ ለውእቱ፡ ውሒዝ። ዘአውሐዘ፡ ውእቱ፡ አርዌ፡ እምነ፡ አፉሁ። ወኢያእመረ፡ ከመ፡ ተውህበ፡ ላቲ፡ ክንፍ።
+HEB:
+  1 𐤅𐤕𐤏𐤆𐤓  (old: H5826)  fits: H5826 𐤏𐤆𐤓 "helper"; H5828 𐤏𐤆𐤓 "helper"; H3270 𐤉𐤏𐤆𐤉𐤓 Jaazer or Jazer; H5829 𐤏𐤆𐤓 "helper"; H5809 𐤏𐤆𐤅𐤓 Azzur
+  2 𐤄𐤀𐤓𐤑  (old: H776)  fits: H776 𐤀𐤓𐤑 "Earth/land"; H7323 𐤓𐤅𐤑 to run (for whatever reason; H7518 𐤓𐤑 a fragment
+  3 𐤀𐤕  (old: H853)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H383 𐤀𐤉𐤕𐤉 "there is"; H863 𐤀𐤕𐤉 Ittai or Ithai
+  4 𐤄𐤀𐤔𐤄  (old: H802)  fits: H376 𐤀𐤉𐤔 "Man"; H802 𐤀𐤉𐤔𐤄 "woman"; H784 𐤀𐤔 "fire"; H801 𐤀𐤔𐤄 "fire / offering made by fire"; H2977 𐤉𐤀𐤔𐤉𐤄 Joshijah
+  5 𐤅𐤕𐤐𐤕𐤇  (old: H6605)  fits: H6607 𐤐𐤕𐤇 "Door"; H6605 𐤐𐤕𐤇 "Open"; H3316 𐤉𐤐𐤕𐤇 Jiphtach; H6603 𐤐𐤕𐤅𐤇 sculpture (in low or high re; H6606 𐤐𐤕𐤇 "Door entrance"
+  6 𐤄𐤀𐤓𐤑  (old: H776)  fits: H776 𐤀𐤓𐤑 "Earth/land"; H7323 𐤓𐤅𐤑 to run (for whatever reason; H7518 𐤓𐤑 a fragment
+  7 𐤀𐤕  (old: H853)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H383 𐤀𐤉𐤕𐤉 "there is"; H863 𐤀𐤕𐤉 Ittai or Ithai
+  8 𐤐𐤉𐤄  (old: H6310)  fits: H6310 𐤐𐤄 "Mouth"; H6311 𐤐𐤄 "Mouth"; H3303 𐤉𐤐𐤄 beautiful (literally or figu; H3308 𐤉𐤐𐤉 beauty; H3302 𐤉𐤐𐤄 properly
+  9 𐤅𐤕𐤁𐤋𐤏  (old: H1104)  fits: H1104 𐤁𐤋𐤏 to make away with (specifica; H1106 𐤁𐤋𐤏 Bela; H1105 𐤁𐤋𐤏 a gulp; H3886 𐤋𐤅𐤏 to gulp; H1108 𐤁𐤋𐤏𐤉 a Belaite (collectively) or 
+  10 𐤀𐤕  (old: H853)  fits: H853 𐤀𐤕 "entirety"; H854 𐤀𐤕 "entirety"; H226 𐤀𐤅𐤕 "sign / mark / miracle"; H383 𐤀𐤉𐤕𐤉 "there is"; H863 𐤀𐤕𐤉 Ittai or Ithai
+  11 𐤄𐤍𐤄𐤓  (old: H5104)  fits: H2022 𐤄𐤓 "mountain"; H5104 𐤍𐤄𐤓 "river"; H5103 𐤍𐤄𐤓 "river"; H2023 𐤄𐤓 "mountain"; H5102 𐤍𐤄𐤓 "river"
+  12 𐤀𐤔𐤓  (old: H834)  fits: H834 𐤀𐤔𐤓 "who/that"; H8269 𐤔𐤓 "prince / ruler"; H804 𐤀𐤔𐤅𐤓 "Assyria"; H3477 𐤉𐤔𐤓 "upright"; H7892 𐤔𐤉𐤓 "song"
+  13 𐤔𐤋𐤇  (old: H7971)  fits: H7971 𐤔𐤋𐤇 "send"; H3871 𐤋𐤅𐤇 "Tablet"; H3895 𐤋𐤇𐤉 the cheek (from its fleshine; H7972 𐤔𐤋𐤇 {to send away; H7974 𐤔𐤋𐤇 Shelach
+  14 𐤄𐤕𐤍𐤉𐤍  (old: H8577)  fits: H3196 𐤉𐤉𐤍 wine (as fermented); H5126 𐤍𐤅𐤍 Nun or Non; H8577 𐤕𐤍𐤉𐤍 a marine or land monster; H3120 𐤉𐤅𐤍 Javan; H5209 𐤍𐤉𐤍 progeny
+  15 𐤌𐤐𐤉𐤄𐤅  (old: H6310)  fits: H6310 𐤐𐤄 "Mouth"; H6311 𐤐𐤄 "Mouth"; H3303 𐤉𐤐𐤄 beautiful (literally or figu; H3308 𐤉𐤐𐤉 beauty; H3302 𐤉𐤐𐤄 properly
+
+## 66:12:17
+KJV: And the dragon was wroth with the woman, and went to make war with the remnant of her seed, which keep the commandments of God, and have the testimony of Jesus Christ.
+WEB: The dragon grew angry with the woman, and went away to make war with the rest of her offspring, who keep Alahayam’s commandments and hold Yashawai’ testimony.
+GRK: και[G2532 CONJ "and"] ωργισθη[G3710 V-API-3S "I irritate"] ο[G3588 T-NSM "the"] δρακων[G1404 N-NSM "a dragon or huge s"] επι[G1909 PREP "on"] τη[G3588 T-DSF "the"] γυναικι[G1135 N-DSF "a woman"] και[G2532 CONJ "and"] απηλθεν[G565 V-2AAI-3S "I come or go away "] ποιησαι[G4160 V-AAN "I do"] πολεμον[G4171 N-ASM "a war"] μετα[G3326 PREP "with"] των[G3588 T-GPM "the"] λοιπων[G3062 A-GPM "left"] του[G3588 T-GSN "the"] σπερματος[G4690 N-GSN "seed"] αυτης[G846 P-GSF "he"] των[G3588 T-GPM "the"] τηρουντων[G5083 V-PAP-GPM "I keep"] τας[G3588 T-APF "the"] εντολας[G1785 N-APF "an ordinance"] του[G3588 T-GSM "the"] θεου[G2316 N-GSM "God"] και[G2532 CONJ "and"] εχοντων[G2192 V-PAP-GPM "I have"] την[G3588 T-ASF "the"] μαρτυριαν[G3141 N-ASF "witness"] ιησου[G2424 N-GSM "Jesus"]
+GEZ: ወተምዕዐ፡ ውእቱ፡ አርዌ፡ ላዕለ፡ ይእቲ፡ ብእሲት። ወሖረ፡ ይጽብኦሙ፡ ለእለ፡ ተርፉ፡ ውሉዳ። ወለእለ፡ የዐቅቡ፡ ትእዛዘ፡ እግዚአብሔር፡ ወይሄልዉ፡ በጽድቁ፡ ለኢየሱስ።
+HEB:
+  1 𐤅𐤉𐤒𐤑𐤐  (old: H7107)  fits: H7107 𐤒𐤑𐤐 to crack off; H7110 𐤒𐤑𐤐 a splinter (as chipped off); H7108 𐤒𐤑𐤐 to become enraged; H7109 𐤒𐤑𐤐 rage
+  2 𐤄𐤕𐤍𐤉𐤍  (old: H8577)  fits: H3196 𐤉𐤉𐤍 wine (as fermented); H5126 𐤍𐤅𐤍 Nun or Non; H8577 𐤕𐤍𐤉𐤍 a marine or land monster; H3120 𐤉𐤅𐤍 Javan; H5209 𐤍𐤉𐤍 progeny
+  3 𐤏𐤋  (old: H5921)  fits: H5921 𐤏𐤋 "over"; H5922 𐤏𐤋 "over"; H5766 𐤏𐤅𐤋 (moral) evil; H5923 𐤏𐤋 "over"; H5941 𐤏𐤋𐤉 "went up"
+  4 𐤄𐤀𐤔𐤄  (old: H802)  fits: H376 𐤀𐤉𐤔 "Man"; H802 𐤀𐤉𐤔𐤄 "woman"; H784 𐤀𐤔 "fire"; H801 𐤀𐤔𐤄 "fire / offering made by fire"; H2977 𐤉𐤀𐤔𐤉𐤄 Joshijah
+  5 𐤅𐤉𐤋𐤊  (old: H3212)  fits: H3212 𐤉𐤋𐤊 "Go / Move"; H3881 𐤋𐤅𐤉𐤉 a Levite or descendant of Le; H3878 𐤋𐤅𐤉 Levi; H3879 𐤋𐤅𐤉 {something attached
+  6 𐤋𐤏𐤔𐤅𐤕  (old: H6213)  fits: H6215 𐤏𐤔𐤅 "Esau"; H6249 𐤏𐤔𐤕𐤉 "eleven"; H6211 𐤏𐤔 "made"; H3266 𐤉𐤏𐤅𐤔 Jeush; H3135 𐤉𐤅𐤏𐤔 Joash
+  7 𐤌𐤋𐤇𐤌𐤄  (old: H4421)  fits: H4421 𐤌𐤋𐤇𐤌𐤄 "War"; H3899 𐤋𐤇𐤌 "bread"; H3898 𐤋𐤇𐤌 "bread"; H2346 𐤇𐤅𐤌𐤄 "Wall"; H2534 𐤇𐤌𐤄 "wrath / heat"
+  8 𐤏𐤌  (old: H5973)  fits: H5971 𐤏𐤌 "nation / people"; H5973 𐤏𐤌 "with"; H5974 𐤏𐤌 "with"; H5972 𐤏𐤌 "nation / people"; H5761 𐤏𐤅𐤉𐤌 Avvim (as inhabited by Avvit
+  9 𐤉𐤕𐤓  (old: H3499)  fits: H3498 𐤉𐤕𐤓 "remaining"; H3499 𐤉𐤕𐤓 "remaining"; H8446 𐤕𐤅𐤓 to meander (causatively; H8449 𐤕𐤅𐤓 a ring-dove; H3500 𐤉𐤕𐤓 "remaining"
+  10 𐤆𐤓𐤏𐤄  (old: H2233)  fits: H2233 𐤆𐤓𐤏 seed; H2220 𐤆𐤓𐤅𐤏 the arm (as stretched out); H2232 𐤆𐤓𐤏 to sow; H2221 𐤆𐤓𐤅𐤏 something sown; H2235 𐤆𐤓𐤏 something sown (only in the 
+  11 𐤄𐤔𐤌𐤓𐤉𐤌  (old: H8104)  fits: H8104 𐤔𐤌𐤓 "keep/guard"; H7311 𐤓𐤅𐤌 "will lift up"; H4791 𐤌𐤓𐤅𐤌 altitude; H4751 𐤌𐤓 "Bitter"; H4805 𐤌𐤓𐤉 bitterness
+  12 𐤐𐤒𐤅𐤃𐤉  (old: H6490)  fits: H6485 𐤐𐤒𐤃 "visit"; H6490 𐤐𐤒𐤅𐤃 "precepts"; H6496 𐤐𐤒𐤉𐤃 a superintendent (civil; H6489 𐤐𐤒𐤅𐤃 "precepts"
+  13 𐤀𐤋𐤄𐤉𐤌  (old: H430)  fits: H413 𐤀𐤋 "toward"; H430 𐤀𐤋𐤄𐤉𐤌 "God"; H3117 𐤉𐤅𐤌 "day"; H428 𐤀𐤋𐤄 "these"; H408 𐤀𐤋 "not"
+  14 𐤅𐤀𐤔𐤓  (old: H834)  fits: H834 𐤀𐤔𐤓 "who/that"; H8269 𐤔𐤓 "prince / ruler"; H804 𐤀𐤔𐤅𐤓 "Assyria"; H3477 𐤉𐤔𐤓 "upright"; H7892 𐤔𐤉𐤓 "song"
+  15 𐤋𐤄𐤌  (old: H9005)  fits: H1992 𐤄𐤌 "they / them"; H3867 𐤋𐤅𐤄 properly; H1994 𐤄𐤌𐤅 "they / them"; H1949 𐤄𐤅𐤌 to make an uproar; H3914 𐤋𐤉𐤄 a wreath
+  16 𐤏𐤃𐤅𐤕  (old: H5715)  fits: H5704 𐤏𐤃 as far (or long; H5750 𐤏𐤅𐤃 "more/again"; H5707 𐤏𐤃 concretely; H5715 𐤏𐤃𐤅𐤕 "Testimony / Witness"; H5703 𐤏𐤃 properly
+  17 𐤉𐤔𐤅𐤏  (old: H3442)  fits: H3467 𐤉𐤔𐤏 "salvation"; H5857 𐤏𐤉 Ai; H3468 𐤉𐤔𐤏 "salvation"; H3442 𐤉𐤔𐤅𐤏 Jeshua; H7768 𐤔𐤅𐤏 properly
+  18 𐤄𐤌𐤔𐤉𐤇  (old: H4899)  fits: H2416 𐤇𐤉 "life"; H4886 𐤌𐤔𐤇 to rub with oil; H4899 𐤌𐤔𐤉𐤇 "anointed one"; H2340 𐤇𐤅𐤉 a Chivvite; H2425 𐤇𐤉𐤉 to live
+

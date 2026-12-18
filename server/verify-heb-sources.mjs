@@ -28,7 +28,7 @@ const cols = db.prepare(`PRAGMA table_info(surface_occurrences)`).all().map(c =>
 if (!cols.includes('evidence')) { console.log(`SOURCES gate: ${path.basename(IDX)} has no evidence column (built --no-evidence) — skipped`); process.exit(0); }
 const books = new Map();   // book_id -> counts
 const contra = [];
-const STRONG = new Set(['english', 'greek', 'hand']), WEAK = new Set(['guess', 'unconfirmed', 'contradicted']);
+const STRONG = new Set(['english', 'greek', 'hand', 'ai']), WEAK = new Set(['guess', 'unconfirmed', 'contradicted']);
 for (const r of db.prepare(`SELECT book_id, chapter, verse, token_ordinal, word_raw, strongs, evidence FROM surface_occurrences WHERE source = 'HEB' AND book_id >= 40`).iterate()) {
     const e = r.evidence || '';
     let b = books.get(r.book_id); if (!b) books.set(r.book_id, b = { ok: 0, weak: 0 });

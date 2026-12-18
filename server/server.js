@@ -9123,6 +9123,10 @@ function groupSurfaceTokens(rows, lexicon, homographs, opts = {}) {
         }
 
         if (isParticle(row.pos, row.morph, row.word_raw)) {
+            // a particle that is a whole word of its own (𐤆𐤅𐤋𐤕𐤉 zulati H2108, 𐤀𐤇𐤓𐤉, 𐤋𐤌𐤏𐤍 …) keeps its Strong's on its chip,
+            // so its number shows and links (fieldy 2026-12-17, Rev 2:17: "no strongs number associated with that part")
+            if (row.strongs && !/^H?9\d{3}$/.test(row.strongs) && !comps.some(c => c && c.sn))
+                for (const c of comps) if (c && /^mod-/.test(c.css || '') && !c.sn) c.sn = row.strongs;
             pending.push(...comps);
             pendingTokenOrdinal = row.token_ordinal;
             pendingStrongs      = row.strongs;
@@ -11819,9 +11823,19 @@ function bhsVerseWords(book_id, chapter, verse, lexicon, homographs, surfaceOver
             return rt ? { token_ordinal: o, word_raw: rt.word_raw,
                           strongs: rt.strongs ? 'H' + String(rt.strongs).replace(/^H+/, '') : '' } : null;
         }).filter(Boolean);
+        // every word's own chip carries its number (fieldy 2026-12-17: the Roots page showed H9009 "the" for
+        // HaGadawalah — the live parse leaves the root chip without sn, so the article's was the only one)
+        const head = entry.strongs || entry.sn || '';
+        for (const c of comps) {
+            if (!c || c.sn || !c.paleo || c.isMark) continue;
+            const rt = c.token_ordinal != null ? rawByOrd.get(c.token_ordinal) : null;
+            const own = rt && rt.strongs ? 'H' + String(rt.strongs).replace(/^H+/, '') : '';
+            if (c.css === 'root' || c.css === 'mod-nmpr') c.sn = (own && !/^H9\d{3}$/.test(own)) ? own : (head || undefined);
+            else if (/^mod-/.test(c.css || '') && own && !/^H9\d{3}$/.test(own)) c.sn = own;   // a whole-word particle (𐤆𐤅𐤋𐤕𐤉, 𐤀𐤇𐤓𐤉)
+        }
         return {
             token_ordinal: entry.token_ordinal,
-            strongs:       entry.strongs || entry.sn || '',
+            strongs:       head,
             components:    comps,
             sourceTokens,
         };
@@ -13626,7 +13640,19 @@ function sendCompareVersions(req, res) {
     // hides those instead of showing an empty row on every verse
     if (!_versionsCover.has(book)) _versionsCover.set(book, new Set(_versionsStmts.covers.all(book).map(r => r.version)));
     const covers = _versionsCover.get(book);
-    res.json({ versions: _versionsStmts.list.all().map(v => ({ ...v, covers: covers.has(v.id), text: texts.get(v.id) || '' })) });
+    const versions = _versionsStmts.list.all().map(v => ({ ...v, covers: covers.has(v.id), text: texts.get(v.id) || '' }));
+    // the common-English mirror too (fieldy 2026-12-17: "whatever common translations i have available here and the
+    // verse page" — Josephus had none of the versions above, but has Whiston): its verse when it is not the KJV already listed
+    try {
+        const ms = mirrorStmts();
+        const row = ms && ms.chapter.all(book, chapter).find(r => r.verse === verse);
+        if (row && row.text && row.source !== 'kjv') {
+            const SHORT = { web: 'WEB', whiston: 'Whiston', 'ai-geez': 'AIT', claude: 'AIT', pd: 'PD' };
+            const src = ms.sources.all().find(x => x.id === row.source) || {};
+            versions.unshift({ id: SHORT[row.source] || row.source, label: src.label || row.source, year: '', note: src.note || '', covers: true, text: row.text, mirror: true });
+        }
+    } catch { /* the mirror is optional */ }
+    res.json({ versions });
 }
 // Admin dashboard -> Books (2026-12-12): make the printed books + their covers on the server (books-admin.js).
 try { require('./books-admin.js')(app, { isAdminRequest, express, port: PORT }); }

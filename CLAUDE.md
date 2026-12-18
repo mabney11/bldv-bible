@@ -4987,3 +4987,38 @@ Estimate on the 2026-12 index: ~45 surfaces split (Luke 23:16 "chastise him", Jo
 The BHS edition cannot show the energic nun: its tokens hold no suffix letters (the parser restores the default ending).
 Not done: 3fs -ennah (𐤍𐤄), 1cs -enni (𐤍𐤍𐤉); server.js live parser (fallback only). Also 2026-12-16: Rev 2:17 overrides — 𐤄𐤌𐤍𐤑𐤇
 -> H5329 (19), 𐤄𐤌𐤒𐤁𐤋 -> H6901 (22), 𐤄𐤂𐤍𐤅𐤆 -> H1595 (3), 7 "feed" words -> H398. Run: build-surface-index --freeze, render-all --surface.
+
+## ROOT PAGE NUMBERS, WHOLE-WORD PARTICLES, "THE FROM", OTHER VERSIONS + MIRROR, NO SWIPE (2026-12-17)
+fieldy: Gadawalah on the Roots page showed H9009 ("im getting a 9000+ … most tokens arent getting relevant strongs associations");
+𐤆𐤅𐤋𐤕𐤉 (Rev 2:17) "a word that is a root and not a prefix … no strongs number"; "whatever common translations i have available
+here and the verse page"; "on my mobile lexicon … strictly the next and previous buttons".
+- server.js bhsVerseWords (Roots/Surfaces verse cards, BHS live parse): root / name chips had no sn, so the only number shown was
+  the article's / conjunction's. Each root/name chip now takes its own token's number (else the block's); a whole-word particle
+  chip takes its token's number. Root.jsx snLinks also adds every non-grammar sourceTokens number, grammar codes last.
+- groupSurfaceTokens: a folded particle with no sn on its chips gets its row's Strong's (H2108 zulati, H310 acharei …). It still
+  joins the next word in the display (that rule is unchanged).
+- build-surface-index.js "the + from": 𐤄 [the] + 𐤌 [from] + root never happens — the 𐤌 becomes pfm-ptcp [One who] on a verb,
+  nme-own (no label) on a noun. Measured on the 2026-12 index: 59 verb + 123 noun HEB surfaces.
+- sendCompareVersions (/api/versions + owner route): prepends the mirror verse (WEB / Whiston / AIT / PD) when it is not the KJV
+  already listed — Josephus etc. now show their English in "Other versions" (Root page) and "Other translations" (verse page).
+- useSwipeNav `touch:false`; Root page uses it (arrow keys stay, swipe gone).
+- Overrides: 66|2|17|23 𐤔𐤌 -> H8034 name; 66|2|17|22 𐤌𐤐𐤕𐤇 -> H6605 engraved.
+Not fixed: Rev 2:17 𐤉𐤃𐤏𐤍𐤅 reads perfect "we know" (borrowed tags); the verse means "knows it" (imperfect + energic). 𐤄𐤌𐤍 manna
+glosses "from" (spelling 𐤌𐤍) — needs a homograph 𐤌𐤍_H4478.
+
+## THE HEB EDITION IS READ WORD BY WORD BY AI — heb-ai/ (2026-12-17)
+fieldy: "stop trying to be mechanical when identifying strongs words and instead use AI and scriptural context … Redo them from
+scratch. I have greek scriptures and english … ge'ez as well as another witness" / "The generated Hebrew should say the same things"
+(as the KJV). The automatic readings (alignment, root strip, evidence judge, the October freeze) were never verified; Rev 2:17 had
+5+ wrong words. server/heb-ai/:
+- export.py <canon> [ch…] -> slices/<canon>-<ch>.txt: per verse KJV, WEB, Greek words (morph-grc: lemma, G#, parse, gloss), Ge'ez,
+  and every HEB word (ordinal, old reading as a hint, Strong's numbers whose root letters fit + the dictionary sense + his gloss).
+- GUIDE.md: the AI writes slices/<canon>-<ch>.out.txt, one line per word: ref | ord | word | H# | pos | chips "letters LABEL" + … |
+  English here. Labels ONLY from labels.json (label -> css + shown text). ROOT/NAME/WORD = the word's own piece; OWN = its own letter.
+- check.py: every word answered, chips spell the word exactly, one head piece, labels known, H# has a root (H9001-9009 allowed for
+  𐤋𐤅-type words) and the root piece fits it (weak letters ignored). ingest.py -> lexicon/heb-ai-readings/<canon>.json
+  ("c|v|ord" -> {w, sn, pos, chips, en}).
+- build-surface-index.js "AI READINGS WIN": such a word takes that reading over every automatic one (etched records too): root chip =
+  the Strong's root with its dropped letters restored; morph `ai=1|sp=<pos>|prs/pfm/nme=ai|aisig=N` (affix flags keep the display's
+  particle rule right); evidence 'ai' (verify-heb-sources counts it STRONG). Log line "AI readings: …".
+Pilot: Revelation 2:17 (30 words) read and ingested. Next: the whole NT chapter by chapter, then the other books.

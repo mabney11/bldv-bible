@@ -2870,6 +2870,103 @@ console.log(`  endings: ${unkStat.surfaces.toLocaleString()} surfaces had an unl
     console.log(`  energic nun: ${st.split.toLocaleString()} surfaces (${st.occ.toLocaleString()} occurrences) split 𐤍 [Emphatic] + 𐤅 [Him]` +
                 (st.ex.length ? ` (${st.ex.join(', ')})` : '') + `; ${st.review.length.toLocaleString()} left as one ending — server/energic-nun-review.txt`);
 }
+// AI READINGS WIN (fieldy 2026-12-17: "stop trying to be mechanical when identifying strongs words and instead use AI and
+// scriptural context … I have greek scriptures and english … ge'ez as well as another witness" / "The generated Hebrew should
+// say the same things"). server/lexicon/heb-ai-readings/<canon>.json, written by heb-ai/ingest.py from slices an AI read
+// verse by verse beside the Greek, the KJV/WEB English and the Ge'ez: "c|v|ord" -> { w, sn, pos, chips: [[letters, label]], en }.
+// Labels come only from heb-ai/labels.json. Every chip's letters together are the written word (heb-ai/check.py); the root
+// chip shows the Strong's root with its dropped letters restored (no eliding). Such a word takes THIS reading — Strong's,
+// chips, labels — over every automatic one (alignment, root strip, etched heb-settled, the passes above). evidence 'ai'.
+const aiStat = { files: 0, readings: 0, applied: 0, wordMismatch: 0 };
+if (hebResult) {
+    const AIDIR = path.join(__dirname, 'lexicon', 'heb-ai-readings');
+    let LAB = {}; try { LAB = JSON.parse(fs.readFileSync(path.join(__dirname, 'heb-ai', 'labels.json'), 'utf8')); } catch { }
+    const ROOTS_AI = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'lexicon', 'strongs-roots.json'), 'utf8')); } catch { return {}; } })();
+    const skel = t => [...String(t || '')].filter(ch => ch !== '𐤅' && ch !== '𐤉').join('');
+    const isSubseq = (a, b) => { const A = [...a], B = [...b]; let i = 0; for (const ch of B) if (i < A.length && A[i] === ch) i++; return i === A.length; };
+    const WORD_CSS = { prep: 'mod-prep', conj: 'mod-conj', nega: 'mod-nega', prps: 'mod-prps', advb: 'mod-advb', inrg: 'mod-inrg', intj: 'mod-intj', prde: 'mod-prde' };
+    const ai = new Map();   // "b|c|v|ord" -> reading
+    if (fs.existsSync(AIDIR)) for (const f of fs.readdirSync(AIDIR)) {
+        const m = /^(\d+)\.json$/.exec(f); if (!m) continue;
+        try { const d = JSON.parse(fs.readFileSync(path.join(AIDIR, f), 'utf8')); aiStat.files++;
+              for (const [k, r] of Object.entries(d.readings || {})) { ai.set(`${m[1]}|${k}`, r); aiStat.readings++; } } catch (e) { console.warn(`  ⚠ ${f}: ${e.message}`); }
+    }
+    if (ai.size) {
+        const built = new Map();   // word + reading signature -> surface key
+        for (const o of hebResult.occurrences) {
+            if (o.source !== 'HEB') continue;
+            const r = ai.get(`${o.book_id}|${o.chapter}|${o.verse}|${o.token_ordinal}`);
+            if (!r) continue;
+            if (r.w !== o.word_raw) { aiStat.wordMismatch++; continue; }
+            const sn = r.sn || '', pos = r.pos || '';
+            const sig = r.chips.map(([l, lab]) => l + ':' + lab).join('+');
+            const flags = new Set();
+            const comps = r.chips.map(([letters, label]) => {
+                const [css0, text] = LAB[label] || ['mod-suff-unk', `[${label}]`];
+                if (/^prs-/.test(css0)) flags.add('prs'); if (/^pfm-/.test(css0)) flags.add('pfm'); if (/^(nme|vbe|uvf)-/.test(css0)) flags.add('nme');
+                if (label === 'ROOT' || label === 'NAME' || label === 'WORD') {
+                    const canon = ROOTS_AI[sn] || '';
+                    const shown = canon && isSubseq(skel(letters), skel(canon)) && [...canon].length >= [...letters].length ? canon : letters;
+                    const css = label === 'NAME' ? 'mod-nmpr' : label === 'WORD' ? (WORD_CSS[pos] || 'root') : 'root';
+                    return { paleo: shown, translit: '', translation: '', css, sn, ai: true };
+                }
+                return { paleo: letters, translit: '', translation: text, css: css0, ai: true };
+            });
+            // his reading-form rules hold here too (Abanaw: the 𐤉 between 𐤀𐤁 and 𐤍𐤅 "our" is not written in the word's chips)
+            for (const R of (typeof READING_FORM_RULES !== 'undefined' ? READING_FORM_RULES : [])) {
+                const i = comps.findIndex(c => c.sn && (!R.sn || c.sn === R.sn) && (c.paleo === R.root));
+                const a = comps[i + 1], z = comps[i + 2];
+                if (i >= 0 && a && z && a.paleo === '𐤉' && /^prs-/.test(z.css || '') && (!R.before || z.css === R.before)) comps.splice(i + 1, 1);
+            }
+            const morph = ['ai=1', `sp=${pos || 'subs'}`, ...[...flags].map(f => `${f}=ai`)].join('|');
+            const key = `${o.word_raw}\u0000${sn}\u0000${pos}\u0000${morph}\u0000${sig}`;
+            let skey = built.get(key);
+            if (!skey) {
+                skey = `${o.word_raw}\u0000${sn}\u0000${pos}\u0000${morph}#${built.size}`;
+                const head = comps.find(c => c.sn) || comps[0];
+                hebResult.surfaces.set(skey, {
+                    word_raw: o.word_raw, strongs: sn, pos, morph: `${morph}|aisig=${built.size}`,
+                    rendered_paleo: comps.map(c => c.paleo).join(''), root_paleo: head ? head.paleo : o.word_raw,
+                    all_strongs_json: JSON.stringify(sn ? [sn] : []), components_json: JSON.stringify(comps),
+                    tier: 'ai', ambiguous: 0, count: 0,
+                });
+                built.set(key, skey);
+            }
+            const rec = hebResult.surfaces.get(skey);
+            rec.count++;
+            o.strongs = sn; o.pos = pos; o.morph = rec.morph; o.evidence = 'ai';
+            aiStat.applied++;
+        }
+    }
+}
+console.log(`  AI readings: ${aiStat.applied.toLocaleString()} words took their AI reading (${aiStat.readings.toLocaleString()} readings in ${aiStat.files} book file(s))` +
+            (aiStat.wordMismatch ? `; ${aiStat.wordMismatch} skipped — the word in the text is no longer the word that was read (re-read those verses)` : ''));
+
+// "THE FROM" IS NEVER HEBREW (fieldy 2026-12-17, Rev 2:17 𐤄𐤌𐤒𐤁𐤋 "he who receives" read 𐤄 [the] + 𐤌 [from] + 𐤒𐤁𐤋): a 𐤌
+// right after the article is the word's own 𐤌 — a participle's [One who] on a verb (𐤄𐤌𐤔𐤋𐤇 "the one who sends"), a
+// noun's own letter on a noun (𐤄𐤌𐤋𐤁𐤅𐤔 "the clothing" — drawn with its root, no label). Letters never change.
+{
+    let pd = null;
+    try { pd = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'strongs-hebrew-paleo.json'), 'utf8')); } catch { }
+    const isVerb = sn => { const e = pd && pd[String(sn || '').replace(/^H?(\d+)[a-z]?$/, 'H$1')]; return !!(e && /^(\([^)]*\)\s*)?(properly,?\s*)?to\s/i.test(e.strongs_def || '')); };
+    const st = { ptc: 0, own: 0 };
+    const fix = v => {
+        let comps; try { comps = JSON.parse(v.components_json || '[]'); } catch { return; }
+        let hit = false;
+        for (let i = 0; i + 2 < comps.length; i++) {
+            const a = comps[i], m = comps[i + 1], r = comps[i + 2];
+            if (!a || !m || !r || a.css !== 'mod-art' || m.css !== 'mod-prep' || m.paleo !== '𐤌' || r.css !== 'root') continue;
+            const tok = m.token_ordinal !== undefined ? { token_ordinal: m.token_ordinal } : {};
+            if (isVerb(r.sn || v.strongs)) { comps[i + 1] = { paleo: '𐤌', translit: '', translation: '[One who]', css: 'pfm-ptcp', ...tok }; st.ptc++; }
+            else { comps[i + 1] = { paleo: '𐤌', translit: '', translation: '', css: 'nme-own', ...tok }; st.own++; }
+            hit = true;
+        }
+        if (hit) v.components_json = JSON.stringify(comps);
+    };
+    for (const v of surfaceMap.values()) fix(v);
+    if (hebResult) for (const v of hebResult.surfaces.values()) fix(v);
+    console.log(`  the + from: ${st.ptc.toLocaleString()} 𐤌 after the article now [One who] (verbs), ${st.own.toLocaleString()} the noun's own letter`);
+}
 for (const v of surfaceMap.values()) fixBareChipTranslits(v);
 if (hebResult) for (const v of hebResult.surfaces.values()) fixBareChipTranslits(v);
 { const exs = (formRuleStat.last || []).slice(0, 4).map(v => { const cs = JSON.parse(v.components_json); return `${v.word_raw} → ${cs.map(c => c.paleo || '').join('')} ${cs.map(c => c.translit || '').join('')}`; });

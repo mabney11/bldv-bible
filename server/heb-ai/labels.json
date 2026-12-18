@@ -1,0 +1,23 @@
+{
+  "_note": "The ONLY chip labels a reading in heb-ai may use (fieldy 2026-12-17: redo the HEB-edition tokens with AI + the Greek, English and Ge'ez). label -> [css, shown text]. ROOT = the word's Strong's root; NAME = a proper name; WORD = a whole-word particle / pronoun / preposition (its own Strong's). OWN = a letter that is the word's own spelling, not a modification (no label).",
+  "ROOT": ["root", ""], "NAME": ["mod-nmpr", ""], "WORD": ["root", ""], "OWN": ["nme-own", ""],
+  "And": ["mod-conj", "and"], "The": ["mod-art", "the"], "In": ["mod-prep", "in"], "To": ["mod-prep", "to/towards"],
+  "As": ["mod-prep", "as"], "From": ["mod-prep", "from"], "Who": ["mod-prep", "who"], "Question": ["mod-inrg", "[Question]"],
+  "I": ["pfm-1cs", "[I]"], "We": ["pfm-1cp", "[We]"], "He/it": ["pfm-3ms", "[He/it]"], "They": ["pfm-3ms", "[They]"],
+  "She/it": ["pfm-2or3f", "[She/it]"], "You": ["pfm-2or3f", "[You]"], "You (f)": ["pfm-2or3f", "[You (f)]"],
+  "You all": ["pfm-2or3f", "[You all]"], "They (f)": ["pfm-2or3f", "[They (f)]"], "One who": ["pfm-ptcp", "[One who]"],
+  "Causing": ["vbs-hif", "[Causing]"], "Reflexive": ["vbs-hit", "[Reflexive]"], "Passive": ["vbs-nif", "[Passive]"],
+  "Doubled": ["mod-dbl", "[Doubled (intensive)]"],
+  "Plural": ["nme-jm", "[Plural]"], "Plural (f)": ["nme-wt", "[Plural (f)]"], "Plural · of": ["nme-j", "[Plural · of]"],
+  "Plural (f) · of": ["nme-wtj", "[Plural (f) · of]"], "Dual": ["nme-jm", "[Dual]"], "Feminine": ["nme-f", "[Feminine]"],
+  "Of": ["nme-j", "[Of]"], "Toward": ["uvf-dir", "[Toward]"], "Emphatic": ["nme-emph", "[Emphatic]"], "Infinitive": ["nme-f", "[Infinitive]"],
+  "Let me": ["vbe-1cs", "[Let me]"], "Let us": ["vbe-1cp", "[Let us]"],
+  "-I": ["vbe-1cs", "[I]"], "-We": ["vbe-1cp", "[We]"], "-You": ["vbe-2ms", "[You]"], "-You (f)": ["vbe-2or3f", "[You (f)]"],
+  "-You all": ["vbe-2mp", "[You all]"], "-They": ["vbe-3mp", "[They]"], "-She": ["vbe-3fs", "[She]"], "-Plural": ["vbe-3mp", "[Plural]"],
+  "-Plural (f)": ["vbe-3fp", "[Plural (f)]"],
+  "Him": ["prs-3ms", "[Him]"], "His": ["prs-3ms", "[His]"], "Her": ["prs-3fs", "[Her]"], "Hers": ["prs-3fs", "[Her]"],
+  "Them": ["prs-3mp", "[Them]"], "Their": ["prs-3mp", "[Their]"], "Them (f)": ["prs-3fp", "[Them (f)]"], "Their (f)": ["prs-3fp", "[Their (f)]"],
+  "Me": ["prs-1cs", "[Me]"], "My": ["prs-1cs", "[My]"], "Us": ["prs-1cp", "[Us]"], "Our": ["prs-1cp", "[Our]"],
+  "Your": ["prs-2ms", "[Your]"], "You·obj": ["prs-2ms", "[You]"], "Your (f)": ["prs-2fs", "[Your (f)]"], "You (f)·obj": ["prs-2fs", "[You (f)]"],
+  "Your (pl)": ["prs-2mp", "[Your (pl)]"], "You all·obj": ["prs-2mp", "[You all]"]
+}

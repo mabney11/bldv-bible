@@ -62,7 +62,7 @@ export default function CompareVersions({ book, chapter, verse, everyone = false
           {!error && !data && <div className="cv-empty">Loading…</div>}
           {data && data.versions.filter(v => v.covers !== false).map(v => (
             <div key={v.id} className="cv-row">
-              <div className="cv-id" title={`${v.label} (${v.year})${v.note ? ' · ' + v.note : ''}`}>{v.id}</div>
+              <div className="cv-id" title={`${v.label}${v.year ? ` (${v.year})` : ''}${v.note ? ' · ' + v.note : ''}`}>{v.id}</div>
               <div className={v.text ? 'cv-text' : 'cv-text cv-missing'}>{v.text || 'not in this edition'}</div>
             </div>
           ))}

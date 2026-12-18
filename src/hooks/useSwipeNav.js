@@ -9,6 +9,7 @@ export function useSwipeNav(onPrev, onNext, opts = {}) {
   const ref = useRef({ tx: null, ty: null });
   const enabled = opts.enabled !== false;
   const threshold = opts.threshold || 40;
+  const touch = opts.touch !== false;   // touch:false = arrow keys only, no swipe
 
   useEffect(() => {
     if (!enabled) return;
@@ -41,12 +42,14 @@ export function useSwipeNav(onPrev, onNext, opts = {}) {
     };
 
     document.addEventListener('keydown', onKey);
-    document.addEventListener('touchstart', onTouchStart, { passive: true });
-    document.addEventListener('touchend',   onTouchEnd,   { passive: true });
+    if (touch) {
+      document.addEventListener('touchstart', onTouchStart, { passive: true });
+      document.addEventListener('touchend',   onTouchEnd,   { passive: true });
+    }
     return () => {
       document.removeEventListener('keydown', onKey);
       document.removeEventListener('touchstart', onTouchStart);
       document.removeEventListener('touchend',   onTouchEnd);
     };
-  }, [enabled, threshold, onPrev, onNext]);
+  }, [enabled, threshold, touch, onPrev, onNext]);
 }

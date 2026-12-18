@@ -195,9 +195,17 @@ function RootWordBlock({ token, isHit }) {
   const snLinks = useMemo(() => {
     const seen = new Set(); const links = [];
     comps.forEach(c => { if (c.sn && !seen.has(c.sn)) { seen.add(c.sn); links.push({ sn: c.sn, css: c.css }); } });
+    // every word in the block shows its own number, not only its "the" / "and" (H9009 / H9000 — 2026-12-17)
+    const isVirtual = x => parseInt(String(x).replace(/^H/i, ''), 10) >= 9000;
+    for (const t of token.sourceTokens || []) {
+      const x = t.strongs ? 'H' + String(t.strongs).replace(/^H+/i, '') : '';
+      if (x && !isVirtual(x) && !seen.has(x)) { seen.add(x); links.push({ sn: x, css: 'root' }); }
+    }
+    if (sn && !isVirtual(sn) && !seen.has(sn)) { seen.add(sn); links.push({ sn, css: 'root' }); }
     if (!links.length && sn) links.push({ sn, css: 'root' });
-    return links;
-  }, [comps, sn]);
+    // real numbers first, grammar codes last
+    return links.sort((a, b) => isVirtual(a.sn) - isVirtual(b.sn));
+  }, [comps, sn, token.sourceTokens]);
 
   return (
     <div className={`word-block ${isHit ? 'hit-token' : ''}`}>
@@ -871,7 +879,8 @@ export default function Root({ mode = 'root' }) {
   // mobile drawer is open (a swipe there should work the drawer, not the
   // page underneath) or while the filter input has focus (useSwipeNav
   // already guards typing elements for the keyboard half of this).
-  useSwipeNav(goPrev, goNext, { enabled: !sidebarOpen });
+  // no swipe (fieldy 2026-12-17: "strictly the next and previous buttons" on mobile); arrow keys stay
+  useSwipeNav(goPrev, goNext, { enabled: !sidebarOpen, touch: false });
 
   // Build href for a list item — separate Surface mode (preserves SN) from Root mode
   const itemHref = (item) => {
