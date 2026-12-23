@@ -3,23 +3,40 @@ import { usePageTitle } from '../hooks/usePageTitle.js';
 import './Landing.css';
 
 /**
- * Landing — entry page. The hierarchy (fieldy, 2026-09-29):
+ * Landing — entry page. The hierarchy (fieldy, 2026-12-23):
  *
- *   1. Hero: logo + title + the pitch ("Read the Bible in English with the
- *      original Hebrew … the Temple that Solomon built, and so much more ⌄⌄⌄")
- *   2. The two ways in — the Novel English Bible, and the Hebrew itself
- *   3. The four big features, in this order:
- *        Interactive Story Models (/models) — split from the maps because it
- *          is expected to grow the most
+ *   1. Hero: logo + title + the pitch, then "What is the Paleo Hebrew Bible?"
+ *   2. The features, every one the same kind of card, in this order:
+ *        Novel English Bible
+ *        Lexicon
+ *        Interactive Story Models (/models)
+ *        Paleo Hebrew & Parallel Bible — the word-by-word Hebrew reader and the
+ *          parallel in one card, for people studying the words deeply; its
+ *          buttons open the parallel in each language
  *        Maps (/maps)
- *        English–Paleo Hebrew Parallel Bible (promoted from the tools row)
- *        Lexicon (a field-guide device icon instead of the magnifying glass)
- *   4. The tools (Translation Studio + its public progress, Passages, …)
+ *   3. The tools (Translation Studio + its public progress, Passages, …)
  *
- * The Greek, Latin and Ge'ez sources are reached from inside the reader
- * (the source switcher), not from here — the front door is the Hebrew.
- * Keep the pitch word for word with server/prerender.js's LANDING_PITCH.
+ * Keep the pitch word for word with server/prerender.js's LANDING_PITCH, and
+ * the feature order with its /landing snapshot and NAV_LINKS.
  */
+
+/** The Novel English Bible's icon — an open book of plain running text, its
+ *  Hebrew-backed names picked out in gold as the reader draws them. */
+export function NovelBookIcon({ size = 44 }) {
+  return (
+    <svg className="landing-novel" width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
+      <path d="M3 11 Q14 7 24 12 Q34 7 45 11 L45 40 Q34 36 24 41 Q14 36 3 40 Z" fill="#8a5a2b" />
+      <path d="M5 9 Q15 5.5 24 10.5 L24 38.5 Q15 33.5 5 37 Z" fill="#f4ecd8" />
+      <path d="M43 9 Q33 5.5 24 10.5 L24 38.5 Q33 33.5 43 37 Z" fill="#fbf5e6" />
+      <path d="M24 10.5 V38.5" stroke="#b79a62" strokeWidth="1" />
+      <g fill="none" strokeLinecap="round" strokeWidth="1.5">
+        <path d="M9 14.2 Q15 12.4 20 14.8 M9 23.2 Q12 22.3 14.5 22.6 M9 27.7 Q15 25.9 20 28.3 M9 32.2 Q13 30.9 16 31.6" stroke="#7a6a4e" />
+        <path d="M28 14.8 Q33 12.4 39 14.2 M28 19.3 Q30.5 18 33 17.7 M28 23.8 Q33 21.4 39 23.2 M33.5 26.6 Q36.5 26.8 39 27.7" stroke="#7a6a4e" />
+        <path d="M9 18.7 Q15 16.9 20 19.3 M17.5 22.9 L20 23.8 M36 17.7 L39 18.7 M28 28.3 L30.5 27.2" stroke="#c98a1f" />
+      </g>
+    </svg>
+  );
+}
 
 /** The Lexicon's icon — a smartphone (fieldy, 2026-09-29: "make it look more
  *  like a smartphone, i like the alap but lets also have an ox head image and
@@ -116,26 +133,68 @@ export function StoryGameIcon({ size = 44 }) {
 
 const FEATURES = [
   {
-    to: '/models', cls: 'landing-feature-models', ico: <StoryGameIcon />, name: 'Interactive Story Models',
-    sub: 'The epics of the Bible in 3D, built from the text — watch Shalamah (Solomon)\'s bayath (house) rise, walk the house and the city Yachazaqaal (Ezekiel) saw, raise the mashakan (tabernacle) with the twelve tribes camped about it, and stand in the gate of the city coming down out of shamayam (heaven)',
-    go: 'Play the stories →',
-  },
-  {
-    to: '/maps', cls: 'landing-feature-maps', ico: <TribesChartIcon />, name: 'Maps',
-    sub: 'The prophetic Holy Land in 3D — the twelve tribes\' allotments of Joshua and of Ezekiel\'s kingdom to come, the Holy Portion, the cities, the rivers and seas, every border traced to its verse; printable sheets too',
-    go: 'Open the maps →',
-  },
-  {
-    to: '/parallel/genesis/1', cls: 'landing-feature-parallel', ico: <ParallelQuadIcon />, name: 'English–Paleo Hebrew Parallel Bible',
-    sub: 'Every verse in English beside its paleo Hebrew, word for word — hover a word and its Hebrew lights up; the Hebrew every translation should come packaged with',
-    go: 'Open the parallel Bible →',
+    to: '/bible?book=1&chapter=1', cls: 'landing-feature-novel', ico: <NovelBookIcon />, name: 'Novel English Bible',
+    sub: 'Scripture to sit down and read like a book — a clean English translation with Hebrew-backed names and places',
+    go: 'Start reading →',
   },
   {
     to: '/lexicon-page', cls: 'landing-feature-lex', ico: <LexiconDeviceIcon />, name: 'Lexicon',
     sub: 'Every word, root and name — its paleo letters, its parts, its Strong\'s number and every verse it stands in',
     go: 'Open the lexicon →',
   },
+  {
+    to: '/models', cls: 'landing-feature-models', ico: <StoryGameIcon />, name: 'Interactive Story Models',
+    sub: 'The epics of the Bible in 3D, built from the text — watch Shalamah (Solomon)\'s bayath (house) rise, walk the house and the city Yachazaqaal (Ezekiel) saw, raise the mashakan (tabernacle) with the twelve tribes camped about it, and stand in the gate of the city coming down out of shamayam (heaven)',
+    go: 'Play the stories →',
+  },
+  {
+    to: '/parallel/genesis/1', cls: 'landing-feature-parallel', ico: <ParallelQuadIcon />, name: 'Paleo Hebrew & Parallel Bible',
+    tag: 'For deep study of the words',
+    sub: 'Read the paleo Hebrew word by word, each with its root and Strong\'s number — or set every verse in English beside its source, where hovering a word lights up its match. The parallel is not only Hebrew: open it in Greek, Latin, Ge\'ez and Syriac too',
+    go: 'Open the parallel Bible →',
+    links: [
+      { to: '/?book=1&chapter=1', label: 'Hebrew, word by word', main: true },
+      { to: '/parallel/genesis/1', label: 'English–Hebrew', main: true },
+      { to: '/parallel/genesis/1?lang=LXX', label: 'English–Greek' },
+      { to: '/parallel/genesis/1?lang=LAT', label: 'English–Latin' },
+      { to: '/parallel/genesis/1?lang=GEZ', label: 'English–Ge\'ez' },
+      { to: '/parallel/genesis/1?lang=SYR', label: 'English–Syriac' },
+    ],
+  },
+  {
+    to: '/maps', cls: 'landing-feature-maps', ico: <TribesChartIcon />, name: 'Maps',
+    sub: 'The prophetic Holy Land in 3D — the twelve tribes\' allotments of Joshua and of Ezekiel\'s kingdom to come, the Holy Portion, the cities, the rivers and seas, every border traced to its verse; printable sheets too',
+    go: 'Open the maps →',
+  },
 ];
+
+/** One feature card. A card with its own `links` cannot be one big <a> (links
+ *  don't nest), so its name is the link and is stretched over the whole card. */
+function Feature({ f }) {
+  const body = (
+    <>
+      <span className="landing-feature-ico" aria-hidden="true">{f.ico}</span>
+      <span className="landing-feature-body">
+        {f.tag && <span className="landing-feature-tag">{f.tag}</span>}
+        {f.links
+          ? <Link to={f.to} className="landing-feature-name landing-feature-stretch">{f.name}</Link>
+          : <span className="landing-feature-name">{f.name}</span>}
+        <span className="landing-feature-sub">{f.sub}</span>
+        {f.links && (
+          <span className="landing-feature-links">
+            {f.links.map((l) => (
+              <Link key={l.to} to={l.to} className={`landing-feature-chip${l.main ? ' main' : ''}`}>{l.label}</Link>
+            ))}
+          </span>
+        )}
+        <span className="landing-feature-go" aria-hidden={f.links ? 'true' : undefined}>{f.go}</span>
+      </span>
+    </>
+  );
+  return f.links
+    ? <div className={`landing-feature ${f.cls}`}>{body}</div>
+    : <Link to={f.to} className={`landing-feature ${f.cls}`}>{body}</Link>;
+}
 
 export default function Landing() {
   // Own convention, not the generic pageTitle() "<Page> | BLD Bible" suffix —
@@ -160,37 +219,16 @@ export default function Landing() {
           Immerse yourself in the 3D storytelling epics of the Bible. See the prophetic Holy Land which is sure to come,
           the Temple that Solomon built, and so much more!
         </p>
+        <Link to="/paleo-hebrew-bible" className="landing-paleo-about">
+          What is the Paleo Hebrew Bible?
+        </Link>
         <a href="#landing-explore" className="landing-more" onClick={toFeatures} aria-label="See it all below">
           <span aria-hidden="true">⌄</span><span aria-hidden="true">⌄</span><span aria-hidden="true">⌄</span>
         </a>
       </div>
 
-      <div className="landing-enter">
-        <Link to="/bible?book=1&chapter=1" className="landing-read-cta">
-          <span className="landing-read-cta-label">Novel English Bible</span>
-          <span className="landing-read-cta-sub">Clean English translation with Hebrew-backed names &amp; places</span>
-        </Link>
-
-        <Link to="/?book=1&chapter=1" className="landing-cta">
-          Enter Hebrew — BaRaashayath (Genesis) 1:1
-        </Link>
-
-        <Link to="/paleo-hebrew-bible" className="landing-paleo-about">
-          What is the Paleo Hebrew Bible?
-        </Link>
-      </div>
-
       <nav className="landing-features" id="landing-explore" aria-label="Explore">
-        {FEATURES.map((f) => (
-          <Link key={f.to} to={f.to} className={`landing-feature ${f.cls}`}>
-            <span className="landing-feature-ico" aria-hidden="true">{f.ico}</span>
-            <span className="landing-feature-body">
-              <span className="landing-feature-name">{f.name}</span>
-              <span className="landing-feature-sub">{f.sub}</span>
-              <span className="landing-feature-go">{f.go}</span>
-            </span>
-          </Link>
-        ))}
+        {FEATURES.map((f) => <Feature key={f.to} f={f} />)}
       </nav>
 
       <nav className="landing-sec-links" aria-label="Tools">

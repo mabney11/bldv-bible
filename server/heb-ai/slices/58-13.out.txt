@@ -1,0 +1,316 @@
+58:13:1 | 1 | 𐤀𐤄𐤁𐤕 | H1004 | subs | 𐤀 I + 𐤄 The + 𐤁𐤕 ROOT | i the house
+58:13:1 | 2 | 𐤄𐤀𐤇𐤉𐤌 | H251 | subs | 𐤄 The + 𐤀𐤇𐤉 ROOT + 𐤌 Plural | the brother/kinsman - plural
+58:13:1 | 3 | 𐤕𐤏𐤌𐤃 | H5975 | verb | 𐤕 She/it + 𐤏𐤌𐤃 ROOT | she/it Stood
+58:13:2 | 1 | 𐤄𐤊𐤍𐤎𐤕 | H5127 | verb | 𐤄 The + 𐤊 As + 𐤍𐤎 ROOT + 𐤕 Feminine | the as Flee - feminine
+58:13:2 | 2 | 𐤀𐤓𐤇𐤉𐤌 | H7307 | subs | 𐤀 I + 𐤓𐤇𐤉 ROOT + 𐤌 Plural | i spirit / wind - plural
+58:13:2 | 3 | 𐤀𐤋 | H413 | subs | 𐤀𐤋 ROOT | toward
+58:13:2 | 4 | 𐤕𐤔𐤊𐤇𐤅 | H2416 | subs | 𐤕 She/it + 𐤔 Who + 𐤊 As + 𐤇𐤅 ROOT | she/it who as life
+58:13:2 | 5 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:2 | 6 | 𐤉𐤔 | H3426 | subs | 𐤉𐤔 ROOT | Exist
+58:13:2 | 7 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+58:13:2 | 8 | 𐤄𐤊𐤍𐤉𐤎𐤅 | H5127 | verb | 𐤄 The + 𐤊 As + 𐤍𐤉𐤎𐤅 ROOT | the as Flee
+58:13:2 | 9 | 𐤁𐤄 | H922 | subs | 𐤁𐤄 ROOT | void
+58:13:2 | 10 | 𐤌𐤋𐤀𐤊𐤉𐤌 | H3808 | subs | 𐤌 From + 𐤋𐤀 ROOT + 𐤊 Your + 𐤉𐤌 Plural | from NOT - your plural
+58:13:2 | 11 | 𐤅𐤋𐤀 | H3808 | subs | 𐤅𐤋𐤀 ROOT | NOT
+58:13:2 | 12 | 𐤉𐤃𐤏𐤅 | H3045 | verb | 𐤉𐤃𐤏𐤅 ROOT | to know (properly
+58:13:3 | 1 | 𐤆𐤊𐤓𐤅 | H2142 | subs | 𐤆𐤊𐤓𐤅 ROOT | remember
+58:13:3 | 2 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:3 | 3 | 𐤄𐤀𐤎𐤅𐤓𐤉𐤌 | H5493 | verb | 𐤄 The + 𐤀 I + 𐤎𐤅𐤓𐤉 ROOT + 𐤌 Plural | the i Remove / turn away - plural
+58:13:3 | 4 | 𐤊𐤀𐤋𐤅 | H413 | subs | 𐤊 As + 𐤀𐤋𐤅 ROOT | as toward
+58:13:3 | 5 | 𐤀𐤕𐤌 | H853 | subs | 𐤀𐤕 ROOT + 𐤌 Plural | entirety - plural
+58:13:3 | 6 | 𐤀𐤎𐤅𐤓𐤉𐤌 | H5493 | verb | 𐤀 I + 𐤎𐤅𐤓𐤉 ROOT + 𐤌 Plural | i Remove / turn away - plural
+58:13:3 | 7 | 𐤏𐤌𐤄𐤌 | H5971 | subs | 𐤏𐤌 ROOT + 𐤄𐤌 Their | nation / people - their
+58:13:3 | 8 | 𐤅𐤀𐤕 | H853 | subs | 𐤅𐤀𐤕 ROOT | entirety
+58:13:3 | 9 | 𐤄𐤍𐤋𐤇𐤑𐤉𐤌 | H2351 | subs | 𐤄 The + 𐤍 We + 𐤋 To + 𐤇𐤑𐤉 ROOT + 𐤌 Plural | the we to outside - plural
+58:13:3 | 10 | 𐤁𐤀𐤔𐤓 | H834 | subs | 𐤁 In + 𐤀𐤔𐤓 ROOT | in who/that
+58:13:3 | 11 | 𐤂𐤌 | H1571 | subs | 𐤂𐤌 ROOT | indeed / moreover
+58:13:3 | 12 | 𐤀𐤕𐤌 | H853 | subs | 𐤀𐤕 ROOT + 𐤌 Plural | entirety - plural
+58:13:3 | 13 | 𐤁𐤁𐤔𐤓 | H8269 | subs | 𐤁 In + 𐤁 In + 𐤔𐤓 ROOT | in in prince / ruler
+58:13:4 | 1 | 𐤄𐤀𐤉𐤔𐤅𐤕 | H376 | subs | 𐤄 The + 𐤀𐤉𐤔𐤅 ROOT + 𐤕 Feminine | the Man - feminine
+58:13:4 | 2 | 𐤕𐤉𐤒𐤓 | H7023 | subs | 𐤕 She/it + 𐤉𐤒𐤓 ROOT | she/it a wall (as built in a trench)
+58:13:4 | 3 | 𐤁𐤊𐤋 | H3605 | subs | 𐤁 In + 𐤊𐤋 ROOT | in every
+58:13:4 | 4 | 𐤅𐤏𐤓𐤔 | H6210 | subs | 𐤅𐤏𐤓𐤔 ROOT | a couch (properly
+58:13:4 | 5 | 𐤉𐤑𐤅𐤏𐤊𐤌 | H3326 | subs | 𐤉𐤑𐤅𐤏 ROOT + 𐤊𐤌 Your (pl) | spread - your (pl)
+58:13:4 | 6 | 𐤀𐤋 | H413 | subs | 𐤀𐤋 ROOT | toward
+58:13:4 | 7 | 𐤉𐤇𐤋𐤋 | H2490 | subs | 𐤉𐤇𐤋𐤋 ROOT | Began
+58:13:4 | 8 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:4 | 9 | 𐤄𐤆𐤍𐤉𐤌 | H2178 | subs | 𐤄 The + 𐤆𐤍𐤉 ROOT + 𐤌 Plural | the sort - plural
+58:13:4 | 10 | 𐤅𐤀𐤕 | H853 | subs | 𐤅𐤀𐤕 ROOT | entirety
+58:13:4 | 11 | 𐤄𐤌𐤍𐤀𐤐𐤉𐤌 | H639 | subs | 𐤄 The + 𐤌 From + 𐤍 We + 𐤀𐤐𐤉 ROOT + 𐤌 Plural | the from we nostril / picture: bull snorting - plural
+58:13:4 | 12 | 𐤉𐤃𐤉𐤍 | H3027 | subs | 𐤉𐤃𐤉 ROOT + 𐤍 Our | hand - our
+58:13:4 | 13 | 𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | toward - her plural
+58:13:5 | 1 | 𐤓𐤇𐤒𐤅 | H7350 | subs | 𐤓𐤇𐤒𐤅 ROOT | remote
+58:13:5 | 2 | 𐤌𐤀𐤄𐤁𐤕 | H1004 | subs | 𐤌 From + 𐤀 I + 𐤄 The + 𐤁𐤕 ROOT | from i the house
+58:13:5 | 3 | 𐤊𐤎𐤐 | H3701 | subs | 𐤊𐤎𐤐 ROOT | silver (from its pale color)
+58:13:5 | 4 | 𐤅𐤔𐤌𐤇𐤅 | H2416 | subs | 𐤅 And + 𐤔 Who + 𐤌 From + 𐤇𐤅 ROOT | and who from life
+58:13:5 | 5 | 𐤁𐤇𐤋𐤒𐤊𐤌 | H2506 | subs | 𐤁 In + 𐤇𐤋𐤒 ROOT + 𐤊𐤌 Your (pl) | in properly - your (pl)
+58:13:5 | 6 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:5 | 7 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+58:13:5 | 8 | 𐤀𐤌𐤓 | H559 | verb | 𐤀𐤌𐤓 ROOT | said
+58:13:5 | 9 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+58:13:5 | 10 | 𐤀𐤓𐤐𐤊 | H7322 | subs | 𐤀 I + 𐤓𐤐 ROOT + 𐤊 Your | i properly - your
+58:13:5 | 11 | 𐤅𐤋𐤀 | H3808 | subs | 𐤅𐤋𐤀 ROOT | NOT
+58:13:5 | 12 | 𐤀𐤏𐤆𐤁𐤊 | H5800 | verb | 𐤀 I + 𐤏𐤆𐤁 ROOT + 𐤊 Your | i leave / forsake - your
+58:13:6 | 1 | 𐤏𐤋 | H5921 | subs | 𐤏𐤋 ROOT | over
+58:13:6 | 2 | 𐤊𐤍 | H3651 | subs | 𐤊𐤍 ROOT | for sure
+58:13:6 | 3 | 𐤍𐤁𐤈𐤇 | H982 | subs | 𐤍 We + 𐤁𐤈𐤇 ROOT | we Confidence / Trust
+58:13:6 | 4 | 𐤅𐤍𐤀𐤌𐤓 | H559 | verb | 𐤅 And + 𐤍 We + 𐤀𐤌𐤓 ROOT | and we said
+58:13:6 | 5 | 𐤉𐤄𐤅𐤄 | H3068 | subs | 𐤉𐤄𐤅𐤄 ROOT | Alahay of Yashar-Al
+58:13:6 | 6 | 𐤋𐤉 | H3881 | subs | 𐤋𐤉 ROOT | a Levite or descendant of Levi
+58:13:6 | 7 | 𐤁𐤏𐤆𐤓𐤉 | H5826 | verb | 𐤁 In + 𐤏𐤆𐤓𐤉 ROOT | in helper
+58:13:6 | 8 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+58:13:6 | 9 | 𐤀𐤉𐤓𐤀 | H3372 | verb | 𐤀 I + 𐤉𐤓𐤀 ROOT | i Fear / Be Afraid
+58:13:6 | 10 | 𐤌𐤄 | H4100 | subs | 𐤌𐤄 ROOT | properly
+58:13:6 | 11 | 𐤉𐤏𐤔𐤄 | H6213 | verb | 𐤉𐤏𐤔𐤄 ROOT | make
+58:13:6 | 12 | 𐤋𐤉 | H3881 | subs | 𐤋𐤉 ROOT | a Levite or descendant of Levi
+58:13:6 | 13 | 𐤀𐤃𐤌 | H120 | subs | 𐤀𐤃𐤌 ROOT | ruddy i.e. a human being (an individual or the species
+58:13:7 | 1 | 𐤆𐤊𐤓𐤅 | H2142 | subs | 𐤆𐤊𐤓𐤅 ROOT | remember
+58:13:7 | 2 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:7 | 3 | 𐤌𐤍𐤄𐤉𐤂𐤉𐤊𐤌 | H1471 | subs | 𐤌 From + 𐤍 We + 𐤄 The + 𐤉𐤂𐤉 ROOT + 𐤊𐤌 Your (pl) | from we the heathen / nation - your (pl)
+58:13:7 | 4 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+58:13:7 | 5 | 𐤄𐤂𐤉𐤃𐤅 | H1410 | subs | 𐤄 The + 𐤂𐤉𐤃𐤅 ROOT | the Gad
+58:13:7 | 6 | 𐤋𐤊𐤌 | H3212 | verb | 𐤋𐤊 ROOT + 𐤌 Plural | Go / Move - plural
+58:13:7 | 7 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:7 | 8 | 𐤃𐤁𐤓 | H1697 | subs | 𐤃𐤁𐤓 ROOT | word / matter
+58:13:7 | 9 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+58:13:7 | 10 | 𐤁𐤉𐤍𐤅 | H1121 | subs | 𐤁𐤉𐤍𐤅 ROOT | Son
+58:13:7 | 11 | 𐤋𐤀𐤇𐤓𐤉𐤕 | H310 | subs | 𐤋 To + 𐤀𐤇𐤓𐤉 ROOT + 𐤕 Feminine | to other - feminine
+58:13:7 | 12 | 𐤃𐤓𐤊𐤌 | H1870 | subs | 𐤃𐤓𐤊 ROOT + 𐤌 Plural | a road (as trodden) - plural
+58:13:7 | 13 | 𐤅𐤋𐤊𐤅 | H3588 | subs | 𐤅 And + 𐤋 To + 𐤊𐤅 ROOT | and to surely
+58:13:7 | 14 | 𐤁𐤀𐤌𐤅𐤍𐤕𐤌 | H3117 | subs | 𐤁 In + 𐤀 I + 𐤌𐤅 ROOT + 𐤍 Our + 𐤕 Feminine + 𐤌 Plural | in i day - our feminine plural
+58:13:8 | 1 | 𐤉𐤔𐤅𐤏 | H3467 | subs | 𐤉𐤔𐤅𐤏 ROOT | salvation
+58:13:8 | 2 | 𐤄𐤌𐤔𐤉𐤇 | H2416 | subs | 𐤄 The + 𐤌 From + 𐤔 Who + 𐤉𐤇 ROOT | the from who life
+58:13:8 | 3 | 𐤂𐤌 | H1571 | subs | 𐤂𐤌 ROOT | indeed / moreover
+58:13:8 | 4 | 𐤕𐤌𐤅𐤋 | H3881 | subs | 𐤕 She/it + 𐤌 From + 𐤅𐤋 ROOT | she/it from a Levite or descendant of Levi
+58:13:8 | 5 | 𐤂𐤌 | H1571 | subs | 𐤂𐤌 ROOT | indeed / moreover
+58:13:8 | 6 | 𐤄𐤉𐤅𐤌 | H3117 | subs | 𐤄 The + 𐤉𐤅𐤌 ROOT | the day
+58:13:8 | 7 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+58:13:8 | 8 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+58:13:8 | 9 | 𐤅𐤂𐤌 | H1571 | subs | 𐤅𐤂𐤌 ROOT | indeed / moreover
+58:13:8 | 10 | 𐤋𐤏𐤅𐤋𐤌𐤉𐤌 | H5921 | subs | 𐤋 To + 𐤏𐤅𐤋 ROOT + 𐤌 Plural + 𐤉𐤌 Plural | to over - plural plural
+58:13:9 | 1 | 𐤀𐤋 | H413 | subs | 𐤀𐤋 ROOT | toward
+58:13:9 | 2 | 𐤕𐤍𐤅𐤏𐤅 | H5128 | verb | 𐤕 She/it + 𐤍𐤅𐤏𐤅 ROOT | she/it Fugitive
+58:13:9 | 3 | 𐤁𐤕𐤅𐤓𐤅𐤕 | H3498 | verb | 𐤁 In + 𐤕𐤅𐤓𐤅 ROOT + 𐤕 Feminine | in remaining - feminine
+58:13:9 | 4 | 𐤔𐤍𐤅𐤕 | H8145 | subs | 𐤔𐤍𐤅 ROOT + 𐤕 Feminine | second - feminine
+58:13:9 | 5 | 𐤅𐤆𐤓𐤅𐤕 | H2114 | verb | 𐤅𐤆𐤓𐤅 ROOT + 𐤕 Feminine | Strange / Stranger - feminine
+58:13:9 | 6 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:9 | 7 | 𐤈𐤅𐤁 | H2896 | subs | 𐤈𐤅𐤁 ROOT | good / proper function
+58:13:9 | 8 | 𐤋𐤊𐤅𐤍𐤍 | H3588 | subs | 𐤋 To + 𐤊𐤅 ROOT + 𐤍 Our + 𐤍 Our | to surely - our our
+58:13:9 | 9 | 𐤋𐤁𐤍𐤅 | H1121 | subs | 𐤋 To + 𐤁𐤍𐤅 ROOT | to Son
+58:13:9 | 10 | 𐤁𐤇𐤎𐤃 | H2617 | subs | 𐤁 In + 𐤇𐤎𐤃 ROOT | in grace
+58:13:9 | 11 | 𐤅𐤋𐤀 | H3808 | subs | 𐤅𐤋𐤀 ROOT | NOT
+58:13:9 | 12 | 𐤁𐤏𐤍𐤉𐤍𐤉 | H5869 | subs | 𐤁 In + 𐤏𐤍𐤉 ROOT + 𐤍 Our + 𐤉 Of | in eye - our of
+58:13:9 | 13 | 𐤌𐤀𐤊𐤋 | H3605 | subs | 𐤌 From + 𐤀 I + 𐤊𐤋 ROOT | from i every
+58:13:9 | 14 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+58:13:9 | 15 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+58:13:9 | 16 | 𐤄𐤅𐤏𐤉𐤋𐤅 | H5921 | subs | 𐤄 The + 𐤅𐤏𐤉𐤋𐤅 ROOT | the over
+58:13:9 | 17 | 𐤋𐤌𐤕𐤄𐤋𐤊𐤉𐤌 | H1980 | verb | 𐤋 To + 𐤌 From + 𐤕 She/it + 𐤄𐤋𐤊𐤉 ROOT + 𐤌 Plural | to from she/it move - plural
+58:13:9 | 18 | 𐤁𐤄𐤌 | H1992 | subs | 𐤁 In + 𐤄𐤌 ROOT | in they / them
+58:13:10 | 1 | 𐤉𐤔 | H3426 | subs | 𐤉𐤔 ROOT | Exist
+58:13:10 | 2 | 𐤋𐤍𐤅 | H3196 | subs | 𐤋 To + 𐤍𐤅 ROOT | to wine (as fermented)
+58:13:10 | 3 | 𐤌𐤆𐤁𐤇 | H4196 | subs | 𐤌𐤆𐤁𐤇 ROOT | an altar
+58:13:10 | 4 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+58:13:10 | 5 | 𐤀𐤉𐤍𐤌 | H589 | subs | 𐤀𐤉𐤍 ROOT + 𐤌 Plural | I - plural
+58:13:10 | 6 | 𐤓𐤔𐤀𐤉𐤌 | H3388 | subs | 𐤓𐤔𐤀𐤉 ROOT + 𐤌 Plural | Jerusha or Jerushah - plural
+58:13:10 | 7 | 𐤋𐤀𐤊𐤋 | H3605 | subs | 𐤋 To + 𐤀 I + 𐤊𐤋 ROOT | to i every
+58:13:10 | 8 | 𐤌𐤏𐤋𐤉𐤅 | H5921 | subs | 𐤌 From + 𐤏𐤋𐤉𐤅 ROOT | from over
+58:13:10 | 9 | 𐤌𐤔𐤓𐤕𐤉 | H8269 | subs | 𐤌 From + 𐤔𐤓 ROOT + 𐤕 Feminine + 𐤉 Of | from prince / ruler - feminine of
+58:13:10 | 10 | 𐤄𐤌𐤔𐤊𐤍 | H3651 | subs | 𐤄 The + 𐤌 From + 𐤔 Who + 𐤊𐤍 ROOT | the from who for sure
+58:13:11 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:11 | 2 | 𐤄𐤁𐤄𐤌𐤅𐤕 | H3117 | subs | 𐤄 The + 𐤁 In + 𐤄 The + 𐤌𐤅 ROOT + 𐤕 Feminine | the in the day - feminine
+58:13:11 | 3 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+58:13:11 | 4 | 𐤄𐤅𐤁𐤀 | H935 | verb | 𐤄 The + 𐤅𐤁𐤀 ROOT | the bring / come
+58:13:11 | 5 | 𐤃𐤌𐤍 | H1818 | subs | 𐤃𐤌 ROOT + 𐤍 Our | Blood - our
+58:13:11 | 6 | 𐤁𐤒𐤃𐤔 | H6944 | subs | 𐤁 In + 𐤒𐤃𐤔 ROOT | in Holy / Set Apart
+58:13:11 | 7 | 𐤋𐤊𐤐𐤓𐤕 | H6499 | subs | 𐤋 To + 𐤊 As + 𐤐𐤓 ROOT + 𐤕 Feminine | to as a bullock (apparently as breaking forth in wild strength - feminine
+58:13:11 | 8 | 𐤄𐤇𐤈𐤀 | H2398 | subs | 𐤄 The + 𐤇𐤈𐤀 ROOT | the sin
+58:13:11 | 9 | 𐤏𐤋 | H5921 | subs | 𐤏𐤋 ROOT | over
+58:13:11 | 10 | 𐤉𐤃𐤉 | H3027 | subs | 𐤉𐤃𐤉 ROOT | hand
+58:13:11 | 11 | 𐤄𐤊𐤄𐤍 | H3548 | subs | 𐤄 The + 𐤊𐤄𐤍 ROOT | the priest
+58:13:11 | 12 | 𐤄𐤂𐤃𐤅𐤋 | H1419 | subs | 𐤄 The + 𐤂𐤃𐤅𐤋 ROOT | the very great/important/mighty
+58:13:11 | 13 | 𐤂𐤅𐤉𐤅𐤕𐤉𐤄𐤍 | H1661 | subs | 𐤂𐤅𐤉𐤅𐤕𐤉 ROOT + 𐤄𐤍 Their | Gath - their
+58:13:11 | 14 | 𐤍𐤔𐤓𐤐𐤅 | H8313 | verb | 𐤍 We + 𐤔𐤓𐤐𐤅 ROOT | we to be (causatively
+58:13:11 | 15 | 𐤌𐤇𐤅𐤑 | H2351 | subs | 𐤌 From + 𐤇𐤅𐤑 ROOT | from outside
+58:13:11 | 16 | 𐤋𐤌𐤇𐤍𐤄 | H4264 | subs | 𐤋 To + 𐤌𐤇𐤍𐤄 ROOT | to camp / company
+58:13:12 | 1 | 𐤁𐤏𐤁𐤅𐤓 | H5674 | verb | 𐤁 In + 𐤏𐤁𐤅𐤓 ROOT | in pass over/through
+58:13:12 | 2 | 𐤆𐤀𐤕 | H2063 | subs | 𐤆𐤀𐤕 ROOT | this
+58:13:12 | 3 | 𐤂𐤌 | H1571 | subs | 𐤂𐤌 ROOT | indeed / moreover
+58:13:12 | 4 | 𐤉𐤔𐤅𐤏 | H3467 | subs | 𐤉𐤔𐤅𐤏 ROOT | salvation
+58:13:12 | 5 | 𐤋𐤌𐤏𐤍 | H5869 | subs | 𐤋 To + 𐤌 From + 𐤏𐤍 ROOT | to from eye
+58:13:12 | 6 | 𐤒𐤃𐤔 | H6944 | subs | 𐤒𐤃𐤔 ROOT | Holy / Set Apart
+58:13:12 | 7 | 𐤁𐤃𐤌𐤅 | H1818 | subs | 𐤁 In + 𐤃𐤌𐤅 ROOT | in Blood
+58:13:12 | 8 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:12 | 9 | 𐤄𐤏𐤌 | H5971 | subs | 𐤄 The + 𐤏𐤌 ROOT | the nation / people
+58:13:12 | 10 | 𐤏𐤍𐤄 | H5869 | subs | 𐤏𐤍 ROOT + 𐤄 Her | eye - her
+58:13:12 | 11 | 𐤌𐤇𐤅𐤑 | H2351 | subs | 𐤌 From + 𐤇𐤅𐤑 ROOT | from outside
+58:13:12 | 12 | 𐤋𐤔𐤏𐤓 | H5892 | subs | 𐤋 To + 𐤔 Who + 𐤏𐤓 ROOT | to who City
+58:13:13 | 1 | 𐤋𐤊𐤍 | H3212 | verb | 𐤋𐤊 ROOT + 𐤍 Our | Go / Move - our
+58:13:13 | 2 | 𐤍𐤑𐤀𐤄 | H3318 | verb | 𐤍 We + 𐤑𐤀 ROOT + 𐤄 Her | we go out / come out - her
+58:13:13 | 3 | 𐤍𐤀 | H4994 | subs | 𐤍𐤀 ROOT | Now
+58:13:13 | 4 | 𐤀𐤋𐤉𐤅 | H413 | subs | 𐤀𐤋𐤉𐤅 ROOT | toward
+58:13:13 | 5 | 𐤀𐤋 | H413 | subs | 𐤀𐤋 ROOT | toward
+58:13:13 | 6 | 𐤌𐤇𐤅𐤑 | H2351 | subs | 𐤌 From + 𐤇𐤅𐤑 ROOT | from outside
+58:13:13 | 7 | 𐤋𐤌𐤇𐤍𐤄 | H4264 | subs | 𐤋 To + 𐤌𐤇𐤍𐤄 ROOT | to camp / company
+58:13:13 | 8 | 𐤅𐤍𐤔𐤀 | H5375 | verb | 𐤅𐤍𐤔𐤀 ROOT | lift
+58:13:13 | 9 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:13 | 10 | 𐤇𐤓𐤐𐤕𐤅 | H2778 | verb | 𐤇𐤓𐤐 ROOT + 𐤕 Feminine + 𐤅 Of | to pull off - feminine of
+58:13:14 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:14 | 2 | 𐤐𐤄 | H6310 | subs | 𐤐𐤄 ROOT | Mouth
+58:13:14 | 3 | 𐤀𐤉𐤍 | H589 | subs | 𐤀𐤉𐤍 ROOT | I
+58:13:14 | 4 | 𐤋𐤍𐤅 | H3196 | subs | 𐤋 To + 𐤍𐤅 ROOT | to wine (as fermented)
+58:13:14 | 5 | 𐤏𐤉𐤓 | H5892 | subs | 𐤏𐤉𐤓 ROOT | City
+58:13:14 | 6 | 𐤏𐤌𐤃𐤕 | H5975 | verb | 𐤏𐤌𐤃 ROOT + 𐤕 Feminine | Stood - feminine
+58:13:14 | 7 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:14 | 8 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:14 | 9 | 𐤄𐤏𐤕𐤉𐤃𐤄 | H6260 | subs | 𐤄 The + 𐤏𐤕𐤉𐤃 ROOT + 𐤄 Her | the prepared - her
+58:13:14 | 10 | 𐤀𐤍𐤇𐤍𐤅 | H587 | subs | 𐤀𐤍𐤇𐤍𐤅 ROOT | we
+58:13:14 | 11 | 𐤌𐤁𐤒𐤔𐤉𐤌 | H1245 | verb | 𐤌 From + 𐤁𐤒𐤔𐤉 ROOT + 𐤌 Plural | from Require - plural
+58:13:15 | 1 | 𐤋𐤊𐤍 | H3212 | verb | 𐤋𐤊 ROOT + 𐤍 Our | Go / Move - our
+58:13:15 | 2 | 𐤍𐤒𐤓𐤉𐤁 | H7126 | verb | 𐤍 We + 𐤒𐤓𐤉𐤁 ROOT | we come close
+58:13:15 | 3 | 𐤏𐤋 | H5921 | subs | 𐤏𐤋 ROOT | over
+58:13:15 | 4 | 𐤉𐤃𐤅 | H3027 | subs | 𐤉𐤃𐤅 ROOT | hand
+58:13:15 | 5 | 𐤁𐤊𐤋 | H3605 | subs | 𐤁 In + 𐤊𐤋 ROOT | in every
+58:13:15 | 6 | 𐤏𐤕 | H6256 | subs | 𐤏𐤕 ROOT | Time
+58:13:15 | 7 | 𐤆𐤁𐤇 | H2077 | subs | 𐤆𐤁𐤇 ROOT | properly
+58:13:15 | 8 | 𐤕𐤅𐤃𐤄 | H3027 | subs | 𐤕 She/it + 𐤅𐤃 ROOT + 𐤄 Her | she/it hand - her
+58:13:15 | 9 | 𐤋𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤋 To + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | to toward - her plural
+58:13:15 | 10 | 𐤄𐤉𐤀 | H1931 | subs | 𐤄𐤉𐤀 ROOT | which/who/that is
+58:13:15 | 11 | 𐤐𐤓𐤉 | H6499 | subs | 𐤐𐤓𐤉 ROOT | a bullock (apparently as breaking forth in wild strength
+58:13:15 | 12 | 𐤔𐤐𐤕𐤉𐤌 | H6612 | subs | 𐤔 Who + 𐤐𐤕𐤉 ROOT + 𐤌 Plural | who silly (i.e. seducible) - plural
+58:13:15 | 13 | 𐤄𐤌𐤅𐤃𐤅𐤕 | H3027 | subs | 𐤄 The + 𐤌 From + 𐤅𐤃𐤅 ROOT + 𐤕 Feminine | the from hand - feminine
+58:13:15 | 14 | 𐤋𐤔𐤌𐤅 | H3117 | subs | 𐤋 To + 𐤔 Who + 𐤌𐤅 ROOT | to who day
+58:13:16 | 1 | 𐤅𐤀𐤋 | H413 | subs | 𐤅𐤀𐤋 ROOT | toward
+58:13:16 | 2 | 𐤕𐤔𐤊𐤇𐤅 | H2416 | subs | 𐤕 She/it + 𐤔 Who + 𐤊 As + 𐤇𐤅 ROOT | she/it who as life
+58:13:16 | 3 | 𐤋𐤂𐤌𐤋 | H1581 | subs | 𐤋 To + 𐤂𐤌𐤋 ROOT | to a camel
+58:13:16 | 4 | 𐤇𐤎𐤃 | H2617 | subs | 𐤇𐤎𐤃 ROOT | grace
+58:13:16 | 5 | 𐤅𐤋𐤕𐤕 | H3881 | subs | 𐤅𐤋 ROOT + 𐤕 Feminine + 𐤕 Feminine | a Levite or descendant of Levi - feminine feminine
+58:13:16 | 6 | 𐤋𐤀𐤁𐤉𐤅𐤍𐤉𐤌 | H1121 | subs | 𐤋 To + 𐤀 I + 𐤁𐤉𐤅𐤍𐤉 ROOT + 𐤌 Plural | to i Son - plural
+58:13:16 | 7 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:16 | 8 | 𐤆𐤁𐤇𐤉𐤌 | H2077 | subs | 𐤆𐤁𐤇𐤉 ROOT + 𐤌 Plural | properly - plural
+58:13:16 | 9 | 𐤊𐤀𐤋𐤄 | H413 | subs | 𐤊 As + 𐤀𐤋 ROOT + 𐤄 Her | as toward - her
+58:13:16 | 10 | 𐤉𐤏𐤓𐤁𐤅 | H6153 | subs | 𐤉𐤏𐤓𐤁𐤅 ROOT | evening
+58:13:16 | 11 | 𐤋𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤋 To + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | to toward - her plural
+58:13:17 | 1 | 𐤔𐤌𐤏𐤅 | H8085 | verb | 𐤔𐤌𐤏𐤅 ROOT | hearken / hear
+58:13:17 | 2 | 𐤀𐤋 | H413 | subs | 𐤀𐤋 ROOT | toward
+58:13:17 | 3 | 𐤌𐤍𐤄𐤉𐤂𐤉𐤊𐤌 | H1471 | subs | 𐤌 From + 𐤍 We + 𐤄 The + 𐤉𐤂𐤉 ROOT + 𐤊𐤌 Your (pl) | from we the heathen / nation - your (pl)
+58:13:17 | 4 | 𐤅𐤄𐤊𐤍𐤏𐤅 | H5128 | verb | 𐤅 And + 𐤄 The + 𐤊 As + 𐤍𐤏𐤅 ROOT | and the as Fugitive
+58:13:17 | 5 | 𐤌𐤐𐤍𐤉𐤄𐤌 | H6437 | verb | 𐤌 From + 𐤐𐤍𐤉𐤄 ROOT + 𐤌 Plural | from turn - plural
+58:13:17 | 6 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:17 | 7 | 𐤔𐤒𐤃𐤉𐤌 | H6924 | subs | 𐤔 Who + 𐤒𐤃𐤉𐤌 ROOT | who east
+58:13:17 | 8 | 𐤄𐤌 | H1992 | subs | 𐤄𐤌 ROOT | they / them
+58:13:17 | 9 | 𐤏𐤋 | H5921 | subs | 𐤏𐤋 ROOT | over
+58:13:17 | 10 | 𐤍𐤐𐤔𐤕𐤉𐤊𐤌 | H9001 | subs | 𐤍𐤐𐤔𐤕𐤉𐤊𐤌 WORD | 𐤍𐤐𐤔𐤕𐤉𐤊𐤌
+58:13:17 | 11 | 𐤊𐤏𐤕𐤉𐤃𐤉𐤌 | H6260 | subs | 𐤊 As + 𐤏𐤕𐤉𐤃𐤉 ROOT + 𐤌 Plural | as prepared - plural
+58:13:17 | 12 | 𐤋𐤕𐤕 | H3509 | subs | 𐤋 To + 𐤕𐤕 ROOT | to Jetheth
+58:13:17 | 13 | 𐤇𐤔𐤁𐤅𐤍 | H2803 | subs | 𐤇𐤔𐤁𐤅 ROOT + 𐤍 Our | properly - our
+58:13:17 | 14 | 𐤋𐤌𐤏𐤍 | H5869 | subs | 𐤋 To + 𐤌 From + 𐤏𐤍 ROOT | to from eye
+58:13:17 | 15 | 𐤉𐤏𐤔𐤅 | H6215 | subs | 𐤉𐤏𐤔𐤅 ROOT | Esau
+58:13:17 | 16 | 𐤆𐤀𐤕 | H2063 | subs | 𐤆𐤀𐤕 ROOT | this
+58:13:17 | 17 | 𐤁𐤔𐤌𐤇𐤄 | H2421 | verb | 𐤁 In + 𐤔 Who + 𐤌 From + 𐤇𐤄 ROOT | in who from to live
+58:13:17 | 18 | 𐤅𐤋𐤀 | H3808 | subs | 𐤅𐤋𐤀 ROOT | NOT
+58:13:17 | 19 | 𐤁𐤀𐤍𐤇𐤄 | H2421 | verb | 𐤁 In + 𐤀 I + 𐤍 We + 𐤇𐤄 ROOT | in i we to live
+58:13:17 | 20 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:17 | 21 | 𐤆𐤀𐤕 | H2063 | subs | 𐤆𐤀𐤕 ROOT | this
+58:13:17 | 22 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+58:13:17 | 23 | 𐤋𐤄𐤅𐤏𐤉𐤋 | H5921 | subs | 𐤋 To + 𐤄 The + 𐤅𐤏𐤉𐤋 ROOT | to the over
+58:13:17 | 24 | 𐤋𐤊𐤌 | H3212 | verb | 𐤋𐤊 ROOT + 𐤌 Plural | Go / Move - plural
+58:13:18 | 1 | 𐤄𐤕𐤐𐤋𐤋𐤅 | H6419 | verb | 𐤄 The + 𐤕 She/it + 𐤐𐤋𐤋𐤅 ROOT | the she/it to judge (officially or mentally)
+58:13:18 | 2 | 𐤁𐤏𐤃𐤍𐤅 | H5704 | subs | 𐤁 In + 𐤏𐤃 ROOT + 𐤍𐤅 Our | in as far (or long - our
+58:13:18 | 3 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:18 | 4 | 𐤉𐤃𐤏𐤍𐤅 | H3045 | verb | 𐤉𐤃𐤏 ROOT + 𐤍𐤅 Our | to know (properly - our
+58:13:18 | 5 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+58:13:18 | 6 | 𐤔𐤋𐤌𐤄 | H4100 | subs | 𐤔 Who + 𐤋 To + 𐤌𐤄 ROOT | who to properly
+58:13:18 | 7 | 𐤌𐤇𐤔𐤁𐤕𐤍𐤅 | H2803 | subs | 𐤌 From + 𐤇𐤔𐤁 ROOT + 𐤕 Feminine + 𐤍𐤅 Our | from properly - feminine our
+58:13:18 | 8 | 𐤅𐤍𐤇𐤐𐤑 | H2654 | subs | 𐤅 And + 𐤍 We + 𐤇𐤐𐤑 ROOT | and we Delight
+58:13:18 | 9 | 𐤋𐤋𐤊𐤕 | H3212 | verb | 𐤋 To + 𐤋𐤊 ROOT + 𐤕 Feminine | to Go / Move - feminine
+58:13:18 | 10 | 𐤃𐤓𐤊 | H1870 | subs | 𐤃𐤓𐤊 ROOT | a road (as trodden)
+58:13:18 | 11 | 𐤉𐤔𐤓𐤄 | H8269 | subs | 𐤉𐤔𐤓 ROOT + 𐤄 Her | prince / ruler - her
+58:13:18 | 12 | 𐤁𐤊𐤋 | H3605 | subs | 𐤁 In + 𐤊𐤋 ROOT | in every
+58:13:19 | 1 | 𐤅𐤁𐤇𐤆𐤒𐤄 | H2388 | verb | 𐤅 And + 𐤁 In + 𐤇𐤆𐤒 ROOT + 𐤄 Her | and in Take hold / harden - her
+58:13:19 | 2 | 𐤀𐤁𐤒𐤔 | H1245 | verb | 𐤀 I + 𐤁𐤒𐤔 ROOT | i Require
+58:13:19 | 3 | 𐤌𐤊𐤌 | H3644 | subs | 𐤌 From + 𐤊𐤌 ROOT | from a form of the prefix 'k-'
+58:13:19 | 4 | 𐤋𐤏𐤔𐤅𐤕 | H6215 | subs | 𐤋 To + 𐤏𐤔𐤅 ROOT + 𐤕 Feminine | to Esau - feminine
+58:13:19 | 5 | 𐤆𐤀𐤕 | H2063 | subs | 𐤆𐤀𐤕 ROOT | this
+58:13:19 | 6 | 𐤋𐤌𐤏𐤍 | H5869 | subs | 𐤋 To + 𐤌 From + 𐤏𐤍 ROOT | to from eye
+58:13:19 | 7 | 𐤀𐤅𐤔𐤁 | H3427 | subs | 𐤀 I + 𐤅𐤔𐤁 ROOT | i inhabit/dwell
+58:13:19 | 8 | 𐤀𐤋𐤉𐤊𐤌 | H413 | subs | 𐤀𐤋𐤉 ROOT + 𐤊𐤌 Your (pl) | toward - your (pl)
+58:13:19 | 9 | 𐤁𐤌𐤄𐤓𐤄 | H2022 | subs | 𐤁 In + 𐤌 From + 𐤄𐤓 ROOT + 𐤄 Her | in from mountain - her
+58:13:20 | 1 | 𐤅𐤀𐤋𐤄𐤉 | H413 | subs | 𐤅𐤀𐤋 ROOT + 𐤄 Her + 𐤉 Of | toward - her of
+58:13:20 | 2 | 𐤄𐤔𐤋𐤅𐤌 | H3117 | subs | 𐤄 The + 𐤔 Who + 𐤋 To + 𐤅𐤌 ROOT | the who to day
+58:13:20 | 3 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+58:13:20 | 4 | 𐤁𐤃𐤌 | H1818 | subs | 𐤁 In + 𐤃𐤌 ROOT | in Blood
+58:13:20 | 5 | 𐤁𐤓𐤉𐤕 | H1285 | subs | 𐤁𐤓𐤉𐤕 ROOT | covenant
+58:13:20 | 6 | 𐤏𐤅𐤋𐤌 | H5921 | subs | 𐤏𐤅𐤋 ROOT + 𐤌 Plural | over - plural
+58:13:20 | 7 | 𐤄𐤏𐤋𐤄 | H5921 | subs | 𐤄 The + 𐤏𐤋 ROOT + 𐤄 Her | the over - her
+58:13:20 | 8 | 𐤌𐤍 | H4480 | subs | 𐤌𐤍 ROOT | from
+58:13:20 | 9 | 𐤄𐤌𐤕𐤉𐤌 | H3117 | subs | 𐤄 The + 𐤌 From + 𐤕 She/it + 𐤉𐤌 ROOT | the from she/it day
+58:13:20 | 10 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:20 | 11 | 𐤓𐤏𐤄 | H7451 | subs | 𐤓𐤏 ROOT + 𐤄 Her | evil / dysfunction - her
+58:13:20 | 12 | 𐤄𐤑𐤀𐤍 | H3318 | verb | 𐤄 The + 𐤑𐤀 ROOT + 𐤍 Our | the go out / come out - our
+58:13:20 | 13 | 𐤄𐤂𐤃𐤅𐤋 | H1419 | subs | 𐤄 The + 𐤂𐤃𐤅𐤋 ROOT | the very great/important/mighty
+58:13:20 | 14 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:20 | 15 | 𐤉𐤔𐤅𐤏 | H3467 | subs | 𐤉𐤔𐤅𐤏 ROOT | salvation
+58:13:20 | 16 | 𐤀𐤃𐤍𐤉𐤍𐤅 | H136 | subs | 𐤀𐤃𐤍𐤉 ROOT + 𐤍𐤅 Our | master - our
+58:13:21 | 1 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+58:13:21 | 2 | 𐤉𐤔𐤋𐤉𐤌𐤊𐤌 | H3117 | subs | 𐤉 He/it + 𐤔 Who + 𐤋 To + 𐤉𐤌 ROOT + 𐤊𐤌 Your (pl) | he/it who to day - your (pl)
+58:13:21 | 3 | 𐤁𐤊𐤋 | H3605 | subs | 𐤁 In + 𐤊𐤋 ROOT | in every
+58:13:21 | 4 | 𐤌𐤏𐤔𐤄 | H6213 | verb | 𐤌 From + 𐤏𐤔𐤄 ROOT | from make
+58:13:21 | 5 | 𐤈𐤅𐤁 | H2896 | subs | 𐤈𐤅𐤁 ROOT | good / proper function
+58:13:21 | 6 | 𐤋𐤏𐤔𐤅𐤕 | H6215 | subs | 𐤋 To + 𐤏𐤔𐤅 ROOT + 𐤕 Feminine | to Esau - feminine
+58:13:21 | 7 | 𐤓𐤑𐤅𐤍𐤅 | H7323 | verb | 𐤓𐤑𐤅 ROOT + 𐤍𐤅 Our | to run (for whatever reason - our
+58:13:21 | 8 | 𐤁𐤐𐤏𐤋𐤅 | H6466 | verb | 𐤁 In + 𐤐𐤏𐤋𐤅 ROOT | in to do or make (systematically and habitually)
+58:13:21 | 9 | 𐤁𐤊𐤌 | H3644 | subs | 𐤁 In + 𐤊𐤌 ROOT | in a form of the prefix 'k-'
+58:13:21 | 10 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:21 | 11 | 𐤄𐤓𐤑𐤅𐤉 | H7323 | verb | 𐤄 The + 𐤓𐤑𐤅𐤉 ROOT | the to run (for whatever reason
+58:13:21 | 12 | 𐤋𐤐𐤍𐤉𐤅 | H6435 | subs | 𐤋 To + 𐤐𐤍𐤉𐤅 ROOT | to or else
+58:13:21 | 13 | 𐤁𐤉𐤃 | H3027 | subs | 𐤁 In + 𐤉𐤃 ROOT | in hand
+58:13:21 | 14 | 𐤉𐤔𐤅𐤏 | H3467 | subs | 𐤉𐤔𐤅𐤏 ROOT | salvation
+58:13:21 | 15 | 𐤄𐤌𐤔𐤉𐤇 | H2416 | subs | 𐤄 The + 𐤌 From + 𐤔 Who + 𐤉𐤇 ROOT | the from who life
+58:13:21 | 16 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+58:13:21 | 17 | 𐤋𐤅 | H3881 | subs | 𐤋𐤅 ROOT | a Levite or descendant of Levi
+58:13:21 | 18 | 𐤄𐤊𐤁𐤅𐤃 | H3027 | subs | 𐤄 The + 𐤊 As + 𐤁 In + 𐤅𐤃 ROOT | the as in hand
+58:13:21 | 19 | 𐤋𐤏𐤅𐤋𐤌𐤉 | H5921 | subs | 𐤋 To + 𐤏𐤅𐤋 ROOT + 𐤌 Plural + 𐤉 Of | to over - plural of
+58:13:21 | 20 | 𐤏𐤅𐤋𐤌𐤉𐤌 | H5921 | subs | 𐤏𐤅𐤋 ROOT + 𐤌 Plural + 𐤉𐤌 Plural | over - plural plural
+58:13:21 | 21 | 𐤀𐤌𐤍 | H4480 | subs | 𐤀 I + 𐤌𐤍 ROOT | i from
+58:13:22 | 1 | 𐤅𐤀𐤁𐤒𐤔 | H1245 | verb | 𐤅 And + 𐤀 I + 𐤁𐤒𐤔 ROOT | and i Require
+58:13:22 | 2 | 𐤌𐤊𐤌 | H3644 | subs | 𐤌 From + 𐤊𐤌 ROOT | from a form of the prefix 'k-'
+58:13:22 | 3 | 𐤀𐤇𐤉 | H251 | subs | 𐤀𐤇𐤉 ROOT | brother/kinsman
+58:13:22 | 4 | 𐤔𐤀𐤅 | H176 | subs | 𐤔 Who + 𐤀𐤅 ROOT | who or
+58:13:22 | 5 | 𐤍𐤀 | H4994 | subs | 𐤍𐤀 ROOT | Now
+58:13:22 | 6 | 𐤃𐤁𐤓 | H1697 | subs | 𐤃𐤁𐤓 ROOT | word / matter
+58:13:22 | 7 | 𐤄𐤕𐤅𐤊𐤇𐤄 | H3581 | subs | 𐤄 The + 𐤕 She/it + 𐤅𐤊𐤇 ROOT + 𐤄 Her | the she/it strength / mighty / power - her
+58:13:22 | 8 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:22 | 9 | 𐤊𐤕𐤁𐤕𐤉 | H1004 | subs | 𐤊 As + 𐤕 She/it + 𐤁𐤕𐤉 ROOT | as she/it house
+58:13:22 | 10 | 𐤀𐤋𐤉𐤊𐤌 | H413 | subs | 𐤀𐤋𐤉 ROOT + 𐤊𐤌 Your (pl) | toward - your (pl)
+58:13:22 | 11 | 𐤁𐤒𐤑𐤓𐤄 | H7105 | subs | 𐤁 In + 𐤒𐤑𐤓 ROOT + 𐤄 Her | in Harvest - her
+58:13:23 | 1 | 𐤅𐤃𐤏𐤅 | H3045 | verb | 𐤅𐤃𐤏𐤅 ROOT | to know (properly
+58:13:23 | 2 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+58:13:23 | 3 | 𐤈𐤉𐤌𐤅𐤕𐤉𐤅𐤎 | H9001 | subs | 𐤈𐤉𐤌𐤅𐤕𐤉𐤅𐤎 WORD | 𐤈𐤉𐤌𐤅𐤕𐤉𐤅𐤎
+58:13:23 | 4 | 𐤀𐤇𐤉𐤍𐤅 | H251 | subs | 𐤀𐤇𐤉 ROOT + 𐤍𐤅 Our | brother/kinsman - our
+58:13:23 | 5 | 𐤉𐤑𐤀 | H3318 | verb | 𐤉𐤑𐤀 ROOT | go out / come out
+58:13:23 | 6 | 𐤌𐤁𐤉𐤕 | H1004 | subs | 𐤌 From + 𐤁𐤉𐤕 ROOT | from house
+58:13:23 | 7 | 𐤄𐤀𐤎𐤅𐤓𐤉𐤌 | H5493 | verb | 𐤄 The + 𐤀 I + 𐤎𐤅𐤓𐤉 ROOT + 𐤌 Plural | the i Remove / turn away - plural
+58:13:23 | 8 | 𐤅𐤄𐤉𐤄 | H3068 | subs | 𐤅𐤄𐤉𐤄 ROOT | Alahay of Yashar-Al
+58:13:23 | 9 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+58:13:23 | 10 | 𐤉𐤁𐤀 | H935 | verb | 𐤉𐤁𐤀 ROOT | bring / come
+58:13:23 | 11 | 𐤁𐤌𐤄𐤓𐤄 | H2022 | subs | 𐤁 In + 𐤌 From + 𐤄𐤓 ROOT + 𐤄 Her | in from mountain - her
+58:13:23 | 12 | 𐤀𐤓𐤀𐤄 | H7200 | verb | 𐤀 I + 𐤓𐤀𐤄 ROOT | i saw
+58:13:23 | 13 | 𐤀𐤕𐤅 | H853 | subs | 𐤀𐤕𐤅 ROOT | entirety
+58:13:23 | 14 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+58:13:23 | 15 | 𐤐𐤍𐤉𐤊𐤌 | H6435 | subs | 𐤐𐤍𐤉 ROOT + 𐤊𐤌 Your (pl) | or else - your (pl)
+58:13:24 | 1 | 𐤔𐤀𐤋𐤅 | H413 | subs | 𐤔 Who + 𐤀𐤋𐤅 ROOT | who toward
+58:13:24 | 2 | 𐤋𐤔𐤋𐤅𐤌 | H3117 | subs | 𐤋 To + 𐤔 Who + 𐤋 To + 𐤅𐤌 ROOT | to who to day
+58:13:24 | 3 | 𐤊𐤋 | H3605 | subs | 𐤊𐤋 ROOT | every
+58:13:24 | 4 | 𐤌𐤍𐤄𐤉𐤂𐤉𐤊𐤌 | H1471 | subs | 𐤌 From + 𐤍 We + 𐤄 The + 𐤉𐤂𐤉 ROOT + 𐤊𐤌 Your (pl) | from we the heathen / nation - your (pl)
+58:13:24 | 5 | 𐤅𐤋𐤔𐤋𐤅𐤌 | H3881 | subs | 𐤅 And + 𐤋 To + 𐤔 Who + 𐤋𐤅 ROOT + 𐤌 Plural | and to who a Levite or descendant of Levi - plural
+58:13:24 | 6 | 𐤊𐤋 | H3605 | subs | 𐤊𐤋 ROOT | every
+58:13:24 | 7 | 𐤄𐤒𐤃𐤔𐤉𐤌 | H6944 | subs | 𐤄 The + 𐤒𐤃𐤔𐤉 ROOT + 𐤌 Plural | the Holy / Set Apart - plural
+58:13:24 | 8 | 𐤁𐤍𐤉 | H1121 | subs | 𐤁𐤍𐤉 ROOT | Son
+58:13:24 | 9 | 𐤀𐤓𐤑 | H776 | subs | 𐤀𐤓𐤑 ROOT | Earth/land
+58:13:24 | 10 | 𐤀𐤉𐤈𐤋𐤉𐤀 | H2921 | subs | 𐤀 I + 𐤉𐤈𐤋𐤉𐤀 ROOT | i properly
+58:13:24 | 11 | 𐤔𐤀𐤋𐤉𐤌 | H413 | subs | 𐤔 Who + 𐤀𐤋𐤉 ROOT + 𐤌 Plural | who toward - plural
+58:13:24 | 12 | 𐤋𐤔𐤋𐤅𐤌𐤊𐤌 | H3117 | subs | 𐤋 To + 𐤔 Who + 𐤋 To + 𐤅𐤌 ROOT + 𐤊𐤌 Your (pl) | to who to day - your (pl)
+58:13:25 | 1 | 𐤄𐤇𐤎𐤃 | H2617 | subs | 𐤄 The + 𐤇𐤎𐤃 ROOT | the grace
+58:13:25 | 2 | 𐤏𐤌 | H5971 | subs | 𐤏𐤌 ROOT | nation / people
+58:13:25 | 3 | 𐤊𐤋𐤊𐤌 | H3605 | subs | 𐤊𐤋 ROOT + 𐤊𐤌 Your (pl) | every - your (pl)
+58:13:25 | 4 | 𐤀𐤌𐤍 | H4480 | subs | 𐤀 I + 𐤌𐤍 ROOT | i from

@@ -65,7 +65,7 @@
 /* "… and so much more VVV" — three chevrons pointing down to the features */
 .landing-more {
   display: inline-flex; flex-direction: column; align-items: center;
-  margin-top: -10px; text-decoration: none; color: var(--gold); line-height: .42;
+  margin-top: -8px; text-decoration: none; color: var(--gold); line-height: .42;
   font-size: 26px; padding: 4px 16px 10px; border-radius: 10px;
 }
 .landing-more span { animation: landing-more 1.8s ease-in-out infinite; opacity: .35; }
@@ -75,67 +75,7 @@
 @keyframes landing-more { 0%, 100% { opacity: .3; transform: translateY(0); } 45% { opacity: 1; transform: translateY(3px); } }
 @media (prefers-reduced-motion: reduce) { .landing-more span { animation: none; opacity: .8; } }
 
-/* ── The two ways in ──────────────────────────────────────────────────── */
-.landing-enter {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
-  width: 100%;
-}
-
-.landing-cta {
-  background: var(--blue2);
-  color: #fff;
-  border: none;
-  padding: 14px 36px;
-  border-radius: 7px;
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  transition: background 0.15s, transform 0.1s;
-  min-height: 48px;
-  display: inline-flex;
-  align-items: center;
-}
-.landing-cta:hover  { background: var(--blue); }
-.landing-cta:active { transform: scale(0.98); }
-
-/* Novel English Bible — gold (fieldy, 2026-09-29) */
-.landing-read-cta {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-  text-decoration: none;
-  padding: 18px 40px;
-  border-radius: 12px;
-  background: linear-gradient(160deg, var(--gold2, #f5c070) 0%, var(--gold) 55%, color-mix(in srgb, var(--gold) 78%, #6b3f10) 100%);
-  border: 1px solid color-mix(in srgb, var(--gold2, #f5c070) 70%, #fff);
-  box-shadow: 0 6px 22px color-mix(in srgb, var(--gold) 28%, transparent), inset 0 1px 0 rgba(255,255,255,.35);
-  transition: box-shadow 0.2s, filter 0.15s, transform 0.1s;
-  max-width: 460px;
-  width: 100%;
-}
-.landing-read-cta:hover {
-  filter: brightness(1.06);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 30%, transparent), 0 8px 30px color-mix(in srgb, var(--gold) 45%, transparent), inset 0 1px 0 rgba(255,255,255,.4);
-}
-.landing-read-cta:active { transform: scale(0.99); }
-.landing-read-cta-label {
-  font-size: 20px;
-  font-weight: 700;
-  color: #1a1206;
-  letter-spacing: 0.01em;
-}
-.landing-read-cta-sub {
-  font-size: 12.5px;
-  color: #3d2a0c;
-  text-align: center;
-}
-
-/* ── The two big features: Maps & Models, Lexicon — one per line (fieldy, 2026-09-10:
-   "models on its own line then lexicons on its own line") ───────────────────── */
+/* ── The features — one kind of card, one per line (fieldy, 2026-12-23) ── */
 .landing-features {
   display: grid;
   grid-template-columns: 1fr;
@@ -144,6 +84,7 @@
   max-width: 560px;
 }
 .landing-feature {
+  position: relative;
   display: flex;
   gap: 16px;
   align-items: flex-start;
@@ -211,6 +152,39 @@
   letter-spacing: 0.04em;
 }
 
+.landing-novel { display: block; transition: transform .2s; }
+.landing-feature-novel:hover .landing-novel { transform: scale(1.07); }
+/* The study card: its name is stretched over the card, its buttons sit above it */
+.landing-feature-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.landing-feature-stretch { text-decoration: none; }
+.landing-feature-stretch::after { content: ''; position: absolute; inset: 0; border-radius: 14px; }
+.landing-feature-stretch:focus-visible { outline: none; }
+.landing-feature-stretch:focus-visible::after { outline: 2px solid var(--gold); outline-offset: 2px; }
+.landing-feature-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 2px; }
+.landing-feature-chip {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 5px 12px;
+  border: 1px solid var(--border2);
+  border-radius: 999px;
+  background: var(--bg3);
+  color: var(--text2);
+  font-size: 12.5px;
+  text-decoration: none;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.landing-feature-chip.main { border-color: color-mix(in srgb, var(--gold) 55%, transparent); color: var(--gold); font-weight: 600; }
+.landing-feature-chip:hover { color: var(--gold); border-color: var(--gold); background: color-mix(in srgb, var(--gold) 14%, var(--bg3)); }
+
 /* ── Tools ────────────────────────────────────────────────────────────── */
 .landing-sec-links {
   display: flex;
@@ -266,16 +240,17 @@
   .landing { gap: 28px; padding: 40px 16px calc(40px + var(--safe-bottom)); }
   .landing-title    { font-size: 26px; }
   .landing-title span { font-size: 12px; }
-  .landing-cta      { font-size: 14px; padding: 14px 28px; width: 100%; justify-content: center; }
   .landing-sec-links { flex-direction: column; align-items: stretch; width: 100%; max-width: 360px; }
   .landing-sec-link { justify-content: center; font-size: 14px; padding: 14px 18px; }
   .landing-logo-mark { width: 90px; height: 90px; }
   .landing-logo-glyph { font-size: 32px; }
   .landing-feature { padding: 16px; gap: 12px; }
   .landing-feature-name { font-size: 18px; }
+  .landing-feature-chip { min-height: 40px; }
 }
 
-/* Link to /paleo-hebrew-bible under the two ways in (2026-11-25). */
-.landing-paleo-about { display: block; text-align: center; margin-top: 10px; font-size: 13.5px; color: var(--text3);
-  text-decoration: underline; text-underline-offset: 3px; }
-.landing-paleo-about:hover { color: var(--gold); }
+/* "What is the Paleo Hebrew Bible?" — under the pitch, above the cards */
+.landing-paleo-about { display: block; text-align: center; font-size: 15px; font-weight: 600; color: var(--gold);
+  padding: 6px 10px; text-decoration: underline; text-underline-offset: 4px;
+  text-decoration-color: color-mix(in srgb, var(--gold) 45%, transparent); }
+.landing-paleo-about:hover { color: var(--gold2); text-decoration-color: currentColor; }

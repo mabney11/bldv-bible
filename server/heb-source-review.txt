@@ -1,4 +1,4 @@
-HEB-edition readings against their verse's sources (text_src + versions.db + Greek NT glosses), 2026-12-16T19:57:40.421Z
+HEB-edition readings against their verse's sources (text_src + versions.db + Greek NT glosses), 2026-12-21T14:08:04.850Z
 
 book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	blank	confirmed% of judgeable
 40 Matthew	6357	1835	233	302	4322	686	143	0	0	290	90.8
@@ -27,7 +27,7 @@ book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	
 63 2 John	102	15	0	2	55	13	1	0	0	1	89.3
 64 3 John	85	19	1	0	65	10	2	0	0	7	89.7
 65 Jude	152	75	4	13	112	33	7	0	0	5	85.0
-66 Revelation	3543	979	93	54	1509	260	56	0	0	76	93.5
+66 Revelation	3542	979	95	54	1509	259	56	0	0	76	93.5
 67 1 Enoch	0	8478	102	533	8008	2440	240	0	0	472	76.0
 68 Jubilees	0	10731	106	1772	10358	3655	630	0	0	289	71.5
 69 1 Maccabees	0	3815	100	761	4987	3202	634	0	0	377	49.9
@@ -90,7 +90,7 @@ book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	
 136 2 Enoch	0	2234	55	146	2667	1672	232	0	2061	454	54.0
 137 3 Baruch	0	861	29	55	1080	305	59	0	0	33	70.3
 138 2 Baruch	0	2598	59	240	4600	2480	403	0	21	325	47.4
-139 2 Esdras / 4 Ezra	0	3815	76	320	5622	2788	482	0	3	303	53.8
+139 2 Esdras / 4 Ezra	0	3815	76	320	5624	2788	482	0	3	301	53.8
 140 Songs of the Sabbath Sacrifice	0	1082	25	8	555	610	29	0	0	43	62.9
 141 Five Psalms of David	0	267	2	31	138	66	25	0	0	1	74.6
 142 Visions of Amram	0	60	0	15	42	13	0	0	0	0	82.2

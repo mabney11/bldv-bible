@@ -1,0 +1,251 @@
+46:2:1 | 1 | 𐤅𐤂𐤌 | H1571 | subs | 𐤅𐤂𐤌 ROOT | indeed / moreover
+46:2:1 | 2 | 𐤀𐤍𐤊𐤉 | H3588 | subs | 𐤀 I + 𐤍 We + 𐤊𐤉 ROOT | i we surely
+46:2:1 | 3 | 𐤁𐤁𐤀𐤉 | H935 | verb | 𐤁 In + 𐤁𐤀𐤉 ROOT | in bring / come
+46:2:1 | 4 | 𐤀𐤋𐤉𐤊𐤌 | H413 | subs | 𐤀𐤋𐤉 ROOT + 𐤊𐤌 Your (pl) | toward - your (pl)
+46:2:1 | 5 | 𐤀𐤇𐤉 | H251 | subs | 𐤀𐤇𐤉 ROOT | brother/kinsman
+46:2:1 | 6 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:1 | 7 | 𐤁𐤀𐤕𐤉 | H853 | subs | 𐤁 In + 𐤀𐤕𐤉 ROOT | in entirety
+46:2:1 | 8 | 𐤁𐤂𐤀𐤅𐤕 | H1516 | subs | 𐤁 In + 𐤂𐤀𐤅 ROOT + 𐤕 Feminine | in a gorge (from its lofty sides - feminine
+46:2:1 | 9 | 𐤄𐤃𐤁𐤅𐤓 | H1697 | subs | 𐤄 The + 𐤃𐤁𐤅𐤓 ROOT | the word / matter
+46:2:1 | 10 | 𐤅𐤄𐤇𐤊𐤌𐤄 | H2451 | subs | 𐤅 And + 𐤄 The + 𐤇𐤊𐤌𐤄 ROOT | and the wisdom (in a good sense)
+46:2:1 | 11 | 𐤁𐤄𐤂𐤉𐤃𐤉 | H1410 | subs | 𐤁 In + 𐤄 The + 𐤂𐤉𐤃𐤉 ROOT | in the Gad
+46:2:1 | 12 | 𐤋𐤊𐤌 | H3212 | verb | 𐤋𐤊 ROOT + 𐤌 Plural | Go / Move - plural
+46:2:1 | 13 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:1 | 14 | 𐤏𐤃𐤅𐤕 | H5704 | subs | 𐤏𐤃𐤅 ROOT + 𐤕 Feminine | as far (or long - feminine
+46:2:1 | 15 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:2:2 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:2 | 2 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:2 | 3 | 𐤇𐤔𐤁𐤕𐤉 | H2803 | subs | 𐤇𐤔𐤁 ROOT + 𐤕 Feminine + 𐤉 Of | properly - feminine of
+46:2:2 | 4 | 𐤋𐤃𐤏𐤕 | H3045 | verb | 𐤋 To + 𐤃𐤏 ROOT + 𐤕 Feminine | to to know (properly - feminine
+46:2:2 | 5 | 𐤁𐤕𐤅𐤊𐤊𐤌 | H3588 | subs | 𐤁 In + 𐤕 She/it + 𐤅𐤊 ROOT + 𐤊𐤌 Your (pl) | in she/it surely - your (pl)
+46:2:2 | 6 | 𐤃𐤁𐤓 | H1697 | subs | 𐤃𐤁𐤓 ROOT | word / matter
+46:2:2 | 7 | 𐤁𐤋𐤕𐤉 | H1115 | subs | 𐤁𐤋𐤕𐤉 ROOT | without
+46:2:2 | 8 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:2:2 | 9 | 𐤉𐤔𐤅𐤏 | H3467 | subs | 𐤉𐤔𐤅𐤏 ROOT | salvation
+46:2:2 | 10 | 𐤄𐤌𐤔𐤉𐤇 | H2416 | subs | 𐤄 The + 𐤌 From + 𐤔 Who + 𐤉𐤇 ROOT | the from who life
+46:2:2 | 11 | 𐤅𐤄𐤅𐤀 | H1931 | subs | 𐤅𐤄𐤅𐤀 ROOT | which/who/that is
+46:2:2 | 12 | 𐤄𐤍𐤑𐤋𐤁 | H9001 | subs | 𐤄𐤍𐤑𐤋𐤁 WORD | 𐤄𐤍𐤑𐤋𐤁
+46:2:3 | 1 | 𐤅𐤀𐤄𐤉 | H176 | subs | 𐤅𐤀 ROOT + 𐤄 Her + 𐤉 Of | or - her of
+46:2:3 | 2 | 𐤀𐤑𐤋𐤊𐤌 | H681 | subs | 𐤀𐤑𐤋 ROOT + 𐤊𐤌 Your (pl) | a side - your (pl)
+46:2:3 | 3 | 𐤁𐤇𐤋𐤔𐤄 | H2522 | verb | 𐤁 In + 𐤇𐤋𐤔 ROOT + 𐤄 Her | in to prostrate - her
+46:2:3 | 4 | 𐤅𐤁𐤉𐤓𐤀𐤄 | H7200 | verb | 𐤅 And + 𐤁 In + 𐤉𐤓𐤀𐤄 ROOT | and in saw
+46:2:3 | 5 | 𐤅𐤁𐤇𐤋𐤇𐤋𐤄 | H2479 | subs | 𐤅 And + 𐤁 In + 𐤇𐤋𐤇𐤋𐤄 ROOT | and in writhing (in childbirth)
+46:2:3 | 6 | 𐤓𐤁𐤄 | H7227 | subs | 𐤓𐤁 ROOT + 𐤄 Her | Many - her
+46:2:4 | 1 | 𐤅𐤃𐤁𐤓𐤉 | H1697 | subs | 𐤅𐤃𐤁𐤓𐤉 ROOT | word / matter
+46:2:4 | 2 | 𐤅𐤒𐤓𐤉𐤀𐤕𐤉 | H7121 | verb | 𐤅𐤒𐤓𐤉𐤀 ROOT + 𐤕 Feminine + 𐤉 Of | called - feminine of
+46:2:4 | 3 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:4 | 4 | 𐤋𐤐𐤕𐤅𐤕 | H6612 | subs | 𐤋 To + 𐤐𐤕𐤅 ROOT + 𐤕 Feminine | to silly (i.e. seducible) - feminine
+46:2:4 | 5 | 𐤁𐤀𐤌𐤓𐤉 | H559 | verb | 𐤁 In + 𐤀𐤌𐤓𐤉 ROOT | in said
+46:2:4 | 6 | 𐤇𐤊𐤌𐤕 | H2450 | subs | 𐤇𐤊𐤌 ROOT + 𐤕 Feminine | Wise - feminine
+46:2:4 | 7 | 𐤁𐤍𐤉 | H1121 | subs | 𐤁𐤍𐤉 ROOT | Son
+46:2:4 | 8 | 𐤀𐤃𐤌 | H120 | subs | 𐤀𐤃𐤌 ROOT | ruddy i.e. a human being (an individual or the species
+46:2:4 | 9 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:4 | 10 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:2:4 | 11 | 𐤁𐤕𐤅𐤊𐤇𐤕 | H3581 | subs | 𐤁 In + 𐤕 She/it + 𐤅𐤊𐤇 ROOT + 𐤕 Feminine | in she/it strength / mighty / power - feminine
+46:2:4 | 12 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:2:4 | 13 | 𐤅𐤄𐤂𐤁𐤅𐤓𐤄 | H1368 | subs | 𐤅 And + 𐤄 The + 𐤂𐤁𐤅𐤓 ROOT + 𐤄 Her | and the powerful - her
+46:2:5 | 1 | 𐤋𐤌𐤏𐤍 | H5869 | subs | 𐤋 To + 𐤌 From + 𐤏𐤍 ROOT | to from eye
+46:2:5 | 2 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:5 | 3 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:5 | 4 | 𐤕𐤄𐤉𐤄 | H3068 | subs | 𐤕 She/it + 𐤄𐤉𐤄 ROOT | she/it Alahay of Yashar-Al
+46:2:5 | 5 | 𐤀𐤌𐤅𐤍𐤕𐤊𐤌 | H4480 | subs | 𐤀 I + 𐤌𐤅𐤍 ROOT + 𐤕 Feminine + 𐤊𐤌 Your (pl) | i from - feminine your (pl)
+46:2:5 | 6 | 𐤁𐤇𐤊𐤌𐤕 | H2450 | subs | 𐤁 In + 𐤇𐤊𐤌 ROOT + 𐤕 Feminine | in Wise - feminine
+46:2:5 | 7 | 𐤁𐤍𐤉 | H1121 | subs | 𐤁𐤍𐤉 ROOT | Son
+46:2:5 | 8 | 𐤀𐤃𐤌 | H120 | subs | 𐤀𐤃𐤌 ROOT | ruddy i.e. a human being (an individual or the species
+46:2:5 | 9 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:5 | 10 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:2:5 | 11 | 𐤁𐤂𐤁𐤅𐤓𐤕 | H1368 | subs | 𐤁 In + 𐤂𐤁𐤅𐤓 ROOT + 𐤕 Feminine | in powerful - feminine
+46:2:5 | 12 | 𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | toward - her plural
+46:2:6 | 1 | 𐤀𐤊𐤍 | H3651 | subs | 𐤀 I + 𐤊𐤍 ROOT | i for sure
+46:2:6 | 2 | 𐤇𐤊𐤌𐤄 | H2451 | subs | 𐤇𐤊𐤌𐤄 ROOT | wisdom (in a good sense)
+46:2:6 | 3 | 𐤍𐤃𐤁𐤓 | H1697 | subs | 𐤍 We + 𐤃𐤁𐤓 ROOT | we word / matter
+46:2:6 | 4 | 𐤁𐤉𐤍 | H1121 | subs | 𐤁𐤉𐤍 ROOT | Son
+46:2:6 | 5 | 𐤄𐤔𐤋𐤌𐤉𐤌 | H3117 | subs | 𐤄 The + 𐤔 Who + 𐤋 To + 𐤌𐤉 ROOT + 𐤌 Plural | the who to day - plural
+46:2:6 | 6 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:6 | 7 | 𐤇𐤊𐤌𐤕 | H2450 | subs | 𐤇𐤊𐤌 ROOT + 𐤕 Feminine | Wise - feminine
+46:2:6 | 8 | 𐤄𐤏𐤅𐤋𐤌 | H5921 | subs | 𐤄 The + 𐤏𐤅𐤋 ROOT + 𐤌 Plural | the over - plural
+46:2:6 | 9 | 𐤄𐤆𐤄 | H2088 | subs | 𐤄 The + 𐤆𐤄 ROOT | the this / that / these
+46:2:6 | 10 | 𐤂𐤌 | H1571 | subs | 𐤂𐤌 ROOT | indeed / moreover
+46:2:6 | 11 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:6 | 12 | 𐤔𐤋 | H7757 | subs | 𐤔𐤋 ROOT | a skirt
+46:2:6 | 13 | 𐤔𐤓𐤉 | H8269 | subs | 𐤔𐤓𐤉 ROOT | prince / ruler
+46:2:6 | 14 | 𐤄𐤏𐤅𐤋𐤌 | H5921 | subs | 𐤄 The + 𐤏𐤅𐤋 ROOT + 𐤌 Plural | the over - plural
+46:2:6 | 15 | 𐤄𐤆𐤄 | H2088 | subs | 𐤄 The + 𐤆𐤄 ROOT | the this / that / these
+46:2:6 | 16 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:6 | 17 | 𐤉𐤀𐤁𐤃𐤅 | H3027 | subs | 𐤉 He/it + 𐤀 I + 𐤁 In + 𐤃𐤅 ROOT | he/it i in hand
+46:2:7 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:7 | 2 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:2:7 | 3 | 𐤁𐤎𐤅𐤃 | H3245 | verb | 𐤁 In + 𐤎𐤅𐤃 ROOT | in to set (literally or figuratively)
+46:2:7 | 4 | 𐤍𐤃𐤁𐤓 | H1697 | subs | 𐤍 We + 𐤃𐤁𐤓 ROOT | we word / matter
+46:2:7 | 5 | 𐤇𐤊𐤌𐤕 | H2450 | subs | 𐤇𐤊𐤌 ROOT + 𐤕 Feminine | Wise - feminine
+46:2:7 | 6 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:2:7 | 7 | 𐤄𐤍𐤎𐤕𐤓𐤄 | H5641 | verb | 𐤄 The + 𐤍 We + 𐤎𐤕𐤓 ROOT + 𐤄 Her | the we Hidden / Absent - her
+46:2:7 | 8 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:7 | 9 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:2:7 | 10 | 𐤉𐤏𐤃𐤄 | H5704 | subs | 𐤉𐤏𐤃 ROOT + 𐤄 Her | as far (or long - her
+46:2:7 | 11 | 𐤋𐤊𐤁𐤅𐤃𐤍𐤅 | H3027 | subs | 𐤋 To + 𐤊 As + 𐤁 In + 𐤅𐤃 ROOT + 𐤍𐤅 Our | to as in hand - our
+46:2:7 | 12 | 𐤋𐤐𐤍𐤉 | H6435 | subs | 𐤋 To + 𐤐𐤍𐤉 ROOT | to or else
+46:2:7 | 13 | 𐤉𐤌𐤉 | H3117 | subs | 𐤉𐤌𐤉 ROOT | day
+46:2:7 | 14 | 𐤄𐤏𐤅𐤋𐤌 | H5921 | subs | 𐤄 The + 𐤏𐤅𐤋 ROOT + 𐤌 Plural | the over - plural
+46:2:8 | 1 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:8 | 2 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:8 | 3 | 𐤉𐤃𐤏𐤄 | H3045 | verb | 𐤉𐤃𐤏 ROOT + 𐤄 Her | to know (properly - her
+46:2:8 | 4 | 𐤀𐤉𐤔 | H376 | subs | 𐤀𐤉𐤔 ROOT | Man
+46:2:8 | 5 | 𐤌𐤔𐤓𐤉 | H8269 | subs | 𐤌 From + 𐤔𐤓𐤉 ROOT | from prince / ruler
+46:2:8 | 6 | 𐤄𐤏𐤅𐤋𐤌 | H5921 | subs | 𐤄 The + 𐤏𐤅𐤋 ROOT + 𐤌 Plural | the over - plural
+46:2:8 | 7 | 𐤄𐤆𐤄 | H2088 | subs | 𐤄 The + 𐤆𐤄 ROOT | the this / that / these
+46:2:8 | 8 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:8 | 9 | 𐤋𐤅 | H3881 | subs | 𐤋𐤅 ROOT | a Levite or descendant of Levi
+46:2:8 | 10 | 𐤉𐤃𐤏𐤅𐤄 | H3045 | verb | 𐤉𐤃𐤏𐤅 ROOT + 𐤄 Her | to know (properly - her
+46:2:8 | 11 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:8 | 12 | 𐤑𐤋𐤁𐤅 | H9001 | subs | 𐤑𐤋𐤁𐤅 WORD | 𐤑𐤋𐤁𐤅
+46:2:8 | 13 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:8 | 14 | 𐤀𐤃𐤅𐤍 | H3027 | subs | 𐤀 I + 𐤃𐤅 ROOT + 𐤍 Our | i hand - our
+46:2:8 | 15 | 𐤄𐤊𐤁𐤅𐤃 | H3027 | subs | 𐤄 The + 𐤊 As + 𐤁 In + 𐤅𐤃 ROOT | the as in hand
+46:2:9 | 1 | 𐤀𐤋𐤀 | H3808 | subs | 𐤀 I + 𐤋𐤀 ROOT | i NOT
+46:2:9 | 2 | 𐤊𐤊𐤕𐤅𐤁 | H3789 | verb | 𐤊 As + 𐤊𐤕𐤅𐤁 ROOT | as write
+46:2:9 | 3 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:9 | 4 | 𐤏𐤉𐤍 | H5869 | subs | 𐤏𐤉𐤍 ROOT | eye
+46:2:9 | 5 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:9 | 6 | 𐤓𐤀𐤕𐤄 | H3372 | verb | 𐤓𐤀 ROOT + 𐤕 Feminine + 𐤄 Her | Fear / Be Afraid - feminine her
+46:2:9 | 7 | 𐤅𐤀𐤆𐤍 | H241 | subs | 𐤅𐤀𐤆𐤍 ROOT | ear
+46:2:9 | 8 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:9 | 9 | 𐤔𐤌𐤏𐤄 | H8085 | verb | 𐤔𐤌𐤏 ROOT + 𐤄 Her | hearken / hear - her
+46:2:9 | 10 | 𐤅𐤋𐤀 | H3808 | subs | 𐤅𐤋𐤀 ROOT | NOT
+46:2:9 | 11 | 𐤏𐤋𐤄 | H5921 | subs | 𐤏𐤋 ROOT + 𐤄 Her | over - her
+46:2:9 | 12 | 𐤏𐤋 | H5921 | subs | 𐤏𐤋 ROOT | over
+46:2:9 | 13 | 𐤋𐤁 | H3820 | subs | 𐤋𐤁 ROOT | Heart
+46:2:9 | 14 | 𐤀𐤍𐤅𐤔 | H3426 | subs | 𐤀 I + 𐤍 We + 𐤅𐤔 ROOT | i we Exist
+46:2:9 | 15 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:9 | 16 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:9 | 17 | 𐤄𐤊𐤉𐤍 | H3588 | subs | 𐤄 The + 𐤊𐤉 ROOT + 𐤍 Our | the surely - our
+46:2:9 | 18 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:2:9 | 19 | 𐤋𐤀𐤄𐤁𐤉𐤅 | H157 | verb | 𐤋 To + 𐤀𐤄𐤁𐤉𐤅 ROOT | to love
+46:2:10 | 1 | 𐤅𐤋𐤍𐤅 | H3881 | subs | 𐤅𐤋 ROOT + 𐤍𐤅 Our | a Levite or descendant of Levi - our
+46:2:10 | 2 | 𐤂𐤋𐤄 | H1540 | verb | 𐤂𐤋𐤄 ROOT | to denude (especially in a disgraceful sense)
+46:2:10 | 3 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:2:10 | 4 | 𐤁𐤓𐤅𐤇𐤅 | H7307 | subs | 𐤁 In + 𐤓𐤅𐤇𐤅 ROOT | in spirit / wind
+46:2:10 | 5 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:10 | 6 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:2:10 | 7 | 𐤇𐤅𐤒𐤓 | H2713 | subs | 𐤇𐤅𐤒𐤓 ROOT | Search
+46:2:10 | 8 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:10 | 9 | 𐤄𐤊𐤋 | H3605 | subs | 𐤄 The + 𐤊𐤋 ROOT | the every
+46:2:10 | 10 | 𐤂𐤌 | H1571 | subs | 𐤂𐤌 ROOT | indeed / moreover
+46:2:10 | 11 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:10 | 12 | 𐤌𐤏𐤌𐤒𐤉 | H6010 | subs | 𐤌 From + 𐤏𐤌𐤒𐤉 ROOT | from a vale (i.e. broad depression)
+46:2:10 | 13 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:2:11 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:11 | 2 | 𐤌𐤉 | H3117 | subs | 𐤌𐤉 ROOT | day
+46:2:11 | 3 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+46:2:11 | 4 | 𐤁𐤁𐤍𐤉 | H1121 | subs | 𐤁 In + 𐤁𐤍𐤉 ROOT | in Son
+46:2:11 | 5 | 𐤀𐤃𐤌 | H120 | subs | 𐤀𐤃𐤌 ROOT | ruddy i.e. a human being (an individual or the species
+46:2:11 | 6 | 𐤄𐤉𐤃𐤏 | H3045 | verb | 𐤄 The + 𐤉𐤃𐤏 ROOT | the to know (properly
+46:2:11 | 7 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:11 | 8 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:11 | 9 | 𐤁𐤀𐤃𐤌 | H120 | subs | 𐤁 In + 𐤀𐤃𐤌 ROOT | in ruddy i.e. a human being (an individual or the species
+46:2:11 | 10 | 𐤁𐤋𐤕𐤉 | H1115 | subs | 𐤁𐤋𐤕𐤉 ROOT | without
+46:2:11 | 11 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:2:11 | 12 | 𐤓𐤅𐤇 | H7307 | subs | 𐤓𐤅𐤇 ROOT | spirit / wind
+46:2:11 | 13 | 𐤄𐤀𐤃𐤌 | H120 | subs | 𐤄 The + 𐤀𐤃𐤌 ROOT | the ruddy i.e. a human being (an individual or the species
+46:2:11 | 14 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:11 | 15 | 𐤁𐤒𐤓𐤁𐤅 | H7126 | verb | 𐤁 In + 𐤒𐤓𐤁𐤅 ROOT | in come close
+46:2:11 | 16 | 𐤊𐤍 | H3651 | subs | 𐤊𐤍 ROOT | for sure
+46:2:11 | 17 | 𐤂𐤌 | H1571 | subs | 𐤂𐤌 ROOT | indeed / moreover
+46:2:11 | 18 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:11 | 19 | 𐤉𐤃𐤏 | H3045 | verb | 𐤉𐤃𐤏 ROOT | to know (properly
+46:2:11 | 20 | 𐤀𐤉𐤔 | H376 | subs | 𐤀𐤉𐤔 ROOT | Man
+46:2:11 | 21 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:11 | 22 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:11 | 23 | 𐤁𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤁 In + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | in toward - her plural
+46:2:11 | 24 | 𐤁𐤋𐤕𐤉 | H1115 | subs | 𐤁𐤋𐤕𐤉 ROOT | without
+46:2:11 | 25 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:2:11 | 26 | 𐤓𐤅𐤇 | H7307 | subs | 𐤓𐤅𐤇 ROOT | spirit / wind
+46:2:11 | 27 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:2:12 | 1 | 𐤅𐤀𐤍𐤇𐤍𐤅 | H587 | subs | 𐤅𐤀𐤍𐤇𐤍𐤅 ROOT | we
+46:2:12 | 2 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:12 | 3 | 𐤒𐤁𐤋𐤍𐤅 | H6903 | subs | 𐤒𐤁𐤋 ROOT + 𐤍𐤅 Our | before / because of - our
+46:2:12 | 4 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:12 | 5 | 𐤓𐤅𐤇 | H7307 | subs | 𐤓𐤅𐤇 ROOT | spirit / wind
+46:2:12 | 6 | 𐤄𐤏𐤅𐤋𐤌 | H5921 | subs | 𐤄 The + 𐤏𐤅𐤋 ROOT + 𐤌 Plural | the over - plural
+46:2:12 | 7 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:12 | 8 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:2:12 | 9 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:2:12 | 10 | 𐤌𐤀𐤕 | H853 | subs | 𐤌 From + 𐤀𐤕 ROOT | from entirety
+46:2:12 | 11 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:2:12 | 12 | 𐤋𐤌𐤏𐤍 | H5869 | subs | 𐤋 To + 𐤌 From + 𐤏𐤍 ROOT | to from eye
+46:2:12 | 13 | 𐤍𐤃𐤏 | H3045 | verb | 𐤍 We + 𐤃𐤏 ROOT | we to know (properly
+46:2:12 | 14 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:12 | 15 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:12 | 16 | 𐤍𐤕𐤍 | H5414 | verb | 𐤍𐤕𐤍 ROOT | give
+46:2:12 | 17 | 𐤋𐤍𐤅 | H3196 | subs | 𐤋 To + 𐤍𐤅 ROOT | to wine (as fermented)
+46:2:12 | 18 | 𐤌𐤀𐤕 | H853 | subs | 𐤌 From + 𐤀𐤕 ROOT | from entirety
+46:2:12 | 19 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:2:12 | 20 | 𐤁𐤇𐤎𐤃𐤅 | H2617 | subs | 𐤁 In + 𐤇𐤎𐤃𐤅 ROOT | in grace
+46:2:13 | 1 | 𐤅𐤀𐤕 | H853 | subs | 𐤅𐤀𐤕 ROOT | entirety
+46:2:13 | 2 | 𐤆𐤀𐤕 | H2063 | subs | 𐤆𐤀𐤕 ROOT | this
+46:2:13 | 3 | 𐤍𐤃𐤁𐤓 | H1697 | subs | 𐤍 We + 𐤃𐤁𐤓 ROOT | we word / matter
+46:2:13 | 4 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:13 | 5 | 𐤁𐤃𐤁𐤓𐤉𐤌 | H1697 | subs | 𐤁 In + 𐤃𐤁𐤓𐤉 ROOT + 𐤌 Plural | in word / matter - plural
+46:2:13 | 6 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:13 | 7 | 𐤕𐤋𐤌𐤃𐤌 | H1818 | subs | 𐤕 She/it + 𐤋 To + 𐤌 From + 𐤃𐤌 ROOT | she/it to from Blood
+46:2:13 | 8 | 𐤇𐤊𐤌𐤕 | H2450 | subs | 𐤇𐤊𐤌 ROOT + 𐤕 Feminine | Wise - feminine
+46:2:13 | 9 | 𐤁𐤍𐤉 | H1121 | subs | 𐤁𐤍𐤉 ROOT | Son
+46:2:13 | 10 | 𐤀𐤃𐤌 | H120 | subs | 𐤀𐤃𐤌 ROOT | ruddy i.e. a human being (an individual or the species
+46:2:13 | 11 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:13 | 12 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:2:13 | 13 | 𐤁𐤃𐤁𐤓𐤉𐤌 | H1697 | subs | 𐤁 In + 𐤃𐤁𐤓𐤉 ROOT + 𐤌 Plural | in word / matter - plural
+46:2:13 | 14 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:2:13 | 15 | 𐤓𐤅𐤇 | H7307 | subs | 𐤓𐤅𐤇 ROOT | spirit / wind
+46:2:13 | 16 | 𐤄𐤒𐤃𐤔 | H6944 | subs | 𐤄 The + 𐤒𐤃𐤔 ROOT | the Holy / Set Apart
+46:2:13 | 17 | 𐤕𐤋𐤌𐤃𐤌 | H1818 | subs | 𐤕 She/it + 𐤋 To + 𐤌 From + 𐤃𐤌 ROOT | she/it to from Blood
+46:2:13 | 18 | 𐤅𐤍𐤁𐤀𐤓 | H216 | subs | 𐤅 And + 𐤍 We + 𐤁 In + 𐤀𐤓 ROOT | and we in light
+46:2:13 | 19 | 𐤃𐤁𐤓𐤉𐤌 | H1697 | subs | 𐤃𐤁𐤓𐤉 ROOT + 𐤌 Plural | word / matter - plural
+46:2:13 | 20 | 𐤓𐤅𐤇𐤍𐤉𐤉𐤌 | H9001 | subs | 𐤓𐤅𐤇𐤍𐤉𐤉𐤌 WORD | 𐤓𐤅𐤇𐤍𐤉𐤉𐤌
+46:2:13 | 21 | 𐤏𐤋 | H5921 | subs | 𐤏𐤋 ROOT | over
+46:2:13 | 22 | 𐤐𐤉 | H3308 | subs | 𐤐𐤉 ROOT | beauty
+46:2:13 | 23 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:2:14 | 1 | 𐤄𐤍 | H2005 | subs | 𐤄𐤍 ROOT | behold
+46:2:14 | 2 | 𐤄𐤀𐤃𐤌 | H120 | subs | 𐤄 The + 𐤀𐤃𐤌 ROOT | the ruddy i.e. a human being (an individual or the species
+46:2:14 | 3 | 𐤄𐤍𐤐𐤔𐤉 | H5315 | subs | 𐤄 The + 𐤍𐤐𐤔𐤉 ROOT | the soul
+46:2:14 | 4 | 𐤀𐤉𐤍𐤍𐤅 | H589 | subs | 𐤀𐤉𐤍 ROOT + 𐤍𐤅 Our | I - our
+46:2:14 | 5 | 𐤌𐤒𐤁𐤋 | H6903 | subs | 𐤌 From + 𐤒𐤁𐤋 ROOT | from before / because of
+46:2:14 | 6 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:14 | 7 | 𐤃𐤁𐤓𐤉 | H1697 | subs | 𐤃𐤁𐤓𐤉 ROOT | word / matter
+46:2:14 | 8 | 𐤓𐤅𐤇 | H7307 | subs | 𐤓𐤅𐤇 ROOT | spirit / wind
+46:2:14 | 9 | 𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | toward - her plural
+46:2:14 | 10 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:14 | 11 | 𐤄𐤌𐤄 | H4100 | subs | 𐤄 The + 𐤌𐤄 ROOT | the properly
+46:2:14 | 12 | 𐤎𐤊𐤋𐤅𐤕 | H5528 | verb | 𐤎𐤊𐤋𐤅 ROOT + 𐤕 Feminine | to be silly - feminine
+46:2:14 | 13 | 𐤋𐤅 | H3881 | subs | 𐤋𐤅 ROOT | a Levite or descendant of Levi
+46:2:14 | 14 | 𐤅𐤋𐤀 | H3808 | subs | 𐤅𐤋𐤀 ROOT | NOT
+46:2:14 | 15 | 𐤉𐤅𐤊𐤋 | H3605 | subs | 𐤉𐤅𐤊𐤋 ROOT | every
+46:2:14 | 16 | 𐤋𐤄𐤁𐤉𐤍𐤌 | H1121 | subs | 𐤋 To + 𐤄 The + 𐤁𐤉𐤍 ROOT + 𐤌 Plural | to the Son - plural
+46:2:14 | 17 | 𐤁𐤀𐤔𐤓 | H834 | subs | 𐤁 In + 𐤀𐤔𐤓 ROOT | in who/that
+46:2:14 | 18 | 𐤄𐤌𐤄 | H4100 | subs | 𐤄 The + 𐤌𐤄 ROOT | the properly
+46:2:14 | 19 | 𐤍𐤃𐤅𐤍𐤉𐤌 | H3027 | subs | 𐤍 We + 𐤃𐤅 ROOT + 𐤍 Our + 𐤉𐤌 Plural | we hand - our plural
+46:2:14 | 20 | 𐤁𐤃𐤓𐤊 | H1870 | subs | 𐤁 In + 𐤃𐤓𐤊 ROOT | in a road (as trodden)
+46:2:14 | 21 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:2:15 | 1 | 𐤀𐤁𐤋 | H1077 | subs | 𐤀 I + 𐤁𐤋 ROOT | i properly
+46:2:15 | 2 | 𐤄𐤀𐤃𐤌 | H120 | subs | 𐤄 The + 𐤀𐤃𐤌 ROOT | the ruddy i.e. a human being (an individual or the species
+46:2:15 | 3 | 𐤄𐤓𐤅𐤇𐤍𐤉 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT + 𐤍 Our + 𐤉 Of | the spirit / wind - our of
+46:2:15 | 4 | 𐤉𐤃𐤉𐤍 | H3027 | subs | 𐤉𐤃𐤉 ROOT + 𐤍 Our | hand - our
+46:2:15 | 5 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:15 | 6 | 𐤄𐤊𐤋 | H3605 | subs | 𐤄 The + 𐤊𐤋 ROOT | the every
+46:2:15 | 7 | 𐤅𐤀𐤅𐤕𐤅 | H853 | subs | 𐤅𐤀𐤅𐤕𐤅 ROOT | entirety
+46:2:15 | 8 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:2:15 | 9 | 𐤉𐤃𐤉𐤍 | H3027 | subs | 𐤉𐤃𐤉 ROOT + 𐤍 Our | hand - our
+46:2:15 | 10 | 𐤀𐤉𐤔 | H376 | subs | 𐤀𐤉𐤔 ROOT | Man
+46:2:16 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:2:16 | 2 | 𐤌𐤉 | H3117 | subs | 𐤌𐤉 ROOT | day
+46:2:16 | 3 | 𐤕𐤊𐤍 | H3651 | subs | 𐤕 She/it + 𐤊𐤍 ROOT | she/it for sure
+46:2:16 | 4 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:2:16 | 5 | 𐤓𐤅𐤇 | H7307 | subs | 𐤓𐤅𐤇 ROOT | spirit / wind
+46:2:16 | 6 | 𐤉𐤄𐤅𐤄 | H3068 | subs | 𐤉𐤄𐤅𐤄 ROOT | Alahay of Yashar-Al
+46:2:16 | 7 | 𐤅𐤌𐤉 | H3117 | subs | 𐤅𐤌𐤉 ROOT | day
+46:2:16 | 8 | 𐤉𐤅𐤃𐤉𐤏𐤍𐤅 | H3045 | verb | 𐤉𐤅𐤃𐤉𐤏 ROOT + 𐤍𐤅 Our | to know (properly - our
+46:2:16 | 9 | 𐤅𐤀𐤍𐤇𐤍𐤅 | H587 | subs | 𐤅𐤀𐤍𐤇𐤍𐤅 ROOT | we
+46:2:16 | 10 | 𐤄𐤍𐤄 | H2009 | subs | 𐤄𐤍𐤄 ROOT | Behold
+46:2:16 | 11 | 𐤉𐤔 | H3426 | subs | 𐤉𐤔 ROOT | Exist
+46:2:16 | 12 | 𐤋𐤍𐤅 | H3196 | subs | 𐤋 To + 𐤍𐤅 ROOT | to wine (as fermented)
+46:2:16 | 13 | 𐤓𐤅𐤇 | H7307 | subs | 𐤓𐤅𐤇 ROOT | spirit / wind
+46:2:16 | 14 | 𐤄𐤌𐤔𐤉𐤇 | H2416 | subs | 𐤄 The + 𐤌 From + 𐤔 Who + 𐤉𐤇 ROOT | the from who life

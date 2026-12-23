@@ -2906,7 +2906,7 @@ if (hebResult) {
                 if (/^prs-/.test(css0)) flags.add('prs'); if (/^pfm-/.test(css0)) flags.add('pfm'); if (/^(nme|vbe|uvf)-/.test(css0)) flags.add('nme');
                 if (label === 'ROOT' || label === 'NAME' || label === 'WORD') {
                     const canon = ROOTS_AI[sn] || '';
-                    const shown = canon && isSubseq(skel(letters), skel(canon)) && [...canon].length >= [...letters].length ? canon : letters;
+                    const shown = canon && isSubseq(skel(letters), skel(canon)) ? canon : letters;
                     const css = label === 'NAME' ? 'mod-nmpr' : label === 'WORD' ? (WORD_CSS[pos] || 'root') : 'root';
                     return { paleo: shown, translit: '', translation: '', css, sn, ai: true };
                 }

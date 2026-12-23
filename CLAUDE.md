@@ -5022,3 +5022,10 @@ scratch. I have greek scriptures and english … ge'ez as well as another witnes
   the Strong's root with its dropped letters restored; morph `ai=1|sp=<pos>|prs/pfm/nme=ai|aisig=N` (affix flags keep the display's
   particle rule right); evidence 'ai' (verify-heb-sources counts it STRONG). Log line "AI readings: …".
 Pilot: Revelation 2:17 (30 words) read and ingested. Next: the whole NT chapter by chapter, then the other books.
+
+## LANDING: ONE KIND OF CARD, HIS ORDER (2026-12-23)
+fieldy: "make them all like 'interactive story models, maps'" + new order. Landing.jsx FEATURES: Novel English Bible, Lexicon, Interactive
+Story Models, Paleo Hebrew & Parallel Bible ("For deep study of the words" - merges "Enter Hebrew" and the parallel; buttons to the Hebrew
+reader and the parallel in Hebrew / Greek / Latin / Ge'ez / Syriac via ?lang=), Maps (he gave Maps no place; put last). "What is the Paleo
+Hebrew Bible?" stands under the pitch, above the cards. The gold / blue buttons are gone. prerender.js /landing + NAV_LINKS follow the
+same order. A card with its own `links` is a <div> whose name link stretches over it.

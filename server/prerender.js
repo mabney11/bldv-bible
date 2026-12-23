@@ -257,11 +257,11 @@ const NAV_LINKS = `
       <nav>
         <a href="/landing">BLD Bible</a> ·
         <a href="/bible?book=1&amp;chapter=1">Novel English Bible</a> ·
-        <a href="/models">Interactive Bible Stories</a> ·
-        <a href="/maps">Bible Maps</a> ·
-        <a href="/parallel/genesis/1">English–Paleo Hebrew Parallel Bible</a> ·
         <a href="/lexicon-page">Lexicon</a> ·
+        <a href="/models">Interactive Bible Stories</a> ·
         <a href="/?book=1&amp;chapter=1">Paleo Hebrew Bible</a> ·
+        <a href="/parallel/genesis/1">English–Paleo Hebrew Parallel Bible</a> ·
+        <a href="/maps">Bible Maps</a> ·
         <a href="/paleo-hebrew-bible">What is Paleo-Hebrew?</a> ·
         <a href="/progress">Translation Progress</a> ·
         <a href="/passages">Passages</a> ·
@@ -989,19 +989,21 @@ const ROUTES = {
       body: `<h1>${escapeHtml(BRAND)}</h1>
       <h2>Paleo Hebrew Bible &amp; Study Tool</h2>
       <p>${escapeHtml(LANDING_PITCH)}</p>
+      <p><a href="/paleo-hebrew-bible">What is the Paleo Hebrew Bible?</a> — the ancient Hebrew letters, and how to read them here.</p>
+      <h2>Novel English Bible</h2>
+      <p><a href="/bible?book=1&amp;chapter=1">Scripture to sit down and read like a book</a> — a clean English translation with Hebrew-backed names and places.</p>
+      <h2>Lexicon</h2>
+      <p><a href="/lexicon-page">Every word, root and name</a> — its paleo letters, its parts, its Strong's number and every verse it stands in.</p>
       <h2>Interactive Story Models</h2>
       <ul>
         ${MODEL_SEO_LIST('story')}
       </ul>
+      <h2>Paleo Hebrew &amp; Parallel Bible</h2>
+      <p>For deep study of the words: <a href="/?book=1&amp;chapter=1">read the Paleo Hebrew word by word</a>, each with its root and Strong's number, or open the <a href="/parallel/genesis/1">English–Paleo Hebrew Parallel Bible</a>, every word linked to its Hebrew. The parallel is also available in Greek, Latin, Ge'ez and Syriac.</p>
       <h2>Maps</h2>
       <ul>
         ${MODEL_SEO_LIST('map')}
       </ul>
-      <p><a href="/paleo-hebrew-bible">What is the Paleo Hebrew Bible?</a> — the ancient Hebrew letters, and how to read them here.</p>
-      <h2>English–Paleo Hebrew Parallel Bible</h2>
-      <p><a href="/parallel/genesis/1">Genesis 1, English and Paleo Hebrew side by side</a> — every word linked to its Hebrew.</p>
-      <h2>Lexicon</h2>
-      <p><a href="/lexicon-page">Every word, root and name</a> — its paleo letters, its parts, its Strong's number and every verse it stands in.</p>
       <p><a href="/progress">Translation progress</a> — every verse translated so far.</p>${NAV_LINKS}`,
     }),
   }],

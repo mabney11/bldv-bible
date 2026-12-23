@@ -1,0 +1,396 @@
+46:12:1 | 1 | 𐤅𐤁𐤏𐤍𐤉𐤍 | H5869 | subs | 𐤅 And + 𐤁 In + 𐤏𐤍𐤉 ROOT + 𐤍 Our | and in eye - our
+46:12:1 | 2 | 𐤌𐤕𐤍𐤅𐤕 | H4191 | verb | 𐤌𐤕 ROOT + 𐤍𐤅 Our + 𐤕 Feminine | death - our feminine
+46:12:1 | 3 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:12:1 | 4 | 𐤀𐤇𐤉 | H251 | subs | 𐤀𐤇𐤉 ROOT | brother/kinsman
+46:12:1 | 5 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:12:1 | 6 | 𐤀𐤊𐤇𐤃 | H3162 | subs | 𐤀 I + 𐤊 As + 𐤇𐤃 ROOT | i as Together
+46:12:1 | 7 | 𐤌𐤊𐤌 | H3644 | subs | 𐤌 From + 𐤊𐤌 ROOT | from a form of the prefix 'k-'
+46:12:1 | 8 | 𐤃𐤁𐤓 | H1697 | subs | 𐤃𐤁𐤓 ROOT | word / matter
+46:12:2 | 1 | 𐤄𐤋𐤀 | H3808 | subs | 𐤄 The + 𐤋𐤀 ROOT | the NOT
+46:12:2 | 2 | 𐤉𐤃𐤏𐤕𐤌 | H3045 | verb | 𐤉𐤃𐤏 ROOT + 𐤕 Feminine + 𐤌 Plural | to know (properly - feminine plural
+46:12:2 | 3 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:2 | 4 | 𐤁𐤄𐤉𐤕𐤊𐤌 | H8432 | subs | 𐤁 In + 𐤄 The + 𐤉𐤕𐤊 ROOT + 𐤌 Plural | in the midst - plural
+46:12:2 | 5 | 𐤂𐤅𐤉𐤌 | H1571 | subs | 𐤂𐤅𐤉𐤌 ROOT | indeed / moreover
+46:12:2 | 6 | 𐤀𐤇𐤓𐤉 | H310 | subs | 𐤀𐤇𐤓𐤉 ROOT | other
+46:12:2 | 7 | 𐤀𐤋𐤉𐤋𐤉𐤌 | H3881 | subs | 𐤀 I + 𐤋 To + 𐤉𐤋𐤉 ROOT + 𐤌 Plural | i to a Levite or descendant of Levi - plural
+46:12:2 | 8 | 𐤀𐤋𐤌𐤉𐤌 | H413 | subs | 𐤀𐤋 ROOT + 𐤌 Plural + 𐤉𐤌 Plural | toward - plural plural
+46:12:2 | 9 | 𐤄𐤅𐤁𐤋𐤕𐤌 | H1115 | subs | 𐤄 The + 𐤅𐤁𐤋𐤕 ROOT + 𐤌 Plural | the without - plural
+46:12:2 | 10 | 𐤊𐤀𐤔𐤓 | H834 | subs | 𐤊 As + 𐤀𐤔𐤓 ROOT | as who/that
+46:12:2 | 11 | 𐤍𐤌𐤔𐤊𐤕𐤌 | H4900 | verb | 𐤍 We + 𐤌𐤔𐤊 ROOT + 𐤕 Feminine + 𐤌 Plural | we to draw - feminine plural
+46:12:3 | 1 | 𐤋𐤊𐤍 | H3212 | verb | 𐤋𐤊 ROOT + 𐤍 Our | Go / Move - our
+46:12:3 | 2 | 𐤀𐤅𐤃𐤉𐤏 | H3045 | verb | 𐤀 I + 𐤅𐤃𐤉𐤏 ROOT | i to know (properly
+46:12:3 | 3 | 𐤀𐤕𐤊𐤌 | H853 | subs | 𐤀𐤕 ROOT + 𐤊𐤌 Your (pl) | entirety - your (pl)
+46:12:3 | 4 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:3 | 5 | 𐤀𐤉𐤍 | H589 | subs | 𐤀𐤉𐤍 ROOT | I
+46:12:3 | 6 | 𐤀𐤉𐤔 | H376 | subs | 𐤀𐤉𐤔 ROOT | Man
+46:12:3 | 7 | 𐤃𐤁𐤓 | H1697 | subs | 𐤃𐤁𐤓 ROOT | word / matter
+46:12:3 | 8 | 𐤁𐤓𐤅𐤇 | H7307 | subs | 𐤁 In + 𐤓𐤅𐤇 ROOT | in spirit / wind
+46:12:3 | 9 | 𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | toward - her plural
+46:12:3 | 10 | 𐤀𐤔𐤓 | H834 | subs | 𐤀𐤔𐤓 ROOT | who/that
+46:12:3 | 11 | 𐤉𐤀𐤌𐤓 | H559 | verb | 𐤉𐤀𐤌𐤓 ROOT | said
+46:12:3 | 12 | 𐤉𐤔𐤅𐤏 | H3467 | subs | 𐤉𐤔𐤅𐤏 ROOT | salvation
+46:12:3 | 13 | 𐤇𐤓𐤌 | H2763 | verb | 𐤇𐤓𐤌 ROOT | to seclude
+46:12:3 | 14 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+46:12:3 | 15 | 𐤅𐤋𐤀 | H3808 | subs | 𐤅𐤋𐤀 ROOT | NOT
+46:12:3 | 16 | 𐤉𐤅𐤊𐤋 | H3605 | subs | 𐤉𐤅𐤊𐤋 ROOT | every
+46:12:3 | 17 | 𐤀𐤉𐤔 | H376 | subs | 𐤀𐤉𐤔 ROOT | Man
+46:12:3 | 18 | 𐤋𐤒𐤓𐤀 | H7121 | verb | 𐤋 To + 𐤒𐤓𐤀 ROOT | to called
+46:12:3 | 19 | 𐤋𐤉𐤔𐤅𐤏 | H3467 | subs | 𐤋 To + 𐤉𐤔𐤅𐤏 ROOT | to salvation
+46:12:3 | 20 | 𐤀𐤃𐤅𐤍 | H3027 | subs | 𐤀 I + 𐤃𐤅 ROOT + 𐤍 Our | i hand - our
+46:12:3 | 21 | 𐤁𐤋𐤕𐤉 | H1115 | subs | 𐤁𐤋𐤕𐤉 ROOT | without
+46:12:3 | 22 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:12:3 | 23 | 𐤁𐤓𐤅𐤇 | H7307 | subs | 𐤁 In + 𐤓𐤅𐤇 ROOT | in spirit / wind
+46:12:3 | 24 | 𐤄𐤒𐤃𐤔 | H6944 | subs | 𐤄 The + 𐤒𐤃𐤔 ROOT | the Holy / Set Apart
+46:12:4 | 1 | 𐤅𐤔𐤍𐤅𐤕 | H8145 | subs | 𐤅𐤔𐤍𐤅 ROOT + 𐤕 Feminine | second - feminine
+46:12:4 | 2 | 𐤄𐤍𐤄 | H2009 | subs | 𐤄𐤍𐤄 ROOT | Behold
+46:12:4 | 3 | 𐤄𐤌𐤕𐤍𐤅𐤕 | H4191 | verb | 𐤄 The + 𐤌𐤕 ROOT + 𐤍𐤅 Our + 𐤕 Feminine | the death - our feminine
+46:12:4 | 4 | 𐤀𐤁𐤋 | H1077 | subs | 𐤀 I + 𐤁𐤋 ROOT | i properly
+46:12:4 | 5 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:12:4 | 6 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:4 | 7 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+46:12:5 | 1 | 𐤅𐤔𐤍𐤉𐤌 | H3117 | subs | 𐤅 And + 𐤔 Who + 𐤍 We + 𐤉𐤌 ROOT | and who we day
+46:12:5 | 2 | 𐤄𐤌𐤄 | H4100 | subs | 𐤄 The + 𐤌𐤄 ROOT | the properly
+46:12:5 | 3 | 𐤄𐤔𐤌𐤅𐤔𐤉𐤌 | H8034 | subs | 𐤄 The + 𐤔 Who + 𐤌 From + 𐤅𐤔𐤉𐤌 ROOT | the who from name
+46:12:5 | 4 | 𐤅𐤄𐤀𐤃𐤅𐤍 | H3027 | subs | 𐤅 And + 𐤄 The + 𐤀 I + 𐤃𐤅 ROOT + 𐤍 Our | and the i hand - our
+46:12:5 | 5 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:5 | 6 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+46:12:6 | 1 | 𐤅𐤔𐤍𐤅𐤕 | H8145 | subs | 𐤅𐤔𐤍𐤅 ROOT + 𐤕 Feminine | second - feminine
+46:12:6 | 2 | 𐤄𐤍𐤄 | H2009 | subs | 𐤄𐤍𐤄 ROOT | Behold
+46:12:6 | 3 | 𐤄𐤐𐤏𐤋𐤅𐤕 | H6466 | verb | 𐤄 The + 𐤐𐤏𐤋𐤅 ROOT + 𐤕 Feminine | the to do or make (systematically and habitually) - feminine
+46:12:6 | 4 | 𐤅𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤅 And + 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | and the toward - her plural
+46:12:6 | 5 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+46:12:6 | 6 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:6 | 7 | 𐤄𐤐𐤏𐤋 | H6466 | verb | 𐤄 The + 𐤐𐤏𐤋 ROOT | the to do or make (systematically and habitually)
+46:12:6 | 8 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:12:6 | 9 | 𐤄𐤊𐤋 | H3605 | subs | 𐤄 The + 𐤊𐤋 ROOT | the every
+46:12:6 | 10 | 𐤁𐤊𐤋 | H3605 | subs | 𐤁 In + 𐤊𐤋 ROOT | in every
+46:12:7 | 1 | 𐤅𐤋𐤊𐤋 | H3605 | subs | 𐤅 And + 𐤋 To + 𐤊𐤋 ROOT | and to every
+46:12:7 | 2 | 𐤀𐤉𐤔 | H376 | subs | 𐤀𐤉𐤔 ROOT | Man
+46:12:7 | 3 | 𐤅𐤀𐤉𐤔 | H376 | subs | 𐤅𐤀𐤉𐤔 ROOT | Man
+46:12:7 | 4 | 𐤍𐤕𐤍𐤄 | H5414 | verb | 𐤍𐤕𐤍 ROOT + 𐤄 Her | give - her
+46:12:7 | 5 | 𐤋𐤅 | H3881 | subs | 𐤋𐤅 ROOT | a Levite or descendant of Levi
+46:12:7 | 6 | 𐤄𐤕𐤂𐤋𐤅𐤕 | H1523 | subs | 𐤄 The + 𐤕 She/it + 𐤂𐤋𐤅 ROOT + 𐤕 Feminine | the she/it Rejoice / Joy / Gladness - feminine
+46:12:7 | 7 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:12:7 | 8 | 𐤋𐤄𐤅𐤏𐤉𐤋 | H5921 | subs | 𐤋 To + 𐤄 The + 𐤅𐤏𐤉𐤋 ROOT | to the over
+46:12:8 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:8 | 2 | 𐤄𐤀𐤇𐤃 | H259 | subs | 𐤄 The + 𐤀𐤇𐤃 ROOT | the one
+46:12:8 | 3 | 𐤍𐤕𐤍 | H5414 | verb | 𐤍𐤕𐤍 ROOT | give
+46:12:8 | 4 | 𐤋𐤅 | H3881 | subs | 𐤋𐤅 ROOT | a Levite or descendant of Levi
+46:12:8 | 5 | 𐤏𐤋 | H5921 | subs | 𐤏𐤋 ROOT | over
+46:12:8 | 6 | 𐤉𐤃𐤉 | H3027 | subs | 𐤉𐤃𐤉 ROOT | hand
+46:12:8 | 7 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:12:8 | 8 | 𐤃𐤁𐤅𐤓 | H1697 | subs | 𐤃𐤁𐤅𐤓 ROOT | word / matter
+46:12:8 | 9 | 𐤄𐤇𐤊𐤌𐤄 | H2451 | subs | 𐤄 The + 𐤇𐤊𐤌𐤄 ROOT | the wisdom (in a good sense)
+46:12:8 | 10 | 𐤅𐤋𐤀𐤇𐤓 | H310 | subs | 𐤅 And + 𐤋 To + 𐤀𐤇𐤓 ROOT | and to other
+46:12:8 | 11 | 𐤃𐤁𐤅𐤓 | H1697 | subs | 𐤃𐤁𐤅𐤓 ROOT | word / matter
+46:12:8 | 12 | 𐤄𐤃𐤏𐤕 | H3045 | verb | 𐤄 The + 𐤃𐤏 ROOT + 𐤕 Feminine | the to know (properly - feminine
+46:12:8 | 13 | 𐤊𐤐𐤉 | H3709 | subs | 𐤊𐤐𐤉 ROOT | the hollow hand or palm (so of the paw of an animal
+46:12:8 | 14 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:12:8 | 15 | 𐤄𐤄𐤅𐤀 | H1931 | subs | 𐤄 The + 𐤄𐤅𐤀 ROOT | the which/who/that is
+46:12:9 | 1 | 𐤋𐤀𐤇𐤓 | H310 | subs | 𐤋 To + 𐤀𐤇𐤓 ROOT | to other
+46:12:9 | 2 | 𐤄𐤀𐤌𐤅𐤍𐤄 | H3117 | subs | 𐤄 The + 𐤀 I + 𐤌𐤅 ROOT + 𐤍 Our + 𐤄 Her | the i day - our her
+46:12:9 | 3 | 𐤁𐤓𐤅𐤇 | H7307 | subs | 𐤁 In + 𐤓𐤅𐤇 ROOT | in spirit / wind
+46:12:9 | 4 | 𐤄𐤄𐤅𐤀 | H1931 | subs | 𐤄 The + 𐤄𐤅𐤀 ROOT | the which/who/that is
+46:12:9 | 5 | 𐤅𐤋𐤀𐤇𐤓 | H310 | subs | 𐤅 And + 𐤋 To + 𐤀𐤇𐤓 ROOT | and to other
+46:12:9 | 6 | 𐤌𐤕𐤍𐤅𐤕 | H4191 | verb | 𐤌𐤕 ROOT + 𐤍𐤅 Our + 𐤕 Feminine | death - our feminine
+46:12:9 | 7 | 𐤄𐤓𐤐𐤀𐤅𐤕 | H7495 | subs | 𐤄 The + 𐤓𐤐𐤀𐤅 ROOT + 𐤕 Feminine | the properly - feminine
+46:12:9 | 8 | 𐤁𐤓𐤅𐤇 | H7307 | subs | 𐤁 In + 𐤓𐤅𐤇 ROOT | in spirit / wind
+46:12:9 | 9 | 𐤄𐤄𐤅𐤀 | H1931 | subs | 𐤄 The + 𐤄𐤅𐤀 ROOT | the which/who/that is
+46:12:10 | 1 | 𐤅𐤋𐤀𐤇𐤓 | H310 | subs | 𐤅 And + 𐤋 To + 𐤀𐤇𐤓 ROOT | and to other
+46:12:10 | 2 | 𐤋𐤐𐤏𐤋 | H6466 | verb | 𐤋 To + 𐤐𐤏𐤋 ROOT | to to do or make (systematically and habitually)
+46:12:10 | 3 | 𐤂𐤁𐤅𐤓𐤅𐤕 | H1368 | subs | 𐤂𐤁𐤅𐤓𐤅 ROOT + 𐤕 Feminine | powerful - feminine
+46:12:10 | 4 | 𐤅𐤋𐤀𐤇𐤓 | H310 | subs | 𐤅 And + 𐤋 To + 𐤀𐤇𐤓 ROOT | and to other
+46:12:10 | 5 | 𐤍𐤁𐤅𐤀𐤄 | H935 | verb | 𐤍 We + 𐤁𐤅𐤀 ROOT + 𐤄 Her | we bring / come - her
+46:12:10 | 6 | 𐤅𐤋𐤀𐤇𐤓 | H310 | subs | 𐤅 And + 𐤋 To + 𐤀𐤇𐤓 ROOT | and to other
+46:12:10 | 7 | 𐤋𐤄𐤁𐤇𐤉𐤍 | H2416 | subs | 𐤋 To + 𐤄 The + 𐤁 In + 𐤇𐤉 ROOT + 𐤍 Our | to the in life - our
+46:12:10 | 8 | 𐤁𐤉𐤍 | H1121 | subs | 𐤁𐤉𐤍 ROOT | Son
+46:12:10 | 9 | 𐤄𐤓𐤅𐤇𐤅𐤕 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇𐤅 ROOT + 𐤕 Feminine | the spirit / wind - feminine
+46:12:10 | 10 | 𐤅𐤋𐤀𐤇𐤓 | H310 | subs | 𐤅 And + 𐤋 To + 𐤀𐤇𐤓 ROOT | and to other
+46:12:10 | 11 | 𐤌𐤉𐤍𐤉 | H3117 | subs | 𐤌𐤉 ROOT + 𐤍 Our + 𐤉 Of | day - our of
+46:12:10 | 12 | 𐤋𐤔𐤍𐤅𐤕 | H8145 | subs | 𐤋 To + 𐤔𐤍𐤅 ROOT + 𐤕 Feminine | to second - feminine
+46:12:10 | 13 | 𐤅𐤋𐤀𐤇𐤓 | H310 | subs | 𐤅 And + 𐤋 To + 𐤀𐤇𐤓 ROOT | and to other
+46:12:10 | 14 | 𐤁𐤀𐤅𐤓 | H216 | subs | 𐤁 In + 𐤀𐤅𐤓 ROOT | in light
+46:12:10 | 15 | 𐤋𐤔𐤍𐤅𐤕 | H8145 | subs | 𐤋 To + 𐤔𐤍𐤅 ROOT + 𐤕 Feminine | to second - feminine
+46:12:11 | 1 | 𐤅𐤊𐤋 | H3605 | subs | 𐤅𐤊𐤋 ROOT | every
+46:12:11 | 2 | 𐤀𐤋𐤄 | H413 | subs | 𐤀𐤋 ROOT + 𐤄 Her | toward - her
+46:12:11 | 3 | 𐤐𐤏𐤋 | H6466 | verb | 𐤐𐤏𐤋 ROOT | to do or make (systematically and habitually)
+46:12:11 | 4 | 𐤄𐤓𐤅𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤅𐤇 ROOT | the spirit / wind
+46:12:11 | 5 | 𐤄𐤀𐤇𐤃 | H259 | subs | 𐤄 The + 𐤀𐤇𐤃 ROOT | the one
+46:12:11 | 6 | 𐤄𐤄𐤅𐤀 | H1931 | subs | 𐤄 The + 𐤄𐤅𐤀 ROOT | the which/who/that is
+46:12:11 | 7 | 𐤄𐤌𐤇𐤋𐤒 | H2506 | subs | 𐤄 The + 𐤌 From + 𐤇𐤋𐤒 ROOT | the from properly
+46:12:11 | 8 | 𐤋𐤀𐤉𐤔 | H376 | subs | 𐤋 To + 𐤀𐤉𐤔 ROOT | to Man
+46:12:11 | 9 | 𐤀𐤉𐤔 | H376 | subs | 𐤀𐤉𐤔 ROOT | Man
+46:12:11 | 10 | 𐤊𐤓𐤑𐤅𐤍𐤅 | H7323 | verb | 𐤊 As + 𐤓𐤑𐤅 ROOT + 𐤍𐤅 Our | as to run (for whatever reason - our
+46:12:12 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:12 | 2 | 𐤊𐤀𐤔𐤓 | H834 | subs | 𐤊 As + 𐤀𐤔𐤓 ROOT | as who/that
+46:12:12 | 3 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:12 | 4 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+46:12:12 | 5 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:12 | 6 | 𐤅𐤉𐤔 | H3426 | subs | 𐤅𐤉𐤔 ROOT | Exist
+46:12:12 | 7 | 𐤁𐤅 | H994 | subs | 𐤁𐤅 ROOT | oh that!
+46:12:12 | 8 | 𐤀𐤁𐤓𐤉𐤌 | H7311 | verb | 𐤀 I + 𐤁 In + 𐤓𐤉𐤌 ROOT | i in will lift up
+46:12:12 | 9 | 𐤄𐤓𐤁𐤄 | H7227 | subs | 𐤄 The + 𐤓𐤁 ROOT + 𐤄 Her | the Many - her
+46:12:12 | 10 | 𐤅𐤊𐤋 | H3605 | subs | 𐤅𐤊𐤋 ROOT | every
+46:12:12 | 11 | 𐤀𐤁𐤓𐤉 | H953 | subs | 𐤀 I + 𐤁𐤓𐤉 ROOT | i a pit hole (especially one used as a cistern or a prison)
+46:12:12 | 12 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:12 | 13 | 𐤄𐤄𐤅𐤀 | H1931 | subs | 𐤄 The + 𐤄𐤅𐤀 ROOT | the which/who/that is
+46:12:12 | 14 | 𐤀𐤐 | H639 | subs | 𐤀𐤐 ROOT | nostril / picture: bull snorting
+46:12:12 | 15 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:12 | 16 | 𐤓𐤁𐤉𐤌 | H7227 | subs | 𐤓𐤁𐤉 ROOT + 𐤌 Plural | Many - plural
+46:12:12 | 17 | 𐤄𐤌 | H1992 | subs | 𐤄𐤌 ROOT | they / them
+46:12:12 | 18 | 𐤊𐤋𐤌 | H3605 | subs | 𐤊𐤋 ROOT + 𐤌 Plural | every - plural
+46:12:12 | 19 | 𐤂𐤅𐤐 | H1610 | subs | 𐤂𐤅𐤐 ROOT | the back
+46:12:12 | 20 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:12 | 21 | 𐤊𐤍 | H3651 | subs | 𐤊𐤍 ROOT | for sure
+46:12:12 | 22 | 𐤂𐤌 | H1571 | subs | 𐤂𐤌 ROOT | indeed / moreover
+46:12:12 | 23 | 𐤄𐤌𐤔𐤉𐤇 | H2416 | subs | 𐤄 The + 𐤌 From + 𐤔 Who + 𐤉𐤇 ROOT | the from who life
+46:12:13 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:13 | 2 | 𐤁𐤓𐤅𐤇 | H7307 | subs | 𐤁 In + 𐤓𐤅𐤇 ROOT | in spirit / wind
+46:12:13 | 3 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:13 | 4 | 𐤍𐤈𐤁𐤋𐤍𐤅 | H2881 | verb | 𐤍 We + 𐤈𐤁𐤋 ROOT + 𐤍𐤅 Our | we Dip - our
+46:12:13 | 5 | 𐤊𐤋𐤍𐤅 | H3605 | subs | 𐤊𐤋 ROOT + 𐤍𐤅 Our | every - our
+46:12:13 | 6 | 𐤋𐤂𐤅𐤐 | H1610 | subs | 𐤋 To + 𐤂𐤅𐤐 ROOT | to the back
+46:12:13 | 7 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:13 | 8 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:12:13 | 9 | 𐤉𐤄𐤅𐤃𐤉𐤌 | H3027 | subs | 𐤉 He/it + 𐤄 The + 𐤅𐤃𐤉 ROOT + 𐤌 Plural | he/it the hand - plural
+46:12:13 | 10 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:12:13 | 11 | 𐤉𐤅𐤍𐤉𐤌 | H3117 | subs | 𐤉 He/it + 𐤅 And + 𐤍 We + 𐤉𐤌 ROOT | he/it and we day
+46:12:13 | 12 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:12:13 | 13 | 𐤏𐤁𐤃𐤉𐤌 | H5650 | subs | 𐤏𐤁𐤃𐤉 ROOT + 𐤌 Plural | servant - plural
+46:12:13 | 14 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:12:13 | 15 | 𐤁𐤍𐤉 | H1121 | subs | 𐤁𐤍𐤉 ROOT | Son
+46:12:13 | 16 | 𐤇𐤅𐤓𐤉𐤍 | H2740 | subs | 𐤇𐤅𐤓𐤉𐤍 ROOT | a burning of anger
+46:12:13 | 17 | 𐤅𐤊𐤋𐤍𐤅 | H3605 | subs | 𐤅𐤊𐤋 ROOT + 𐤍𐤅 Our | every - our
+46:12:13 | 18 | 𐤋𐤓𐤅𐤇 | H7307 | subs | 𐤋 To + 𐤓𐤅𐤇 ROOT | to spirit / wind
+46:12:13 | 19 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:13 | 20 | 𐤄𐤔𐤒𐤉𐤍𐤅 | H8242 | subs | 𐤄 The + 𐤔𐤒𐤉 ROOT + 𐤍𐤅 Our | the properly - our
+46:12:14 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:14 | 2 | 𐤂𐤌 | H1571 | subs | 𐤂𐤌 ROOT | indeed / moreover
+46:12:14 | 3 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:14 | 4 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:12:14 | 5 | 𐤀𐤁𐤓 | H953 | subs | 𐤀 I + 𐤁𐤓 ROOT | i a pit hole (especially one used as a cistern or a prison)
+46:12:14 | 6 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:14 | 7 | 𐤄𐤅𐤀 | H1931 | subs | 𐤄𐤅𐤀 ROOT | which/who/that is
+46:12:14 | 8 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:14 | 9 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:12:14 | 10 | 𐤓𐤁𐤉𐤌 | H7227 | subs | 𐤓𐤁𐤉 ROOT + 𐤌 Plural | Many - plural
+46:12:15 | 1 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:12:15 | 2 | 𐤕𐤀𐤌𐤓 | H559 | verb | 𐤕 She/it + 𐤀𐤌𐤓 ROOT | she/it said
+46:12:15 | 3 | 𐤄𐤓𐤂𐤋 | H7272 | subs | 𐤄 The + 𐤓𐤂𐤋 ROOT | the feet / foot
+46:12:15 | 4 | 𐤀𐤉𐤍𐤍𐤉 | H589 | subs | 𐤀𐤉𐤍 ROOT + 𐤍 Our + 𐤉 Of | I - our of
+46:12:15 | 5 | 𐤉𐤃 | H3027 | subs | 𐤉𐤃 ROOT | hand
+46:12:15 | 6 | 𐤏𐤋 | H5921 | subs | 𐤏𐤋 ROOT | over
+46:12:15 | 7 | 𐤊𐤍 | H3651 | subs | 𐤊𐤍 ROOT | for sure
+46:12:15 | 8 | 𐤀𐤉𐤍𐤍𐤉 | H589 | subs | 𐤀𐤉𐤍 ROOT + 𐤍 Our + 𐤉 Of | I - our of
+46:12:15 | 9 | 𐤌𐤍 | H4480 | subs | 𐤌𐤍 ROOT | from
+46:12:15 | 10 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:15 | 11 | 𐤄𐤁𐤏𐤁𐤅𐤓 | H5674 | verb | 𐤄 The + 𐤁 In + 𐤏𐤁𐤅𐤓 ROOT | the in pass over/through
+46:12:15 | 12 | 𐤆𐤀𐤕 | H2063 | subs | 𐤆𐤀𐤕 ROOT | this
+46:12:15 | 13 | 𐤀𐤉𐤍𐤍𐤄 | H589 | subs | 𐤀𐤉𐤍 ROOT + 𐤍 Our + 𐤄 Her | I - our her
+46:12:15 | 14 | 𐤌𐤍 | H4480 | subs | 𐤌𐤍 ROOT | from
+46:12:15 | 15 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:16 | 1 | 𐤅𐤀𐤌 | H518 | subs | 𐤅𐤀𐤌 ROOT | only [rhetorical]
+46:12:16 | 2 | 𐤕𐤀𐤌𐤓 | H559 | verb | 𐤕 She/it + 𐤀𐤌𐤓 ROOT | she/it said
+46:12:16 | 3 | 𐤄𐤀𐤆𐤍 | H241 | subs | 𐤄 The + 𐤀𐤆𐤍 ROOT | the ear
+46:12:16 | 4 | 𐤀𐤉𐤍𐤍𐤉 | H589 | subs | 𐤀𐤉𐤍 ROOT + 𐤍 Our + 𐤉 Of | I - our of
+46:12:16 | 5 | 𐤏𐤉𐤍 | H5869 | subs | 𐤏𐤉𐤍 ROOT | eye
+46:12:16 | 6 | 𐤏𐤋 | H5921 | subs | 𐤏𐤋 ROOT | over
+46:12:16 | 7 | 𐤊𐤍 | H3651 | subs | 𐤊𐤍 ROOT | for sure
+46:12:16 | 8 | 𐤀𐤉𐤍𐤍𐤉 | H589 | subs | 𐤀𐤉𐤍 ROOT + 𐤍 Our + 𐤉 Of | I - our of
+46:12:16 | 9 | 𐤌𐤍 | H4480 | subs | 𐤌𐤍 ROOT | from
+46:12:16 | 10 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:16 | 11 | 𐤄𐤁𐤏𐤁𐤅𐤓 | H5674 | verb | 𐤄 The + 𐤁 In + 𐤏𐤁𐤅𐤓 ROOT | the in pass over/through
+46:12:16 | 12 | 𐤆𐤀𐤕 | H2063 | subs | 𐤆𐤀𐤕 ROOT | this
+46:12:16 | 13 | 𐤀𐤉𐤍𐤍𐤄 | H589 | subs | 𐤀𐤉𐤍 ROOT + 𐤍 Our + 𐤄 Her | I - our her
+46:12:16 | 14 | 𐤌𐤍 | H4480 | subs | 𐤌𐤍 ROOT | from
+46:12:16 | 15 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:17 | 1 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:12:17 | 2 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:17 | 3 | 𐤊𐤋𐤅 | H3605 | subs | 𐤊𐤋𐤅 ROOT | every
+46:12:17 | 4 | 𐤉𐤄𐤉𐤄 | H3068 | subs | 𐤉𐤄𐤉𐤄 ROOT | Alahay of Yashar-Al
+46:12:17 | 5 | 𐤏𐤉𐤍 | H5869 | subs | 𐤏𐤉𐤍 ROOT | eye
+46:12:17 | 6 | 𐤀𐤉𐤄 | H176 | subs | 𐤀𐤉 ROOT + 𐤄 Her | or - her
+46:12:17 | 7 | 𐤄𐤔𐤌𐤏 | H8085 | verb | 𐤄 The + 𐤔𐤌𐤏 ROOT | the hearken / hear
+46:12:17 | 8 | 𐤅𐤀𐤌 | H518 | subs | 𐤅𐤀𐤌 ROOT | only [rhetorical]
+46:12:17 | 9 | 𐤊𐤋𐤅 | H3605 | subs | 𐤊𐤋𐤅 ROOT | every
+46:12:17 | 10 | 𐤉𐤄𐤉𐤄 | H3068 | subs | 𐤉𐤄𐤉𐤄 ROOT | Alahay of Yashar-Al
+46:12:17 | 11 | 𐤔𐤌𐤏 | H8085 | verb | 𐤔𐤌𐤏 ROOT | hearken / hear
+46:12:17 | 12 | 𐤀𐤉𐤄 | H176 | subs | 𐤀𐤉 ROOT + 𐤄 Her | or - her
+46:12:17 | 13 | 𐤄𐤓𐤉𐤇 | H7307 | subs | 𐤄 The + 𐤓𐤉𐤇 ROOT | the spirit / wind
+46:12:18 | 1 | 𐤅𐤏𐤕𐤄 | H6258 | subs | 𐤅𐤏𐤕𐤄 ROOT | now / present moment
+46:12:18 | 2 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:12:18 | 3 | 𐤔𐤕 | H7896 | verb | 𐤔𐤕 ROOT | put / appoint / make
+46:12:18 | 4 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:12:18 | 5 | 𐤄𐤀𐤁𐤓𐤉𐤌 | H7311 | verb | 𐤄 The + 𐤀 I + 𐤁 In + 𐤓𐤉𐤌 ROOT | the i in will lift up
+46:12:18 | 6 | 𐤊𐤋 | H3605 | subs | 𐤊𐤋 ROOT | every
+46:12:18 | 7 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:18 | 8 | 𐤅𐤀𐤇𐤃 | H259 | subs | 𐤅𐤀𐤇𐤃 ROOT | one
+46:12:18 | 9 | 𐤌𐤄𐤌 | H4100 | subs | 𐤌𐤄 ROOT + 𐤌 Plural | properly - plural
+46:12:18 | 10 | 𐤁𐤂𐤅𐤐 | H1610 | subs | 𐤁 In + 𐤂𐤅𐤐 ROOT | in the back
+46:12:18 | 11 | 𐤊𐤐𐤉 | H3709 | subs | 𐤊𐤐𐤉 ROOT | the hollow hand or palm (so of the paw of an animal
+46:12:18 | 12 | 𐤓𐤑𐤅𐤍𐤅 | H7323 | verb | 𐤓𐤑𐤅 ROOT + 𐤍𐤅 Our | to run (for whatever reason - our
+46:12:19 | 1 | 𐤅𐤀𐤋𐤅 | H413 | subs | 𐤅𐤀𐤋𐤅 ROOT | toward
+46:12:19 | 2 | 𐤄𐤉𐤅 | H1945 | subs | 𐤄𐤉𐤅 ROOT | Alas/Woe!
+46:12:19 | 3 | 𐤊𐤋𐤌 | H3605 | subs | 𐤊𐤋 ROOT + 𐤌 Plural | every - plural
+46:12:19 | 4 | 𐤀𐤁𐤓 | H953 | subs | 𐤀 I + 𐤁𐤓 ROOT | i a pit hole (especially one used as a cistern or a prison)
+46:12:19 | 5 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:19 | 6 | 𐤀𐤉𐤄 | H176 | subs | 𐤀𐤉 ROOT + 𐤄 Her | or - her
+46:12:19 | 7 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:20 | 1 | 𐤄𐤍𐤄 | H2009 | subs | 𐤄𐤍𐤄 ROOT | Behold
+46:12:20 | 2 | 𐤓𐤁𐤉𐤌 | H7227 | subs | 𐤓𐤁𐤉 ROOT + 𐤌 Plural | Many - plural
+46:12:20 | 3 | 𐤄𐤌 | H1992 | subs | 𐤄𐤌 ROOT | they / them
+46:12:20 | 4 | 𐤄𐤀𐤁𐤓𐤉𐤌 | H7311 | verb | 𐤄 The + 𐤀 I + 𐤁 In + 𐤓𐤉𐤌 ROOT | the i in will lift up
+46:12:20 | 5 | 𐤅𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤅 And + 𐤄 The + 𐤂𐤅𐤐 ROOT | and the the back
+46:12:20 | 6 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:21 | 1 | 𐤄𐤏𐤉𐤍 | H5869 | subs | 𐤄 The + 𐤏𐤉𐤍 ROOT | the eye
+46:12:21 | 2 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:12:21 | 3 | 𐤕𐤅𐤊𐤋 | H3605 | subs | 𐤕 She/it + 𐤅𐤊𐤋 ROOT | she/it every
+46:12:21 | 4 | 𐤃𐤁𐤓 | H1697 | subs | 𐤃𐤁𐤓 ROOT | word / matter
+46:12:21 | 5 | 𐤀𐤋 | H413 | subs | 𐤀𐤋 ROOT | toward
+46:12:21 | 6 | 𐤄𐤉𐤃 | H3027 | subs | 𐤄 The + 𐤉𐤃 ROOT | the hand
+46:12:21 | 7 | 𐤋𐤀𐤌𐤓 | H559 | verb | 𐤋 To + 𐤀𐤌𐤓 ROOT | to said
+46:12:21 | 8 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:12:21 | 9 | 𐤀𐤑𐤈𐤓𐤊 | H9001 | subs | 𐤀𐤑𐤈𐤓𐤊 WORD | 𐤀𐤑𐤈𐤓𐤊
+46:12:21 | 10 | 𐤋𐤊 | H3212 | verb | 𐤋𐤊 ROOT | Go / Move
+46:12:21 | 11 | 𐤅𐤂𐤌 | H1571 | subs | 𐤅𐤂𐤌 ROOT | indeed / moreover
+46:12:21 | 12 | 𐤄𐤓𐤀𐤔 | H7218 | subs | 𐤄 The + 𐤓𐤀𐤔 ROOT | the head
+46:12:21 | 13 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:12:21 | 14 | 𐤉𐤅𐤊𐤋 | H3605 | subs | 𐤉𐤅𐤊𐤋 ROOT | every
+46:12:21 | 15 | 𐤃𐤁𐤓 | H1697 | subs | 𐤃𐤁𐤓 ROOT | word / matter
+46:12:21 | 16 | 𐤀𐤋 | H413 | subs | 𐤀𐤋 ROOT | toward
+46:12:21 | 17 | 𐤄𐤓𐤂𐤋𐤉𐤌 | H7272 | subs | 𐤄 The + 𐤓𐤂𐤋𐤉 ROOT + 𐤌 Plural | the feet / foot - plural
+46:12:21 | 18 | 𐤋𐤀𐤌𐤓 | H559 | verb | 𐤋 To + 𐤀𐤌𐤓 ROOT | to said
+46:12:21 | 19 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:12:21 | 20 | 𐤀𐤑𐤈𐤓𐤊 | H9001 | subs | 𐤀𐤑𐤈𐤓𐤊 WORD | 𐤀𐤑𐤈𐤓𐤊
+46:12:21 | 21 | 𐤋𐤊𐤍 | H3212 | verb | 𐤋𐤊 ROOT + 𐤍 Our | Go / Move - our
+46:12:22 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:22 | 2 | 𐤋𐤄𐤐𐤊 | H2015 | verb | 𐤋 To + 𐤄𐤐𐤊 ROOT | to transform / overthrow
+46:12:22 | 3 | 𐤀𐤁𐤓𐤉 | H953 | subs | 𐤀 I + 𐤁𐤓𐤉 ROOT | i a pit hole (especially one used as a cistern or a prison)
+46:12:22 | 4 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:22 | 5 | 𐤄𐤍𐤓𐤀𐤉𐤌 | H3372 | verb | 𐤄 The + 𐤍 We + 𐤓𐤀𐤉 ROOT + 𐤌 Plural | the we Fear / Be Afraid - plural
+46:12:22 | 6 | 𐤓𐤐𐤉𐤌 | H7322 | subs | 𐤓𐤐𐤉 ROOT + 𐤌 Plural | properly - plural
+46:12:22 | 7 | 𐤄𐤌 | H1992 | subs | 𐤄𐤌 ROOT | they / them
+46:12:22 | 8 | 𐤋𐤍𐤅 | H3196 | subs | 𐤋 To + 𐤍𐤅 ROOT | to wine (as fermented)
+46:12:22 | 9 | 𐤋𐤑𐤓𐤊 | H6862 | subs | 𐤋 To + 𐤑𐤓 ROOT + 𐤊 Your | to oppressor / distressor - your
+46:12:22 | 10 | 𐤁𐤉𐤅𐤕𐤓 | H3498 | verb | 𐤁 In + 𐤉𐤅𐤕𐤓 ROOT | in remaining
+46:12:23 | 1 | 𐤅𐤄𐤍𐤓𐤀𐤉𐤌 | H3372 | verb | 𐤅 And + 𐤄 The + 𐤍 We + 𐤓𐤀𐤉 ROOT + 𐤌 Plural | and the we Fear / Be Afraid - plural
+46:12:23 | 2 | 𐤋𐤍𐤅 | H3196 | subs | 𐤋 To + 𐤍𐤅 ROOT | to wine (as fermented)
+46:12:23 | 3 | 𐤍𐤒𐤋𐤉𐤌 | H6963 | subs | 𐤍 We + 𐤒𐤋𐤉 ROOT + 𐤌 Plural | we sound / voice - plural
+46:12:23 | 4 | 𐤁𐤂𐤅𐤐 | H1610 | subs | 𐤁 In + 𐤂𐤅𐤐 ROOT | in the back
+46:12:23 | 5 | 𐤀𐤕𐤌 | H853 | subs | 𐤀𐤕 ROOT + 𐤌 Plural | entirety - plural
+46:12:23 | 6 | 𐤍𐤋𐤁𐤉𐤔 | H3426 | subs | 𐤍 We + 𐤋 To + 𐤁 In + 𐤉𐤔 ROOT | we to in Exist
+46:12:23 | 7 | 𐤁𐤉𐤕𐤓 | H3498 | verb | 𐤁 In + 𐤉𐤕𐤓 ROOT | in remaining
+46:12:23 | 8 | 𐤊𐤁𐤅𐤃 | H3027 | subs | 𐤊 As + 𐤁 In + 𐤅𐤃 ROOT | as in hand
+46:12:23 | 9 | 𐤅𐤀𐤔𐤓 | H834 | subs | 𐤅𐤀𐤔𐤓 ROOT | who/that
+46:12:23 | 10 | 𐤋𐤁𐤔𐤕 | H954 | subs | 𐤋 To + 𐤁𐤔 ROOT + 𐤕 Feminine | to ashamed / disappointed - feminine
+46:12:23 | 11 | 𐤋𐤍𐤅 | H3196 | subs | 𐤋 To + 𐤍𐤅 ROOT | to wine (as fermented)
+46:12:23 | 12 | 𐤄𐤌𐤄 | H4100 | subs | 𐤄 The + 𐤌𐤄 ROOT | the properly
+46:12:23 | 13 | 𐤊𐤀𐤋𐤅 | H413 | subs | 𐤊 As + 𐤀𐤋𐤅 ROOT | as toward
+46:12:23 | 14 | 𐤄𐤄𐤂𐤅𐤍𐤉𐤌 | H1471 | subs | 𐤄 The + 𐤄 The + 𐤂𐤅 ROOT + 𐤍 Our + 𐤉𐤌 Plural | the the heathen / nation - our plural
+46:12:23 | 15 | 𐤌𐤊𐤋𐤌 | H3605 | subs | 𐤌 From + 𐤊𐤋 ROOT + 𐤌 Plural | from every - plural
+46:12:24 | 1 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:24 | 2 | 𐤄𐤄𐤂𐤅𐤍𐤉𐤌 | H1471 | subs | 𐤄 The + 𐤄 The + 𐤂𐤅 ROOT + 𐤍 Our + 𐤉𐤌 Plural | the the heathen / nation - our plural
+46:12:24 | 3 | 𐤋𐤍𐤅 | H3196 | subs | 𐤋 To + 𐤍𐤅 ROOT | to wine (as fermented)
+46:12:24 | 4 | 𐤀𐤉𐤍𐤌 | H589 | subs | 𐤀𐤉𐤍 ROOT + 𐤌 Plural | I - plural
+46:12:24 | 5 | 𐤑𐤓𐤉𐤊𐤉𐤌 | H6862 | subs | 𐤑𐤓𐤉 ROOT + 𐤊 Your + 𐤉𐤌 Plural | oppressor / distressor - your plural
+46:12:24 | 6 | 𐤋𐤆𐤀𐤕 | H2063 | subs | 𐤋 To + 𐤆𐤀𐤕 ROOT | to this
+46:12:24 | 7 | 𐤀𐤁𐤋 | H1077 | subs | 𐤀 I + 𐤁𐤋 ROOT | i properly
+46:12:24 | 8 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:12:24 | 9 | 𐤌𐤆𐤂 | H4197 | subs | 𐤌𐤆𐤂 ROOT | tempered wine
+46:12:24 | 10 | 𐤊𐤊𐤄 | H3541 | subs | 𐤊 As + 𐤊𐤄 ROOT | as Thus
+46:12:24 | 11 | 𐤀𐤕 | H853 | subs | 𐤀𐤕 ROOT | entirety
+46:12:24 | 12 | 𐤄𐤂𐤅𐤐 | H1610 | subs | 𐤄 The + 𐤂𐤅𐤐 ROOT | the the back
+46:12:24 | 13 | 𐤔𐤍𐤕𐤍 | H5414 | verb | 𐤔 Who + 𐤍𐤕𐤍 ROOT | who give
+46:12:24 | 14 | 𐤊𐤁𐤅𐤃 | H3027 | subs | 𐤊 As + 𐤁 In + 𐤅𐤃 ROOT | as in hand
+46:12:24 | 15 | 𐤉𐤅𐤕𐤓 | H3498 | verb | 𐤉𐤅𐤕𐤓 ROOT | remaining
+46:12:24 | 16 | 𐤋𐤂𐤓𐤅𐤏 | H1639 | verb | 𐤋 To + 𐤂𐤓𐤅𐤏 ROOT | to to scrape off
+46:12:25 | 1 | 𐤋𐤌𐤏𐤍 | H5869 | subs | 𐤋 To + 𐤌 From + 𐤏𐤍 ROOT | to from eye
+46:12:25 | 2 | 𐤋𐤀 | H3808 | subs | 𐤋𐤀 ROOT | NOT
+46:12:25 | 3 | 𐤕𐤄𐤉𐤄 | H3068 | subs | 𐤕 She/it + 𐤄𐤉𐤄 ROOT | she/it Alahay of Yashar-Al
+46:12:25 | 4 | 𐤌𐤇𐤋𐤒𐤕 | H2506 | subs | 𐤌 From + 𐤇𐤋𐤒 ROOT + 𐤕 Feminine | from properly - feminine
+46:12:25 | 5 | 𐤁𐤂𐤅𐤐 | H1610 | subs | 𐤁 In + 𐤂𐤅𐤐 ROOT | in the back
+46:12:25 | 6 | 𐤊𐤉 | H3588 | subs | 𐤊𐤉 ROOT | surely
+46:12:25 | 7 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:12:25 | 8 | 𐤉𐤃𐤀𐤂𐤅 | H1672 | subs | 𐤉𐤃𐤀𐤂𐤅 ROOT | be anxious
+46:12:25 | 9 | 𐤊𐤋 | H3605 | subs | 𐤊𐤋 ROOT | every
+46:12:25 | 10 | 𐤄𐤀𐤁𐤓𐤉𐤌 | H7311 | verb | 𐤄 The + 𐤀 I + 𐤁 In + 𐤓𐤉𐤌 ROOT | the i in will lift up
+46:12:25 | 11 | 𐤉𐤇𐤃 | H3162 | subs | 𐤉𐤇𐤃 ROOT | Together
+46:12:25 | 12 | 𐤆𐤄 | H2088 | subs | 𐤆𐤄 ROOT | this / that / these
+46:12:25 | 13 | 𐤋𐤆𐤄 | H2088 | subs | 𐤋 To + 𐤆𐤄 ROOT | to this / that / these
+46:12:26 | 1 | 𐤅𐤀𐤌 | H518 | subs | 𐤅𐤀𐤌 ROOT | only [rhetorical]
+46:12:26 | 2 | 𐤉𐤊𐤀𐤁 | H1 | subs | 𐤉 He/it + 𐤊 As + 𐤀𐤁 ROOT | he/it as father
+46:12:26 | 3 | 𐤀𐤁𐤓 | H953 | subs | 𐤀 I + 𐤁𐤓 ROOT | i a pit hole (especially one used as a cistern or a prison)
+46:12:26 | 4 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:26 | 5 | 𐤉𐤊𐤀𐤁𐤅 | H1 | subs | 𐤉 He/it + 𐤊 As + 𐤀𐤁𐤅 ROOT | he/it as father
+46:12:26 | 6 | 𐤀𐤕𐤅 | H853 | subs | 𐤀𐤕𐤅 ROOT | entirety
+46:12:26 | 7 | 𐤊𐤋 | H3605 | subs | 𐤊𐤋 ROOT | every
+46:12:26 | 8 | 𐤄𐤀𐤁𐤓𐤉𐤌 | H7311 | verb | 𐤄 The + 𐤀 I + 𐤁 In + 𐤓𐤉𐤌 ROOT | the i in will lift up
+46:12:26 | 9 | 𐤅𐤀𐤌 | H518 | subs | 𐤅𐤀𐤌 ROOT | only [rhetorical]
+46:12:26 | 10 | 𐤉𐤊𐤁𐤃 | H905 | subs | 𐤉 He/it + 𐤊 As + 𐤁𐤃 ROOT | he/it as alone
+46:12:26 | 11 | 𐤀𐤁𐤓 | H953 | subs | 𐤀 I + 𐤁𐤓 ROOT | i a pit hole (especially one used as a cistern or a prison)
+46:12:26 | 12 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:26 | 13 | 𐤉𐤔𐤌𐤇𐤅 | H2416 | subs | 𐤉 He/it + 𐤔 Who + 𐤌 From + 𐤇𐤅 ROOT | he/it who from life
+46:12:26 | 14 | 𐤀𐤕𐤅 | H853 | subs | 𐤀𐤕𐤅 ROOT | entirety
+46:12:26 | 15 | 𐤊𐤋 | H3605 | subs | 𐤊𐤋 ROOT | every
+46:12:26 | 16 | 𐤄𐤀𐤁𐤓𐤉𐤌 | H7311 | verb | 𐤄 The + 𐤀 I + 𐤁 In + 𐤓𐤉𐤌 ROOT | the i in will lift up
+46:12:27 | 1 | 𐤀𐤊𐤍 | H3651 | subs | 𐤀 I + 𐤊𐤍 ROOT | i for sure
+46:12:27 | 2 | 𐤂𐤅𐤐 | H1610 | subs | 𐤂𐤅𐤐 ROOT | the back
+46:12:27 | 3 | 𐤄𐤌𐤔𐤉𐤇 | H2416 | subs | 𐤄 The + 𐤌 From + 𐤔 Who + 𐤉𐤇 ROOT | the from who life
+46:12:27 | 4 | 𐤀𐤕𐤌 | H853 | subs | 𐤀𐤕 ROOT + 𐤌 Plural | entirety - plural
+46:12:27 | 5 | 𐤅𐤀𐤁𐤓𐤉𐤅 | H953 | subs | 𐤅 And + 𐤀 I + 𐤁𐤓𐤉𐤅 ROOT | and i a pit hole (especially one used as a cistern or a prison)
+46:12:27 | 6 | 𐤊𐤋 | H3605 | subs | 𐤊𐤋 ROOT | every
+46:12:27 | 7 | 𐤀𐤇𐤃 | H259 | subs | 𐤀𐤇𐤃 ROOT | one
+46:12:27 | 8 | 𐤋𐤐𐤉 | H3308 | subs | 𐤋 To + 𐤐𐤉 ROOT | to beauty
+46:12:27 | 9 | 𐤇𐤋𐤒𐤅 | H2506 | subs | 𐤇𐤋𐤒𐤅 ROOT | properly
+46:12:28 | 1 | 𐤅𐤌𐤄𐤌 | H3117 | subs | 𐤅𐤌 ROOT + 𐤄𐤌 Their | day - their
+46:12:28 | 2 | 𐤔𐤌 | H8034 | subs | 𐤔𐤌 ROOT | name
+46:12:28 | 3 | 𐤄𐤀𐤋𐤄𐤉𐤌 | H413 | subs | 𐤄 The + 𐤀𐤋 ROOT + 𐤄 Her + 𐤉𐤌 Plural | the toward - her plural
+46:12:28 | 4 | 𐤁𐤒𐤄𐤋 | H6951 | subs | 𐤁 In + 𐤒𐤄𐤋 ROOT | in Assembly
+46:12:28 | 5 | 𐤓𐤀𐤔𐤅𐤍𐤄 | H7218 | subs | 𐤓𐤀𐤔𐤅 ROOT + 𐤍 Our + 𐤄 Her | head - our her
+46:12:28 | 6 | 𐤋𐤔𐤋𐤉𐤇𐤉𐤌 | H7971 | verb | 𐤋 To + 𐤔𐤋𐤉𐤇𐤉 ROOT + 𐤌 Plural | to send - plural
+46:12:28 | 7 | 𐤔𐤍𐤉𐤕 | H8145 | subs | 𐤔𐤍𐤉 ROOT + 𐤕 Feminine | second - feminine
+46:12:28 | 8 | 𐤋𐤍𐤁𐤉𐤀𐤉𐤌 | H935 | verb | 𐤋 To + 𐤍 We + 𐤁𐤉𐤀𐤉 ROOT + 𐤌 Plural | to we bring / come - plural
+46:12:28 | 9 | 𐤅𐤔𐤋𐤉𐤔𐤉𐤕 | H7969 | subs | 𐤅𐤔𐤋𐤉𐤔𐤉 ROOT + 𐤕 Feminine | three - feminine
+46:12:28 | 10 | 𐤋𐤌𐤋𐤌𐤃𐤉𐤌 | H3925 | subs | 𐤋 To + 𐤌 From + 𐤋𐤌𐤃𐤉 ROOT + 𐤌 Plural | to from teach / instruct - plural
+46:12:28 | 11 | 𐤅𐤉𐤕𐤍 | H2053 | subs | 𐤅𐤉 ROOT + 𐤕 Feminine + 𐤍 Our | a hook (the name of the sixth Hebrew letter) - feminine our
+46:12:28 | 12 | 𐤂𐤁𐤅𐤓𐤅𐤕 | H1368 | subs | 𐤂𐤁𐤅𐤓𐤅 ROOT + 𐤕 Feminine | powerful - feminine
+46:12:28 | 13 | 𐤀𐤐 | H639 | subs | 𐤀𐤐 ROOT | nostril / picture: bull snorting
+46:12:28 | 14 | 𐤌𐤕𐤍𐤅𐤕 | H4191 | verb | 𐤌𐤕 ROOT + 𐤍𐤅 Our + 𐤕 Feminine | death - our feminine
+46:12:28 | 15 | 𐤄𐤓𐤐𐤀𐤅𐤕 | H7495 | subs | 𐤄 The + 𐤓𐤐𐤀𐤅 ROOT + 𐤕 Feminine | the properly - feminine
+46:12:28 | 16 | 𐤅𐤏𐤆𐤓𐤉𐤌 | H5826 | verb | 𐤅𐤏𐤆𐤓𐤉 ROOT + 𐤌 Plural | helper - plural
+46:12:28 | 17 | 𐤅𐤌𐤍𐤄𐤉𐤂𐤉𐤌 | H5090 | verb | 𐤅 And + 𐤌 From + 𐤍𐤄𐤉𐤂𐤉 ROOT + 𐤌 Plural | and from to drive forth (a person - plural
+46:12:28 | 18 | 𐤅𐤌𐤉𐤍𐤉 | H3117 | subs | 𐤅𐤌𐤉 ROOT + 𐤍 Our + 𐤉 Of | day - our of
+46:12:28 | 19 | 𐤋𐤔𐤍𐤅𐤕 | H8145 | subs | 𐤋 To + 𐤔𐤍𐤅 ROOT + 𐤕 Feminine | to second - feminine
+46:12:29 | 1 | 𐤄𐤊𐤋𐤌 | H3605 | subs | 𐤄 The + 𐤊𐤋 ROOT + 𐤌 Plural | the every - plural
+46:12:29 | 2 | 𐤔𐤋𐤉𐤇𐤉𐤌 | H7971 | verb | 𐤔𐤋𐤉𐤇𐤉 ROOT + 𐤌 Plural | send - plural
+46:12:29 | 3 | 𐤀𐤌 | H518 | subs | 𐤀𐤌 ROOT | only [rhetorical]
+46:12:29 | 4 | 𐤊𐤋𐤌 | H3605 | subs | 𐤊𐤋 ROOT + 𐤌 Plural | every - plural
+46:12:29 | 5 | 𐤍𐤁𐤉𐤀𐤉𐤌 | H935 | verb | 𐤍 We + 𐤁𐤉𐤀𐤉 ROOT + 𐤌 Plural | we bring / come - plural
+46:12:29 | 6 | 𐤀𐤅 | H176 | subs | 𐤀𐤅 ROOT | or
+46:12:29 | 7 | 𐤊𐤋𐤌 | H3605 | subs | 𐤊𐤋 ROOT + 𐤌 Plural | every - plural
+46:12:29 | 8 | 𐤌𐤋𐤌𐤃𐤉𐤌 | H3027 | subs | 𐤌 From + 𐤋 To + 𐤌 From + 𐤃𐤉 ROOT + 𐤌 Plural | from to from hand - plural
+46:12:29 | 9 | 𐤄𐤊𐤋𐤌 | H3605 | subs | 𐤄 The + 𐤊𐤋 ROOT + 𐤌 Plural | the every - plural
+46:12:29 | 10 | 𐤏𐤔𐤉 | H6215 | subs | 𐤏𐤔𐤉 ROOT | Esau
+46:12:29 | 11 | 𐤂𐤁𐤅𐤓𐤅𐤕 | H1368 | subs | 𐤂𐤁𐤅𐤓𐤅 ROOT + 𐤕 Feminine | powerful - feminine
+46:12:30 | 1 | 𐤄𐤋𐤊𐤋𐤌 | H3605 | subs | 𐤄 The + 𐤋 To + 𐤊𐤋 ROOT + 𐤌 Plural | the to every - plural
+46:12:30 | 2 | 𐤌𐤕𐤍𐤅𐤕 | H4191 | verb | 𐤌𐤕 ROOT + 𐤍𐤅 Our + 𐤕 Feminine | death - our feminine
+46:12:30 | 3 | 𐤓𐤐𐤀𐤅𐤕 | H7495 | subs | 𐤓𐤐𐤀𐤅 ROOT + 𐤕 Feminine | properly - feminine
+46:12:30 | 4 | 𐤄𐤊𐤋𐤌 | H3605 | subs | 𐤄 The + 𐤊𐤋 ROOT + 𐤌 Plural | the every - plural
+46:12:30 | 5 | 𐤌𐤃𐤁𐤓𐤉𐤌 | H1697 | subs | 𐤌 From + 𐤃𐤁𐤓𐤉 ROOT + 𐤌 Plural | from word / matter - plural
+46:12:30 | 6 | 𐤁𐤋𐤔𐤍𐤅𐤕 | H8145 | subs | 𐤁 In + 𐤋 To + 𐤔𐤍𐤅 ROOT + 𐤕 Feminine | in to second - feminine
+46:12:30 | 7 | 𐤄𐤊𐤋𐤌 | H3605 | subs | 𐤄 The + 𐤊𐤋 ROOT + 𐤌 Plural | the every - plural
+46:12:30 | 8 | 𐤌𐤐𐤓𐤔𐤉 | H6566 | verb | 𐤌 From + 𐤐𐤓𐤔𐤉 ROOT | from to break apart
+46:12:30 | 9 | 𐤋𐤔𐤍𐤅𐤕 | H8145 | subs | 𐤋 To + 𐤔𐤍𐤅 ROOT + 𐤕 Feminine | to second - feminine
+46:12:31 | 1 | 𐤅𐤀𐤕𐤌 | H853 | subs | 𐤅𐤀𐤕 ROOT + 𐤌 Plural | entirety - plural
+46:12:31 | 2 | 𐤄𐤕𐤀𐤅𐤅 | H176 | subs | 𐤄 The + 𐤕 She/it + 𐤀𐤅𐤅 ROOT | the she/it or
+46:12:31 | 3 | 𐤄𐤌𐤕𐤍𐤅𐤕 | H4191 | verb | 𐤄 The + 𐤌𐤕 ROOT + 𐤍𐤅 Our + 𐤕 Feminine | the death - our feminine
+46:12:31 | 4 | 𐤄𐤌𐤅𐤏𐤉𐤋𐤅𐤕 | H5921 | subs | 𐤄 The + 𐤌 From + 𐤅𐤏𐤉𐤋𐤅 ROOT + 𐤕 Feminine | the from over - feminine
+46:12:31 | 5 | 𐤁𐤉𐤅𐤕𐤓 | H3498 | verb | 𐤁 In + 𐤉𐤅𐤕𐤓 ROOT | in remaining
+46:12:31 | 6 | 𐤅𐤁𐤊𐤋 | H3605 | subs | 𐤅 And + 𐤁 In + 𐤊𐤋 ROOT | and in every
+46:12:31 | 7 | 𐤆𐤀𐤕 | H2063 | subs | 𐤆𐤀𐤕 ROOT | this
+46:12:31 | 8 | 𐤀𐤓𐤀𐤄 | H7200 | verb | 𐤀 I + 𐤓𐤀𐤄 ROOT | i saw
+46:12:31 | 9 | 𐤀𐤕𐤊𐤌 | H853 | subs | 𐤀𐤕 ROOT + 𐤊𐤌 Your (pl) | entirety - your (pl)
+46:12:31 | 10 | 𐤃𐤓𐤊 | H1870 | subs | 𐤃𐤓𐤊 ROOT | a road (as trodden)
+46:12:31 | 11 | 𐤍𐤏𐤋𐤄 | H5921 | subs | 𐤍 We + 𐤏𐤋 ROOT + 𐤄 Her | we over - her
+46:12:31 | 12 | 𐤏𐤋 | H5921 | subs | 𐤏𐤋 ROOT | over
+46:12:31 | 13 | 𐤊𐤋𐤍𐤄 | H3605 | subs | 𐤊𐤋 ROOT + 𐤍 Our + 𐤄 Her | every - our her
