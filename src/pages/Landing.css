@@ -254,3 +254,17 @@
   padding: 6px 10px; text-decoration: underline; text-underline-offset: 4px;
   text-decoration-color: color-mix(in srgb, var(--gold) 45%, transparent); }
 .landing-paleo-about:hover { color: var(--gold2); text-decoration-color: currentColor; }
+
+/* ── Search — the readers' PassageSearch box, open at every width here (2026-12-23). It draws with the
+   reader's --pr-* tokens, given this page's colours. ── */
+.landing-search {
+  --pr-bg: var(--bg); --pr-bg-raise: var(--bg2); --pr-ink: var(--text); --pr-ink-soft: var(--text2); --pr-faint: var(--text3);
+  --pr-accent: var(--gold); --pr-accent-dim: var(--gold); --pr-rule: var(--border); --pr-mark: color-mix(in srgb, var(--gold) 24%, transparent);
+  position: relative; z-index: 5; width: 100%; max-width: 560px; min-height: 50px;
+}
+.landing-logo-area { width: 100%; }
+.landing .landing-search .ps-root { position: relative; width: 100%; }
+.landing .landing-search .ps-icon { display: none; }
+.landing .landing-search .ps-form { display: flex; position: relative; inset: auto; height: 50px; border-radius: 12px; }
+.landing .landing-search .ps-input { font-size: 16px; padding-left: 16px; }
+.landing .landing-search .ps-panel { left: 0; right: 0; top: calc(100% + 8px); width: auto; max-height: min(60vh, 560px); text-align: left; }

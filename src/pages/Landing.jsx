@@ -1,11 +1,16 @@
+import { lazy, Suspense } from 'react';
 import { Link } from 'react-router-dom';
 import { usePageTitle } from '../hooks/usePageTitle.js';
 import './Landing.css';
 
+// its own chunk (the search box brings the verse text / image tools with it); if it can't load, the page stands without it
+const LandingSearch = lazy(() => import('../components/LandingSearch.jsx').catch(() => ({ default: () => null })));
+
 /**
  * Landing — entry page. The hierarchy (fieldy, 2026-12-23):
  *
- *   1. Hero: logo + title + the pitch, then "What is the Paleo Hebrew Bible?"
+ *   1. Hero: logo + title + the pitch, then "What is the Paleo Hebrew Bible?",
+ *      then the search box (John 3:16, a chapter, or a word)
  *   2. The features, every one the same kind of card, in this order:
  *        Novel English Bible
  *        Lexicon
@@ -222,6 +227,9 @@ export default function Landing() {
         <Link to="/paleo-hebrew-bible" className="landing-paleo-about">
           What is the Paleo Hebrew Bible?
         </Link>
+        <div className="landing-search">
+          <Suspense fallback={null}><LandingSearch /></Suspense>
+        </div>
         <a href="#landing-explore" className="landing-more" onClick={toFeatures} aria-label="See it all below">
           <span aria-hidden="true">⌄</span><span aria-hidden="true">⌄</span><span aria-hidden="true">⌄</span>
         </a>

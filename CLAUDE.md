@@ -5029,3 +5029,5 @@ Story Models, Paleo Hebrew & Parallel Bible ("For deep study of the words" - mer
 reader and the parallel in Hebrew / Greek / Latin / Ge'ez / Syriac via ?lang=), Maps (he gave Maps no place; put last). "What is the Paleo
 Hebrew Bible?" stands under the pitch, above the cards. The gold / blue buttons are gone. prerender.js /landing + NAV_LINKS follow the
 same order. A card with its own `links` is a <div> whose name link stretches over it.
+Search box under that link (same day): components/LandingSearch.jsx = the readers' PassageSearch, lazy-loaded, open at every width; a verse /
+chapter opens /bible there, several references or a word list under the box. Its --pr-* colours are set in Landing.css .landing-search.
