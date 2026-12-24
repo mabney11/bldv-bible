@@ -351,16 +351,8 @@ if (CORPUS) {
   // hebrew-extra-lexicon.json: blank keys are his worklist (register-lexicon-placeholders.mjs); a value he typed there
   // glosses the root exactly as lexicon.json does (server.js gsIsGlossed / the bake read it too)
   let XLEX = {}; try { XLEX = JSON.parse(readFileSync(path.join(__dirname, 'lexicon', 'hebrew-extra-lexicon.json'), 'utf8')); } catch { XLEX = {}; }
-  const POS_LONG = { prep: 'preposition', conj: 'conjunction', art: 'article', nega: 'negative', inrg: 'interrogative' };
-  const homoOf = h => {
-    const root = h.comps.find(c => c.css === 'root') || h.comps.find(c => c.true_root) || h.comps.find(c => !/^(mod-|vbe|prs|nme|pfm|vbs|uvf)/.test(c.css || '')) || null;
-    const keys = [...new Set([root && root.true_root, root && root.paleo, h.comps.map(c => c.paleo).join('')].filter(Boolean))];
-    const sns = h.sn ? [...new Set([h.sn, h.sn.replace(/[a-z]$/, '')])] : [];
-    for (const k of keys) for (const sn of sns) { const g = tidy(HOMO[`${k}_${sn}`]); if (g && !/^[\u{10900}-\u{1091F}\s\/]*$/u.test(g)) return g; }
-    const pl = POS_LONG[(h.pos || '').replace(/^.*\b(prep|conj|art|nega|inrg)\b.*$/, '$1')];
-    if (pl) for (const k of keys) { const g = tidy(HOMO[`${k}_${pl}`]); if (g && !/^[\u{10900}-\u{1091F}\s\/]*$/u.test(g)) return g; }
-    return '';
-  };
+  // the lookup itself is modform-lib's (one copy): keyed by the word's HEAD, so a prefix never hides it (2026-12-24, "WaAm")
+  const homoOf = MF.makeHomographs(HOMO, ROOTS);
   const curatedOf = h => {
     const root = h.comps.find(c => c.css === 'root') || h.comps.find(c => c.true_root) || null;   // a particle's head is mod-intj / mod-prps
     const chip = root ? tidy(root.translation) : '';
@@ -424,7 +416,7 @@ if (CORPUS) {
     // his hebrew-extra entry, then the chip (only when it is a real gloss), else the root's paleo = his placeholder.
     const rk = head.true_root || head.paleo;
     const real = g => { const t = tidy(g); return t && !isPaleo(t) && !/^\[.*\]$/.test(t) ? t : ''; };
-    const src = homoOf(w) || (w.sn && real(HOMO[w.sn])) || real(LEX[rk]) || real(XLEX[rk]) || real(head.translation);
+    const src = homoOf(w, head) || (w.sn && real(HOMO[w.sn])) || real(LEX[rk]) || real(XLEX[rk]) || real(head.translation);
     if (!src) return rk || '';   // his placeholder
     return dropTranslit(src, w, head) || tidy(src);   // a gloss that was only the transliteration keeps it — never an empty slot (2026-12-11)
   };

@@ -12,7 +12,7 @@
 // FAILS on a machine row (status 'none', no rich_text) whose Hebrew words are not that verse's;
 // a SAVED verse of fieldy's is listed (never fatal, never written).
 import Database from 'better-sqlite3';
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, readFileSync } from 'node:fs';
 import VS from './eng-versification.cjs';
 import * as MF from './modform-lib.mjs';
 import { loadRules as loadNameRules, checkText } from './name-form-lib.mjs';
@@ -59,11 +59,25 @@ for (const r of tdb.prepare(`SELECT book_id c, chapter ch, verse v, status, coal
 // baseline groups them (MF.mechanicalPairs, compound names hyphenated as fix-name-forms writes them), in order, and no
 // English stands outside a pair. A saved verse is never judged here.
 const formFail = []; let formChecked = 0, formSkipped = 0;
+const homoFail = new Map(); let homoChecked = 0;
 const SIDX = pos[2] || 'surface-index.db';
 if (existsSync(SIDX)) {
   await MF.loadCharMap();
   const sdb = new Database(SIDX, { readonly: true });
   const wordsOf = MF.verseWordsLoader(sdb);
+  // ── HOMOGRAPHS: a word whose Strong's number has a homograph of his is glossed with IT, whatever is joined in front (fieldy
+  // 2026-12-24: "the 'am' -> 'mother' bug we resolved in the past has made its way back ... needs a permanent fix"). 𐤅𐤀𐤌 "and if" H518
+  // asked for "𐤅𐤀𐤌_H518" and fell to 𐤀𐤌 "mother". Every word of every verse, through the lookup the text writer uses.
+  const lexJson = f => JSON.parse(readFileSync(new URL(`./lexicon/${f}`, import.meta.url), 'utf8'));
+  const HOMO = lexJson('homographs.json'), SNROOT = lexJson('strongs-roots.json'), homoOf = MF.makeHomographs(HOMO, SNROOT);
+  const checkHomographs = (ws, at) => { for (const w of ws) {
+    if (w.isName || !w.sn) continue;
+    const want = MF.tidyGloss(HOMO[`${SNROOT[w.sn]}_${w.sn}`]); if (!want) continue;
+    homoChecked++;
+    const got = homoOf(w), head = MF.headOf(w);
+    const why = got !== want ? `gets "${got || 'no homograph'}"` : /^(prs|vbe|uvf|nme)-/.test(head.css || '') ? 'has its gloss on an ending' : '';
+    if (why) { const k = `${w.form} ${w.sn}`; if (!homoFail.has(k)) homoFail.set(k, `${at} — ${w.form} (${w.sn}): your homograph is "${want}", the word ${why}`); }
+  } };
   const NR = loadNameRules();
   const hy = t => { let x = t; if (NR.unhyphenRe) x = x.replace(NR.unhyphenRe, (m, pre, name) => pre + (NR.unhyphenTo.get(name) || name));
     if (NR.hyphenRe) x = x.replace(NR.hyphenRe, (m, pre, name) => pre + (NR.hyphenTo.get(name) || name)); return x; };
@@ -106,6 +120,7 @@ if (existsSync(SIDX)) {
       if (ws.length > Math.max(3 * eng.length, eng.length + 40)) { formSkipped++; continue; }
     }
     if (!ws.length) continue;
+    checkHomographs(ws, `${r.c}:${r.ch}:${r.v}`);
     formChecked++;
     if (!want) want = MF.pairHeads(finalText(MF.mechanicalPairs(ws, () => '', {}).map(g => `${g.form} ()`).join(' '), ref)).heads;
     const got = MF.pairHeads(r.text);
@@ -118,10 +133,12 @@ if (existsSync(SIDX)) {
     if (why) formFail.push(`${r.c}:${r.ch}:${r.v} — ${why}\n    want: ${want.join(' ')}\n    have: ${String(r.text).slice(0, 160)}`);
   }
 }
-writeFileSync(REPORT, [`verify-site-verses: ${checked} OT verses judged; ${fail.length} machine rows on the wrong verse; ${review.length} saved verses to look at; FORM: ${formChecked} untouched verses, ${formFail.length} not exactly their Hebrew words (${formSkipped} Hebrew-passage verses not judged)`, '', '== machine rows (FAIL) ==', ...fail, '', '== FORM: untouched verses not exactly their Hebrew words (FAIL) ==', ...formFail, '', '== your saved verses (not touched) ==', ...review, ''].join('\n'));
+writeFileSync(REPORT, [`verify-site-verses: ${checked} OT verses judged; ${fail.length} machine rows on the wrong verse; ${review.length} saved verses to look at; FORM: ${formChecked} untouched verses, ${formFail.length} not exactly their Hebrew words (${formSkipped} Hebrew-passage verses not judged)`, '', '== machine rows (FAIL) ==', ...fail, '', '== FORM: untouched verses not exactly their Hebrew words (FAIL) ==', ...formFail, '', '== HOMOGRAPHS: words that miss your homograph (FAIL) ==', ...homoFail.values(), '', '== your saved verses (not touched) ==', ...review, ''].join('\n'));
 console.log(`verify-site-verses: ${checked.toLocaleString()} OT verses judged — ${fail.length} machine rows carry another verse's Hebrew words, ${review.length} saved verses listed (${REPORT})`);
 for (const l of fail.slice(0, 10)) console.log('  ✗ ' + l.split('\n')[0]);
 for (const l of review.slice(0, 10)) console.log('  ! ' + l.split('\n')[0]);
 console.log(`  FORM: ${formChecked.toLocaleString()} untouched verses — ${formFail.length.toLocaleString()} not exactly their Hebrew words (${formSkipped.toLocaleString()} Hebrew-passage verses not judged)`);
 for (const l of formFail.slice(0, 10)) console.log('  ✗ ' + l.split('\n')[0]);
-process.exit(fail.length || formFail.length ? 1 : 0);
+console.log(`  HOMOGRAPHS: ${homoChecked.toLocaleString()} words whose number you gave a homograph — ${homoFail.size.toLocaleString()} word forms miss it`);
+for (const l of [...homoFail.values()].slice(0, 10)) console.log('  ✗ ' + l);
+process.exit(fail.length || formFail.length || homoFail.size ? 1 : 0);

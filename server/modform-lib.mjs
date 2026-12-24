@@ -18,6 +18,7 @@
 // Its FORM is the block transliterated as one word (final-letter rule), capital at every
 // morpheme boundary before the root, suffixes lowercase — the chip spelling
 // (NaAyashahayam, BaYawam, Lachamanaw).
+import ML from './modifier-labels.cjs';   // his wording for the modifications
 import path from 'node:path';
 import { existsSync, readFileSync } from 'node:fs';
 const NAME_ENG = new Set(), NAME_TR = new Set(), NAME_BY_TR = new Map();
@@ -1228,17 +1229,54 @@ const PARTICLE_CSS = /^mod-(conj|art|prep|nega|inrg|intj|advb|prde|prps)$/;
 export function chipLabel(c, labels = loadBaselineLabels()) {
   const raw = String(c.translation || '').trim();
   const k1 = `${c.css}|${raw}`;
+  // his own wording for this modification (Translation Studio > Modifiers, lexicon/modifier-labels.json, 2026-12-24) comes first,
+  // written the way its baked label is: a word for a particle or a table word ("of", "my"), else in square brackets
+  const his = ML.labels()[ML.keyOf(c)];
+  if (his) {
+    const t = his.replace(/[()]/g, ' ').replace(/\s+/g, ' ').trim();
+    const table = Object.prototype.hasOwnProperty.call(labels, k1) ? labels[k1] : labels[c.css];
+    if (PARTICLE_CSS.test(c.css || '') || (table !== undefined && !/\[/.test(table))) return t;
+    const inner = `[${t.toLowerCase().replace(/\bi\b/g, 'I')}]`;
+    return hasLabel(`Word (${inner})`) ? inner.slice(1, -1) : inner;   // "[to]", "[and]" are the retired label style the gate refuses
+  }
   if (Object.prototype.hasOwnProperty.call(labels, k1)) return labels[k1];
   if (Object.prototype.hasOwnProperty.call(labels, c.css)) return labels[c.css];
   if (!raw) return '';
   // no round bracket inside a gloss: the reader and the gates read "(f)" as a gloss of its own ("[plural (f)]" -> "[plural f]")
   const flat = x => x.replace(/[()]/g, ' ').replace(/\s+/g, ' ').trim();
   // a particle reads as its word, never bracketed ("[and]" -> "and")
-  if (PARTICLE_CSS.test(c.css || '')) return flat(raw.replace(/\([^()]*\)/g, ' ').replace(/^\[|\]$/g, '')) || flat(raw.replace(/^\[|\]$/g, ''));
+  // (a second whole word fused in front, 𐤌𐤍 + 𐤀𐤉 "from Where", is a word too)
+  if (PARTICLE_CSS.test(c.css || '') || (c.css === 'root' && !/^\[/.test(raw))) return flat(raw.replace(/\([^()]*\)/g, ' ').replace(/^\[|\]$/g, '')) || flat(raw.replace(/^\[|\]$/g, ''));
   const inner = flat(raw.replace(/^\[|\]$/g, ''));
   return inner ? `[${inner.toLowerCase().replace(/\bi\b/g, 'I')}]` : '';
 }
-export const headOf = w => w.comps.find(x => isRootCss(x.css)) || w.comps.find(x => x.true_root) || (/prep/.test(w.pos || '') && w.comps.find(x => x.css === 'mod-prep')) || w.comps[w.comps.length - 1];
+/** The chip that IS the word: the one spelling the Strong's number's own root; else its root chip; else (a particle, which has
+ *  no root chip) the last chip that is no suffix. Never "the first preposition": in 𐤌𐤀𐤇𐤓𐤉 that is the prefix 𐤌, not acharei. */
+export const headOf = w => {
+  const c = w.comps, r = w.sn && ROOTS[w.sn], own = c.filter(x => !isSuffixCss(x.css));
+  const first = c.find(x => isRootCss(x.css));
+  if (first && first.css === 'mod-nmpr') return first;   // a name heads its word
+  return (r && own.findLast(x => x.paleo === r || x.true_root === r)) || first || c.find(x => x.true_root) || own[own.length - 1] || c[c.length - 1];
+};
+// HIS HOMOGRAPH FOR A WORD — THE ONE COPY (fieldy 2026-12-24, Deut 22:20 "WaAm-Amath (And mother truth)": the "Am -> mother"
+// bug of 2026-10-14 back again). A particle that is a word of its own (𐤀𐤌 H518, 𐤏𐤌, 𐤊𐤉 …) has no `root` chip, and the old
+// lookup then used ALL the word's letters: bare 𐤀𐤌 found "𐤀𐤌_H518", but with a prefix it asked for "𐤅𐤀𐤌_H518", found nothing
+// and fell to the spelling's gloss (𐤀𐤌 "mother", which is H517's). The key is the HEAD's letters and the Strong's number's
+// own root — never the prefixes. verify-site-verses.mjs checks it on every verse.
+// Order as server.js reGlossOne: <paleo>_H###, then <paleo>_<part of speech>.
+const POS_LONG = { prep: 'preposition', conj: 'conjunction', art: 'article', nega: 'negative', inrg: 'interrogative' };
+export const tidyGloss = g => String(g || '').replace(/\[[^\]]*\]/g, ' ').replace(/\([^()]*\)/g, ' ').replace(/\s+/g, ' ').replace(/^[\s\/]+|[\s\/]+$/g, '').trim();
+export function makeHomographs(HOMO, SNROOTS) {
+  const real = g => { const t = tidyGloss(g); return t && !/^[\u{10900}-\u{1091F}\s\/]*$/u.test(t) ? t : ''; };
+  return (w, head = headOf(w)) => {
+    const sns = w.sn ? [...new Set([w.sn, w.sn.replace(/[a-z]$/, '')])] : [];
+    const keys = [...new Set([head && head.true_root, head && head.paleo, w.comps.map(c => c.paleo).join(''), ...sns.map(sn => SNROOTS[sn])].filter(Boolean))];
+    for (const k of keys) for (const sn of sns) { const g = real(HOMO[`${k}_${sn}`]); if (g) return g; }
+    const pl = POS_LONG[(w.pos || '').replace(/^.*\b(prep|conj|art|nega|inrg)\b.*$/, '$1')];
+    if (pl) for (const k of keys) { const g = real(HOMO[`${k}_${pl}`]); if (g) return g; }
+    return '';
+  };
+}
 // COMPOUND NAMES (lexicon/compound-hyphenation.json, the live entries): "Yasharaal" -> "Yashar-Al" (behind any proclitics),
 // and the Strong's numbers whose name the text may write as two words (H1774 𐤃𐤉 𐤆𐤄𐤁 "Day-Zahab")
 let _CMP = null;

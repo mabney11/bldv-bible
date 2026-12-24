@@ -8,6 +8,8 @@ import { useToast } from '../components/Toast.jsx';
 import WordBlock from '../components/WordBlock.jsx';
 import CompareVersions from '../components/CompareVersions.jsx';
 import HebPunctEditor from '../components/HebPunctEditor.jsx';
+import ModifiersDialog from '../components/ModifiersDialog.jsx';
+import { relabelBlocks } from '../lib/modifierKey.js';
 import {
   apiTransProgress, apiTransChapter, apiTransVerse, apiTransBookText,
   apiTransSaveVerse, apiTransSetVerified, apiTransHistory, apiTransRevertToHistory, apiTransDeleteHistory,
@@ -734,9 +736,11 @@ export default function Translate() {
   // instead — nothing they do ever reaches your server. `isAdmin` starts null
   // (unknown) until the one-time /admin/session check resolves.
   const [isAdmin, setIsAdmin] = useState(null);
+  const [isOwner, setIsOwner] = useState(false);   // logged in, or a local server with no admin key
+  const [modOpen, setModOpen] = useState(false);   // the Modifiers window (2026-12-24)
   const [hasLocalEdits, setHasLocalEdits] = useState(false);
   useEffect(() => {
-    getAdminStatus().then(s => setIsAdmin(!!s.isAdmin));
+    getAdminStatus().then(s => { setIsAdmin(!!s.isAdmin); setIsOwner(!!s.isAdmin || !s.configured); });
     hasAnyLocalOverrides().then(setHasLocalEdits).catch(() => {});
   }, []);
 
@@ -1925,6 +1929,9 @@ export default function Translate() {
             ↺ Pull latest
           </button>
         )}
+        {isOwner && (
+          <button className="tr-txt-btn" onClick={() => setModOpen(true)} title="The wording of every modification (He/it, Causing, Emphatic …)">✎ Modifiers</button>
+        )}
         <button className="tr-txt-btn" onClick={openOverview}>📊 Overview</button>
         {/* the public view of the same progress — what readers see (/progress) */}
         <Link className="tr-txt-btn" to="/progress" title="Translation progress as readers see it — every verse marked translated">
@@ -1961,6 +1968,15 @@ export default function Translate() {
           {theme === 'dark' ? '☀' : '☾'}
         </button>
       </header>
+
+      {modOpen && (
+        <ModifiersDialog blocks={verseData?.displayBlocks}
+                         refLabel={activeBook && activeChapter && activeVerse != null ? `${chapterName(BOOK_NAMES[activeBook] || '')} ${activeChapter}:${activeVerse}` : ''}
+                         bookName={id => chapterName(BOOK_NAMES[id] || masterBooks.find(b => +b.id === +id)?.name || `Book ${id}`)}
+                         onClose={() => setModOpen(false)}
+                         onSaved={labels => setVerseData(d => d ? {
+                           ...d, displayBlocks: d.displayBlocks && relabelBlocks(d.displayBlocks, labels), tokens: relabelBlocks(d.tokens, labels) } : d)} />
+      )}
 
       <div className={`tr-app ${navCollapsed ? 'nav-collapsed' : ''}`}>
         {/* Mobile-only context bar: keeps the current book/chapter/verse visible

@@ -50,7 +50,7 @@ paleo-studio refresh-lexicon-glosses.mjs /data/corpus.db /data/translation.db /d
 fi
 CMD="${PALEO_REFRESH_CMD:-$NICE node server/refresh-lexicon-glosses.mjs --register}"
 FILES="server/lexicon/lexicon.json server/lexicon/homographs.json server/lexicon/hebrew-extra-lexicon.json
-       server/lexicon/baseline-gloss-labels.json server/lexicon/name-form-rules.json server/lexicon/compound-hyphenation.json
+       server/lexicon/modifier-labels.json server/lexicon/baseline-gloss-labels.json server/lexicon/name-form-rules.json server/lexicon/compound-hyphenation.json
        server/lexicon/reading-form-rules.json server/lexicon/strongs-location-overrides.json server/lexicon/strongs-renumber.json
        server/name-map-expanded.json"
 content_hash() { cat $FILES 2>/dev/null | sha1sum | cut -d' ' -f1; }

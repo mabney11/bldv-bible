@@ -1,0 +1,42 @@
+/* Translation Studio > Modifiers (ModifiersDialog.jsx) */
+.mdl-back { position: fixed; inset: 0; z-index: 1200; background: rgba(0, 0, 0, .6); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.mdl-box { width: min(860px, 100%); max-height: min(88vh, 900px); display: flex; flex-direction: column; background: var(--bg2); color: var(--text); border: 1px solid var(--border2); border-radius: 12px; box-shadow: 0 18px 60px rgba(0, 0, 0, .5); outline: none; }
+.mdl-head { display: flex; align-items: center; gap: 12px; padding: 14px 18px 8px; }
+.mdl-head h2 { margin: 0; font-size: 18px; color: var(--gold); }
+.mdl-search { flex: 1 1 auto; max-width: 320px; margin-left: auto; }
+.mdl-note { margin: 0; padding: 0 18px 12px; font-size: 13px; color: var(--text2); border-bottom: 1px solid var(--border); }
+.mdl-list { overflow-y: auto; padding: 4px 18px 16px; flex: 1 1 auto; min-height: 0; }
+.mdl-list h3, .mdl-list summary { margin: 18px 0 6px; font-size: 13px; font-weight: 700; color: var(--text2); }
+.mdl-list h3.mdl-here { color: var(--gold); }
+.mdl-list summary { cursor: pointer; }
+.mdl-empty { color: var(--text3); }
+.mdl-row { display: grid; grid-template-columns: 116px minmax(0, 1fr) 150px auto; gap: 12px; align-items: center; padding: 7px 0; border-top: 1px solid var(--border); }
+.mdl-letters { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 22px; line-height: 1; }
+.mdl-glyph { display: inline-flex; align-items: flex-end; }
+.mdl-field { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 10px; align-items: center; }
+.mdl-base { font-size: 14px; overflow-wrap: anywhere; }
+.mdl-base em { font-style: normal; font-size: 12px; color: var(--gold); }
+.mdl-input { width: 100%; box-sizing: border-box; background: var(--bg3); color: var(--text); border: 1px solid var(--border2); border-radius: 7px; padding: 7px 10px; font: inherit; font-size: 14px; }
+.mdl-input:focus-visible { outline: 2px solid var(--gold); outline-offset: 0; }
+.mdl-input::placeholder { color: var(--text3); }
+.mdl-row.is-changed .mdl-input { border-color: var(--gold); }
+.mdl-meta { display: flex; flex-direction: column; font-size: 12px; color: var(--text3); }
+.mdl-meta a { color: var(--text2); }
+.mdl-reset { background: none; border: 1px solid var(--border2); color: var(--text2); border-radius: 6px; padding: 5px 10px; font-size: 12px; cursor: pointer; }
+.mdl-reset:disabled { visibility: hidden; }
+.mdl-foot { display: flex; align-items: center; gap: 12px; padding: 12px 18px; border-top: 1px solid var(--border); }
+.mdl-msg { flex: 1 1 auto; font-size: 13px; color: var(--text2); }
+.mdl-msg.bad { color: var(--red, #e5484d); }
+.mdl-save { background: #2f6fd6; color: #fff; border: 0; border-radius: 8px; padding: 9px 22px; font-size: 14px; font-weight: 700; cursor: pointer; }
+.mdl-save:disabled { opacity: .45; cursor: default; }
+@media (max-width: 640px) {
+  .mdl-back { padding: 0; }
+  .mdl-box { height: 100%; max-height: none; border-radius: 0; border: 0; }
+  .mdl-head { flex-wrap: wrap; }
+  .mdl-head h2 { flex: 1 1 auto; }
+  .mdl-search { order: 3; flex-basis: 100%; max-width: none; }
+  .mdl-input { font-size: 16px; }
+  .mdl-row { grid-template-columns: 64px minmax(0, 1fr) auto; gap: 6px 10px; }
+  .mdl-field { grid-template-columns: 1fr; gap: 4px; }
+  .mdl-meta { grid-column: 2 / -1; grid-row: 2; flex-direction: row; gap: 10px; }
+}

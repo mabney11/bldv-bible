@@ -61,6 +61,26 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## "WaAm (And mother …)" FIXED FOR GOOD; MODIFIERS WINDOW IN TRANSLATION STUDIO (2026-12-24)
+fieldy (Deut 22:20 "WaAm-Amath (And mother truth)" while the chip reads H518 "only"): "the 'am'->'mother' bug we resolved in the past has
+made its way back ... needs a permanent fix".
+- Cause: a particle that is a whole word has no `root` chip, and merge-modforms' homoOf then used ALL the word's letters as the key: bare
+  𐤀𐤌 found "𐤀𐤌_H518", 𐤅𐤀𐤌 asked for "𐤅𐤀𐤌_H518", missed, and fell to lexicon 𐤀𐤌 "mother" (H517). Every prefixed particle was affected
+  (WaIm "nation" for with, WaAcharay "other" for after, 𐤋𐤌𐤏𐤍, 𐤒𐤁𐤋 …).
+- modform-lib `headOf` (the chip spelling the Strong's own root; else root chip; else the last non-suffix chip; a name chip still heads its
+  word) + `makeHomographs(HOMO, ROOTS)` = the ONE homograph lookup, keyed by the head and the number's root, never the prefixes.
+- Gate: verify-site-verses "HOMOGRAPHS" — every word of every untouched verse whose number has a homograph must get it (182,319 words, 0 miss;
+  with the old lookup put back it fails). It checks the lookup, not the stored text.
+- refresh-lexicon-glosses RULE_FILES now include merge-modforms.mjs / modform-lib.mjs / modifier-labels.cjs: a code fix rewrites every machine
+  verse on the next refresh by itself. ~8,000 verses change this time.
+fieldy, same day: "in Translation Studio, i want the ability to see and modify all potential modifications that my server may bake in".
+- server/modifier-labels.cjs (ONE rule: keyOf / relabel; src/lib/modifierKey.js mirrors it) + lexicon/modifier-labels.json (his wording;
+  key "css|baked label", or "css|letter" for 𐤅 𐤄 𐤁 𐤋 𐤊 𐤌 𐤔; no entry = baked label). The surface index is never changed.
+- Applied: every /api/tokens response + Root/Surface verse words (chip `mod_from` = the baked label), and modform-lib chipLabel (the machine
+  verses' glosses, before baseline-gloss-labels.json). A saved verse is never rewritten.
+- server/modifier-inventory.json = the list shown, baked by build-modifier-inventory.mjs (render-all runs it; 228 modifications).
+- GET/POST /api/admin/modifiers (owner; each save backs the file up). UI: components/ModifiersDialog.jsx, "✎ Modifiers" in the Studio's top bar.
+
 ## THE TOP BAR ON PHONES IS TWO ROWS (2026-12-13)
 fieldy: "i love the way the bar looks and works on desktop but mobile must be reimagined" (BLD|≡ under Chapter, ⤓ under Verse).
 Reader.css, end of file, `@media (max-width: 860px)` on .rd-bar-3 (Reader + Detailed Verse): row 1 = home + search ⌕ left, buttons

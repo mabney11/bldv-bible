@@ -385,6 +385,14 @@ export const apiAdminGetLexiconFile = (name) =>
   jsonFetch(`/api/admin/lexicon-file?name=${encodeURIComponent(name)}`);
 export const apiAdminSaveLexiconFile = (name, content) =>
   apiPost('/api/admin/lexicon-file', { name, content });
+// Translation Studio > Modifiers: every modification's wording (server/modifier-labels.cjs)
+export const apiAdminModifiers = () => jsonFetch('/api/admin/modifiers', { cache: 'no-store' });
+export async function apiAdminSaveModifiers(changes) {
+  const r = await fetch('/api/admin/modifiers', { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify({ changes }) });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(d.error || `HTTP ${r.status}`);
+  return d;
+}
 export const apiAdminListLexiconBackups = (name) =>
   jsonFetch(`/api/admin/lexicon-file/backups?name=${encodeURIComponent(name)}`);
 export const apiAdminGetLexiconBackup = (name, file) =>

@@ -4867,6 +4867,39 @@ app.post('/api/admin/lexicon-file', express.json({ limit: '16mb' }), (req, res) 
     }
 });
 
+// ── MODIFIERS (Translation Studio, fieldy 2026-12-24) ─────────────────────────
+// GET  /api/admin/modifiers -> { items: [{key, css, label, letters, count, ref}], labels: {key: his wording} }
+//      items = modifier-inventory.json (baked by build-modifier-inventory.mjs); labels = lexicon/modifier-labels.json
+// POST /api/admin/modifiers { changes: { key: "wording" | null } } — null puts the baked label back. Only the keys sent are
+//      touched. The chips follow on the next request; the machine verses when lexicon-refresh-watch.sh sees the file.
+app.get('/api/admin/modifiers', (req, res) => {
+    res.set('Cache-Control', 'private, no-store');
+    try {
+        const items = JSON.parse(fs.readFileSync(path.join(__dirname, 'modifier-inventory.json'), 'utf8'));
+        res.json({ items, labels: require('./modifier-labels.cjs').labels() });
+    } catch (e) { res.status(500).json({ error: e.code === 'ENOENT' ? 'modifier-inventory.json is missing — run: node build-modifier-inventory.mjs' : e.message }); }
+});
+app.post('/api/admin/modifiers', express.json({ limit: '256kb' }), (req, res) => {
+    const ML = require('./modifier-labels.cjs');
+    const changes = req.body && req.body.changes;
+    if (!changes || typeof changes !== 'object' || Array.isArray(changes) || !Object.keys(changes).length) return res.status(400).json({ error: 'nothing to change' });
+    for (const [k, v] of Object.entries(changes)) {
+        if (!/^(mod|pfm|vbs|prs|nme|vbe|uvf)-[a-z0-9-]+\|[^|]{1,60}$/u.test(k)) return res.status(400).json({ error: `unknown modification: ${k.slice(0, 60)}` });
+        const why = v === null ? null : ML.problem(v);
+        if (why) return res.status(400).json({ error: `${k.split('|')[1]}: ${why}` });
+    }
+    try {
+        const current = fs.existsSync(ML.FILE) ? fs.readFileSync(ML.FILE, 'utf8') : '{}';
+        const file = JSON.parse(current);
+        for (const [k, v] of Object.entries(changes)) { if (v === null) delete file[k]; else file[k] = String(v).trim(); }
+        _lexSnapshotBackup(path.basename(ML.FILE), current);
+        const tmp = `${ML.FILE}.${process.pid}.tmp`;
+        fs.writeFileSync(tmp, JSON.stringify(file, null, 2) + '\n', 'utf8');
+        fs.renameSync(tmp, ML.FILE);
+        res.json({ ok: true, labels: ML.labels() });
+    } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
 // POST /api/admin/lexicon-file/restore { name, file } -> makes a backup's
 // content the file's live content again. Backs up whatever's CURRENTLY live
 // first (same guarantee as a normal save), so restoring is itself undoable.
@@ -9547,6 +9580,7 @@ const divineHitsForDoc = (code, chapter) => {
 // allowlisted number whose letters ARE that name gets the entry's dashed Paleo and its "to" spelling
 // (the first letter keeps the component's own case, so prefixes still read WaHaHar-Al). Letters are
 // never changed or dropped — only the dash is added; the undashed letters stay in `paleo_plain`.
+const MOD_LABELS = require('./modifier-labels.cjs');   // his wording for the modifications (Translation Studio > Modifiers, 2026-12-24)
 function hyphenateCompoundWords(words) {
     const allow = hyphenAllowlist();
     for (const w of words || []) {
@@ -9568,7 +9602,7 @@ function hyphenateCompoundWords(words) {
 function installCompoundHyphens(res) {
     const orig = res.json.bind(res);
     res.json = (body) => {
-        try { if (Array.isArray(body)) hyphenateCompoundWords(body); }
+        try { if (Array.isArray(body)) { hyphenateCompoundWords(body); for (const w of body) MOD_LABELS.relabel(w && w.components); } }
         catch (e) { console.warn('compound hyphens skipped:', e.message); }
         return orig(body);
     };
@@ -12643,7 +12677,7 @@ app.get('/api/root-explorer/verses', production.cache(60), (req, res) => {
         const { lexicon, homographs, surfaceOverrides } = loadLexicons();
         const verses   = wordOccurrencePage(occ, offset, limit, lexicon, homographs, surfaceOverrides);
 
-        try { for (const v of verses) hyphenateCompoundWords(v.words); } catch (e) { console.warn('compound hyphens skipped:', e.message); }
+        try { for (const v of verses) { hyphenateCompoundWords(v.words); for (const w of v.words || []) MOD_LABELS.relabel(w && w.components); } } catch (e) { console.warn('compound hyphens skipped:', e.message); }
         res.json({ total, offset, limit, verses, hasMore: offset + limit < total });
     } catch (err) {
         console.error('/api/root-explorer/verses failed:', err);
@@ -12856,7 +12890,7 @@ app.get('/api/surface-explorer/verses', production.cache(60), (req, res) => {
         const { lexicon, homographs, surfaceOverrides } = loadLexicons();
         const verses = wordOccurrencePage(occ, offset, limit, lexicon, homographs, surfaceOverrides);
 
-        try { for (const v of verses) hyphenateCompoundWords(v.words); } catch (e) { console.warn('compound hyphens skipped:', e.message); }
+        try { for (const v of verses) { hyphenateCompoundWords(v.words); for (const w of v.words || []) MOD_LABELS.relabel(w && w.components); } } catch (e) { console.warn('compound hyphens skipped:', e.message); }
         res.json({ total, offset, limit, verses, hasMore: offset + limit < total });
     } catch (err) {
         console.error('/api/surface-explorer/verses failed:', err);
