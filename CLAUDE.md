@@ -61,6 +61,39 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## THE HEB EDITION SWEPT AND HARDENED — GENERATED "AI READINGS" REMOVED, HEBREW NEVER ARAMAIC, QUOTES IN THE BASELINE (2026-12-25)
+fieldy (Luke 11:2 "ABan ([I] Son) ShaBaShaYawamam (who in who day)" for Our Father / which art in heaven): "this is a staple passage and
+tokens should not disagree with the known translation. The prayer is not in quotes" / "The hebrew needs to be treated like my OT hebrew and
+not the aramaic hebrew" / "i am certain luke 11 is not the only place this is an issue, my entire corpus needs to be swept and hardened".
+- **Cause.** On 2026-12-20 heb-ai/gen.py (letters fitted to the commonest root, nothing else) wrote all 260 NT chapters into
+  lexicon/heb-ai-readings, over the right settled readings AND over ~13,300 words really read on Dec 17-18. 'ai' counted as proof, so every
+  gate showed 0.0% weak. Against the really-read words: settled readings 91-92% the same Strong's, gen.py 56%.
+- **Data.** heb-ai-readings now holds ONLY really-read words (recovered from git): Matt 1 2 6 7 10 13 16 20 23 24 26 28, Mark 1 3 4 5 6 9 12
+  14, Luke 1 4 7 + 11 (read 2026-12-25), Acts 10:1-17, Rev 2:17. Every other chapter falls back to heb-settled.db. gen.py and its output
+  are in heb-ai/_to_delete/. NEVER generate readings with a script.
+- **Hebrew, not Aramaic** — server/heb-not-aramaic.cjs + lexicon/heb-not-aramaic.json: an HEB word (never BHS) on an Aramaic number takes
+  the Hebrew one (7,874 words: H3052->H3051, H6903->H6901 receive, H4437->H4438 …); the rest are in heb-aramaic-left.txt. H8160 "hour" has no
+  Hebrew number and stays. grammar labels treat every HEB word as Hebrew.
+- **Sweep by spelling** — heb-spelling-readings.cjs + lexicon/heb-spelling-readings.json ("word|wrong number" -> right reading, + books it does
+  not hold for, + `occurrences`): 22,000+ words of 434 spellings (𐤁𐤏𐤅𐤋𐤌 Elam -> age, 𐤄𐤅𐤎𐤉𐤐𐤅 reed -> added, 𐤋𐤊 / 𐤔𐤋𐤄𐤌 / names that had
+  nothing …), 𐤀𐤋 before a verb = "not" (1,553), 𐤌𐤌𐤍𐤅 "from him" where the English never says us (817). A new wrong spelling = one line here.
+  About 1,100 of the commonest unverified spellings were looked at; the long tail was not.
+- **Gates.** build-surface-index REFUSES an AI chapter that agrees with the Greek-confirmed readings under 92% (real ones 95.7-100%,
+  gen.py 26-73%) and any Aramaic number; heb-ai/check.py the same before filing. verify-heb-sources.mjs (render-all, rebake, deploy) now also
+  fails on an Aramaic number with a Hebrew counterpart, on a word of lexicon/heb-staples.json without its number (the Lord's Prayer, both places;
+  add staples there), and on 𐤔𐤌𐤉𐤌 / 𐤀𐤁𐤉𐤍𐤅 read as anything else in the NT. The index of 2026-12-24 fails it 1,827 times.
+- **Quotes.** The mechanical baseline (MF.mechanicalText) dropped lexicon/heb-punctuation: an untouched verse now carries its commas and
+  “quotes” (MF.punctFor); marks stand around the pairs, so FORM is unchanged. Saved verses are not touched.
+Tested on heb-settled.db through the real build block, loader, baseline and gate (node:sqlite, read only). NOT run: the full build / render-all.
+Run: `node build-surface-index.js` (no --freeze: these corrections are applied on every build), `node render-all.mjs --surface`, restart, Rebake.
+
+- **Proofread verse against verse (fieldy, same day: "you should only be confirming my hebrew is correct and correcting things that are
+  blatantly incorrect ... at a 1:1 verse ratio"; not word by word; keep it simple).** Each NT verse's English names its roots; where the
+  verse's Hebrew HAS those letters but read them as another word, or an ending the English calls "my / their / her" was labelled "of /
+  plural / toward", the occurrence is corrected in lexicon/heb-spelling-readings.json `occurrences` ("book|ch|v|ord"). Where the Hebrew
+  simply uses another word it is right and is left alone. Done for canon 40-66; the extra books only got the most common words
+  (their Hebrew verse numbers do not line up with the English, so the check is unreliable there).
+
 ## "WaAm (And mother …)" FIXED FOR GOOD; MODIFIERS WINDOW IN TRANSLATION STUDIO (2026-12-24)
 fieldy (Deut 22:20 "WaAm-Amath (And mother truth)" while the chip reads H518 "only"): "the 'am'->'mother' bug we resolved in the past has
 made its way back ... needs a permanent fix".

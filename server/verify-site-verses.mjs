@@ -72,7 +72,8 @@ if (existsSync(SIDX)) {
   const HOMO = lexJson('homographs.json'), SNROOT = lexJson('strongs-roots.json'), homoOf = MF.makeHomographs(HOMO, SNROOT);
   const checkHomographs = (ws, at) => { for (const w of ws) {
     if (w.isName || !w.sn) continue;
-    const want = MF.tidyGloss(HOMO[`${SNROOT[w.sn]}_${w.sn}`]); if (!want) continue;
+    // his homograph for the word's own spelling (𐤔𐤋𐤉𐤇_H7971 "Apostle") counts before the one for the number's root (𐤔𐤋𐤇_H7971 "send")
+    const hd = MF.headOf(w) || {}, want = [hd.true_root, hd.paleo, SNROOT[w.sn]].map(k => MF.tidyGloss(HOMO[`${k}_${w.sn}`])).find(Boolean); if (!want) continue;
     homoChecked++;
     const got = homoOf(w), head = MF.headOf(w);
     const why = got !== want ? `gets "${got || 'no homograph'}"` : /^(prs|vbe|uvf|nme)-/.test(head.css || '') ? 'has its gloss on an ending' : '';

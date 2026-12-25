@@ -56,7 +56,28 @@ def check(path):
             noted = any(heads[0][0] in t for k, ts in getattr(parse, 'notes', {}).items() if k.startswith(f'{b}:{c}:') for t in ts)
             if not (subseq(wr, cr) or subseq(cr, wr)) and not noted: errs.append(f'{at}: root piece {heads[0][0]} does not fit {r["sn"]} {ROOTS[r["sn"]]}')
         if not r['en']: errs.append(f'{at}: no English')
+    # 2026-12-25 (Luke 11:2 "ABan ([I] Son)" for "Our Father"): gen.py filed 96,000 letter-fit guesses as "readings". Refused here:
+    # an Aramaic number, English that is only the chip labels glued together, and a chapter that disagrees with the
+    # Greek-confirmed readings (really read chapters agree 95.7-100%, generated ones 26-73%). build-surface-index.js asks it again.
+    ara = aramaic()
+    for (b, c, v, o), r in rd.items():
+        if r['sn'] in ara: errs.append(f'{b}:{c}:{v} word {o} {r["w"]}: {r["sn"]} is an Aramaic number — the HEB edition is Hebrew (lexicon/heb-not-aramaic.json)')
+        if re.search(r'\b(she/it|he/it)\b', r['en'], re.I) or re.search(r' - (our|his|her|their|plural|feminine)\b', r['en']): errs.append(f'{b}:{c}:{v} word {o} {r["w"]}: "{r["en"]}" is chip labels, not what the word says in this verse')
+    sp = os.path.join(SERVER, 'heb-settled.db')
+    if os.path.exists(sp):
+        st = sqlite3.connect(f'file:{sp}?immutable=1', uri=True); tally = collections.defaultdict(lambda: [0, 0])
+        for (b, c, v, o), r in rd.items():
+            q = st.execute('SELECT s, e FROM occ WHERE k=?', (f'{b}|{c}|{v}|{o}',)).fetchone()
+            if not q or q[1] not in ('greek', 'hand'): continue
+            sn = (st.execute('SELECT strongs FROM surf WHERE k=?', (q[0],)).fetchone() or [''])[0]
+            if sn: tally[(b, c)][0] += 1; tally[(b, c)][1] += sn == r['sn']
+        for (b, c), (n, ok) in tally.items():
+            if n >= 12 and ok / n < 0.92: errs.append(f'{b}:{c}: agrees with the Greek-confirmed reading on only {ok} of {n} words ({100 * ok // n}%, needs 92%) — read it again, word by word')
     return rd, errs
+def aramaic():
+    d = json.load(open(os.path.join(SERVER, 'strongs-hebrew-paleo.json'), encoding='utf-8'))
+    used = {'H1886', 'H192', 'H218', 'H3448', 'H3778', 'H3964', 'H5020', 'H6032', 'H6676', 'H7983', 'H8512', 'H8160'}   # in the Hebrew text too; H8160 "hour" has no Hebrew number
+    return {k for k, e in d.items() if k not in used and re.search('aramaic', f"{e.get('derivation') or ''} {e.get('strongs_def') or ''}", re.I)}
 if __name__ == '__main__':
     bad = 0
     for p in sys.argv[1:]:

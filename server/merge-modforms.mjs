@@ -470,7 +470,8 @@ if (CORPUS) {
       if (!r.text && !ws.length) continue;   // no English and no Hebrew: nothing to write
       if (MECH && ws.length) {
         mechEng = ORIG.get(`${r.c}|${+r.ch}|${+r.v}`) || r.src || '';
-        let t = MF.mechanicalText(MF.mechanicalPairs(ws, mechHead));
+        const ho = ordOf.get(`${r.c}|${+r.ch}|${+r.v}`) || [+r.ch, +r.v];   // the tokens' own numbering, which the marks are keyed by
+        let t = MF.mechanicalText(MF.mechanicalPairs(ws, mechHead), MF.punctFor(r.c, ho[0], ho[1]));
         t = divineGlosses(t, NR).fixed;
         { const ng = nameGlosses(t, NR, ORIG.get(`${r.c}|${+r.ch}|${+r.v}`) || ''); if (ng.hits.length) { t = ng.fixed; namesGlossed += ng.hits.length; } }
         t = MF.respellRetired(t);

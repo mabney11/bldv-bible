@@ -2795,6 +2795,21 @@ for (const v of surfaceMap.values()) labelUnknownSuffixes(v);
 if (hebResult) for (const v of hebResult.surfaces.values()) labelUnknownSuffixes(v);
 console.log(`  endings: ${unkStat.surfaces.toLocaleString()} surfaces had an unlabelled ending split into ${unkStat.chips.toLocaleString()} labelled chips` +
             (unkStat.ex.length ? ` (${unkStat.ex.join(', ')})` : ''));
+// THE HEB EDITION IS HEBREW, NEVER ARAMAIC (fieldy 2026-12-25: "The hebrew needs to be treated like my OT hebrew and not the
+// aramaic hebrew") — heb-not-aramaic.cjs: every HEB word read with an Aramaic Strong's number (borrowed from a Daniel / Ezra
+// token of the same spelling) takes the Hebrew one, and is labelled as Hebrew by the passes below. BHS keeps its own Aramaic.
+const NOT_ARAMAIC = require('./heb-not-aramaic.cjs').make();
+if (hebResult) {
+    // corrections by spelling first (lexicon/heb-spelling-readings.json — the 2026-12-25 sweep)
+    const sp = require('./heb-spelling-readings.cjs').applySpelling(hebResult, NOT_ARAMAIC);
+    if (sp.missing) console.error(`  ✗ heb-spelling-readings.json not read: ${sp.missing}`);
+    console.log(`  spelling corrections: ${sp.words.toLocaleString()} HEB words of ${sp.spellings.size.toLocaleString()} spellings (${sp.ex.join(', ')}); 𐤀𐤋 before a verb read "not": ${sp.al.toLocaleString()}`);
+    const st = NOT_ARAMAIC.applyAll(hebResult);
+    try { require('fs').writeFileSync(require('path').join(__dirname, 'heb-aramaic-left.txt'),
+        '# HEB words still on an Aramaic number: no Hebrew counterpart known — add one to lexicon/heb-not-aramaic.json (count, word, SN, sense, refs)\n' + st.leftRows.join('\n') + '\n'); } catch { }
+    console.log(`  Hebrew, not Aramaic: ${st.words.toLocaleString()} HEB words (${st.surfaces.toLocaleString()} surfaces) moved from an Aramaic number to the Hebrew one` +
+                (st.ex.length ? ` (${st.ex.join(', ')})` : '') + `; ${st.left.toLocaleString()} words with no Hebrew counterpart — server/heb-aramaic-left.txt`);
+}
 // LABELS FROM THE TAGS (fieldy 2026-12-12: "I need all modifications to be correct" / "yes lets fix the labels") —
 // grammar-labels.cjs on every surface (BHS + HEB, etched records too): a chip says what the word's own Masoretic tags
 // (its morph; an HEB word carries the tags of the BHS word it was read as) say the letter does. Aramaic words keep
@@ -2805,7 +2820,7 @@ console.log(`  endings: ${unkStat.surfaces.toLocaleString()} surfaces had an unl
     const relabel = (v, heb) => {
         if (!v.morph) return;
         const t = GL.parseTags(v.pos, v.morph, v.strongs);
-        if (t.st === 'd' || isAramaicSN(v.strongs)) return;
+        if (!heb && (t.st === 'd' || isAramaicSN(v.strongs))) return;   // the HEB edition is Hebrew (2026-12-25)
         let comps; try { comps = JSON.parse(v.components_json || '[]'); } catch { return; }
         const n = heb ? GL.grammarLabelsChecked(comps, t) : GL.grammarLabels(comps, () => t);
         if (n < 0) { glStat.kept = (glStat.kept || 0) + 1; kept.push(`${v.word_raw}\t${v.strongs}\t${v.morph}\t${comps.map(c => `${c.paleo || ''} ${c.translation || ''}`).join(' + ')}`); return; }
@@ -2892,12 +2907,29 @@ if (hebResult) {
               for (const [k, r] of Object.entries(d.readings || {})) { ai.set(`${m[1]}|${k}`, r); aiStat.readings++; } } catch (e) { console.warn(`  ⚠ ${f}: ${e.message}`); }
     }
     if (ai.size) {
+        // A READING MUST EARN ITS PLACE (fieldy 2026-12-25, Luke 11:2 "ABan ([I] Son)" for "Our Father"): on 2026-12-20 a letter-fit
+        // generator filed 96,000 machine guesses here as "AI readings"; they won over every earlier reading and no gate looked,
+        // because 'ai' counted as proof. Measured: a chapter really read beside the Greek agrees with the Greek-confirmed
+        // reading of its words 95.7-100% of the time, a generated one 26-73%. A chapter under 92% is REFUSED here (its
+        // words keep their settled reading) and the build says so; a number the dictionary marks Aramaic is refused per word.
+        const chOf = o => `${o.book_id}|${o.chapter}`, trust = new Map();
+        for (const o of hebResult.occurrences) {
+            if (o.source !== 'HEB' || !/^(greek|hand)$/.test(o.evidence || '') || !o.strongs) continue;
+            const r = ai.get(`${o.book_id}|${o.chapter}|${o.verse}|${o.token_ordinal}`); if (!r || r.w !== o.word_raw) continue;
+            const t = trust.get(chOf(o)) || trust.set(chOf(o), { n: 0, ok: 0 }).get(chOf(o));
+            t.n++; if (String(r.sn) === String(o.strongs)) t.ok++;
+        }
+        const refused = new Set([...trust].filter(([, t]) => t.n >= 12 && t.ok / t.n < 0.92).map(([k]) => k));
+        for (const k of refused) { const t = trust.get(k); console.error(`  ✗ heb-ai-readings ${k.replace('|', ':')} REFUSED: agrees with the Greek-confirmed reading on ${t.ok} of ${t.n} words (${(100 * t.ok / t.n).toFixed(0)}%, needs 92%)`); }
+        aiStat.refused = refused.size; aiStat.aramaic = 0;
         const built = new Map();   // word + reading signature -> surface key
         for (const o of hebResult.occurrences) {
             if (o.source !== 'HEB') continue;
             const r = ai.get(`${o.book_id}|${o.chapter}|${o.verse}|${o.token_ordinal}`);
             if (!r) continue;
             if (r.w !== o.word_raw) { aiStat.wordMismatch++; continue; }
+            if (refused.has(chOf(o))) continue;
+            if (NOT_ARAMAIC.forbidden(r.sn)) { aiStat.aramaic++; continue; }
             const sn = r.sn || '', pos = r.pos || '';
             const sig = r.chips.map(([l, lab]) => l + ':' + lab).join('+');
             const flags = new Set();
@@ -2906,7 +2938,7 @@ if (hebResult) {
                 if (/^prs-/.test(css0)) flags.add('prs'); if (/^pfm-/.test(css0)) flags.add('pfm'); if (/^(nme|vbe|uvf)-/.test(css0)) flags.add('nme');
                 if (label === 'ROOT' || label === 'NAME' || label === 'WORD') {
                     const canon = ROOTS_AI[sn] || '';
-                    const shown = canon && isSubseq(skel(letters), skel(canon)) ? canon : letters;
+                    const shown = label === 'WORD' ? letters : NOT_ARAMAIC.shownRoot(letters, sn);   // the root with its dropped letters back; 𐤔𐤋𐤉𐤇 "Apostle" as written
                     const css = label === 'NAME' ? 'mod-nmpr' : label === 'WORD' ? (WORD_CSS[pos] || 'root') : 'root';
                     return { paleo: shown, translit: '', translation: '', css, sn, ai: true };
                 }
@@ -2940,6 +2972,7 @@ if (hebResult) {
     }
 }
 console.log(`  AI readings: ${aiStat.applied.toLocaleString()} words took their AI reading (${aiStat.readings.toLocaleString()} readings in ${aiStat.files} book file(s))` +
+            (aiStat.refused ? `; ${aiStat.refused} chapter(s) REFUSED (see above)` : '') + (aiStat.aramaic ? `; ${aiStat.aramaic} refused: Aramaic number` : '') +
             (aiStat.wordMismatch ? `; ${aiStat.wordMismatch} skipped — the word in the text is no longer the word that was read (re-read those verses)` : ''));
 
 // "THE FROM" IS NEVER HEBREW (fieldy 2026-12-17, Rev 2:17 𐤄𐤌𐤒𐤁𐤋 "he who receives" read 𐤄 [the] + 𐤌 [from] + 𐤒𐤁𐤋): a 𐤌

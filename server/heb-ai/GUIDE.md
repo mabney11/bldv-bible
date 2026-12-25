@@ -3,6 +3,11 @@
 "Use AI and scriptural context so my hebrew allows me to get a valid translation despite not being BHS … The generated
 Hebrew should say the same things" as the KJV.
 
+**2026-12-25 — never generate these.** A script that fits letters to roots is NOT a reading: `gen.py` (retired) did that to 260
+chapters and made "Our Father" read "[I] Son" and "in heaven" read "who in who day". Start from the slice's `old:` number — it is
+right about 9 times in 10 — and change it only when the Greek / KJV at that place says so. The Hebrew is read like the OT's
+Hebrew: never an Aramaic Strong's number (fieldy), whatever Daniel or Ezra spell the same way. check.py refuses both.
+
 For each verse of a slice (`slices/<canon>-<ch>.txt`) read the KJV, the WEB, the Greek (each word with its lemma, G-number
 and parse) and the Ge'ez, then decide what EVERY Hebrew word is in THIS verse: its Strong's number and every prefix and
 ending. The Hebrew letters are the text — never change, add or drop a letter. The old reading is often wrong; the "fits"

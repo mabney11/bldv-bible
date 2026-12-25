@@ -1,4 +1,4 @@
-# verify-reading-glosses — glossed words in YOUR SAVED verses that are not in that verse's Hebrew (2026-12-21T14:02:13.215Z)
+# verify-reading-glosses — glossed words in YOUR SAVED verses that are not in that verse's Hebrew (2026-12-25T16:18:15.333Z)
 # Fix each in the Studio, or sign a deliberate one off in lexicon/gloss-gate-accepted.json as "ref|pair": "why".
 translation 1:1:12  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Yawatzaa (brought forth)"  — "Yawatzaa" is no Hebrew word in 1:1:12
 translation 1:1:14  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "badayal (the division)"  — "badayal" is no Hebrew word in 1:1:14
@@ -14,65 +14,9 @@ translation 1:15:13  [YOUR SAVED VERSE — fix in the Studio, or sign it off in 
 translation 3:24:12  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Lam (for them)"  — "Lam" is no Hebrew word in 3:24:12
 translation 27:2:35  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Lam (to them)"  — "Lam" is no Hebrew word in 27:2:35
 translation 40:1:21  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaHawayaa (And she will)"  — "WaHawayaa" is no Hebrew word in 40:1:21
-translation 40:1:21  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "MaIwanawathayam (from their guilt/iniquities)"  — "MaIwanawathayam" is no Hebrew word in 40:1:21
-translation 40:25:6  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaHayah (And came to pass)"  — "WaYaHayah" is no Hebrew word in 40:25:6
-translation 40:25:10  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaHayah (And came to pass)"  — "WaYaHayah" is no Hebrew word in 40:25:10
-translation 42:19:27  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Ilayam (over them)"  — "Ilayam" is no Hebrew word in 42:19:27
-translation 42:19:27  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "HaBawayaaw (bring)"  — "HaBawayaaw" is no Hebrew word in 42:19:27
-translation 43:4:1  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaHayah (And came to pass)"  — "WaYaHayah" is no Hebrew word in 43:4:1
-translation 43:4:1  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "ThaLamadam (and taught)"  — "ThaLamadam" is no Hebrew word in 43:4:1
-translation 43:4:4  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaHayah (And came to pass)"  — "WaYaHayah" is no Hebrew word in 43:4:4
-translation 43:4:5  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Hawayaa (that is)"  — "Hawayaa" is no Hebrew word in 43:4:5
-translation 43:4:5  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "MaMawalChalaqahath (just before the portion)"  — "MaMawalChalaqahath" is no Hebrew word in 43:4:5
 translation 43:4:6  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaShawab (and turned)"  — "WaYaShawab" is no Hebrew word in 43:4:6
-translation 43:4:6  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "IlaHaBaar (over the well)"  — "IlaHaBaar" is no Hebrew word in 43:4:6
-translation 43:4:7  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "LaShathahawath (to drink)"  — "LaShathahawath" is no Hebrew word in 43:4:7
-translation 43:4:8  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "LaQanahawath (to purchase)"  — "LaQanahawath" is no Hebrew word in 43:4:8
-translation 43:4:9  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "LaShathahawath (for drinking)"  — "LaShathahawath" is no Hebrew word in 43:4:9
-translation 43:4:10  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaInah (And answered)"  — "WaYaInah" is no Hebrew word in 43:4:10
-translation 43:4:10  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "LaShathahawath (drink)"  — "LaShathahawath" is no Hebrew word in 43:4:10
-translation 43:4:13  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaInah (And answered)"  — "WaYaInah" is no Hebrew word in 43:4:13
-translation 43:4:17  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaThaInah (And answered)"  — "WaThaInah" is no Hebrew word in 43:4:17
-translation 43:4:20  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "HathaShachahawaw (worshipped)"  — "HathaShachahawaw" is no Hebrew word in 43:4:20
-translation 43:4:20  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Hawayaa (is)"  — "Hawayaa" is no Hebrew word in 43:4:20
-translation 43:4:20  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "LaHathaShachahawath (to worship)"  — "LaHathaShachahawath" is no Hebrew word in 43:4:20
-translation 43:4:22  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "MaThaShachahawayam (worship - plural)"  — "MaThaShachahawayam" is no Hebrew word in 43:4:22
-translation 43:4:22  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "MaThaShachahawayam (worship - plural)"  — "MaThaShachahawayam" is no Hebrew word in 43:4:22
-translation 43:4:22  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Hawayaa (it is)"  — "Hawayaa" is no Hebrew word in 43:4:22
-translation 43:4:23  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Hawayaa (that)"  — "Hawayaa" is no Hebrew word in 43:4:23
-translation 43:4:23  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "YaThaShachahawaw (will worship)"  — "YaThaShachahawaw" is no Hebrew word in 43:4:23
-translation 43:4:23  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "BaMaThaShachahawayam (in their worship)"  — "BaMaThaShachahawayam" is no Hebrew word in 43:4:23
-translation 43:4:24  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "LaHathaShachahawath (worship - plural)"  — "LaHathaShachahawath" is no Hebrew word in 43:4:24
-translation 43:4:27  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "IlaDabaraw (by His speaking)"  — "IlaDabaraw" is no Hebrew word in 43:4:27
-translation 43:4:27  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "ImaAyashah (with the woman)"  — "ImaAyashah" is no Hebrew word in 43:4:27
-translation 43:4:28  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "AlaHaAyanashayam (to the people)"  — "AlaHaAyanashayam" is no Hebrew word in 43:4:28
-translation 43:4:29  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaRaahaw (and see)"  — "WaRaahaw" is no Hebrew word in 43:4:29
-translation 43:4:35  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaRaahaw (and see)"  — "WaRaahaw" is no Hebrew word in 43:4:35
-translation 43:4:35  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "HaShadahath (the open country)"  — "HaShadahath" is no Hebrew word in 43:4:35
-translation 43:4:36  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "YaLaqach (takes)"  — "YaLaqach" is no Hebrew word in 43:4:36
 translation 43:4:36  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "HaZarawai (the seed)"  — "HaZarawai" is no Hebrew word in 43:4:36
-translation 43:4:39  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "HaHawayaa (They)"  — "HaHawayaa" is no Hebrew word in 43:4:39
-translation 43:4:39  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "IlaDabar (spoke about)"  — "IlaDabar" is no Hebrew word in 43:4:39
-translation 43:4:39  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "YaHaNagayad (that He reported)"  — "YaHaNagayad" is no Hebrew word in 43:4:39
 translation 43:4:40  [YOUR SAVED VERSE — not touched; fix in the Studio if you want it]  a gloss inside a gloss — "Thamayamam (thamayam (complete / whole) blemish)": the WEB's own brackets go, an inner word shows its English
-translation 43:4:40  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaHayah (And came to pass)"  — "WaYaHayah" is no Hebrew word in 43:4:40
-translation 43:4:43  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaHayah (And came to pass)"  — "WaYaHayah" is no Hebrew word in 43:4:43
-translation 43:4:44  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "YaHaIwayad (bears witness)"  — "YaHaIwayad" is no Hebrew word in 43:4:44
-translation 43:4:45  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaHayah (And came to pass)"  — "WaYaHayah" is no Hebrew word in 43:4:45
-translation 43:4:45  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaYaAsapaw (And He gathered)"  — "WaYaAsapaw" is no Hebrew word in 43:4:45
-translation 43:4:45  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Ayanashay (the men of)"  — "Ayanashay" is no Hebrew word in 43:4:45
-translation 43:4:45  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Ilahaw (go up)"  — "Ilahaw" is no Hebrew word in 43:4:45
-translation 46:11:14  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Hawayaa (he is)"  — "Hawayaa" is no Hebrew word in 46:11:14
-translation 46:11:15  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Shairaw (hair to her)"  — "Shairaw" is no Hebrew word in 46:11:15
-translation 54:6:15  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "HaAdawanayam (of masters / lords)"  — "HaAdawanayam" is no Hebrew word in 54:6:15
-translation 66:6:15  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "BaMairahawath (in caves - plural)"  — "BaMairahawath" is no Hebrew word in 66:6:15
-translation 66:6:16  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "WaKasahayanaw (and cover/hide us)"  — "WaKasahayanaw" is no Hebrew word in 66:6:16
-translation 66:6:16  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "IlaHaKasaa (upon the throne)"  — "IlaHaKasaa" is no Hebrew word in 66:6:16
 translation 66:6:16  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Ap (the wrath)"  — "Ap" is no Hebrew word in 66:6:16
-translation 66:6:16  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Chamahath (wrath / heat)"  — "Chamahath" is no Hebrew word in 66:6:16
-translation 66:16:1  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Qairahath (bowls)"  — "Qairahath" is no Hebrew word in 66:16:1
-translation 66:16:21  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "IlaBanay (over the sons of)"  — "IlaBanay" is no Hebrew word in 66:16:21
-translation 66:16:21  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Makahath (the plague)"  — "Makahath" is no Hebrew word in 66:16:21
-translation 66:16:21  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "Makahathaw (His plague)"  — "Makahathaw" is no Hebrew word in 66:16:21
 translation 39:4:2  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "qawam (arise)"  — "qawam" is no Hebrew word in 39:3:20
 translation 5:12:32  [YOUR SAVED VERSE — fix in the Studio, or sign it off in lexicon/gloss-gate-accepted.json]  "thawak (midst)"  — "thawak" is no Hebrew word in 5:13:1

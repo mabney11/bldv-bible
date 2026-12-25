@@ -1,0 +1,594 @@
+# HEB words still on an Aramaic number: no Hebrew counterpart known — add one to lexicon/heb-not-aramaic.json (count, word, SN, sense, refs)
+75	𐤌𐤑𐤋𐤀	H6739	pray	67:40:6 67:83:2 70:18:23 70:34:24 72:3:11
+46	𐤃𐤍𐤄	H1836	this	15:4:11 15:4:14 15:4:15 15:4:22 15:5:3
+40	𐤕𐤒𐤋𐤄	H8625	to balance	70:31:7 206:1:5 206:1:6 206:1:6 206:1:7
+32	𐤔𐤌𐤉𐤀	H8065	{the sky (as aloft; the dual perhaps alluding to t	15:5:11 15:5:12 15:6:9 15:6:10 15:7:12
+29	𐤁𐤀𐤃𐤉𐤍	H116	then (of time)	15:4:24 15:5:2 15:6:1 27:2:14 27:2:35
+28	𐤀𐤃𐤉𐤍	H116	then (of time)	15:4:9 15:4:23 15:5:4 15:5:9 15:5:16
+21	𐤊𐤃𐤁𐤄	H3538	false	27:2:9 67:49:4 67:62:3 67:76:9 67:95:6
+21	𐤌𐤍𐤀	H4484	numbered	27:5:25 27:5:25 27:5:26 67:5:2 67:41:1
+19	𐤄𐤌𐤀𐤅𐤓𐤏𐤅𐤕	H772	the earth; by implication (figuratively) low	217:1:27 217:1:43 217:1:357 219:1:14 220:1:3
+16	𐤂𐤆𐤓𐤕	H1510	a decree	202:39:4 202:39:4 202:41:4 202:41:4 220:13:261
+15	𐤌𐤉𐤔𐤊	H4336	Meshak, the Babylonian	27:2:49 27:3:12 27:3:13 27:3:14 27:3:16
+14	𐤃𐤊	H1791	this	15:4:13 15:4:15 15:4:15 15:4:16 15:4:19
+14	𐤀𐤋𐤊	H479	these	15:4:21 15:5:9 15:6:8 15:6:8 27:3:12
+14	𐤀𐤓𐤏𐤀	H772	the earth; by implication (figuratively) low	27:2:35 27:2:39 27:3:31 27:4:7 27:4:8
+14	𐤅𐤏𐤁𐤃	H5665	Abed-Nego, the name of Azariah	27:2:49 27:3:12 27:3:13 27:3:14 27:3:16
+14	𐤍𐤂𐤅	H5665	Abed-Nego, the name of Azariah	27:2:49 27:3:12 27:3:13 27:3:14 27:3:16
+14	𐤅𐤌𐤑𐤋𐤀	H6739	pray	27:6:11 67:14:7 67:39:5 67:47:2 67:83:10
+14	𐤅𐤄𐤌𐤍𐤀𐤉	H4484	numbered	100:34:1 100:34:35 100:34:36 100:38:30 100:40:31
+13	𐤃𐤄𐤁𐤀	H1722	gold	27:2:38 27:3:5 27:3:7 27:3:10 27:3:12
+13	𐤀𐤕𐤅𐤍	H861	probably a fire-place, i.e. furnace	27:3:6 27:3:11 27:3:15 27:3:17 27:3:21
+13	𐤁𐤎𐤁𐤓	H5452	to bear in mind, i.e. hope	45:12:8 218:2:210 220:1:246 220:4:105 220:4:131
+11	𐤀𐤎𐤐𐤓𐤍𐤀	H629	diligently	15:5:8 15:6:8 15:6:12 15:6:13 15:7:17
+10	𐤊𐤏𐤍	H3705	now	15:4:13 15:4:14 15:4:21 15:5:16 15:6:6
+10	𐤀𐤍𐤕𐤄	H607	thou	27:2:29 27:2:31 27:2:37 27:2:38 27:3:10
+10	𐤐𐤓𐤆𐤋𐤀	H6523	iron	27:2:34 27:2:35 27:2:40 27:2:41 27:2:41
+10	𐤁𐤂𐤆𐤓𐤕	H1510	a decree	27:4:14 100:14:42 219:1:275 219:2:457 219:2:628
+10	𐤁𐤓𐤅𐤌	H1297	properly, highly, i.e. surely; but used adversativ	76:5:22 76:15:7 100:14:46 106:4:10 114:1:35
+9	𐤅𐤔𐤌𐤔𐤉	H8124	Shimshai, a Samaritan	15:4:8 15:4:9 15:4:17 15:4:23 81:2:14
+9	𐤉𐤄𐤅𐤃𐤉𐤀	H3062	a Jehudaite (or Judaite), i.e. Jew	15:4:12 15:4:23 15:5:1 15:5:5 15:6:7
+8	𐤃𐤍𐤄	H1836	this	15:4:16 15:7:17 27:2:12 27:2:24 27:3:7
+8	𐤐𐤓𐤆𐤋	H6523	iron	27:2:33 27:2:33 27:2:41 27:2:42 27:4:12
+8	𐤕𐤒𐤋	H8625	to balance	27:5:25 27:5:27 54:4:14 117:6:7 126:12:3
+8	𐤑𐤁𐤅	H6640	properly, will; concretely, an affair (as a matter	27:6:18 67:22:3 67:69:10 77:3:11 77:5:8
+8	𐤔𐤉𐤕𐤍	H8361	sixty	72:4:6 220:1:186 220:1:300 220:2:28 220:5:276
+8	𐤌𐤀𐤅𐤓𐤏𐤅𐤕	H772	the earth; by implication (figuratively) low	219:1:14 219:1:18 220:1:93 220:1:94 220:2:8
+7	𐤌𐤀𐤍𐤉	H3984	a utensil	15:6:5 27:5:3 67:89:61 67:90:22 78:9:30
+7	𐤁𐤓𐤅𐤌𐤉	H1297	properly, highly, i.e. surely; but used adversativ	44:23:11 45:1:7 45:1:15 55:1:17 151:1:1
+7	𐤄𐤌𐤍𐤀𐤉	H4484	numbered	67:5:9 67:21:6 67:47:4 67:93:14 70:18:9
+7	𐤁𐤍𐤅𐤎𐤅	H1149	to be enraged	70:33:1 71:10:6 100:3:26 219:4:60 220:7:15
+6	𐤈𐤉𐤍𐤀	H2917	clay	27:2:41 27:2:43 132:1:60 132:1:61 132:1:61
+6	𐤅𐤋𐤌𐤍	H4479	who or what (properly, interrogatively, hence, als	27:4:14 27:5:21 81:6:18 136:40:1 136:72:35
+6	𐤅𐤀𐤓𐤅	H718	lo!	27:7:2 27:7:5 27:7:6 27:7:7 27:7:13
+6	𐤇𐤁𐤓𐤕𐤄	H2273	an associate	27:7:20 115:7:4 201:1:80 220:5:322 220:8:33
+6	𐤁𐤌𐤍𐤀𐤉	H4484	numbered	67:89:63 100:35:20 100:40:34 100:40:35 100:40:36
+5	𐤁𐤓𐤌	H1297	properly, highly, i.e. surely; but used adversativ	15:5:13 27:2:28 27:4:12 27:4:20 138:56:6
+5	𐤅𐤇𐤆𐤅𐤉	H2376	a sight	27:2:28 27:4:2 27:4:7 27:7:1 27:7:15
+5	𐤀𐤇𐤓𐤉	H317	other	27:2:39 27:2:39 27:7:5 27:7:6 27:7:8
+5	𐤓𐤁𐤓𐤁𐤍	H7260	huge (in size); domineering (in character)	27:2:48 27:7:3 27:7:7 27:7:8 27:7:20
+5	𐤋𐤀𐤕𐤓𐤉𐤌	H870	a place; (adverb) after	100:51:22 100:51:24 100:85:29 100:88:7 100:88:25
+5	𐤁𐤕𐤓𐤅𐤏𐤅𐤕	H8651	a door; by implication, a palace	217:1:59 217:1:251 220:5:300 220:7:357 220:16:14
+5	𐤅𐤄𐤊𐤓𐤉𐤆	H3745	to proclaim	219:1:117 220:4:274 220:7:279 220:8:221 220:10:117
+4	𐤊𐤍𐤌𐤀	H3660	so or thus	15:4:8 15:5:4 15:5:9 15:6:13
+4	𐤄𐤍𐤐𐤒	H5312	to issue; causatively, to bring out	15:5:14 15:5:14 15:6:5 27:5:2
+4	𐤓𐤆𐤄	H7328	to attenuate, i.e. (figuratively) hide; a mystery	27:2:18 27:2:19 27:2:27 27:2:47
+4	𐤀𐤋𐤉𐤍	H459	these	27:2:40 27:2:44 27:6:3 27:7:17
+4	𐤅𐤉𐤑𐤉𐤁	H3330	fixed, sure; concretely, certainty	27:2:45 72:3:5 77:2:11 77:6:18
+4	𐤍𐤅𐤓	H5135	fire	27:3:27 27:7:9 27:7:9 27:7:10
+4	𐤓𐤆	H7328	to attenuate, i.e. (figuratively) hide; a mystery	27:4:6 70:8:24 70:12:12 133:7:54
+4	𐤋𐤔𐤌𐤉𐤀	H8065	{the sky (as aloft; the dual perhaps alluding to t	27:4:8 27:4:17 27:4:19 27:4:31
+4	𐤉𐤑𐤈𐤁𐤏	H6647	to dip	27:4:12 27:4:20 27:4:30 27:5:21
+4	𐤏𐤃𐤍𐤉𐤍	H5732	a set time; technically, a year	27:4:13 27:4:22 27:4:29 128:4:14
+4	𐤅𐤀𐤍𐤕𐤄	H607	thou	27:4:15 27:4:15 27:5:22 27:5:23
+4	𐤊𐤕𐤅𐤓𐤉𐤍	H8450	a bull	27:4:22 27:4:29 27:4:30 27:5:21
+4	𐤅𐤓𐤁𐤓𐤁𐤍𐤅𐤄𐤉	H7261	a magnate	27:5:2 27:5:3 27:5:9 27:5:10
+4	𐤑𐤁𐤀	H6634	to please	27:5:19 27:5:19 27:5:19 27:5:19
+4	𐤊𐤓𐤅𐤆	H3744	a herald	55:1:11 78:6:4 220:12:145 220:19:160
+4	𐤋𐤄𐤌𐤍𐤀𐤉	H4484	numbered	67:43:2 67:74:11 100:49:43 100:77:16
+4	𐤅𐤉𐤑𐤁𐤀	H6634	to please	69:5:5 69:6:3 69:15:11 76:12:32
+4	𐤑𐤁𐤅𐤅	H6640	properly, will; concretely, an affair (as a matter	77:1:22 77:2:26 77:2:27 77:5:28
+4	𐤄𐤌𐤀𐤍	H3984	a utensil	78:7:1 100:72:41 100:82:34 100:88:22
+4	𐤅𐤀𐤋𐤉𐤍	H459	these	100:5:6 115:9:3 130:18:3 153:9:102
+4	𐤅𐤌𐤍𐤀𐤉	H4484	numbered	100:40:11 100:43:26 100:54:33 100:54:37
+4	𐤊𐤀𐤕𐤓𐤉𐤌	H870	a place; (adverb) after	100:40:34 100:52:17 100:52:32 100:54:3
+4	𐤄𐤕𐤁𐤅𐤕	H956	to lodge over night	133:6:12 218:1:82 220:14:424 220:14:425
+4	𐤌𐤉𐤍𐤀𐤉	H4484	numbered	219:1:103 219:1:115 219:1:185 219:1:248
+4	𐤄𐤊𐤓𐤉𐤆	H3745	to proclaim	220:6:84 220:7:351 220:8:204 220:14:403
+3	𐤅𐤊𐤏𐤍𐤕	H3706	thus (only in the formula 'and so forth')	15:4:10 15:4:11 15:7:12
+3	𐤅𐤄𐤋𐤊	H1983	properly, a journey, i.e. (by implication) toll on	15:4:13 15:4:20 15:7:24
+3	𐤈𐤏𐤌𐤀	H2941	properly, a taste, i.e.  ajudicial sentence	15:4:21 15:5:5 27:6:3
+3	𐤌𐤍	H4479	who or what (properly, interrogatively, hence, als	15:5:3 15:5:4 15:5:9
+3	𐤅𐤊𐤏𐤍	H3705	now	15:5:17 27:2:23 27:5:15
+3	𐤀𐤕𐤓	H870	a place; (adverb) after	15:6:3 27:2:35 81:5:15
+3	𐤔𐤁𐤒𐤅	H7662	to quit, i.e. allow to remain	15:6:7 27:4:12 27:4:20
+3	𐤕𐤅𐤓𐤉𐤍	H8450	a bull	15:6:9 15:6:17 15:7:17
+3	𐤕𐤋𐤕𐤄	H8532	three or third	15:6:15 27:6:11 27:6:14
+3	𐤊𐤃𐤍𐤄	H1836	this	24:10:11 27:2:10 27:3:29
+3	𐤉𐤑𐤉𐤁	H3330	fixed, sure; concretely, certainty	27:2:8 78:17:16 100:12:69
+3	𐤃𐤊𐤍	H1797	this	27:2:31 27:7:20 27:7:21
+3	𐤇𐤎𐤐	H2635	a clod	27:2:33 27:2:41 27:2:42
+3	𐤇𐤎𐤐𐤀	H2635	a clod	27:2:35 27:2:43 27:2:45
+3	𐤅𐤃𐤄𐤁𐤀	H1722	gold	27:2:35 27:2:45 27:5:23
+3	𐤌𐤔𐤓𐤅𐤒𐤉𐤕𐤀	H4953	a (musical) pipe (from its whistling sound)	27:3:5 27:3:7 27:3:15
+3	𐤐𐤎𐤍𐤕𐤓𐤉𐤍	H6460	psalterion; a lyre	27:3:5 27:3:10 27:3:15
+3	𐤒𐤉𐤕𐤓𐤎	H7030	a lyre	27:3:7 27:3:10 27:3:15
+3	𐤁𐤇𐤆𐤅𐤉	H2376	a sight	27:4:10 27:7:7 27:7:13
+3	𐤏𐤒𐤓	H6136	a stock	27:4:12 27:4:20 27:4:23
+3	𐤁𐤀𐤓𐤏𐤀	H772	the earth; by implication (figuratively) low	27:4:12 27:4:20 27:7:23
+3	𐤅𐤂𐤆𐤓𐤕	H1510	a decree	27:4:21 220:13:266 220:14:208
+3	𐤉𐤕𐤅𐤁	H8421	specifically (transitive and ellip.) to reply	27:4:31 27:4:33 27:4:33
+3	𐤅𐤄𐤌𐤅𐤍𐤊𐤀	H2002	a necklace	27:5:7 27:5:16 27:5:29
+3	𐤅𐤔𐤊𐤋𐤕𐤍𐤅	H7924	intelligence	27:5:11 27:5:12 27:5:14
+3	𐤎𐤓𐤊𐤉𐤀	H5632	an emir	27:6:4 27:6:5 27:6:7
+3	𐤈𐤅𐤕	H2908	hunger (as twisting)	27:6:19 40:6:29 42:12:27
+3	𐤉𐤕𐤁	H3488	to sit or dwell	27:7:9 27:7:10 82:14:20
+3	𐤓𐤆𐤉	H7328	to attenuate, i.e. (figuratively) hide; a mystery	46:4:1 136:24:5 139:14:6
+3	𐤅𐤀𐤎𐤐𐤓𐤍𐤀	H629	diligently	67:81:3 67:89:20 67:89:72
+3	𐤅𐤎𐤁𐤓	H5452	to bear in mind, i.e. hope	67:93:12 100:35:13 100:41:9
+3	𐤄𐤔𐤒𐤉𐤈𐤅	H7007	harvest	76:13:33 216:30:16 219:1:180
+3	𐤄𐤑𐤁𐤅	H6640	properly, will; concretely, an affair (as a matter	77:5:5 77:6:36 78:17:1
+3	𐤅𐤀𐤕𐤓𐤉𐤌	H870	a place; (adverb) after	100:40:34 100:88:7 100:88:26
+3	𐤄𐤔𐤒𐤉𐤈	H7007	harvest	102:4:8 219:5:13 220:20:204
+3	𐤑𐤁𐤅𐤉𐤌	H6640	properly, will; concretely, an affair (as a matter	132:1:97 132:1:99 216:21:6
+3	𐤄𐤁𐤄𐤉𐤋𐤅	H924	a hurry; only adverb, hastily	143:1:15 216:21:6 220:3:308
+3	𐤇𐤁𐤓𐤅𐤕𐤉𐤄	H2273	an associate	203:19:2 203:19:3 219:1:110
+3	𐤅𐤎𐤉𐤋𐤉𐤒𐤉𐤄	H5559	to ascend	219:4:2 219:4:2 219:4:4
+3	𐤔𐤉𐤔𐤌𐤔𐤅	H8120	to serve	220:3:107 220:8:70 220:8:180
+2	𐤀𐤂𐤓𐤕𐤀	H104	an epistle (as carried by a state courier or postm	15:4:11 15:5:6
+2	𐤎𐤋𐤒𐤅	H5559	to ascend	15:4:12 27:2:29
+2	𐤃𐤊𐤓𐤍𐤉𐤀	H1799	a register	15:4:15 15:4:15
+2	𐤅𐤀𐤔𐤕𐤃𐤅𐤓	H849	rebellion	15:4:15 15:4:19
+2	𐤅𐤀𐤔𐤓𐤍𐤀	H846	a wall (from its uprightness)	15:5:3 15:5:9
+2	𐤉𐤄𐤊	H1946	to go; causatively, to bring	15:5:5 15:7:13
+2	𐤀𐤐𐤓𐤎𐤊𐤉𐤀	H671	an Apharsekite or Apharsathkite, an unknown Assyri	15:5:6 15:6:6
+2	𐤏𐤁𐤃𐤅𐤄𐤉	H5649	a servant	15:5:11 27:3:26
+2	𐤌𐤀𐤍𐤉𐤀	H3984	a utensil	15:5:14 15:5:15
+2	𐤃𐤄𐤁𐤄	H1722	gold	15:5:14 15:6:5
+2	𐤀𐤕𐤓𐤄	H870	a place; (adverb) after	15:5:15 15:6:7
+2	𐤔𐤕𐤉𐤍	H8361	sixty	15:6:3 15:6:3
+2	𐤅𐤍𐤃𐤁𐤊	H5073	a layer (of building materials)	15:6:4 81:6:23
+2	𐤀𐤏	H636	a tree or wood	15:6:4 15:6:11
+2	𐤇𐤍𐤈𐤉𐤍	H2591	wheat	15:6:9 15:7:22
+2	𐤍𐤅𐤋𐤅	H5122	a sink	15:6:11 70:22:2
+2	𐤈𐤏𐤌	H2941	properly, a taste, i.e.  ajudicial sentence	15:6:14 15:7:23
+2	𐤃𐤊𐤓𐤉𐤍	H1798	properly, a male, i.e. of sheep	15:6:17 15:7:17
+2	𐤀𐤌𐤓𐤉𐤍	H563	a lamb	15:6:17 15:7:17
+2	𐤅𐤃𐤄𐤁	H1722	gold	15:7:15 15:7:16
+2	𐤀𐤆𐤃𐤀	H230	firm	27:2:5 27:2:8
+2	𐤄𐤃𐤌𐤉𐤍	H1917	something stamped to pieces, i.e. a bit	27:2:5 27:3:29
+2	𐤍𐤅𐤋𐤉	H5122	a sink	27:2:5 27:3:29
+2	𐤋𐤏𐤁𐤃𐤅𐤄𐤉	H5649	a servant	27:2:7 27:3:28
+2	𐤏𐤃𐤍𐤀	H5732	a set time; technically, a year	27:2:8 27:2:9
+2	𐤊𐤄𐤋	H3546	to be able	27:2:26 27:4:15
+2	𐤁𐤔𐤌𐤉𐤀	H8065	{the sky (as aloft; the dual perhaps alluding to t	27:2:28 27:6:28
+2	𐤓𐤆𐤉𐤍	H7328	to attenuate, i.e. (figuratively) hide; a mystery	27:2:28 27:2:47
+2	𐤃𐤄𐤁	H1722	gold	27:2:32 27:3:1
+2	𐤁𐤇𐤎𐤐	H2635	a clod	27:2:41 27:2:43
+2	𐤀𐤃𐤓𐤂𐤆𐤓𐤉𐤀	H148	a chief diviner, or astrologer	27:3:2 27:3:3
+2	𐤂𐤃𐤁𐤓𐤉𐤀	H1411	a treasurer	27:3:2 27:3:3
+2	𐤃𐤕𐤁𐤓𐤉𐤀	H1884	meaning one skilled in law; a judge	27:3:2 27:3:3
+2	𐤕𐤐𐤕𐤉𐤀	H8614	judicial, i.e. a lawyer	27:3:2 27:3:3
+2	𐤁𐤏𐤃𐤍𐤀	H5732	a set time; technically, a year	27:3:5 27:3:15
+2	𐤅𐤌𐤍	H4479	who or what (properly, interrogatively, hence, als	27:3:6 27:3:11
+2	𐤊𐤐𐤕𐤅	H3729	to fetter	27:3:21 219:5:224
+2	𐤕𐤅𐤄	H8429	to amaze, i.e. (reflex. by implication) take alarm	27:3:24 67:101:6
+2	𐤕𐤋𐤕𐤀	H8532	three or third	27:3:24 27:6:3
+2	𐤉𐤑𐤉𐤁𐤀	H3330	fixed, sure; concretely, certainty	27:3:24 27:6:13
+2	𐤁𐤃𐤕𐤀𐤀	H1883	{a sprout; by analogy, grass}	27:4:12 27:4:20
+2	𐤌𐤃𐤓𐤊	H4070	a dwelling	27:4:22 27:4:29
+2	𐤅𐤋𐤌𐤍	H4479	who or what (properly, interrogatively, hence, als	27:4:22 27:4:29
+2	𐤉𐤑𐤁𐤀	H6634	to please	27:4:22 27:4:29
+2	𐤄𐤃𐤓𐤉	H1923	magnificence	27:4:27 205:10:9
+2	𐤀𐤏𐤀	H636	a tree or wood	27:5:4 27:5:23
+2	𐤊𐤄𐤋𐤉𐤍	H3546	to be able	27:5:8 27:5:15
+2	𐤅𐤃𐤇𐤋𐤉𐤍	H1763	to slink, i.e. (by implication) to fear, or (causa	27:5:19 27:6:27
+2	𐤉𐤑𐤁𐤄	H6634	to please	27:5:21 44:28:6
+2	𐤕𐤋𐤕𐤉𐤍	H8533	ten times three	27:6:8 27:6:13
+2	𐤁𐤕𐤃𐤉𐤓𐤀	H8411	permanence, i.e. (adverb) constantly	27:6:17 27:6:21
+2	𐤅𐤕𐤋𐤕	H8532	three or third	27:7:5 27:7:8
+2	𐤁𐤀𐤕𐤓	H870	a place; (adverb) after	27:7:6 27:7:7
+2	𐤃𐤇𐤉𐤋𐤄	H1763	to slink, i.e. (by implication) to fear, or (causa	27:7:7 27:7:19
+2	𐤎𐤋𐤒𐤕	H5559	to ascend	27:7:8 27:7:20
+2	𐤓𐤁𐤓𐤁𐤕𐤀	H7260	huge (in size); domineering (in character)	27:7:11 27:7:17
+2	𐤑𐤁𐤉𐤕	H6634	to please	27:7:19 73:15:10
+2	𐤏𐤃𐤍	H5732	a set time; technically, a year	27:7:25 27:7:25
+2	𐤊𐤅𐤓𐤆𐤉𐤍	H7328	to attenuate, i.e. (figuratively) hide; a mystery	40:11:21 42:10:13
+2	𐤋𐤄𐤊𐤓𐤉𐤆	H3745	to proclaim	41:7:36 220:14:402
+2	𐤅𐤉𐤊𐤓𐤆	H3745	to proclaim	44:8:5 220:7:9
+2	𐤉𐤔𐤌𐤔𐤅	H8120	to serve	54:3:10 220:6:185
+2	𐤀𐤍𐤕𐤍	H608	ye	57:1:22 153:7:4
+2	𐤌𐤋𐤅𐤇𐤉𐤌	H4416	salt	59:3:12 139:5:9
+2	𐤅𐤌𐤍𐤀	H4484	numbered	70:28:25 78:8:18
+2	𐤔𐤉𐤕𐤍𐤅	H8361	sixty	71:14:5 220:7:376
+2	𐤅𐤊𐤏𐤅𐤍𐤅𐤕	H3706	thus (only in the formula 'and so forth')	72:3:1 72:3:1
+2	𐤋𐤄𐤔𐤈𐤉𐤍	H2917	clay	100:5:15 100:13:5
+2	𐤁𐤍𐤅𐤎	H1149	to be enraged	100:9:31 217:1:11
+2	𐤄𐤍𐤐𐤒𐤀	H5313	an outgo, i.e. expense	100:16:16 100:18:36
+2	𐤄𐤊𐤓𐤅𐤆	H3744	a herald	100:49:29 100:49:29
+2	𐤅𐤂𐤆𐤓𐤕𐤉	H1510	a decree	120:1:53 120:1:53
+2	𐤀𐤋𐤌𐤃𐤊	H1791	this	139:7:50 139:7:51
+2	𐤅𐤁𐤏𐤒𐤓	H6136	a stock	153:5:12 216:9:24
+2	𐤄𐤀𐤕𐤓	H870	a place; (adverb) after	206:1:1 219:6:47
+2	𐤌𐤏𐤉𐤋𐤅	H4606	(only in plural as singular) the setting (of the s	206:1:15 206:1:17
+2	𐤌𐤇𐤁𐤓𐤕𐤄	H2273	an associate	218:1:19 220:12:66
+2	𐤅𐤀𐤕𐤅𐤍	H861	probably a fire-place, i.e. furnace	219:4:499 219:4:546
+2	𐤁𐤌𐤑𐤁𐤅	H6640	properly, will; concretely, an affair (as a matter	220:2:40 220:2:42
+2	𐤋𐤌𐤑𐤁𐤅	H6640	properly, will; concretely, an affair (as a matter	220:2:78 220:7:166
+2	𐤕𐤁𐤅𐤕	H956	to lodge over night	220:2:245 220:14:423
+2	𐤍𐤃𐤁𐤊𐤉𐤌	H5073	a layer (of building materials)	220:3:172 220:11:13
+2	𐤄𐤏𐤒𐤓	H6136	a stock	220:15:59 220:16:93
+2	𐤔𐤈𐤓	H7859	a side	220:18:156 220:18:157
+1	𐤉𐤂𐤓	H3026	Jegar-Sahadutha, a cairn East of the Jordan	1:31:47
+1	𐤔𐤄𐤃𐤅𐤕𐤀	H3026	Jegar-Sahadutha, a cairn East of the Jordan	1:31:47
+1	𐤀𐤂𐤓𐤄	H104	an epistle (as carried by a state courier or postm	15:4:8
+1	𐤃𐤉𐤍𐤉𐤀	H1784	a Dinaite or inhabitant of some unknown Assyria pr	15:4:9
+1	𐤅𐤀𐤐𐤓𐤎𐤕𐤊𐤉𐤀	H671	an Apharsekite or Apharsathkite, an unknown Assyri	15:4:9
+1	𐤈𐤓𐤐𐤋𐤉𐤀	H2967	a Tarpelite (collectively) or inhabitants of Tarpe	15:4:9
+1	𐤀𐤐𐤓𐤎𐤉𐤀	H670	an Apherasite or inhabitant of an unknown region o	15:4:9
+1	𐤀𐤓𐤊𐤅𐤉	H756	an Arkevite (collectively) or native of Erek	15:4:9
+1	𐤔𐤅𐤔𐤍𐤊𐤉𐤀	H7801	a Shushankite (collectively) or inhabitants of som	15:4:9
+1	𐤅𐤄𐤅𐤕𐤁	H3488	to sit or dwell	15:4:10
+1	𐤏𐤁𐤃𐤉𐤊	H5649	a servant	15:4:11
+1	𐤋𐤅𐤕𐤊	H3890	properly, adhesion, i.e. (as preposition) with	15:4:12
+1	𐤅𐤁𐤀𐤉𐤔𐤕𐤀	H873	wicked	15:4:12
+1	𐤅𐤀𐤔𐤉𐤀	H787	a foundation	15:4:12
+1	𐤉𐤇𐤉𐤈𐤅	H2338	to string together, i.e. (figuratively) to repair	15:4:12
+1	𐤅𐤀𐤐𐤕𐤌	H674	revenue; others at the last	15:4:13
+1	𐤌𐤋𐤇	H4416	salt	15:4:14
+1	𐤉𐤕𐤁𐤉𐤍	H3488	to sit or dwell	15:4:17
+1	𐤅𐤊𐤏𐤕	H3706	thus (only in the formula 'and so forth')	15:4:17
+1	𐤇𐤁𐤋𐤀	H2257	harm (personal or pecuniary)	15:4:22
+1	𐤁𐤁𐤄𐤉𐤋𐤅	H924	a hurry; only adverb, hastily	15:4:23
+1	𐤁𐤀𐤃𐤓𐤏	H153	an arm, i.e. (figuratively) power	15:4:23
+1	𐤕𐤓𐤕𐤉𐤍	H8648	two	15:4:24
+1	𐤀𐤍𐤅𐤍	H581	they	15:5:4
+1	𐤅𐤀𐤃𐤉𐤍	H116	then (of time)	15:5:5
+1	𐤉𐤕𐤉𐤁𐤅𐤍	H8421	specifically (transitive and ellip.) to reply	15:5:5
+1	𐤅𐤊𐤃𐤍𐤄	H1836	this	15:5:7
+1	𐤅𐤀𐤏	H636	a tree or wood	15:5:8
+1	𐤅𐤊𐤍𐤌𐤀	H3660	so or thus	15:5:11
+1	𐤄𐤕𐤉𐤁𐤅𐤍𐤀	H8421	specifically (transitive and ellip.) to reply	15:5:11
+1	𐤅𐤀𐤓𐤏𐤀	H772	the earth; by implication (figuratively) low	15:5:11
+1	𐤀𐤔𐤉𐤀	H787	a foundation	15:5:16
+1	𐤃𐤊𐤓𐤅𐤍𐤄	H1799	a register	15:6:2
+1	𐤃𐤁𐤇𐤉𐤍	H1684	to sacrifice (an animal)	15:6:3
+1	𐤃𐤁𐤇𐤉𐤍	H1685	a sacrifice	15:6:3
+1	𐤅𐤀𐤔𐤅𐤄𐤉	H787	a foundation	15:6:3
+1	𐤍𐤃𐤁𐤊𐤉𐤍	H5073	a layer (of building materials)	15:6:4
+1	𐤕𐤋𐤕𐤀	H8532	three or third	15:6:4
+1	𐤇𐤃𐤕	H2323	new	15:6:4
+1	𐤅𐤍𐤐𐤒𐤕𐤀	H5313	an outgo, i.e. expense	15:6:4
+1	𐤉𐤄𐤕𐤉𐤁𐤅𐤍	H8421	specifically (transitive and ellip.) to reply	15:6:5
+1	𐤅𐤉𐤄𐤊	H1946	to go; causatively, to bring	15:6:5
+1	𐤋𐤀𐤕𐤓𐤄	H870	a place; (adverb) after	15:6:5
+1	𐤍𐤐𐤒𐤕𐤀	H5313	an outgo, i.e. expense	15:6:8
+1	𐤇𐤔𐤇𐤍	H2818	to be necessary (from the idea of convenience) or 	15:6:9
+1	𐤅𐤃𐤊𐤓𐤉𐤍	H1798	properly, a male, i.e. of sheep	15:6:9
+1	𐤅𐤀𐤌𐤓𐤉𐤍	H563	a lamb	15:6:9
+1	𐤌𐤋𐤇	H4416	salt	15:6:9
+1	𐤅𐤌𐤑𐤋𐤉𐤍	H6739	pray	15:6:10
+1	𐤕𐤓𐤉	H8648	two	15:6:17
+1	𐤋𐤌𐤍𐤉𐤍	H4510	enumeration	15:6:17
+1	𐤁𐤌𐤇𐤋𐤒𐤕𐤄𐤅𐤍	H4255	a section (of the Levites)	15:6:18
+1	𐤋𐤌𐤄𐤊	H1946	to go; causatively, to bring	15:7:13
+1	𐤉𐤏𐤈𐤄𐤉	H3272	to counsel; reflexively, to consult	15:7:14
+1	𐤅𐤉𐤏𐤈𐤅𐤄𐤉	H3272	to counsel; reflexively, to consult	15:7:15
+1	𐤌𐤃𐤁𐤇𐤄	H4056	a sacrificial altar	15:7:17
+1	𐤅𐤃𐤄𐤁𐤄	H1722	gold	15:7:18
+1	𐤅𐤌𐤀𐤍𐤉𐤀	H3984	a utensil	15:7:19
+1	𐤋𐤐𐤋𐤇𐤍	H6402	worship	15:7:19
+1	𐤅𐤌𐤋𐤇	H4416	salt	15:7:22
+1	𐤀𐤃𐤓𐤆𐤃𐤀	H149	quickly or carefully	15:7:23
+1	𐤒𐤑𐤐	H7109	rage	15:7:23
+1	𐤕𐤓𐤏𐤉𐤀	H8652	a doorkeeper	15:7:24
+1	𐤅𐤀𐤍𐤕	H607	thou	15:7:25
+1	𐤅𐤀𐤓𐤒𐤀	H778	the earth	24:10:11
+1	𐤌𐤀𐤓𐤏𐤀	H772	the earth; by implication (figuratively) low	24:10:11
+1	𐤋𐤏𐤁𐤃𐤉𐤊	H5649	a servant	27:2:4
+1	𐤅𐤍𐤁𐤆𐤁𐤄	H5023	a largess	27:2:6
+1	𐤕𐤍𐤉𐤍𐤅𐤕	H8579	a second time	27:2:7
+1	𐤀𐤍𐤕𐤅𐤍	H608	ye	27:2:8
+1	𐤆𐤁𐤍𐤉𐤍	H2084	to acquire by purchase	27:2:8
+1	𐤌𐤃𐤓𐤄𐤅𐤍	H4070	a dwelling	27:2:11
+1	𐤁𐤍𐤎	H1149	to be enraged	27:2:12
+1	𐤍𐤐𐤒𐤕	H5312	to issue; causatively, to bring out	27:2:13
+1	𐤄𐤕𐤉𐤁	H8421	specifically (transitive and ellip.) to reply	27:2:14
+1	𐤏𐤈𐤀	H5843	prudence	27:2:14
+1	𐤍𐤐𐤒	H5312	to issue; causatively, to bring out	27:2:14
+1	𐤌𐤄𐤇𐤑𐤐𐤄	H2685	properly, to shear or cut close; figuratively, to 	27:2:15
+1	𐤁𐤇𐤆𐤅𐤀	H2376	a sight	27:2:19
+1	𐤏𐤃𐤍𐤉𐤀	H5732	a set time; technically, a year	27:2:21
+1	𐤅𐤌𐤍𐤃𐤏𐤀	H4486	wisdom or intelligence	27:2:21
+1	𐤔𐤓𐤀	H8271	to free, separate; figuratively, to unravel, comme	27:2:22
+1	𐤓𐤆𐤉𐤀	H7328	to attenuate, i.e. (figuratively) hide; a mystery	27:2:29
+1	𐤓𐤆𐤀	H7328	to attenuate, i.e. (figuratively) hide; a mystery	27:2:30
+1	𐤃𐤇𐤉𐤋	H1763	to slink, i.e. (by implication) to fear, or (causa	27:2:31
+1	𐤇𐤃𐤅𐤄𐤉	H2306	a breast	27:2:32
+1	𐤅𐤃𐤓𐤏𐤅𐤄𐤉	H1872	an arm	27:2:32
+1	𐤅𐤇𐤎𐤐𐤀	H2635	a clod	27:2:34
+1	𐤊𐤏𐤅𐤓	H5784	chaff (as the naked husk)	27:2:35
+1	𐤒𐤉𐤈	H7007	harvest	27:2:35
+1	𐤋𐤈𐤅𐤓	H2906	a rock or hill	27:2:35
+1	𐤇𐤎𐤍𐤀	H2632	strength	27:2:37
+1	𐤅𐤁𐤕𐤓𐤊	H870	a place; (adverb) after	27:2:39
+1	𐤀𐤓𐤏𐤀	H772	the earth; by implication (figuratively) low	27:2:39
+1	𐤕𐤋𐤉𐤕𐤉𐤀	H8523	third	27:2:39
+1	𐤊𐤐𐤓𐤆𐤋𐤀	H6523	iron	27:2:40
+1	𐤅𐤊𐤐𐤓𐤆𐤋𐤀	H6523	iron	27:2:40
+1	𐤐𐤇𐤓	H6353	a potter	27:2:41
+1	𐤕𐤁𐤉𐤓𐤄	H8406	to be fragile (figuratively)	27:2:42
+1	𐤀𐤍𐤅𐤍	H581	they	27:2:44
+1	𐤕𐤔𐤕𐤁𐤒	H7662	to quit, i.e. allow to remain	27:2:44
+1	𐤌𐤈𐤅𐤓𐤀	H2906	a rock or hill	27:2:45
+1	𐤀𐤍𐤐𐤅𐤄𐤉	H600	the face	27:2:46
+1	𐤁𐤕𐤓𐤏	H8651	a door; by implication, a palace	27:2:49
+1	𐤔𐤕𐤉𐤍	H8361	sixty	27:3:1
+1	𐤃𐤅𐤓𐤀	H1757	Dura, a place in Babylonia	27:3:1
+1	𐤋𐤌𐤊𐤍𐤔	H3673	to assemble	27:3:2
+1	𐤌𐤕𐤊𐤍𐤔𐤉𐤍	H3673	to assemble	27:3:3
+1	𐤅𐤊𐤓𐤅𐤆𐤀	H3744	a herald	27:3:4
+1	𐤒𐤉𐤕𐤓𐤅𐤎	H7030	a lyre	27:3:5
+1	𐤎𐤅𐤌𐤐𐤍𐤉𐤄	H5481	a bagpipe (with a double pipe)	27:3:5
+1	𐤐𐤎𐤍𐤈𐤓𐤉𐤍	H6460	psalterion; a lyre	27:3:7
+1	𐤌𐤔𐤓𐤒𐤉𐤕𐤀	H4953	a (musical) pipe (from its whistling sound)	27:3:10
+1	𐤅𐤎𐤉𐤐𐤍𐤉𐤄	H5481	a bagpipe (with a double pipe)	27:3:10
+1	𐤉𐤄𐤅𐤃𐤀𐤉𐤍	H3062	a Jehudaite (or Judaite), i.e. Jew	27:3:12
+1	𐤁𐤓𐤂𐤆	H7266	violent anger	27:3:13
+1	𐤅𐤎𐤅𐤌𐤐𐤍𐤉𐤄	H5481	a bagpipe (with a double pipe)	27:3:15
+1	𐤅𐤌𐤍	H4479	who or what (properly, interrogatively, hence, als	27:3:15
+1	𐤉𐤔𐤉𐤆𐤁𐤍𐤊𐤅𐤍	H7804	to leave, i.e. (causatively) free	27:3:15
+1	𐤇𐤔𐤇𐤉𐤍	H2818	to be necessary (from the idea of convenience) or 	27:3:16
+1	𐤋𐤄𐤕𐤁𐤅𐤕𐤊	H8421	specifically (transitive and ellip.) to reply	27:3:16
+1	𐤋𐤔𐤉𐤆𐤁𐤅𐤕𐤍𐤀	H7804	to leave, i.e. (causatively) free	27:3:17
+1	𐤉𐤔𐤉𐤆𐤁	H7804	to leave, i.e. (causatively) free	27:3:17
+1	𐤀𐤍𐤐𐤅𐤄𐤉	H600	the face	27:3:19
+1	𐤋𐤀𐤕𐤅𐤍𐤀	H861	probably a fire-place, i.e. furnace	27:3:19
+1	𐤂𐤁𐤓𐤉	H1401	valiant, or warrior	27:3:20
+1	𐤋𐤊𐤐𐤕𐤄	H3729	to fetter	27:3:20
+1	𐤋𐤀𐤕𐤅𐤍	H861	probably a fire-place, i.e. furnace	27:3:20
+1	𐤁𐤎𐤓𐤁𐤋𐤉𐤄𐤅𐤍	H5622	a cloak	27:3:21
+1	𐤐𐤈𐤉𐤔𐤉𐤄𐤅𐤍	H6361	a gown (as if hammered out wide)	27:3:21
+1	𐤅𐤊𐤓𐤁𐤋𐤕𐤄𐤅𐤍	H3737	a mantle	27:3:21
+1	𐤌𐤇𐤑𐤐𐤄	H2685	properly, to shear or cut close; figuratively, to 	27:3:22
+1	𐤅𐤀𐤕𐤅𐤍𐤀	H861	probably a fire-place, i.e. furnace	27:3:22
+1	𐤕𐤋𐤕𐤄𐤅𐤍	H8532	three or third	27:3:23
+1	𐤌𐤊𐤐𐤕𐤉𐤍	H3729	to fetter	27:3:23
+1	𐤋𐤄𐤃𐤁𐤓𐤅𐤄𐤉	H1907	a vizier	27:3:24
+1	𐤌𐤊𐤐𐤕𐤉𐤍	H3729	to fetter	27:3:24
+1	𐤔𐤓𐤉𐤍	H8271	to free, separate; figuratively, to unravel, comme	27:3:25
+1	𐤅𐤇𐤁𐤋	H2257	harm (personal or pecuniary)	27:3:25
+1	𐤋𐤕𐤓𐤏	H8651	a door; by implication, a palace	27:3:26
+1	𐤐𐤒𐤅	H5312	to issue; causatively, to bring out	27:3:26
+1	𐤍𐤐𐤒𐤉𐤍	H5312	to issue; causatively, to bring out	27:3:26
+1	𐤅𐤌𐤕𐤊𐤍𐤔𐤉𐤍	H3673	to assemble	27:3:27
+1	𐤅𐤄𐤃𐤁𐤓𐤉	H1907	a vizier	27:3:27
+1	𐤄𐤕𐤇𐤓𐤊	H2761	to scorch	27:3:27
+1	𐤅𐤎𐤓𐤁𐤋𐤉𐤄𐤅𐤍	H5622	a cloak	27:3:27
+1	𐤅𐤔𐤉𐤆𐤁	H7804	to leave, i.e. (causatively) free	27:3:28
+1	𐤍𐤂𐤅𐤀	H5665	Abed-Nego, the name of Azariah	27:3:29
+1	𐤓𐤁𐤓𐤁𐤉𐤍	H7260	huge (in size); domineering (in character)	27:3:33
+1	𐤅𐤉𐤃𐤇𐤋𐤍𐤍𐤉	H1763	to slink, i.e. (by implication) to fear, or (causa	27:4:2
+1	𐤅𐤄𐤓𐤄𐤓𐤉𐤍	H2031	a mental conception	27:4:2
+1	𐤇𐤆𐤅𐤉	H2376	a sight	27:4:6
+1	𐤅𐤁𐤃𐤓𐤅	H921	to scatter	27:4:11
+1	𐤕𐤍𐤃	H5111	to flee	27:4:11
+1	𐤔𐤀𐤋𐤕𐤀	H7595	properly, a question (at law), i.e. judicial decis	27:4:14
+1	𐤉𐤑𐤁𐤀	H6634	to please	27:4:14
+1	𐤅𐤔𐤐𐤋	H8215	low	27:4:14
+1	𐤏𐤃𐤍𐤉𐤍	H5732	a set time; technically, a year	27:4:20
+1	𐤌𐤑𐤁𐤏𐤉𐤍	H6647	to dip	27:4:22
+1	𐤋𐤌𐤔𐤁𐤒	H7662	to quit, i.e. allow to remain	27:4:23
+1	𐤒𐤉𐤌𐤄	H7011	permanent (as rising firmly)	27:4:23
+1	𐤀𐤓𐤊𐤄	H754	length	27:4:24
+1	𐤕𐤓𐤉	H8648	two	27:4:26
+1	𐤇𐤎𐤍𐤉	H2632	strength	27:4:27
+1	𐤅𐤈𐤐𐤓𐤅𐤄𐤉	H2953	a finger-nail; also a hoof or claw	27:4:30
+1	𐤅𐤌𐤍𐤃𐤏𐤉	H4486	wisdom or intelligence	27:4:31
+1	𐤅𐤊𐤌𐤑𐤁𐤉𐤄	H6634	to please	27:4:32
+1	𐤌𐤍𐤃𐤏𐤉	H4486	wisdom or intelligence	27:4:33
+1	𐤄𐤃𐤓𐤉	H1923	magnificence	27:4:33
+1	𐤄𐤃𐤁𐤓𐤉	H1907	a vizier	27:4:33
+1	𐤅𐤓𐤁𐤓𐤁𐤍𐤉	H7261	a magnate	27:4:33
+1	𐤋𐤓𐤁𐤓𐤁𐤍𐤅𐤄𐤉	H7261	a magnate	27:5:1
+1	𐤋𐤌𐤀𐤍𐤉	H3984	a utensil	27:5:2
+1	𐤅𐤋𐤇𐤍𐤕𐤄	H3904	a concubine	27:5:2
+1	𐤄𐤍𐤐𐤒𐤅	H5312	to issue; causatively, to bring out	27:5:3
+1	𐤅𐤋𐤇𐤍𐤕𐤄	H3904	a concubine	27:5:3
+1	𐤍𐤐𐤒𐤅	H5312	to issue; causatively, to bring out	27:5:5
+1	𐤍𐤁𐤓𐤔𐤕𐤀	H5043	a light; plural (collectively) a chandelier	27:5:5
+1	𐤐𐤎	H6447	the palm (of the hand, as being spread out)	27:5:5
+1	𐤌𐤔𐤕𐤓𐤉𐤍	H8271	to free, separate; figuratively, to unravel, comme	27:5:6
+1	𐤅𐤕𐤋𐤕𐤉	H8523	third	27:5:7
+1	𐤌𐤔𐤕𐤁𐤔𐤉𐤍	H7672	to entangle, i.e. perplex	27:5:9
+1	𐤅𐤌𐤍𐤃𐤏	H4486	wisdom or intelligence	27:5:12
+1	𐤅𐤌𐤔𐤓𐤀	H8271	to free, separate; figuratively, to unravel, comme	27:5:12
+1	𐤋𐤌𐤔𐤓𐤀	H8271	to free, separate; figuratively, to unravel, comme	27:5:16
+1	𐤅𐤕𐤋𐤕𐤀	H8531	a tertiary rank	27:5:16
+1	𐤅𐤍𐤁𐤆𐤁𐤉𐤕𐤊	H5023	a largess	27:5:17
+1	𐤁𐤓𐤌	H1297	properly, highly, i.e. surely; but used adversativ	27:5:17
+1	𐤅𐤄𐤃𐤓𐤄	H1923	magnificence	27:5:18
+1	𐤊𐤓𐤎𐤀	H3764	a throne	27:5:20
+1	𐤌𐤃𐤅𐤓𐤄	H4070	a dwelling	27:5:21
+1	𐤅𐤋𐤌𐤀𐤍𐤉𐤀	H3984	a utensil	27:5:23
+1	𐤅𐤓𐤁𐤓𐤁𐤍𐤉𐤊	H7261	a magnate	27:5:23
+1	𐤅𐤋𐤇𐤍𐤕𐤊	H3904	a concubine	27:5:23
+1	𐤐𐤎𐤀	H6447	the palm (of the hand, as being spread out)	27:5:24
+1	𐤅𐤃𐤍𐤄	H1836	this	27:5:25
+1	𐤕𐤒𐤉𐤋𐤕𐤄	H8625	to balance	27:5:27
+1	𐤅𐤄𐤊𐤓𐤆𐤅	H3745	to proclaim	27:5:29
+1	𐤕𐤋𐤕𐤀	H8531	a tertiary rank	27:5:29
+1	𐤔𐤕𐤉𐤍	H8361	sixty	27:6:1
+1	𐤅𐤕𐤓𐤕𐤉𐤍	H8648	two	27:6:1
+1	𐤅𐤏𐤔𐤓𐤉𐤍	H6243	{twenty; also (ordinal) twentieth}	27:6:2
+1	𐤅𐤏𐤋𐤀	H5924	above	27:6:3
+1	𐤎𐤓𐤊𐤉𐤍	H5632	an emir	27:6:3
+1	𐤀𐤋𐤍	H459	these	27:6:7
+1	𐤀𐤕𐤉𐤏𐤈𐤅	H3272	to counsel; reflexively, to consult	27:6:8
+1	𐤎𐤓𐤊𐤉	H5632	an emir	27:6:8
+1	𐤄𐤃𐤁𐤓𐤉𐤀	H1907	a vizier	27:6:8
+1	𐤁𐤏𐤅	H1159	a request	27:6:8
+1	𐤅𐤊𐤅𐤉𐤍	H3551	a window (as a perforation)	27:6:11
+1	𐤁𐤏𐤅𐤕𐤄	H1159	a request	27:6:14
+1	𐤁𐤋	H1079	properly, anxiety, i.e. (by implication) the heart	27:6:15
+1	𐤋𐤔𐤉𐤆𐤁𐤅𐤕𐤄	H7804	to leave, i.e. (causatively) free	27:6:15
+1	𐤌𐤏𐤋𐤉	H4606	(only in plural as singular) the setting (of the s	27:6:15
+1	𐤌𐤔𐤕𐤃𐤓	H7712	to endeavor	27:6:15
+1	𐤉𐤔𐤉𐤆𐤁𐤍𐤊	H7804	to leave, i.e. (causatively) free	27:6:17
+1	𐤓𐤁𐤓𐤁𐤍𐤅𐤄𐤉	H7261	a magnate	27:6:18
+1	𐤅𐤁𐤕	H956	to lodge over night	27:6:19
+1	𐤅𐤃𐤇𐤅𐤍	H1761	probably a musical instrument (as being struck)	27:6:19
+1	𐤁𐤔𐤐𐤓𐤐𐤓𐤀	H8238	the dawn (as brilliant with aurora)	27:6:20
+1	𐤏𐤁𐤃	H5649	a servant	27:6:21
+1	𐤋𐤔𐤉𐤆𐤁𐤅𐤕𐤊	H7804	to leave, i.e. (causatively) free	27:6:21
+1	𐤇𐤁𐤅𐤋𐤄	H2248	properly, overthrown, i.e. (morally) crime	27:6:23
+1	𐤇𐤁𐤋	H2257	harm (personal or pecuniary)	27:6:24
+1	𐤀𐤍𐤅𐤍	H581	they	27:6:25
+1	𐤅𐤍𐤔𐤉𐤄𐤅𐤍	H5389	{a man}	27:6:25
+1	𐤋𐤀𐤓𐤏𐤉𐤕	H773	the bottom	27:6:25
+1	𐤅𐤒𐤉𐤌	H7011	permanent (as rising firmly)	27:6:27
+1	𐤌𐤔𐤉𐤆𐤁	H7804	to leave, i.e. (causatively) free	27:6:28
+1	𐤅𐤁𐤀𐤓𐤏𐤀	H772	the earth; by implication (figuratively) low	27:6:28
+1	𐤔𐤉𐤆𐤉𐤁	H7804	to leave, i.e. (causatively) free	27:6:28
+1	𐤁𐤇𐤆𐤅𐤉	H2376	a sight	27:7:2
+1	𐤎𐤋𐤒𐤍	H5559	to ascend	27:7:3
+1	𐤕𐤍𐤉𐤍𐤄	H8578	second	27:7:5
+1	𐤅𐤋𐤔𐤈𐤓	H7859	a side	27:7:5
+1	𐤏𐤋𐤏𐤉𐤍	H5967	a rib	27:7:5
+1	𐤅𐤀𐤉𐤌𐤕𐤍𐤉	H574	well-loined (i.e. burly) or mighty	27:7:7
+1	𐤊𐤓𐤎𐤅𐤍	H3764	a throne	27:7:9
+1	𐤊𐤕𐤋𐤂	H8517	snow	27:7:9
+1	𐤊𐤏𐤌𐤓	H6015	wool	27:7:9
+1	𐤊𐤓𐤎𐤉𐤄	H3764	a throne	27:7:9
+1	𐤅𐤍𐤐𐤒	H5312	to issue; causatively, to bring out	27:7:10
+1	𐤉𐤔𐤌𐤔𐤅𐤍𐤄	H8120	to serve	27:7:10
+1	𐤋𐤉𐤒𐤃𐤕	H3346	a conflagration	27:7:11
+1	𐤅𐤀𐤓𐤊𐤄	H754	length	27:7:12
+1	𐤅𐤏𐤃𐤍	H5732	a set time; technically, a year	27:7:12
+1	𐤅𐤉𐤑𐤉𐤁𐤀	H3330	fixed, sure; concretely, certainty	27:7:16
+1	𐤀𐤍𐤉𐤍	H581	they	27:7:17
+1	𐤅𐤈𐤐𐤓𐤉𐤄	H2953	a finger-nail; also a hoof or claw	27:7:19
+1	𐤅𐤀𐤇𐤓𐤉	H317	other	27:7:20
+1	𐤕𐤋𐤕	H8532	three or third	27:7:20
+1	𐤅𐤇𐤆𐤅𐤄	H2376	a sight	27:7:20
+1	𐤅𐤕𐤋𐤕𐤄	H8532	three or third	27:7:24
+1	𐤅𐤉𐤎𐤁𐤓	H5452	to bear in mind, i.e. hope	27:7:25
+1	𐤅𐤏𐤃𐤍𐤉𐤍	H5732	a set time; technically, a year	27:7:25
+1	𐤅𐤐𐤋𐤂	H6387	a half	27:7:25
+1	𐤉𐤕𐤁	H3488	to sit or dwell	27:7:26
+1	𐤌𐤉𐤍𐤀	H4484	numbered	42:3:31
+1	𐤁𐤔𐤈𐤅𐤕𐤄	H2908	hunger (as twisting)	43:8:3
+1	𐤅𐤍𐤔𐤌𐤔	H8120	to serve	44:6:2
+1	𐤌𐤊𐤓𐤉𐤆𐤉𐤌	H3745	to proclaim	47:4:5
+1	𐤀𐤊𐤓𐤉𐤆	H3745	to proclaim	48:5:11
+1	𐤋𐤊𐤓𐤅𐤆	H3744	a herald	54:2:7
+1	𐤄𐤊𐤓𐤆	H3744	a herald	55:4:2
+1	𐤅𐤋𐤕𐤅𐤄	H8429	to amaze, i.e. (reflex. by implication) take alarm	67:58:6
+1	𐤄𐤇𐤆𐤅	H2376	a sight	67:60:4
+1	𐤅𐤄𐤃𐤓𐤄𐤌	H1923	magnificence	67:98:3
+1	𐤁𐤊𐤃𐤁𐤄	H3538	false	67:99:1
+1	𐤊𐤃𐤁𐤄𐤊	H3538	false	67:104:9
+1	𐤕𐤅𐤄𐤅	H8429	to amaze, i.e. (reflex. by implication) take alarm	68:20:10
+1	𐤓𐤆𐤅𐤄	H7328	to attenuate, i.e. (figuratively) hide; a mystery	68:34:30
+1	𐤅𐤄𐤔𐤌𐤋𐤅𐤕	H3890	properly, adhesion, i.e. (as preposition) with	68:48:23
+1	𐤂𐤆𐤓𐤕𐤉	H1510	a decree	69:11:37
+1	𐤁𐤇𐤆𐤅𐤅	H2376	a sight	70:19:29
+1	𐤊𐤀𐤏	H636	a tree or wood	70:22:16
+1	𐤁𐤄𐤐𐤇𐤓	H6353	a potter	70:33:13
+1	𐤄𐤐𐤇𐤓	H6353	a potter	70:38:29
+1	𐤁𐤌𐤍𐤀	H4484	numbered	70:38:29
+1	𐤁𐤕𐤓𐤅𐤏𐤄	H8651	a door; by implication, a palace	70:39:15
+1	𐤀𐤋𐤌𐤃𐤍𐤄	H1836	this	71:7:13
+1	𐤋𐤁𐤃𐤍𐤄	H1836	this	71:16:26
+1	𐤂𐤆𐤉𐤓𐤕	H1510	a decree	72:1:7
+1	𐤅𐤍𐤅𐤋𐤉𐤊	H5122	a sink	72:6:4
+1	𐤊𐤌𐤀𐤍	H3984	a utensil	75:1:17
+1	𐤁𐤊𐤋𐤅𐤋𐤅𐤕	H3890	properly, adhesion, i.e. (as preposition) with	76:6:7
+1	𐤋𐤉𐤕𐤁	H3488	to sit or dwell	77:5:16
+1	𐤋𐤌𐤀𐤍	H3984	a utensil	78:13:6
+1	𐤄𐤌𐤍𐤀	H4484	numbered	78:14:8
+1	𐤎𐤓𐤊	H5632	an emir	78:17:12
+1	𐤅𐤔𐤀𐤋𐤍𐤅𐤄	H459	these	79:1:44
+1	𐤅𐤊𐤃𐤁𐤄	H3538	false	81:8:91
+1	𐤋𐤌𐤃𐤊	H1791	this	87:6:22
+1	𐤌𐤄𐤃𐤓𐤌	H1923	magnificence	87:19:10
+1	𐤅𐤄𐤏𐤒𐤓𐤅𐤕	H6136	a stock	100:2:9
+1	𐤅𐤄𐤕𐤉𐤁𐤄	H8421	specifically (transitive and ellip.) to reply	100:3:5
+1	𐤊𐤅𐤓𐤎𐤍	H3764	a throne	100:3:15
+1	𐤄𐤏𐤒𐤓𐤅𐤕	H6136	a stock	100:7:1
+1	𐤀𐤓𐤏𐤄	H772	the earth; by implication (figuratively) low	100:8:4
+1	𐤅𐤓𐤆𐤄	H7328	to attenuate, i.e. (figuratively) hide; a mystery	100:10:15
+1	𐤅𐤄𐤐𐤎	H6447	the palm (of the hand, as being spread out)	100:11:4
+1	𐤀𐤁𐤉𐤕	H956	to lodge over night	100:12:6
+1	𐤊𐤕𐤓𐤉𐤄𐤌	H8648	two	100:13:4
+1	𐤁𐤊𐤕𐤓𐤉𐤄𐤌	H8648	two	100:13:4
+1	𐤅𐤁𐤏𐤁𐤅𐤃𐤄	H5649	a servant	100:14:27
+1	𐤅𐤁𐤏𐤁𐤅𐤃𐤕𐤌	H5649	a servant	100:14:27
+1	𐤅𐤄𐤌𐤏𐤉𐤋	H4606	(only in plural as singular) the setting (of the s	100:18:18
+1	𐤄𐤌𐤏𐤃𐤍𐤄	H5732	a set time; technically, a year	100:31:43
+1	𐤑𐤁𐤅𐤉	H6640	properly, will; concretely, an affair (as a matter	100:32:62
+1	𐤅𐤇𐤑𐤐	H2685	properly, to shear or cut close; figuratively, to 	100:42:18
+1	𐤌𐤄𐤍𐤅𐤋𐤅	H5122	a sink	100:49:30
+1	𐤁𐤌𐤀𐤍	H3984	a utensil	100:61:20
+1	𐤋𐤌𐤍𐤀𐤉	H4484	numbered	100:64:3
+1	𐤅𐤌𐤀𐤍	H3984	a utensil	100:80:61
+1	𐤋𐤄𐤔𐤕𐤉𐤍	H8361	sixty	116:4:5
+1	𐤁𐤍𐤅𐤓𐤀	H5135	fire	116:17:12
+1	𐤁𐤍𐤂𐤅𐤍	H5665	Abed-Nego, the name of Azariah	119:8:4
+1	𐤀𐤓𐤏	H772	the earth; by implication (figuratively) low	120:1:47
+1	𐤌𐤃𐤅𐤓𐤊	H4070	a dwelling	121:25:4
+1	𐤄𐤏𐤃𐤍𐤉𐤍	H5732	a set time; technically, a year	128:4:15
+1	𐤌𐤌𐤀𐤍𐤉	H3984	a utensil	131:1:37
+1	𐤁𐤇𐤆𐤅	H2376	a sight	133:2:36
+1	𐤋𐤋𐤅𐤕𐤊	H3890	properly, adhesion, i.e. (as preposition) with	136:21:1
+1	𐤌𐤐𐤇𐤓𐤕	H6353	a potter	136:72:33
+1	𐤁𐤓𐤆	H7328	to attenuate, i.e. (figuratively) hide; a mystery	140:11:27
+1	𐤁𐤇𐤁𐤓𐤕𐤄	H2273	an associate	153:2:10
+1	𐤉𐤏𐤈𐤅	H3272	to counsel; reflexively, to consult	202:36:5
+1	𐤄𐤃𐤁𐤓𐤅𐤕	H1907	a vizier	202:49:4
+1	𐤊𐤍𐤈𐤅𐤕𐤅	H2908	hunger (as twisting)	202:56:3
+1	𐤋𐤄𐤃𐤓𐤉𐤊	H1923	magnificence	203:4:3
+1	𐤀𐤁𐤉𐤅𐤕	H956	to lodge over night	205:19:7
+1	𐤋𐤕𐤒𐤋𐤄	H8625	to balance	206:1:8
+1	𐤁𐤕𐤒𐤋𐤄	H8625	to balance	206:1:15
+1	𐤀𐤅𐤍𐤕𐤍	H608	ye	208:1:150
+1	𐤊𐤌𐤏𐤉𐤋	H4606	(only in plural as singular) the setting (of the s	216:20:7
+1	𐤀𐤍𐤉𐤕𐤍𐤅	H608	ye	217:1:15
+1	𐤄𐤕𐤉𐤁𐤅𐤕	H8421	specifically (transitive and ellip.) to reply	218:2:27
+1	𐤊𐤓𐤎𐤍𐤅	H3764	a throne	218:2:195
+1	𐤌𐤕𐤅𐤋𐤅𐤂𐤉𐤄	H8517	snow	219:2:156
+1	𐤃𐤉𐤍𐤀𐤉	H1784	a Dinaite or inhabitant of some unknown Assyria pr	219:2:235
+1	𐤄𐤔𐤈𐤅𐤕	H2908	hunger (as twisting)	219:2:635
+1	𐤅𐤄𐤊𐤅𐤓𐤆	H3745	to proclaim	219:3:92
+1	𐤁𐤍𐤅𐤎𐤉	H1149	to be enraged	219:3:482
+1	𐤅𐤄𐤊𐤓𐤉𐤆𐤅	H3745	to proclaim	219:5:533
+1	𐤊𐤓𐤎𐤉𐤄𐤌	H3764	a throne	219:5:551
+1	𐤅𐤁𐤃𐤓𐤅𐤊	H921	to scatter	219:6:8
+1	𐤋𐤀𐤋𐤍𐤉𐤌	H459	these	219:7:248
+1	𐤌𐤍𐤉𐤀	H4484	numbered	219:7:353
+1	𐤅𐤏𐤁𐤃𐤅𐤕	H5665	Abed-Nego, the name of Azariah	219:7:382
+1	𐤍𐤁𐤓𐤔𐤕	H5043	a light; plural (collectively) a chandelier	219:7:429
+1	𐤌𐤄𐤎𐤁𐤓𐤕	H5452	to bear in mind, i.e. hope	220:1:288
+1	𐤌𐤔𐤅𐤏𐤁𐤃𐤅𐤕	H5665	Abed-Nego, the name of Azariah	220:1:303
+1	𐤋𐤉𐤈𐤅𐤓	H2906	a rock or hill	220:1:323
+1	𐤎𐤁𐤓𐤅	H5452	to bear in mind, i.e. hope	220:2:111
+1	𐤌𐤎𐤁𐤉𐤓𐤉𐤌	H5452	to bear in mind, i.e. hope	220:2:292
+1	𐤅𐤕𐤅𐤄𐤅	H8429	to amaze, i.e. (reflex. by implication) take alarm	220:2:333
+1	𐤅𐤇𐤃𐤅𐤕𐤌	H2323	new	220:3:20
+1	𐤏𐤁𐤃𐤅𐤕𐤌	H5649	a servant	220:4:44
+1	𐤅𐤄𐤋𐤉𐤊𐤅𐤕	H1983	properly, a journey, i.e. (by implication) toll on	220:4:137
+1	𐤌𐤁𐤉𐤕𐤌	H956	to lodge over night	220:4:234
+1	𐤅𐤊𐤓𐤅𐤆𐤉𐤌	H3744	a herald	220:4:296
+1	𐤁𐤄𐤈𐤅𐤕𐤌	H2908	hunger (as twisting)	220:5:113
+1	𐤍𐤅𐤓𐤅	H5135	fire	220:5:162
+1	𐤅𐤋𐤄𐤊𐤓𐤉𐤆	H3745	to proclaim	220:6:121
+1	𐤄𐤌𐤅𐤐𐤋𐤂𐤕	H6387	a half	220:7:273
+1	𐤅𐤌𐤍𐤅𐤓𐤅𐤕	H5135	fire	220:8:90
+1	𐤒𐤉𐤉𐤌𐤅𐤕	H7011	permanent (as rising firmly)	220:8:121
+1	𐤔𐤉𐤅𐤕𐤍	H8361	sixty	220:8:128
+1	𐤃𐤅𐤊𐤍	H1797	this	220:8:140
+1	𐤅𐤏𐤅𐤁𐤃𐤉	H5649	a servant	220:8:160
+1	𐤋𐤏𐤁𐤅𐤃𐤕𐤅	H5649	a servant	220:8:162
+1	𐤄𐤎𐤁𐤓𐤕	H5452	to bear in mind, i.e. hope	220:8:215
+1	𐤅𐤌𐤅𐤐𐤋𐤂𐤕	H6387	a half	220:8:314
+1	𐤊𐤅𐤓𐤆	H7328	to attenuate, i.e. (figuratively) hide; a mystery	220:8:416
+1	𐤁𐤔𐤌𐤅𐤍𐤉𐤌	H8065	{the sky (as aloft; the dual perhaps alluding to t	220:9:62
+1	𐤄𐤕𐤓𐤅𐤏𐤄	H8651	a door; by implication, a palace	220:9:150
+1	𐤌𐤏𐤁𐤃𐤅𐤕𐤅	H5649	a servant	220:10:15
+1	𐤌𐤊𐤓𐤉𐤆𐤉	H3744	a herald	220:12:97
+1	𐤅𐤕𐤋𐤅𐤉𐤅𐤕	H8532	three or third	220:14:107
+1	𐤌𐤀𐤕𐤅𐤍𐤄	H861	probably a fire-place, i.e. furnace	220:14:151
+1	𐤄𐤄𐤊𐤓𐤆𐤄	H3745	to proclaim	220:14:403
+1	𐤅𐤄𐤕𐤁𐤅𐤕	H956	to lodge over night	220:14:424
+1	𐤅𐤇𐤁𐤓𐤕𐤄	H2273	an associate	220:15:80
+1	𐤄𐤊𐤓𐤆𐤄	H7328	to attenuate, i.e. (figuratively) hide; a mystery	220:15:139
+1	𐤉𐤑𐤉𐤁𐤅𐤕	H3330	fixed, sure; concretely, certainty	220:15:193
+1	𐤅𐤁𐤂𐤆𐤓𐤕	H1510	a decree	220:15:196
+1	𐤍𐤂𐤅𐤍	H5665	Abed-Nego, the name of Azariah	220:16:137
+1	𐤋𐤄𐤕𐤋𐤅𐤅𐤕	H8532	three or third	220:18:166
+1	𐤋𐤉𐤌𐤉𐤍𐤍𐤅	H4510	enumeration	220:18:267
+1	𐤒𐤉𐤕𐤉𐤓𐤅𐤎	H7030	a lyre	220:19:342
+1	𐤀𐤕𐤌𐤑𐤁𐤅	H6640	properly, will; concretely, an affair (as a matter	220:20:60
+1	𐤀𐤋𐤌𐤑𐤁𐤅	H6640	properly, will; concretely, an affair (as a matter	220:20:61
+1	𐤁𐤊𐤕𐤓𐤉𐤄	H8648	two	220:20:87
+1	𐤋𐤕𐤋𐤅𐤕𐤌	H8532	three or third	220:20:102

@@ -1368,7 +1368,32 @@ export function mechanicalPairs(words, headGloss, labels = loadBaselineLabels())
   }
   return groups;
 }
-export const mechanicalText = groups => groups.map(p => `${p.form} (${p.gloss})`).join(' ') + (groups.length ? '.' : '');
+/** The verse's own punctuation and quotation marks (lexicon/heb-punctuation/<canon>.json: read verse by verse by an AI on the
+ *  Hebrew, or set by fieldy — heb-punct/README.md), keyed by token ordinal; null = none stored. c, v = the tokens' numbering. */
+const _PUNCT = new Map();
+export function punctFor(b, c, v) {
+  if (!_PUNCT.has(b)) { let d = null; try { d = JSON.parse(readFileSync(path.join(__dirname, 'lexicon', 'heb-punctuation', `${b}.json`), 'utf8')); } catch { /* no marks for this book */ }
+    _PUNCT.set(b, d && d.verses && (!d.source || d.source === (b <= 39 ? 'BHS' : 'HEB')) ? d.verses : {}); }
+  return _PUNCT.get(b)[`${+c}:${+v}`] || null;
+}
+// (fieldy 2026-12-25, Luke 11: "The prayer is not in quotes") an untouched verse carries the marks its Hebrew was given:
+// "KaAshar (…): “‘Abanaw (father [our]) …". They stand AROUND the pairs — never a word outside one (the FORM gate). Marks
+// inside a joined word: an opener goes before it, the rest after it. No stored marks -> the verse ends with a full stop.
+export const mechanicalText = (groups, marks = null) => {
+  if (!marks) return groups.map(p => `${p.form} (${p.gloss})`).join(' ') + (groups.length ? '.' : '');
+  const ok = m => String(m || '').replace(/[()]/g, '').replace(/([,;:.])\1+/g, '$1');
+  const at = Object.entries(marks.b || {}).map(([o, m]) => [+o, 0, ok(m)]).concat(Object.entries(marks.a || {}).map(([o, m]) => [+o, 1, ok(m)])).filter(x => x[2]).sort((x, y) => x[0] - y[0] || x[1] - y[1]);
+  let from = -Infinity;
+  const out = groups.map((g, i) => {
+    const last = g.words.length ? Math.max(...g.words.map(w => w.ord)) : from, to = i === groups.length - 1 ? Infinity : last;
+    const mine = at.filter(x => x[0] > from && x[0] <= to); from = Math.max(from, last);
+    // a mark on a middle member of a joined word: its quotation marks are kept, its comma is not
+    const b = mine.filter(x => x[1] === 0).map(x => x[2]).join('');
+    const a = mine.filter(x => x[1] === 1).map(x => (x[0] >= last ? x[2] : x[2].replace(/[^”’]/g, ''))).join('');
+    return `${b}${g.form} (${g.gloss})${a}`;
+  });
+  return out.join(' ');
+};
 /** The gate's view of a verse text: the heads of its pairs in order, and the letters standing outside every pair. */
 export function pairHeads(text) {
   const t = String(text || ''); const heads = []; let rest = ''; let i = 0;
@@ -1380,5 +1405,5 @@ export function pairHeads(text) {
     heads.push(m[1]); i = j; RE.lastIndex = j;
   }
   rest += t.slice(i);
-  return { heads, outside: rest.replace(/[\s.,;:!?“”"‘’'—–\-]/g, '') };
+  return { heads, outside: rest.replace(/[\s.,;:!?…“”"‘’'—–\-]/g, '') };
 }

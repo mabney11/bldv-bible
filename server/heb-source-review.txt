@@ -1,4 +1,4 @@
-HEB-edition readings against their verse's sources (text_src + versions.db + Greek NT glosses), 2026-12-21T14:08:04.850Z
+HEB-edition readings against their verse's sources (text_src + versions.db + Greek NT glosses), 2026-12-25T16:07:40.121Z
 
 book	greek	english	hand	name	function	guess	unconfirmed	contradicted	no-english	blank	confirmed% of judgeable
 40 Matthew	6357	1835	233	302	4322	686	143	0	0	290	90.8

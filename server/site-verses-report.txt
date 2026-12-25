@@ -1,7 +1,9 @@
-verify-site-verses: 23103 OT verses judged; 0 machine rows on the wrong verse; 0 saved verses to look at; FORM: 71143 untouched verses, 0 not exactly their Hebrew words (274 Hebrew-passage verses not judged)
+verify-site-verses: 23103 OT verses judged; 0 machine rows on the wrong verse; 0 saved verses to look at; FORM: 71141 untouched verses, 0 not exactly their Hebrew words (274 Hebrew-passage verses not judged)
 
 == machine rows (FAIL) ==
 
 == FORM: untouched verses not exactly their Hebrew words (FAIL) ==
+
+== HOMOGRAPHS: words that miss your homograph (FAIL) ==
 
 == your saved verses (not touched) ==
