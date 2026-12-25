@@ -33,7 +33,9 @@ main() {
   # Then there is nothing to rebuild; push the file as-is.
   SI_M=$(stat -c %Y server/surface-index.db 2>/dev/null || echo 0)
   CO_M=$(stat -c %Y server/corpus.db)
-  BS_M=$(stat -c %Y server/build-surface-index.js)
+  # the builder, the passes it loads, and the reading lists it bakes (2026-12-25: a fix in heb-not-aramaic.cjs looked "current")
+  BS_M=$(stat -c %Y server/build-surface-index.js server/heb-*.cjs server/heb-align.js server/grammar-labels.cjs \
+    server/lexicon/heb-*.json server/lexicon/heb-ai-readings/*.json 2>/dev/null | sort -n | tail -1)
   # Divine titles (gold chips + Divine Titles tab) are baked into the same file;
   # a newer title list / matcher only needs that quick re-bake, not the full one.
   DT_M=$(stat -c %Y server/lexicon/divine-titles.json server/divine-titles.js server/build-divine-titles.js 2>/dev/null | sort -n | tail -1)
@@ -112,6 +114,12 @@ console.log('corpus.db English present for all 66 canonical books');
   # shows has its Hebrew served (index = tokens_nt), and its gaps (English without Hebrew, Hebrew without English) may only shrink.
   if ! (cd server && node verify-presented-verses.mjs); then
     echo "!! PRESENTED gate failed -- refusing to push. See server/presented-verses-report.txt; Hebrew missing from tokens_nt: (cd server && node sync-heb-tokens.mjs --apply), then Rebake again."
+    exit 1
+  fi
+
+  # INDEX GATES (2026-12-25): the deploy runs these two after the files are already on prod; run them here first.
+  if ! (cd server && node verify-no-eliding.js && node verify-parallel-alignment.mjs); then
+    echo "!! INDEX gates failed -- refusing to push. Rebuild with (cd server && node build-surface-index.js), then Rebake again."
     exit 1
   fi
 

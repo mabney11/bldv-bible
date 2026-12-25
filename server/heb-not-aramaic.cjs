@@ -96,7 +96,7 @@ function make(opt = {}) {
             v.strongs = r.sn; v.pos = r.pos; v.morph = morph;
             v.all_strongs_json = JSON.stringify(r.sn ? [r.sn] : []);
             v.rendered_paleo = r.comps.map(c => c.paleo || '').join('');
-            const head = r.comps.find(c => c.sn) || r.comps[0]; if (head) v.root_paleo = head.paleo;
+            const head = r.comps.find(c => c.css === 'root') || r.comps.find(c => c.sn) || r.comps[0]; if (head) v.root_paleo = head.true_root || head.paleo;   // the root chip, never a preposition that carries a number
             st.surfaces++; st.words += occ.length;
         }
         st.leftRows.sort((a, b) => parseInt(b) - parseInt(a));
