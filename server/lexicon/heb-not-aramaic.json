@@ -1,0 +1,496 @@
+{
+ "_note": "fieldy 2026-12-25: \"The hebrew needs to be treated like my OT hebrew and not the aramaic hebrew\". The HEB edition (NT, Apocrypha, every book that is not Masoretic) never takes a Strong's number the dictionary marks Aramaic when Hebrew has the word. Most are answered by the dictionary's own counterpart (same letters). `numbers`: the Hebrew number for an Aramaic one where the dictionary's counterpart is absent or is another word; `words`: a word as written -> [number, part of speech, chips [letters, label]] (labels: heb-ai/labels.json); `keep`: an Aramaic number with no Hebrew counterpart (H8160 sha'ah \"hour\") - the word is still parsed as Hebrew; `keep_spelling`: a root shown as written (his own lexicon entry is keyed by it).",
+ "numbers": {
+  "H6903": "H6901",
+  "H6902": "H6901",
+  "H6904": "H6901",
+  "H1768": "H1767",
+  "H228": "H335",
+  "H8000": "H8003",
+  "H7972": "H7971",
+  "H4437": "H4438",
+  "H1124": "H1129",
+  "H2006": "H2004",
+  "H383": "H854",
+  "H2423": "H2416",
+  "H1247": "H1248",
+  "H2": "H1",
+  "H7985": "H7983",
+  "H989": "H988",
+  "H8536": "H8539",
+  "H6590": "H6592",
+  "H6591": "H6592",
+  "H4291": "H4295",
+  "H896": "H894",
+  "H895": "H894",
+  "H5142": "H5143",
+  "H5954": "H5927",
+  "H7960": "H7945",
+  "H3202": "H3201",
+  "H2417": "H2416",
+  "H2418": "H2421",
+  "H4887": "H4886"
+ },
+ "words": {
+  "𐤔𐤋𐤅": [
+   "H7945",
+   "prep",
+   [
+    [
+     "𐤔𐤋",
+     "WORD"
+    ],
+    [
+     "𐤅",
+     "His"
+    ]
+   ]
+  ],
+  "𐤋𐤌𐤏𐤋𐤄": [
+   "H4605",
+   "advb",
+   [
+    [
+     "𐤋",
+     "To"
+    ],
+    [
+     "𐤌𐤏𐤋",
+     "ROOT"
+    ],
+    [
+     "𐤄",
+     "Toward"
+    ]
+   ]
+  ],
+  "𐤁𐤌𐤏𐤋𐤄": [
+   "H4605",
+   "advb",
+   [
+    [
+     "𐤁",
+     "In"
+    ],
+    [
+     "𐤌𐤏𐤋",
+     "ROOT"
+    ],
+    [
+     "𐤄",
+     "Toward"
+    ]
+   ]
+  ],
+  "𐤁𐤏𐤋𐤉𐤋𐤅𐤕": [
+   "H5949",
+   "subs",
+   [
+    [
+     "𐤁",
+     "In"
+    ],
+    [
+     "𐤏𐤋𐤉𐤋",
+     "ROOT"
+    ],
+    [
+     "𐤅𐤕",
+     "Plural (f)"
+    ]
+   ]
+  ],
+  "𐤄𐤃𐤁𐤓": [
+   "H1697",
+   "subs",
+   [
+    [
+     "𐤄",
+     "The"
+    ],
+    [
+     "𐤃𐤁𐤓",
+     "ROOT"
+    ]
+   ]
+  ],
+  "𐤁𐤍𐤉𐤍": [
+   "H1146",
+   "subs",
+   [
+    [
+     "𐤁𐤍𐤉𐤍",
+     "ROOT"
+    ]
+   ]
+  ],
+  "𐤅𐤁𐤍𐤉𐤍": [
+   "H1146",
+   "subs",
+   [
+    [
+     "𐤅",
+     "And"
+    ],
+    [
+     "𐤁𐤍𐤉𐤍",
+     "ROOT"
+    ]
+   ]
+  ],
+  "𐤋𐤁𐤍𐤉𐤍": [
+   "H1146",
+   "subs",
+   [
+    [
+     "𐤋",
+     "To"
+    ],
+    [
+     "𐤁𐤍𐤉𐤍",
+     "ROOT"
+    ]
+   ]
+  ],
+  "𐤅𐤁𐤁𐤍𐤉𐤍": [
+   "H1146",
+   "subs",
+   [
+    [
+     "𐤅",
+     "And"
+    ],
+    [
+     "𐤁",
+     "In"
+    ],
+    [
+     "𐤁𐤍𐤉𐤍",
+     "ROOT"
+    ]
+   ]
+  ],
+  "𐤁𐤍𐤉𐤍𐤄": [
+   "H1146",
+   "subs",
+   [
+    [
+     "𐤁𐤍𐤉𐤍",
+     "ROOT"
+    ],
+    [
+     "𐤄",
+     "Her"
+    ]
+   ]
+  ],
+  "𐤁𐤍𐤅": [
+   "H1121",
+   "subs",
+   [
+    [
+     "𐤁𐤍",
+     "ROOT"
+    ],
+    [
+     "𐤅",
+     "His"
+    ]
+   ]
+  ],
+  "𐤄𐤔𐤋𐤌": [
+   "H8003",
+   "adjv",
+   [
+    [
+     "𐤄",
+     "The"
+    ],
+    [
+     "𐤔𐤋𐤌",
+     "ROOT"
+    ]
+   ]
+  ],
+  "𐤅𐤄𐤔𐤋𐤌": [
+   "H8003",
+   "adjv",
+   [
+    [
+     "𐤅",
+     "And"
+    ],
+    [
+     "𐤄",
+     "The"
+    ],
+    [
+     "𐤔𐤋𐤌",
+     "ROOT"
+    ]
+   ]
+  ],
+  "𐤁𐤄𐤔𐤋𐤌": [
+   "H8003",
+   "adjv",
+   [
+    [
+     "𐤁",
+     "In"
+    ],
+    [
+     "𐤄",
+     "The"
+    ],
+    [
+     "𐤔𐤋𐤌",
+     "ROOT"
+    ]
+   ]
+  ],
+  "𐤀𐤉𐤕𐤅": [
+   "H854",
+   "prep",
+   [
+    [
+     "𐤀𐤉𐤕",
+     "WORD"
+    ],
+    [
+     "𐤅",
+     "Him"
+    ]
+   ]
+  ],
+  "𐤀𐤉𐤕𐤉": [
+   "H854",
+   "prep",
+   [
+    [
+     "𐤀𐤉𐤕",
+     "WORD"
+    ],
+    [
+     "𐤉",
+     "Me"
+    ]
+   ]
+  ],
+  "𐤌𐤀𐤉𐤕𐤉": [
+   "H854",
+   "prep",
+   [
+    [
+     "𐤌",
+     "From"
+    ],
+    [
+     "𐤀𐤉𐤕",
+     "WORD"
+    ],
+    [
+     "𐤉",
+     "Me"
+    ]
+   ]
+  ],
+  "𐤊𐤉𐤄𐤅𐤄": [
+   "H3068",
+   "nmpr",
+   [
+    [
+     "𐤊",
+     "As"
+    ],
+    [
+     "𐤉𐤄𐤅𐤄",
+     "NAME"
+    ]
+   ]
+  ],
+  "𐤅𐤄𐤍": [
+   "H2004",
+   "prps",
+   [
+    [
+     "𐤅",
+     "And"
+    ],
+    [
+     "𐤄𐤍",
+     "WORD"
+    ]
+   ]
+  ],
+  "𐤊𐤌𐤅𐤄𐤍": [
+   "H3644",
+   "prep",
+   [
+    [
+     "𐤊𐤌𐤅",
+     "WORD"
+    ],
+    [
+     "𐤄𐤍",
+     "Them (f)"
+    ]
+   ]
+  ],
+  "𐤀𐤉𐤆𐤄": [
+   "H335",
+   "inrg",
+   [
+    [
+     "𐤀𐤉",
+     "WORD"
+    ],
+    [
+     "𐤆𐤄",
+     "OWN"
+    ]
+   ]
+  ],
+  "𐤁𐤀𐤉𐤆𐤄": [
+   "H335",
+   "inrg",
+   [
+    [
+     "𐤁",
+     "In"
+    ],
+    [
+     "𐤀𐤉",
+     "WORD"
+    ],
+    [
+     "𐤆𐤄",
+     "OWN"
+    ]
+   ]
+  ],
+  "𐤅𐤁𐤀𐤉𐤆𐤄": [
+   "H335",
+   "inrg",
+   [
+    [
+     "𐤅",
+     "And"
+    ],
+    [
+     "𐤁",
+     "In"
+    ],
+    [
+     "𐤀𐤉",
+     "WORD"
+    ],
+    [
+     "𐤆𐤄",
+     "OWN"
+    ]
+   ]
+  ],
+  "𐤋𐤀𐤉𐤆𐤄": [
+   "H335",
+   "inrg",
+   [
+    [
+     "𐤋",
+     "To"
+    ],
+    [
+     "𐤀𐤉",
+     "WORD"
+    ],
+    [
+     "𐤆𐤄",
+     "OWN"
+    ]
+   ]
+  ],
+  "𐤌𐤀𐤉𐤆𐤄": [
+   "H335",
+   "inrg",
+   [
+    [
+     "𐤌",
+     "From"
+    ],
+    [
+     "𐤀𐤉",
+     "WORD"
+    ],
+    [
+     "𐤆𐤄",
+     "OWN"
+    ]
+   ]
+  ],
+  "𐤅𐤌𐤀𐤉𐤆𐤄": [
+   "H335",
+   "inrg",
+   [
+    [
+     "𐤅",
+     "And"
+    ],
+    [
+     "𐤌",
+     "From"
+    ],
+    [
+     "𐤀𐤉",
+     "WORD"
+    ],
+    [
+     "𐤆𐤄",
+     "OWN"
+    ]
+   ]
+  ],
+  "𐤎𐤅𐤐𐤉𐤀": [
+   "",
+   "nmpr",
+   [
+    [
+     "𐤎𐤅𐤐𐤉𐤀",
+     "NAME"
+    ]
+   ]
+  ],
+  "𐤁𐤎𐤅𐤐𐤉𐤀": [
+   "",
+   "nmpr",
+   [
+    [
+     "𐤁",
+     "In"
+    ],
+    [
+     "𐤎𐤅𐤐𐤉𐤀",
+     "NAME"
+    ]
+   ]
+  ],
+  "𐤋𐤎𐤅𐤐𐤉𐤀": [
+   "",
+   "nmpr",
+   [
+    [
+     "𐤋",
+     "To"
+    ],
+    [
+     "𐤎𐤅𐤐𐤉𐤀",
+     "NAME"
+    ]
+   ]
+  ]
+ },
+ "keep": [
+  "H8160"
+ ],
+ "keep_spelling": [
+  "𐤔𐤋𐤉𐤇"
+ ]
+}
