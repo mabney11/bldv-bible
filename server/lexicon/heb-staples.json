@@ -1,14 +1,22 @@
 {
- "_note": "STAPLE PASSAGES (fieldy 2026-12-25: \"this is a staple passage and tokens should not disagree with the known translation\"). canon:chapter:verse -> [word as written, the Strong's it must carry]. `always`: a spelling (behind any proclitics) that is ALWAYS this number in the HEB edition; `or` = other numbers the same letters really have. verify-heb-sources.mjs fails render-all, rebake and deploy when one is missing.",
+ "_note": "STAPLE PASSAGES (fieldy 2026-12-25: \"this is a staple passage and tokens should not disagree with the known translation\"). canon:chapter:verse -> [word as written, the Strong's it must carry]. `always`: a spelling (behind any proclitics) that is ALWAYS this number in the HEB edition; `or` = other numbers the same letters really have. verify-heb-sources.mjs fails render-all, rebake and deploy when one is missing. `except`: verses where the same letters really are another word (Matt 9:16 𐤔𐤌𐤉𐤌 \"put\", Mark 14:33 / Acts 8:11 \"amazed\", Matt 8:17 \"our pains\").",
  "always": {
   "𐤔𐤌𐤉𐤌": {
    "sn": "H8064",
    "or": [
     "H1314"
+   ],
+   "except": [
+    "40:9:16",
+    "41:14:33",
+    "44:8:11"
    ]
   },
   "𐤀𐤁𐤉𐤍𐤅": {
-   "sn": "H1"
+   "sn": "H1",
+   "except": [
+    "40:8:17"
+   ]
   }
  },
  "verses": {
