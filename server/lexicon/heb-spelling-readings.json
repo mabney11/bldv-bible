@@ -1,5 +1,5 @@
 {
-"_note": "HEB edition, by SPELLING (2026-12-25 sweep, fieldy: \"my entire corpus needs to be swept and hardened\"). \"word as written|the number it had been read with\" -> [Strong's ('' = a name Strong's never numbered), part of speech, chips [letters, label]] (labels: heb-ai/labels.json). Every occurrence with that wrong number takes the corrected reading; an occurrence set by hand (heb-occurrence-overrides.json) or read word by word (heb-ai-readings) still wins. Applied by build-surface-index.js on every build, etched readings too.",
+"_note": "HEB edition, by SPELLING (2026-12-25 sweep, fieldy: \"my entire corpus needs to be swept and hardened\"). \"word as written|the number it had been read with\" -> [Strong's ('' = a name Strong's never numbered), part of speech, chips [letters, label]] (labels: heb-ai/labels.json). Every occurrence with that wrong number takes the corrected reading; an occurrence set by hand (heb-occurrence-overrides.json) or read word by word (heb-ai-readings) still wins; a 4th field lists books (canon ids) it does not hold for. al_imperfect: 𐤀𐤋 before a verb with a subject prefix is \"not\" (H408), never \"to\" (H413). Applied by build-surface-index.js on every build, etched readings too.",
 "al_imperfect": true,
 "readings": {
 "𐤋𐤊|": [
@@ -828,6 +828,12 @@
 "𐤔𐤃",
 "ROOT"
 ]
+],
+[
+217,
+218,
+219,
+220
 ]
 ],
 "𐤄𐤔𐤃|H7701": [
@@ -842,6 +848,12 @@
 "𐤔𐤃",
 "ROOT"
 ]
+],
+[
+217,
+218,
+219,
+220
 ]
 ],
 "𐤅𐤄𐤔𐤃|H7701": [
@@ -860,6 +872,12 @@
 "𐤔𐤃",
 "ROOT"
 ]
+],
+[
+217,
+218,
+219,
+220
 ]
 ],
 "𐤅𐤔𐤃|H7701": [
@@ -874,6 +892,12 @@
 "𐤔𐤃",
 "ROOT"
 ]
+],
+[
+217,
+218,
+219,
+220
 ]
 ],
 "𐤊𐤔𐤃|H7701": [
@@ -888,6 +912,12 @@
 "𐤔𐤃",
 "ROOT"
 ]
+],
+[
+217,
+218,
+219,
+220
 ]
 ],
 "𐤅𐤊𐤔𐤃|H7701": [
@@ -906,6 +936,12 @@
 "𐤔𐤃",
 "ROOT"
 ]
+],
+[
+217,
+218,
+219,
+220
 ]
 ],
 "𐤁𐤔𐤃|H7701": [
@@ -920,6 +956,12 @@
 "𐤔𐤃",
 "ROOT"
 ]
+],
+[
+217,
+218,
+219,
+220
 ]
 ],
 "𐤅𐤌𐤔𐤃|H7701": [
@@ -938,6 +980,12 @@
 "𐤔𐤃",
 "ROOT"
 ]
+],
+[
+217,
+218,
+219,
+220
 ]
 ],
 "𐤌𐤔𐤃|H7701": [
@@ -952,6 +1000,12 @@
 "𐤔𐤃",
 "ROOT"
 ]
+],
+[
+217,
+218,
+219,
+220
 ]
 ],
 "𐤋𐤔𐤃|H7701": [
@@ -966,6 +1020,12 @@
 "𐤔𐤃",
 "ROOT"
 ]
+],
+[
+217,
+218,
+219,
+220
 ]
 ],
 "𐤎𐤃𐤓|": [
@@ -1118,16 +1178,6 @@
 [
 [
 "𐤇𐤉",
-"ROOT"
-]
-]
-],
-"𐤏𐤔𐤓|H6239": [
-"H6235",
-"subs",
-[
-[
-"𐤏𐤔𐤓",
 "ROOT"
 ]
 ]
