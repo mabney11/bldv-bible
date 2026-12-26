@@ -93,6 +93,12 @@ Run: `node build-surface-index.js` (no --freeze: these corrections are applied o
   plural / toward", the occurrence is corrected in lexicon/heb-spelling-readings.json `occurrences` ("book|ch|v|ord"). Where the Hebrew
   simply uses another word it is right and is left alone. Done for canon 40-66; the extra books only got the most common words
   (their Hebrew verse numbers do not line up with the English, so the check is unreliable there).
+- **A NAME'S number never sits on an ordinary word (fieldy: "H6420 is the name, 6419 is the root word for pray ... the strongs #s must be
+  relevant based on context").** The HEB words borrowed the Masoretic reading of their spelling, so 𐤐𐤋𐤋 "prayer" got the man Palal of Nehemiah 3.
+  Every name-numbered word of canon 40+ was held against its verse's English: name not there (nor in the 2 verses around, nor the chapter
+  when the English does not name the word) and an ordinary root of the same letters fits -> that number: 3,074 words, in
+  heb-spelling-readings.json `occurrences`. heb-staples.json `names_not_here` = names no book from canon 40 on ever mentions;
+  verify-heb-sources FAILS if one appears. About 2,500 words are still undecided (name not in the chapter's English, no clear ordinary word).
 
 ## "WaAm (And mother …)" FIXED FOR GOOD; MODIFIERS WINDOW IN TRANSLATION STUDIO (2026-12-24)
 fieldy (Deut 22:20 "WaAm-Amath (And mother truth)" while the chip reads H518 "only"): "the 'am'->'mother' bug we resolved in the past has

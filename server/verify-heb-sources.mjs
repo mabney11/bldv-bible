@@ -43,6 +43,8 @@ for (const r of db.prepare(`SELECT book_id, chapter, verse, token_ordinal, word_
     const sn = r.strongs ? 'H' + String(r.strongs).replace(/^H+/i, '') : '', ref = `${r.book_id}:${r.chapter}:${r.verse}`;
     if (STAPLE.verses[ref]) (stapleGot.get(ref) || stapleGot.set(ref, []).get(ref)).push(`${r.word_raw}|${sn}`);
     if (sn && HEB.forbidden(sn) && HEB.hebrewOf(sn)) aram.set(`${r.word_raw} ${sn}`, (aram.get(`${r.word_raw} ${sn}`) || 0) + 1);
+    // a Masoretic NAME no other book ever names (H6420 Palal, a man of Nehemiah 3) is the ordinary word here (H6419 pray)
+    if ((STAPLE.names_not_here || []).includes(sn)) hard.push(`${ref} ${r.word_raw} is read ${sn}, a name this book never mentions`);
     if (r.book_id <= 66) for (const a of always) if (a.re.test(r.word_raw) && !a.ok.has(sn) && !a.skip.has(ref)) hard.push(`${ref} ${r.word_raw} is read ${sn || 'nothing'}, never anything but ${a.sn}`);
     if (e === 'contradicted') contra.push(`${r.book_id}|${r.chapter}|${r.verse}|${r.token_ordinal}|${r.word_raw}|${r.strongs}`);
 }

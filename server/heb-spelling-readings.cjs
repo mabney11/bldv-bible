@@ -25,14 +25,16 @@ function applySpelling(result, H, file) {
             if (n && n.pos === 'verb' && /^[𐤕𐤉𐤍𐤀]/u.test(n.word_raw) && [...n.word_raw].length > 2) plan.push([o, ['H408', 'nega', o.word_raw === '𐤀𐤋' ? [['𐤀𐤋', 'WORD']] : [['𐤅', 'And'], ['𐤀𐤋', 'WORD']]], 'al']);
         }
     }
-    const made = new Map(), touched = new Set();
+    const made = new Map(), touched = new Set(), forms = new Map();
     for (const [o, r, kind] of plan) {
         const [sn, pos, chips] = r, was = norm(o.strongs) || 'none';
-        const id = `${o.word_raw}\u0000${sn}\u0000${pos}\u0000${was}\u0000${kind}`;
+        // one word can be read with different endings in different verses (𐤀𐤁𐤉 "my father" / "father of"): each gets its own row
+        const base = `${o.word_raw}\u0000${sn}\u0000${pos}\u0000${was}\u0000${kind}`, sig = JSON.stringify(chips), sigs = forms.get(base) || forms.set(base, []).get(base);
+        if (!sigs.includes(sig)) sigs.push(sig); const nth = sigs.indexOf(sig), id = nth ? `${base}\u0000${nth}` : base;
         let v = made.get(id);
         if (!v) {
             const comps = H.chipsToComps(chips, sn, pos), head = comps.find(c => c.sn) || comps.find(c => c.css === 'mod-nmpr' || c.css === 'root') || comps[0];
-            v = { word_raw: o.word_raw, strongs: sn, pos, morph: `${H.morphOf(chips, pos)}|spell=${was}`, rendered_paleo: comps.map(c => c.paleo).join(''), root_paleo: head.paleo,
+            v = { word_raw: o.word_raw, strongs: sn, pos, morph: `${H.morphOf(chips, pos)}|spell=${was}${nth ? `|form=${nth}` : ''}`, rendered_paleo: comps.map(c => c.paleo).join(''), root_paleo: head.paleo,
                   all_strongs_json: JSON.stringify(sn ? [sn] : []), components_json: JSON.stringify(comps), tier: 'spelling', ambiguous: 0, count: 0 };
             made.set(id, v); result.surfaces.set(`spell\u0000${id}`, v);
         }
