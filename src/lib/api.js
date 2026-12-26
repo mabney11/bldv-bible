@@ -393,6 +393,9 @@ export async function apiAdminSaveModifiers(changes) {
   if (!r.ok) throw new Error(d.error || `HTTP ${r.status}`);
   return d;
 }
+// Translation Studio's gloss spelling check: the words he added (server/lexicon/spell-words.json)
+export const apiAdminSpellWords = () => jsonFetch('/api/admin/spell-words', { cache: 'no-store' });
+export const apiAdminAddSpellWord = (word) => apiPost('/api/admin/spell-words', { word });
 export const apiAdminListLexiconBackups = (name) =>
   jsonFetch(`/api/admin/lexicon-file/backups?name=${encodeURIComponent(name)}`);
 export const apiAdminGetLexiconBackup = (name, file) =>

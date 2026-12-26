@@ -5090,3 +5090,14 @@ Hebrew Bible?" stands under the pitch, above the cards. The gold / blue buttons 
 same order. A card with its own `links` is a <div> whose name link stretches over it.
 Search box under that link (same day): components/LandingSearch.jsx = the readers' PassageSearch, lazy-loaded, open at every width; a verse /
 chapter opens /bible there, several references or a word list under the box. Its --pr-* colours are set in Landing.css .landing-search.
+
+## GLOSS SPELLING CHECK IN TRANSLATION STUDIO (2026-12-26)
+fieldy: "instead of grammarly can my app have a lightweight spellchecker that specifically is checking for my (glossed words in parens)".
+- src/lib/glossSpell.js (rules, no DOM): only words inside "( )" are judged, an unclosed "(" too; never the transliterations. A name
+  glossed with itself ("Nabal (Nabal)") is fine. Suggestions: edit distance (neighbour keys / swaps cheaper), then how often the Bibles use the word.
+- src/lib/gloss-words.txt = the word list, baked by scripts/build-gloss-words.py (SCOWL <= 60 + every word versions.db uses twice + the
+  name spellings); its own lazy chunk (~280 KB gzip), loaded only by the Studio. NEVER feed it his translations or lexicon: a typo would then pass.
+- components/GlossSpell.jsx: the red wave is a CSS custom highlight — never markup in the editor, so rich_text stays clean. Click it (or the
+  word in the line under the editor) for corrections / "Add to my words". The word being typed is judged after a 1.2 s pause.
+- His words: server/lexicon/spell-words.json, GET/POST /api/admin/spell-words (owner). Browser spelling check + Grammarly are off in the editor.
+Tested: production build, the real page in Chrome with a mock API (flag, correct, undo, add, typing, save), the route in a harness. Not on the live server.

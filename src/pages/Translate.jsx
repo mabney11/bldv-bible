@@ -9,6 +9,7 @@ import WordBlock from '../components/WordBlock.jsx';
 import CompareVersions from '../components/CompareVersions.jsx';
 import HebPunctEditor from '../components/HebPunctEditor.jsx';
 import ModifiersDialog from '../components/ModifiersDialog.jsx';
+import GlossSpell from '../components/GlossSpell.jsx';
 import { relabelBlocks } from '../lib/modifierKey.js';
 import {
   apiTransProgress, apiTransChapter, apiTransVerse, apiTransBookText,
@@ -2253,6 +2254,10 @@ export default function Translate() {
                       contentEditable
                       suppressContentEditableWarning
                       data-placeholder="Type the translation…"
+                      /* our own check (GlossSpell, below) reads only the glosses; the browser's and
+                         Grammarly's would mark every transliteration */
+                      spellCheck={false}
+                      data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false"
                       onKeyDown={e => {
                         // Tab / Shift+Tab → indent / outdent (don't move focus)
                         if (e.key === 'Tab') {
@@ -2283,6 +2288,7 @@ export default function Translate() {
                       }}
                       onInput={() => setLivePreviewText(editorRef.current?.textContent || '')}
                     />
+                    <GlossSpell editorRef={editorRef} onAdded={w => toast(`“${w}” added to your words`, 'ok')} />
                     {quotePreview && (
                       <div className="tr-quote-preview">
                         <div className="tr-quote-preview-label">Quote preview</div>

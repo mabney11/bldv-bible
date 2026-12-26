@@ -1,0 +1,23 @@
+/* GlossSpell.jsx — the wave is painted by the browser over the editor's text (CSS custom highlight), no markup is added */
+::highlight(gloss-spell) {
+  text-decoration: underline wavy #ff5a5a 1.5px;
+}
+.gsp-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; font-size: 13px; color: var(--text2); }
+.gsp-word {
+  background: transparent; color: var(--text); border: 1px solid #ff5a5a; border-radius: 6px;
+  padding: 3px 9px; font: inherit; cursor: pointer;
+}
+.gsp-word:hover { background: color-mix(in srgb, #ff5a5a 16%, transparent); }
+.gsp-pop {
+  position: fixed; z-index: 1200; width: 260px; padding: 6px;
+  background: var(--bg3); color: var(--text); border: 1px solid var(--border2); border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .35);
+}
+.gsp-opt, .gsp-add {
+  display: block; width: 100%; padding: 7px 10px; text-align: left; font: inherit; font-size: 15px;
+  background: transparent; color: var(--text); border: 0; border-radius: 5px; cursor: pointer; overflow-wrap: anywhere;
+}
+.gsp-opt:hover, .gsp-add:hover, .gsp-opt:focus-visible, .gsp-add:focus-visible { background: var(--bg4); }
+.gsp-opt:first-child { font-weight: 700; }
+.gsp-add { margin-top: 4px; font-size: 13px; color: var(--text2); border-top: 1px solid var(--border2); border-radius: 0 0 5px 5px; }
+.gsp-none { padding: 7px 10px; font-size: 13px; color: var(--text2); }

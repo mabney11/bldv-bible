@@ -4900,6 +4900,28 @@ app.post('/api/admin/modifiers', express.json({ limit: '256kb' }), (req, res) =>
     } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
+// ── GLOSS SPELLING (Translation Studio, fieldy 2026-12-26) ────────────────────
+// lexicon/spell-words.json = the words HE added to the check: { "torah": "Torah" }. To take one out: Lexicon Admin.
+// GET -> { words: [lower case] }   POST { word } -> the same list with the word in it
+const SPELL_WORDS_FILE = path.join(LEXICON_DIR, 'spell-words.json');
+const readSpellWords = () => fs.existsSync(SPELL_WORDS_FILE) ? JSON.parse(fs.readFileSync(SPELL_WORDS_FILE, 'utf8')) : {};
+app.get('/api/admin/spell-words', (req, res) => {
+    res.set('Cache-Control', 'private, no-store');
+    try { res.json({ words: Object.keys(readSpellWords()) }); } catch (e) { res.status(500).json({ error: e.message }); }
+});
+app.post('/api/admin/spell-words', express.json({ limit: '4kb' }), (req, res) => {
+    const word = String((req.body && req.body.word) || '').replace(/\u2019/g, "'").trim();
+    if (!/^[A-Za-z\u00C0-\u024F]+(?:'[A-Za-z\u00C0-\u024F]+)*$/.test(word) || word.length > 40) return res.status(400).json({ error: 'one word, letters only' });
+    try {
+        const all = readSpellWords();
+        all[word.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()] = word;
+        const tmp = `${SPELL_WORDS_FILE}.${process.pid}.tmp`;
+        fs.writeFileSync(tmp, JSON.stringify(Object.fromEntries(Object.entries(all).sort(([a], [b]) => (a < b ? -1 : 1))), null, 2) + '\n', 'utf8');
+        fs.renameSync(tmp, SPELL_WORDS_FILE);
+        res.json({ words: Object.keys(all) });
+    } catch (e) { res.status(500).json({ error: e.message }); }
+});
+
 // POST /api/admin/lexicon-file/restore { name, file } -> makes a backup's
 // content the file's live content again. Backs up whatever's CURRENTLY live
 // first (same guarantee as a normal save), so restoring is itself undoable.
