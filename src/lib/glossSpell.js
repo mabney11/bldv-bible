@@ -7,17 +7,24 @@ const LETTER = 'A-Za-z\\u00C0-\\u024F';
 const WORD_RE = new RegExp(`[${LETTER}]+(?:['’][${LETTER}]+)*`, 'g');
 const fold = w => w.replace(/’/g, "'").normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
-/** "the\nand\n…" -> { rank: Map(word -> place), list } */
+// The app's own transliterations stand in many glosses and lexicon values ("Raih / shepherd"). Their scheme gives them away:
+// every consonant inside a word carries an "a", ayin is "i", there is no e / o / u. Four letters or fewer could as well be a
+// slip ("tham"), so a short one must be a root of the lexicon, written with a capital (the capitalised lines of gloss-words.txt).
+const TRANSLIT = /^(?:a|i|(?:ch|sh|th|tz|[bdghklmnpqrstwyz])a)+(?:ch|sh|th|tz|[bdghklmnpqrstwyz])?$/;
+
+/** "the\nand\n…\nAwar" -> { rank: Map(word -> place), list, roots: Set } */
 export function makeDictionary(txt) {
-  const list = txt.split(/\r?\n/).filter(Boolean);
-  return { list, rank: new Map(list.map((w, i) => [w, i])) };
+  const all = txt.split(/\r?\n/).filter(Boolean);
+  const list = all.filter(w => !/^[A-Z]/.test(w));
+  return { list, rank: new Map(list.map((w, i) => [w, i])), roots: new Set(all.filter(w => /^[A-Z]/.test(w)).map(w => w.toLowerCase())) };
 }
 
 function known(word, dict, own) {
   const w = fold(word);
   if (w.length < 2) return true;
   const has = x => dict.rank.has(x) || own.has(x);
-  return has(w) || (w.endsWith("'s") && has(w.slice(0, -2)));
+  const base = w.replace(/'s$/, '');
+  return has(w) || has(base) || (base.length > 4 ? TRANSLIT.test(base) : /^[A-Z]/.test(word) && dict.roots.has(base));
 }
 
 /**
@@ -35,6 +42,11 @@ export function glossSpans(text) {
   }
   return out;
 }
+
+/** Misspelled words of a whole text (a lexicon value): [{ start, end, word }] */
+export const checkWords = (text, dict, own = new Set()) =>
+  // "irak / arrange": a short root before its English is one, small letters or not
+  [...text.matchAll(WORD_RE)].filter(m => !known(m[0], dict, own) && !(dict.roots.has(fold(m[0])) && /^\s*[/(-]/.test(text.slice(m.index + m[0].length)))).map(m => ({ start: m.index, end: m.index + m[0].length, word: m[0] }));
 
 /** Misspelled gloss words: [{ start, end, word }]. `own` = Set of his added words, lower case. */
 export function checkGlosses(text, dict, own = new Set()) {

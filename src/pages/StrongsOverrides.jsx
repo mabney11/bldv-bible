@@ -11,6 +11,8 @@ import {
   apiAdminSaveStrongsOverride, apiAdminDeleteStrongsOverride,
 } from '../lib/api.js';
 import { usePageTitle, pageTitle } from '../hooks/usePageTitle.js';
+import SpellField from '../components/SpellField.jsx';
+import { spellOk } from '../components/SpellAsk.jsx';
 import './StrongsOverrides.css';
 import { CloseLabel, RemoveMark } from '../components/CloseRemove.jsx';
 
@@ -154,6 +156,7 @@ export default function StrongsOverrides() {
       if (!formSN.trim()) { toast('Enter a Strong\'s #', 'err'); return; }
       payload.strongs = formSN.trim();
     }
+    if (payload.parts && !(await spellOk(...payload.parts.map(p => p.gloss)))) return;
     try {
       await apiAdminSaveStrongsOverride(payload);
       toast('Saved — indexes rebuilt', 'ok');
@@ -299,8 +302,8 @@ export default function StrongsOverrides() {
                           type="text" placeholder="Strong's # (e.g. H1121)"
                           value={p.strongs} onChange={e => updatePart(i, 'strongs', e.target.value)}
                         />
-                        <input
-                          type="text" placeholder="Gloss (optional)"
+                        <SpellField
+                          wrapClass="spf-grow" type="text" placeholder="Gloss (optional)"
                           value={p.gloss} onChange={e => updatePart(i, 'gloss', e.target.value)}
                         />
                         {formParts.length > 2 && (

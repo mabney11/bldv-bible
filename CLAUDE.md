@@ -5101,3 +5101,21 @@ fieldy: "instead of grammarly can my app have a lightweight spellchecker that sp
   word in the line under the editor) for corrections / "Add to my words". The word being typed is judged after a 1.2 s pause.
 - His words: server/lexicon/spell-words.json, GET/POST /api/admin/spell-words (owner). Browser spelling check + Grammarly are off in the editor.
 Tested: production build, the real page in Chrome with a mock API (flag, correct, undo, add, typing, save), the route in a harness. Not on the live server.
+
+## THE LEXICON EDITORS CHECK SPELLING TOO (2026-12-27)
+fieldy: "lets make it spellcheck my lexicon editors too, since words are injected from there".
+- components/SpellField.jsx replaces the <input>/<textarea> wherever a typed value ends up as a gloss: Root page "set value" and "built from"
+  (gloss, meaning, definition), a Greek/Ge'ez/Latin/Syriac word's value, a name's English / gloss / note, Modifiers, a Strong's override's gloss, and
+  the Lexicon Admin table's value. A see-through copy of the text over the field carries the waves; the value is never touched. A save that still holds a marked word
+  asks "Save anyway?" (components/SpellAsk.jsx `spellOk(...texts)`, first thing in each save; go back / save / add to my words and save).
+  A NEW gloss field uses SpellField. Shared: lib/useSpell.js (word list + his words, loaded once), components/SpellPop.jsx (the box, Studio too).
+- Lexicon Admin table: "misspelled" shows only the entries whose value holds a word that looks wrong (the raw-text view has no waves).
+- Transliterations in a value are known by their shape (glossSpell.js TRANSLIT: "a" after every consonant, no e/o/u); four letters or fewer must be a
+  root of the lexicon (capitalised lines of gloss-words.txt). Measured: 3 flagged in lexicon.json, 8 in homographs.json, 2 in 59,370 hebrew-extra.
+Tested: production build, every editor in Chrome with the real lexicon files behind a mock API. Not on the live server.
+
+## LONG BOOK NAMES FIT THE IMAGES (2026-12-27)
+fieldy (2 Esdras / 4 Ezra verse image): "i dont like the look of the cutoff of long book names and overlapping my stamp".
+verseCard.js `fitTitle`: the book name stops 28 px short of the 𐤌 sun (left or centred) — closer letters first, then a little smaller, then two
+lines (after the "/" of "A / B"). Names that fit are unchanged. The chapter image (chapterCard.js) uses it on one line.
+Checked in Chromium with the real fonts (portrait, square, wide); not on the live site.

@@ -114,6 +114,48 @@ export function spaced(ctx, text, x, y, tracking, align = 'left') {
   return total;
 }
 
+const spacedWidth = (ctx, text, tracking) => {
+  const chars = [...text];
+  return chars.reduce((a, c) => a + ctx.measureText(c).width, 0) + tracking * (chars.length - 1);
+};
+
+/**
+ * fitTitle — the spaced-capitals book name, made to fit maxW (fieldy, 2026-12-27: a long name ran off
+ * the card and under the 𐤌 sun). A name that fits keeps its size and spacing. Otherwise, in order: the
+ * letters close up, the type shrinks a little, the name takes two lines (broken where the halves are most
+ * even, after the "/" of "A / B"), and only then shrinks as far as it must.
+ * Returns { lines, px, tracking }.
+ */
+export function fitTitle(ctx, text, { px, family, maxW, oneLine = false }) {
+  const attempt = (lines, size, track) => {
+    ctx.font = `400 ${size}px ${family}`;
+    return lines.every(l => spacedWidth(ctx, l, size * track) <= maxW) ? { lines, px: size, tracking: size * track } : null;
+  };
+  const search = (lines, from, to) => {
+    for (let t = 0.34; t >= 0.139; t -= 0.02) { const f = attempt(lines, from, t); if (f) return f; }
+    for (let s = from - 1; s >= to; s -= 1) { const f = attempt(lines, s, 0.14); if (f) return f; }
+    return null;
+  };
+  const min = Math.max(8, px * 0.3);
+  const one = search([text], px, oneLine ? min : px * 0.8);
+  if (one) return one;
+  if (!oneLine) {
+    const words = text.split(' ');
+    const slash = words.indexOf('/');
+    ctx.font = `400 ${px}px ${family}`;
+    let best = null;
+    for (let i = 1; i < words.length; i++) {
+      if (slash > 0 && i !== slash + 1) continue;
+      const lines = [words.slice(0, i).join(' '), words.slice(i).join(' ')];
+      const w = Math.max(...lines.map(l => spacedWidth(ctx, l, px * 0.14)));
+      if (!best || w < best.w) best = { lines, w };
+    }
+    const two = best && search(best.lines, Math.round(px * 0.88), min);
+    if (two) return two;
+  }
+  return search([text], px, min) || { lines: [text], px: min, tracking: 0 };
+}
+
 /** Make sure the faces the card uses are loaded before drawing (canvas won't wait). */
 export async function loadCardFonts(family) {
   if (!document.fonts?.load) return;
@@ -174,20 +216,30 @@ export function drawVerseCard(canvas, o) {
   const center = o.align === 'center';
   const x0 = center ? W / 2 : padX;
 
+  // the 𐤌 sun in the upper right corner (drawn below, on a translated verse); the book name stops short of it
+  const sunD = Math.round(54 * unit);             // disk; with its rays the sun is ~84 px across (fieldy: smaller)
+  const sunR = sunD * 0.775;                      // the long rays' reach (seal: r * 1.55)
+  const sunX = W - frameIn - Math.round(20 * unit) - sunR, sunY = frameIn + Math.round(14 * unit) + sunR;
+
   // ── head: BOOK NAME / 28:9 ──
   let y = padTop;
   const bookPx = Math.round(52 * unit);   // 75% larger than the first cut (fieldy, 2026-11-04)
   ctx.fillStyle = th.accent;
-  ctx.font = `400 ${bookPx}px ${family}`;
-  y += bookPx;
-  const bookW = spaced(ctx, String(o.bookName || '').toUpperCase(), x0, y, bookPx * 0.34, center ? 'center' : 'left');
+  const titleRight = o.credit ? Math.min(W - padX, sunX - sunR - Math.round(28 * unit)) : W - padX;
+  const title = fitTitle(ctx, String(o.bookName || '').toUpperCase(), {
+    px: bookPx, family, maxW: center ? (titleRight - W / 2) * 2 : titleRight - padX,
+  });
+  ctx.font = `400 ${title.px}px ${family}`;
+  title.lines.forEach((l, i) => {
+    y += i ? Math.round(title.px * 1.3) : bookPx;
+    spaced(ctx, l, x0, y, title.tracking, center ? 'center' : 'left');
+  });
   const refPx = Math.round(118 * unit);
   ctx.fillStyle = th.ink;
   ctx.font = `400 ${refPx}px ${family}`;
   y += Math.round(refPx * 1.0);
   ctx.textAlign = center ? 'center' : 'left';
   ctx.fillText(`${o.chapter}:${o.verse}`, x0, y);
-  const refW = ctx.measureText(`${o.chapter}:${o.verse}`).width;
   ctx.textAlign = 'left';
   if (o.edition === 'mirror') {   // the common-English mirror is marked as a cross-reference (2026-12-13)
     const mp = Math.round(26 * unit);
@@ -197,8 +249,6 @@ export function drawVerseCard(canvas, o) {
     spaced(ctx, 'COMMON ENGLISH · CROSS-REFERENCE', x0, y, mp * 0.2, center ? 'center' : 'left');
   }
   const headBottom = y + Math.round(44 * unit);
-  const headW = Math.max(bookW, refW);
-  const headRight = center ? W / 2 + headW / 2 : padX + headW;
 
   // ── foot: rule + BLDBIBLE.COM, and — on a verse fieldy marked "Hebrew (English) verified and
   //    proofread" — a small seal under it: "Hand translated by MaAratz". The big 𐤌 seal (no text)
@@ -262,9 +312,7 @@ export function drawVerseCard(canvas, o) {
     // upper right corner of the frame, the mirror of 𐤀𐤕 at the bottom right: the sun's rays sit the
     // same distance inside the frame's inner line as 𐤀𐤕 does (fieldy, 2026-11-08: "put my stamp back
     // at the upper right of the frame, parallel to the alap-thaw")
-    const bigD = Math.round(54 * unit);           // disk; with its rays the sun is ~84 px across (fieldy: smaller)
-    const rayR = bigD * 0.775;                    // the long rays' reach (seal: r * 1.55)
-    seal(W - frameIn - Math.round(20 * unit) - rayR, frameIn + Math.round(14 * unit) + rayR, bigD);
+    seal(sunX, sunY, sunD);
     // under BLDBIBLE.COM: small seal + the plain-English clarification
     const label = o.credit.note || 'Hand translated by MaAratz';
     ctx.font = `400 ${notePx}px ${family}`;

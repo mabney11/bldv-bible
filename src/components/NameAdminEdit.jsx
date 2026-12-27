@@ -8,6 +8,8 @@
 import { useEffect, useState } from 'react';
 import { getAdminStatus } from '../lib/localOverlay.js';
 import { apiAdminGetLexiconFile, apiAdminSaveLexiconFile } from '../lib/api.js';
+import SpellField from './SpellField.jsx';
+import { spellOk } from './SpellAsk.jsx';
 import './RootAdminEdit.css';
 import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
 
@@ -58,7 +60,7 @@ export default function NameAdminEdit({ sn, current, onSaved }) {
     } catch (e) { setMsg({ err: e.message || 'Save failed' }); }
     finally { setBusy(false); }
   };
-  const save = () => write(obj => {
+  const save = async () => (await spellOk(english, ...echoes.flatMap(x => [x.from.gloss, x.to.gloss, x.note]))) && write(obj => {
     let e = obj.names.find(n => n.sn === sn);
     if (!e) { e = { sn }; obj.names.push(e); }
     if (english.trim()) e.english = english.trim(); else delete e.english;
@@ -82,7 +84,7 @@ export default function NameAdminEdit({ sn, current, onSaved }) {
       {open && (
         <div className="rae-panel aae-panel">
           <label className="aae-lbl">Name translators wrote (shown large)
-            <input className="rae-input" value={english} placeholder="Israel" onChange={e => setEnglish(e.target.value)} />
+            <SpellField className="rae-input" value={english} placeholder="Israel" onChange={e => setEnglish(e.target.value)} />
           </label>
           <label className="aae-lbl">Verse it comes from (empty = the verse it is first named in)
             <input className="rae-input" value={ref} placeholder="Genesis 32:28" onChange={e => setRef(e.target.value)} />
@@ -97,11 +99,11 @@ export default function NameAdminEdit({ sn, current, onSaved }) {
                 <div key={side} className="aae-part">
                   <input className="rae-input aae-tr" value={x[side].name} placeholder={side === 'from' ? 'Sharay' : 'Zarai'} onChange={e => setEcho(i, side, 'name', e.target.value)} />
                   <input className="rae-input aae-tr" value={x[side].paleo} placeholder="letters 𐤔𐤓𐤉" onChange={e => setEcho(i, side, 'paleo', e.target.value)} />
-                  <input className="rae-input aae-gl" value={x[side].gloss} placeholder="gloss" onChange={e => setEcho(i, side, 'gloss', e.target.value)} />
+                  <SpellField wrapClass="aae-gl" className="rae-input" value={x[side].gloss} placeholder="gloss" onChange={e => setEcho(i, side, 'gloss', e.target.value)} />
                   <input className="rae-input aae-sn" value={x[side].sn} placeholder="H…" onChange={e => setEcho(i, side, 'sn', e.target.value)} />
                 </div>
               ))}
-              <input className="rae-input" value={x.note} placeholder="note (optional)" onChange={e => setEcho(i, null, 'note', e.target.value)} />
+              <SpellField className="rae-input" value={x.note} placeholder="note (optional)" onChange={e => setEcho(i, null, 'note', e.target.value)} />
               <button type="button" className="aae-mini x-remove-btn" onClick={() => setEchoes(es => es.filter((_, j) => j !== i))}><RemoveMark label="remove" /></button>
             </div>
           ))}

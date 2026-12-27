@@ -80,6 +80,7 @@ const production = require('./production');
 // One curated-gloss rule for the whole app (see gloss-resolver.cjs) — used by
 // the /roots summary card's per-Strong's-number definitions.
 const { createGlossResolver } = require('./gloss-resolver.cjs');
+const { wordGloss } = require('./word-gloss.cjs');   // THE gloss of a word: the chips and the reading text share it
 const _lexOwner = require('./lex-owner-lib.cjs').shared();   // which Strong's a spelling-keyed lexicon gloss belongs to
 const _lexMine = (lex, k, sn) => (k && lex && lex[k] && _lexOwner.fits(k, lex[k], sn)) ? lex[k] : '';
 
@@ -938,10 +939,10 @@ const translationDb = (() => {
                 source_origin = COALESCE(translations.source_origin, excluded.source_origin),
                 original_text = COALESCE(translations.original_text, excluded.original_text)
         `),
-        revertVerse: tdb.prepare(`
-            UPDATE translations
-            SET text = original_text, rich_text = '', updated_at = datetime('now')
-            WHERE book_id=? AND chapter=? AND verse=? AND original_text IS NOT NULL
+        // a verse handed back to the baseline: its snapshot is the baseline too, and it is not a proofread verse any more
+        setOriginal: tdb.prepare(`
+            UPDATE translations SET original_text = ?, source_origin = COALESCE(source_origin, 'corpus-reseed')${/^NULL/i.test(VERIFIED_COL) ? '' : ', verified_at = NULL'}
+            WHERE book_id=? AND chapter=? AND verse=?
         `),
         bookProgress: tdb.prepare(`
             SELECT
@@ -3049,6 +3050,7 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
     // but an open particle chain is pending" — see its comment for why that
     // distinction matters.
     let pendingHasRoot = false;
+    const rowOf = new Map();   // "verse|ordinal" -> that row's pos and Strong's, for glossChip at the end
 
     const flushWordBlock = () => {
         if (pendingComponents.length === 0) return;
@@ -3136,6 +3138,7 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
         if (!strongs && rawPaleo && surfaceOverrides[rawPaleo]) {
             strongs = surfaceOverrides[rawPaleo];
         }
+        rowOf.set(`${verseStr}|${tokenOrdinal}`, { pos, strongs, morph: (parts[4] || '').trim() });
         const originalRawPaleo = rawPaleo;
 
         if (verseStr !== currentVerse) {
@@ -3411,6 +3414,8 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
                     }
                 }
             }
+            // the whole spelling's gloss is not the split root's: 𐤏𐤃𐤉 is H5716 "ornament", 𐤏𐤃 + 𐤉 is H5703 / H5704
+            if (_particleComps && lexicon && translation === lexicon[rawPaleo]) for (const c of _particleComps) if (c.translation === translation) c.translation = '';
             if (_particleComps) {
                 for (const c of _particleComps) pendingComponents.push({ ...c, token_ordinal: tokenOrdinal });
             } else pendingComponents.push({
@@ -4298,6 +4303,18 @@ function parseHebrewData(rawText, lexicon, homographs, surfaceOverrides = {}) {
     });
 
     flushWordBlock();
+    // The same gloss as the baked words (glossChip): this parser's own lookups are only where a chip starts from.
+    const hebExtraAll = (loadLexicons().hebExtra) || {};
+    for (const w of output) for (const c of w.components || []) {
+        if (!c || c.isMark || !c.paleo) continue;
+        const row = rowOf.get(`${w.verse}|${c.token_ordinal}`);
+        if (!row) continue;
+        const sn = row.strongs ? 'H' + String(row.strongs).replace(/^H+/, '') : '';
+        if (!c.sn && sn && !/^H9\d{3}$/.test(sn) && (c.css === 'root' || c.css === 'mod-nmpr' || c.lemmaTranslit)) c.sn = sn;
+        c._sourceSn = sn || null; c._sourceMorph = row.morph;
+        glossChip(c, row.pos, { lexicon, homographs, hebExtra: hebExtraAll });
+        delete c._sourceSn; delete c._sourceMorph;
+    }
     return output;
 }
 
@@ -8823,6 +8840,97 @@ app.get('/api/admin/gloss-studio/missing', (req, res) => {
 // programmatically (to renumber token_ordinal etc).  But it's still ~10× cheaper
 // than running the parser, because each surface's `components` JSON is small
 // (<200 bytes typical) and is already in OS page cache after first hit.
+// ── THE ONE GLOSS OF A WORD CHIP ──────────────────────────────────────────────────
+// The surface-index was baked against the lexicon at build time. When
+// the user edits lexicon.json or homographs.json, the pre-baked
+// translations go stale (e.g. 𐤉𐤄𐤅𐤃𐤄 still shows '[𐤉𐤄𐤅𐤃𐤄]' even after
+// adding 'Yahawadah/(Judah)' to the lexicon).
+//
+// Re-glossing is cheap because the *structural* parse (component
+// boundaries, css classes, paleo, sn) is correct in the index — only the
+// translation strings can drift. For each component, we re-look-up the
+// gloss using its OWN paleo + its OWN sn (NOT the parent word-block's sn,
+// because that would leak the root's translation into prefix/suffix
+// components — exactly what made `𐤀𐤕` show up as "Shamayam (Heavens)").
+//
+// Used by BOTH word builders — groupSurfaceTokens (baked rows) and parseHebrewData (live parse) — so a word reads the same
+// on every page (fieldy 2026-12-27, Numbers 24:20 𐤏𐤃𐤉: "Forever" in the reader, "ornament / adornment" on the Roots page).
+//
+// Which entry wins: word-gloss.cjs. Nothing of his -> the built-in particle table, else the placeholder.
+function glossChip(comp, pos, { lexicon, homographs, hebExtra = {}, showUncurated = SHOW_UNCURATED_DEFAULT }) {
+    if (!comp || !comp.paleo || !lexicon || !homographs) return;
+    // The hardened baked-modification chip (bakedModObj, produced by
+    // parseHebrewData's baked-addition split — flagged bakedSplit regardless
+    // of whether guessSuffixGloss named it or it fell back to mod-suff-unk)
+    // carries a BARE consonant string that happens to double as a real
+    // standalone root for some letters (e.g. 𐤉𐤌 is also H3220 "yam"/sea) — a
+    // paleo-keyed re-gloss lookup below would silently swap its already-
+    // correct grammatical label ("[Plural (masc)]") for an unrelated word's
+    // gloss. Its translation was decided once, deliberately, at parse time;
+    // never re-look it up.
+    if (comp.bakedSplit) return;
+    // An AFFIX chip (verbal ending, pronominal suffix, nominal ending,
+    // preformative, stem letter) carries a LETTER label — applyFlatLabels'
+    // ONE-LETTER-ONE-MEANING policy: 𐤅 suffix = [His], 𐤕 = [Feminine],
+    // 𐤉 = [My/Of] — decided at bake time. Re-looking such a chip up by its
+    // bare paleo finds the STANDALONE particle's lexicon entry (𐤅 = "and")
+    // and clobbered the label: every HEB-edition 𐤁𐤓𐤊𐤅 read "blessed [and]"
+    // while the same word in BHS Judges 5:2 read "[His]" (2026-09-10,
+    // Words of Azariah 1:55). Only root/particle chips are re-glossed.
+    // an index baked before 2026-10-31 labelled the Niphal 𐤍 "[We]" (the flat-label pass); it is the passive stem
+    if (comp.css === 'vbs-nif' && comp.paleo && comp.translation === '[We]') comp.translation = '[Passive]';
+    if (comp.css && /^(vbe|prs|nme|pfm|vbs|uvf)-/.test(comp.css)) return;
+    const paleo = comp.paleo;
+    // Component-own strongs (only set on the root component for non-
+    // particle words; standalone particles have their sn on the word-block)
+    const ownSn = comp.sn ? 'H' + String(comp.sn).replace(/^H+/, '') : null;
+    // A particle chip carries no sn of its own — its Strong's is the ROW's (𐤌𐤌𐤅𐤋 = 𐤌 + 𐤌𐤅𐤋, row H4136).
+    // fieldy 2026-10-31: "I have glosses for each number but my studio doesnt show 'before' for 𐤌𐤅𐤋".
+    // It is that number's word only when it holds the number's root; the 𐤌 chip of the same row is a prefix.
+    const rowSn = !ownSn && comp._sourceSn ? 'H' + String(comp._sourceSn).replace(/^H+/, '') : null;
+    const roots = loadStrongsRoots();
+    const rowRoot = rowSn && !/^H9\d{3}$/.test(rowSn) ? (roots[rowSn] || '') : '';
+    // … and a one-letter particle chip carries its row's number too (𐤅 of 𐤅𐤀𐤇𐤓): still a prefix, never the word
+    const prefixOnly = ownSn && /^mod-(prep|conj|art|inrg)$/.test(comp.css || '') && [...paleo].length === 1 && [...(roots[ownSn] || '')].length > 1;
+    const sn = prefixOnly ? null : ownSn || (rowSn && (rowRoot ? paleo.includes(rowRoot) : true) ? rowSn : null);
+    const isWord = !!sn && !/^H9\d{3}$/.test(sn);
+    const g = wordGloss({ homographs, lexicon, hebExtra, roots },
+        { sn, pos, morph: isWord ? comp._sourceMorph : '', paleo, trueRoot: isWord ? comp.true_root : '', translits: isWord ? [comp.translit, comp.lemmaTranslit, getTranslit(paleo), roots[sn] && getTranslit(roots[sn])] : [] });
+    if (g.text) { comp.translation = g.text; if (g.src !== 'homograph') comp.gloss_src = g.src; return; }
+    // nothing of his: a gloss the bake (or the live parse) took from another spelling does not stay on the word
+    if (isWord && comp.gloss_src !== 'kjv') comp.translation = '';
+    // GRAMMAR_MAP fallback for particles — last-resort built-in glosses
+    // for the few prep/conj/art/nega particles the corpus uses but the
+    // lexicon may not have an entry for (e.g. `𐤀𐤕` → "entirety/whole").
+    // Mirrors the priority chain in parseHebrewData line ~1177.
+    if (pos && GRAMMAR_MAP[pos] && GRAMMAR_MAP[pos][paleo]) {
+        comp.translation = GRAMMAR_MAP[pos][paleo];
+        return;
+    }
+    // ── EVERYTHING CURATED MISSED — APPLY THE PLACEHOLDER HERE ──────────
+    // This runs on EVERY component the reader shows, so the placeholder is
+    // decided at render time and appears in every Hebrew view at once. The
+    // bake writes the same thing, but the bake is a snapshot: relying on it
+    // meant /roots (live-parsed) showed the root paleo while the reader
+    // (fast path, pre-baked) showed nothing. Same word, two answers, which
+    // is the failure mode this whole session has been about. Deciding it
+    // here also fixes an index baked before any of this existed — no
+    // rebuild required to see the placeholder.
+    const isBakedPlaceholder = v =>
+        !v || !String(v).trim() ||
+        // the legacy `[𐤀𐤋𐤄𐤉𐤌]` form: bracketed paleo was itself a fake gloss.
+        /^\[[\u{10900}-\u{1091F}]+\]$/u.test(String(v).trim());
+
+    const uncuratedKjv = !showUncurated && comp.gloss_src === 'kjv';
+    if (uncuratedKjv || isBakedPlaceholder(comp.translation)) {
+        // true_root is the clean dictionary lemma — the form to add to the
+        // lexicon. comp.paleo is the rendered form and is the right fallback
+        // for modifiers, which have no separate root.
+        comp.translation = comp.true_root || comp.paleo || '';
+        comp.gloss_src   = 'none';
+    }
+}
+
 function groupSurfaceTokens(rows, lexicon, homographs, opts = {}) {
     const showUncurated = opts.showUncurated === undefined ? SHOW_UNCURATED_DEFAULT : opts.showUncurated;
     const hebExtra = opts.hebExtra || {};
@@ -8875,136 +8983,7 @@ function groupSurfaceTokens(rows, lexicon, homographs, opts = {}) {
     };
     const SUFFIX_CSS_PREFIX = ['nme-', 'prs-', 'vbe-', 'uvf-', 'mod-suff-unk'];
 
-    // ── LIVE RE-GLOSS PASS ──────────────────────────────────────────────────
-    // The surface-index was baked against the lexicon at build time. When
-    // the user edits lexicon.json or homographs.json, the pre-baked
-    // translations go stale (e.g. 𐤉𐤄𐤅𐤃𐤄 still shows '[𐤉𐤄𐤅𐤃𐤄]' even after
-    // adding 'Yahawadah/(Judah)' to the lexicon).
-    //
-    // Re-glossing is cheap because the *structural* parse (component
-    // boundaries, css classes, paleo, sn) is correct in the index — only the
-    // translation strings can drift. For each component, we re-look-up the
-    // gloss using its OWN paleo + its OWN sn (NOT the parent word-block's sn,
-    // because that would leak the root's translation into prefix/suffix
-    // components — exactly what made `𐤀𐤕` show up as "Shamayam (Heavens)").
-    //
-    // Priority order (mirrors parseHebrewData):
-    //   homographs[paleo_H<comp.sn>]
-    //   homographs[paleo_<pos>]   (only meaningful for standalone particles)
-    //   homographs[paleo]
-    //   lexicon[paleo]
-    //   existing baked translation (kept untouched if everything misses)
-    const reGlossOne = (comp, pos) => {
-        if (!comp || !comp.paleo || !lexicon || !homographs) return;
-        // The hardened baked-modification chip (bakedModObj, produced by
-        // parseHebrewData's baked-addition split — flagged bakedSplit regardless
-        // of whether guessSuffixGloss named it or it fell back to mod-suff-unk)
-        // carries a BARE consonant string that happens to double as a real
-        // standalone root for some letters (e.g. 𐤉𐤌 is also H3220 "yam"/sea) — a
-        // paleo-keyed re-gloss lookup below would silently swap its already-
-        // correct grammatical label ("[Plural (masc)]") for an unrelated word's
-        // gloss. Its translation was decided once, deliberately, at parse time;
-        // never re-look it up.
-        if (comp.bakedSplit) return;
-        // An AFFIX chip (verbal ending, pronominal suffix, nominal ending,
-        // preformative, stem letter) carries a LETTER label — applyFlatLabels'
-        // ONE-LETTER-ONE-MEANING policy: 𐤅 suffix = [His], 𐤕 = [Feminine],
-        // 𐤉 = [My/Of] — decided at bake time. Re-looking such a chip up by its
-        // bare paleo finds the STANDALONE particle's lexicon entry (𐤅 = "and")
-        // and clobbered the label: every HEB-edition 𐤁𐤓𐤊𐤅 read "blessed [and]"
-        // while the same word in BHS Judges 5:2 read "[His]" (2026-09-10,
-        // Words of Azariah 1:55). Only root/particle chips are re-glossed.
-        // an index baked before 2026-10-31 labelled the Niphal 𐤍 "[We]" (the flat-label pass); it is the passive stem
-        if (comp.css === 'vbs-nif' && comp.paleo && comp.translation === '[We]') comp.translation = '[Passive]';
-        if (comp.css && /^(vbe|prs|nme|pfm|vbs|uvf)-/.test(comp.css)) return;
-        const paleo = comp.paleo;
-        const candidates = [];
-        // Component-own strongs (only set on the root component for non-
-        // particle words; standalone particles have their sn on the word-block)
-        const ownSn = comp.sn ? 'H' + comp.sn.replace(/^H+/, '') : null;
-        if (ownSn) candidates.push(`${paleo}_${ownSn}`);
-        // A particle chip carries no sn of its own — its Strong's is the ROW's (𐤌𐤌𐤅𐤋 = 𐤌 + 𐤌𐤅𐤋, row H4136).
-        // fieldy 2026-10-31: "I have glosses for each number but my studio doesnt show 'before' for 𐤌𐤅𐤋"
-        // — the homograph 𐤌𐤅𐤋_H4136 was never asked for. Only a homograph key; no other step uses it.
-        const rowSn = comp._sourceSn ? 'H' + String(comp._sourceSn).replace(/^H+/, '') : null;
-        if (!ownSn && rowSn) candidates.push(`${paleo}_${rowSn}`);
-        // POS-keyed homograph (e.g. `𐤁_preposition` vs `𐤁_noun`). Use the
-        // full pos word for parity with the user's lexicon convention.
-        const POS_LONG = { prep: 'preposition', conj: 'conjunction', art: 'article', nega: 'negative', inrg: 'interrogative' };
-        const posLong = POS_LONG[pos];
-        if (posLong) candidates.push(`${paleo}_${posLong}`);
-
-        // POS-STRICT classes: the bare form of this paleo belongs to a DIFFERENT
-        // part of speech, so a bare lookup returns the wrong gloss. 𐤄 as inrg is
-        // the interrogative; bare 𐤄 in the lexicon/GRAMMAR_MAP is the ARTICLE
-        // ("The"). Only pos-keyed sources may answer for these — no bare fallback.
-        const POS_STRICT = new Set(['inrg']);
-        // Only the single-letter interrogative 𐤄 collides with the article; 𐤌𐤉/𐤌𐤄 etc. use the normal chain.
-        if (POS_STRICT.has(pos) && [...paleo].length === 1) {
-            for (const key of candidates) {
-                if (homographs[key]) { comp.translation = homographs[key]; return; }
-            }
-            if (GRAMMAR_MAP[pos] && GRAMMAR_MAP[pos][paleo]) {
-                comp.translation = GRAMMAR_MAP[pos][paleo];
-            }
-            return;
-        }
-
-        // Bare-paleo homograph
-        candidates.push(paleo);
-
-        for (const key of candidates) {
-            if (homographs[key]) { comp.translation = homographs[key]; return; }
-        }
-        // Lexicon, then the curated HEB-edition lexicon (same order as the bake)
-        // Shared spelling (𐤀𐤌 = H517 "mother" + H518 "if"): the spelling's lexicon entry
-        // answers only for the Strong's it belongs to (lex-owner-lib.cjs). A chip BAKED with
-        // another owner's gloss is reset to the placeholder below instead of keeping it.
-        const mine = g => !ownSn || _lexOwner.fits(paleo, g, ownSn);
-        if (lexicon[paleo]  && mine(lexicon[paleo]))  { comp.translation = lexicon[paleo];  comp.gloss_src = 'lexicon';   return; }
-        if (hebExtra[paleo] && mine(hebExtra[paleo])) { comp.translation = hebExtra[paleo]; comp.gloss_src = 'heb-extra'; return; }
-        if (ownSn && ((lexicon[paleo] && comp.translation === lexicon[paleo]) || (hebExtra[paleo] && comp.translation === hebExtra[paleo]))) comp.translation = '';
-        // A root chip that keeps its OWN written letters (𐤍𐤔𐤉𐤌 nashim, H802) has no
-        // lexicon entry under that spelling: gloss it by the root its Strong's names.
-        if (ownSn && comp.css && !/^(mod-|vbe|prs|nme|pfm|vbs|uvf)/.test(comp.css)) {
-            const canon = getCanonicalRoot(ownSn, comp.true_root || paleo);
-            if (canon && canon !== paleo) {
-                if (homographs[`${canon}_${ownSn}`]) { comp.translation = homographs[`${canon}_${ownSn}`]; return; }
-                if (lexicon[canon] && _lexOwner.fits(canon, lexicon[canon], ownSn))  { comp.translation = lexicon[canon];  comp.gloss_src = 'lexicon';   return; }
-                if (hebExtra[canon]) { comp.translation = hebExtra[canon]; comp.gloss_src = 'heb-extra'; return; }
-            }
-        }
-        // GRAMMAR_MAP fallback for particles — last-resort built-in glosses
-        // for the few prep/conj/art/nega particles the corpus uses but the
-        // lexicon may not have an entry for (e.g. `𐤀𐤕` → "entirety/whole").
-        // Mirrors the priority chain in parseHebrewData line ~1177.
-        if (pos && GRAMMAR_MAP[pos] && GRAMMAR_MAP[pos][paleo]) {
-            comp.translation = GRAMMAR_MAP[pos][paleo];
-            return;
-        }
-        // ── EVERYTHING CURATED MISSED — APPLY THE PLACEHOLDER HERE ──────────
-        // This runs on EVERY component the reader shows, so the placeholder is
-        // decided at render time and appears in every Hebrew view at once. The
-        // bake writes the same thing, but the bake is a snapshot: relying on it
-        // meant /roots (live-parsed) showed the root paleo while the reader
-        // (fast path, pre-baked) showed nothing. Same word, two answers, which
-        // is the failure mode this whole session has been about. Deciding it
-        // here also fixes an index baked before any of this existed — no
-        // rebuild required to see the placeholder.
-        const isBakedPlaceholder = v =>
-            !v || !String(v).trim() ||
-            // the legacy `[𐤀𐤋𐤄𐤉𐤌]` form: bracketed paleo was itself a fake gloss.
-            /^\[[\u{10900}-\u{1091F}]+\]$/u.test(String(v).trim());
-
-        const uncuratedKjv = !showUncurated && comp.gloss_src === 'kjv';
-        if (uncuratedKjv || isBakedPlaceholder(comp.translation)) {
-            // true_root is the clean dictionary lemma — the form to add to the
-            // lexicon. comp.paleo is the rendered form and is the right fallback
-            // for modifiers, which have no separate root.
-            comp.translation = comp.true_root || comp.paleo || '';
-            comp.gloss_src   = 'none';
-        }
-    };
+    const reGlossOne = (comp, pos) => glossChip(comp, pos, { lexicon, homographs, hebExtra, showUncurated });
 
     const flush = () => {
         if (!pending.length) return;
@@ -9028,7 +9007,7 @@ function groupSurfaceTokens(rows, lexicon, homographs, opts = {}) {
             }
         }
         // Strip the internal-only annotation so it doesn't leak to the client.
-        for (const c of pending) { delete c._sourcePos; delete c._sourceSn; }
+        for (const c of pending) { delete c._sourcePos; delete c._sourceSn; delete c._sourceMorph; }
 
         output.push({
             verse:         currentVerse,
@@ -9144,6 +9123,7 @@ function groupSurfaceTokens(rows, lexicon, homographs, opts = {}) {
         for (const c of comps) {
             c.token_ordinal = row.token_ordinal;
             c._sourcePos    = row.pos;
+            c._sourceMorph  = row.morph || '';
             c._sourceSn     = row.strongs || null;   // a particle chip's Strong's lives on its row (reGlossOne)
         }
 
@@ -11865,6 +11845,18 @@ function bhsVerseWords(book_id, chapter, verse, lexicon, homographs, surfaceOver
         ORDER BY token_ordinal
     `).all(book_id, chapter, verse);
     applyLocOverridesToRawRows(rawTokens, locationOverrides, book_id, chapter, verse);
+    // THE READER'S OWN WORDS (fieldy 2026-12-27, Numbers 24:20: "looking at the verse in my lexicon view had id (ornament /
+    // adornment) things should be consistent everywhere"): the same baked rows and the same builder as /api/tokens. This used
+    // to live-parse every OT verse, and 27,446 words read differently here than in the reader. The live parse below is only
+    // for a verse the index does not hold word for word.
+    try {
+        const baked = surfRowsFor(book_id, chapter, 'BHS').filter(r => r.verse === verse)
+            .map(r => applyLocOverrideToSurfRow({ ...r }, locationOverrides, book_id, chapter));
+        if (baked.length && baked.length === rawTokens.length
+            && baked.every((r, i) => r.token_ordinal === rawTokens[i].token_ordinal && r.word_raw === rawTokens[i].word_raw && (r.components || r.pos === 'punct'))) {
+            return groupSurfaceTokens(baked, lexicon, homographs, { hebExtra: (loadLexicons().hebExtra) || {} });
+        }
+    } catch (e) { console.warn(`[roots] baked verse failed for ${book_id} ${chapter}:${verse}: ${e.message}`); }
     const rawByOrd = new Map(rawTokens.map(r => [r.token_ordinal, r]));
     const lines = rawTokens.map(r =>
         [1, r.token_ordinal, r.word_raw || '', r.pos || '', r.morph || '', r.strongs || ''].join('\t')
@@ -14293,17 +14285,20 @@ app.post('/api/translate/import-original', (req, res) => {
 });
 
 // POST /api/translate/revert   { book_id, chapter, verse }
-// Restore the editable English back to the snapshotted corpus original.
+// Hand a verse back to the HEBREW BASELINE (Studio: "↺ Hebrew baseline"): its Hebrew words in order with the lexicon's glosses
+// and placeholders. The saved version goes to History first; the verse is then an untouched one again, so the lexicon and every
+// render keep it current. (fieldy 2026-12-27, 2 Esdras 15:4 "my baseline is to have the hebrew text with placeholder glosses
+// for me to fill in": this used to restore `original_text`, the English the verse held when it was first saved.)
 app.post('/api/translate/revert', (req, res) => {
     try {
         const { book_id, chapter, verse } = req.body;
         if (!book_id || !chapter || !Number.isInteger(verse)) return res.status(400).json({ error: 'book_id, chapter, verse required' });
-        const r = translationDb.stmts.revertVerse.run(book_id, chapter, verse);
-        if (r.changes && translationDb.stmts.setBy) translationDb.stmts.setBy.run('you', book_id, chapter, verse);
-        if (r.changes) translationDb.bumpWriteVersion();
-        if (!r.changes) return res.status(404).json({ error: 'no original snapshot to revert to' });
-        const saved = translationDb.stmts.getVerse.get(book_id, chapter, verse);
-        res.json({ ok: true, text: saved.text });
+        const text = englishBaseline(book_id, chapter, verse);
+        if (!text) return res.status(404).json({ error: 'this verse has no baseline to go back to' });
+        translationDb.saveVerseWithHistory(book_id, chapter, verse, 'none', text, '', 'pipeline');
+        translationDb.stmts.setOriginal.run(text, book_id, chapter, verse);
+        translationDb.bumpWriteVersion();
+        res.json({ ok: true, text });
     } catch(err) {
         console.error('POST /api/translate/revert failed:', err);
         res.status(500).json({ error: err.message });

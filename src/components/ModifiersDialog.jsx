@@ -8,6 +8,8 @@ import { apiAdminModifiers, apiAdminSaveModifiers } from '../lib/api.js';
 import { modifierKey } from '../lib/modifierKey.js';
 import { paleoToSVG } from '../lib/paleoGlyphs.js';
 import { CloseLabel } from './CloseRemove.jsx';
+import SpellField from './SpellField.jsx';
+import { spellOk } from './SpellAsk.jsx';
 import '../lib/morphColors.css';
 import './ModifiersDialog.css';
 
@@ -34,7 +36,7 @@ function Row({ it, value, saved, onChange, bookName }) {
       </span>
       <label className="mdl-field">
         <span className="mdl-base">{it.label}{custom && <em> → yours</em>}</span>
-        <input className="mdl-input" value={text} placeholder={it.label} maxLength={40} aria-label={`Wording for ${it.label}`}
+        <SpellField className="mdl-input" value={text} placeholder={it.label} maxLength={40} aria-label={`Wording for ${it.label}`}
                onChange={e => onChange(it.key, e.target.value)} />
       </label>
       <span className="mdl-meta">
@@ -81,6 +83,7 @@ export default function ModifiersDialog({ blocks, refLabel, bookName, onClose, o
   const leave = () => { if (n && !askLeave) { setAskLeave(true); return; } onClose(); };
 
   const save = async () => {
+    if (!(await spellOk(...Object.values(edits)))) return;
     setSaving(true); setMsg(null);
     try {
       const base = new Map(items.map(i => [i.key, i.label]));

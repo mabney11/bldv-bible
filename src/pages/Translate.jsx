@@ -13,7 +13,7 @@ import GlossSpell from '../components/GlossSpell.jsx';
 import { relabelBlocks } from '../lib/modifierKey.js';
 import {
   apiTransProgress, apiTransChapter, apiTransVerse, apiTransBookText,
-  apiTransSaveVerse, apiTransSetVerified, apiTransHistory, apiTransRevertToHistory, apiTransDeleteHistory,
+  apiTransSaveVerse, apiTransSetVerified, apiTransHistory, apiTransRevertToHistory, apiTransRevertToBaseline, apiTransDeleteHistory,
   apiTransLink, apiTransUnlink, apiTransUpdateLink,
   apiTokens, apiBookOrder, apiAutoGlossWords,
   apiHeadings, apiHeadingCreate, apiHeadingUpdate, apiHeadingDelete,
@@ -1359,6 +1359,20 @@ export default function Translate() {
     }
   }, [activeBook, activeChapter, activeVerse, lang, loadVerse, toast]);
 
+  // Start this verse over from its Hebrew words with the lexicon's glosses and placeholders (2026-12-27).
+  const revertToBaseline = useCallback(async () => {
+    if (activeBook == null || activeChapter == null || activeVerse == null) return;
+    if (!confirm('Put this verse back to the Hebrew baseline (its Hebrew words with placeholder glosses)? Your saved version stays in History. Word links are not changed.')) return;
+    try {
+      await apiTransRevertToBaseline(activeBook, activeChapter, activeVerse);
+      await loadVerse(activeBook, activeChapter, activeVerse, lang);
+      setHistoryOpen(false);
+      toast('Back to the Hebrew baseline', 'ok');
+    } catch (e) {
+      toast('Could not go back to the baseline: ' + e.message, 'err');
+    }
+  }, [activeBook, activeChapter, activeVerse, lang, loadVerse, toast]);
+
   // Unlike revert, this is genuinely destructive — no snapshot taken first —
   // so confirm before calling the server. fieldy, 2026-08-12: "id also like
   // the ability to delete."
@@ -2302,6 +2316,11 @@ export default function Translate() {
                       <button className="tr-history-btn" onClick={toggleHistory} title="View and revert to past versions of this verse">
                         {historyOpen ? 'History ▾' : 'History ▸'}
                       </button>
+                      {isOwner && (
+                        <button className="tr-history-btn" onClick={revertToBaseline} title="Start over from the verse's Hebrew words with placeholder glosses (your saved version stays in History)">
+                          ↺ Hebrew baseline
+                        </button>
+                      )}
                     </div>
 
                     {historyOpen && (

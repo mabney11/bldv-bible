@@ -8,18 +8,32 @@ One word a line, all lower case, MOST USED FIRST (that order ranks the suggestio
 and British; every word the public-domain Bibles in server/versions.db use twice or more (their names, "thee", "begat");
 and the app's own name spellings (name-map-expanded.json, auto-gloss-words.json). His own translations are NOT a source:
 a typo saved once would then never be pointed out. His additions live in server/lexicon/spell-words.json.
+The CAPITALISED lines at the end are the roots' own transliterations of up to four letters (Raih, Tzay): good only when
+written with a capital. Longer transliterations are known by their shape (glossSpell.js TRANSLIT).
 """
 import json, re, sqlite3, sys
 from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'server/rekey'))
+from translit_letters import TO_TR
+
 WORD = re.compile(r"[a-z]+(?:'[a-z]+)*")
 norm = lambda s: s.replace('\u2019', "'").lower()
 
+def translit(paleo):
+    out = ''
+    for i, c in enumerate(paleo):
+        if c == '𐤀': out += 'a'
+        elif c == '𐤏': out += 'i'
+        elif c in TO_TR: out += TO_TR[c] + ('a' if i < len(paleo) - 1 else '')
+        else: return ''
+    return out
+
 def main():
     pkg = Path(sys.argv[1])
-    words = {'pl', 'sg'}
+    words = set('pl sg cf acc fem masc neut nom dat gen pres heb'.split())      # grammar notes in his values
     for kind in ('english', 'american', 'british'):
         for size in (10, 20, 35, 40, 50, 55, 60):
             words |= {norm(w) for w in json.loads((pkg / f'{kind}-words-{size}.json').read_text('utf8'))}
@@ -38,6 +52,9 @@ def main():
         words |= {w for w in WORD.findall(norm(str(s))) if len(w) > 2}
 
     out = sorted(words, key=lambda w: (-n[w], w))
+    roots = {translit(p) for p in json.loads((ROOT / 'server/lexicon/strongs-roots.json').read_text('utf8')).values() if isinstance(p, str)}
+    roots |= {'ba', 'baw', 'bak', 'lak', 'law'}                                # in it, in you, to you …
+    out += sorted(r.capitalize() for r in roots if 1 < len(r) < 5 and r not in words)
     (ROOT / 'src/lib/gloss-words.txt').write_text('\n'.join(out) + '\n', 'utf8', newline='\n')
     print(f'{len(out):,} words')
 

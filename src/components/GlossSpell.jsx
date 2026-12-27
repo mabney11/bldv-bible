@@ -2,16 +2,13 @@
 // What counts as misspelled: src/lib/glossSpell.js. The wave is a CSS custom highlight: it is painted over the text and
 // never put INTO it, so the saved rich_text can not pick it up. A browser without that feature still gets the line below.
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { createPortal } from 'react-dom';
-import { apiAdminSpellWords, apiAdminAddSpellWord } from '../lib/api.js';
-import { makeDictionary, checkGlosses, suggest } from '../lib/glossSpell.js';
+import { checkGlosses } from '../lib/glossSpell.js';
+import { useSpell } from '../lib/useSpell.js';
+import SpellPop from './SpellPop.jsx';
 import './GlossSpell.css';
 
 const MARK = 'gloss-spell';
 const canPaint = typeof CSS !== 'undefined' && !!CSS.highlights && typeof Highlight !== 'undefined';
-
-let dictP = null;
-const loadDictionary = () => (dictP ||= import('../lib/gloss-words.txt?raw').then(m => makeDictionary(m.default)).catch(e => { dictP = null; throw e; }));
 
 // The editor's text and where each piece of it sits, a new line wherever the page shows one.
 function readEditor(el) {
@@ -33,26 +30,12 @@ function readEditor(el) {
 }
 
 export default function GlossSpell({ editorRef, onAdded }) {
-  const [dict, setDict] = useState(null);
-  const [own, setOwn] = useState(null);             // his words; null = not the owner, so nothing can be added
+  const { dict, own, add } = useSpell();
   const [bad, setBad] = useState([]);
-  const [open, setOpen] = useState(null);           // { word, range, x, y, options }
-  const [err, setErr] = useState('');
+  const [open, setOpen] = useState(null);           // { word, range, at }
   const badRef = useRef([]);
-  const popRef = useRef(null);
-
-  useEffect(() => {
-    let off = false;
-    loadDictionary().then(d => { if (!off) setDict(d); }).catch(() => {});
-    apiAdminSpellWords().then(d => { if (!off) setOwn(new Set(d.words)); }).catch(() => {});
-    return () => { off = true; };
-  }, []);
-
-  const show = useCallback(b => {
-    const r = b.range.getBoundingClientRect();
-    setErr('');
-    setOpen({ word: b.word, range: b.range, x: Math.max(8, Math.min(r.left, window.innerWidth - 268)), top: r.top, y: r.bottom + 6, options: suggest(b.word, dict) });
-  }, [dict]);
+  const show = useCallback(b => setOpen({ ...b, at: b.range.getBoundingClientRect() }), []);
+  const close = useCallback(() => setOpen(null), []);
 
   useEffect(() => {
     const el = editorRef.current;
@@ -88,18 +71,6 @@ export default function GlossSpell({ editorRef, onAdded }) {
     };
   }, [editorRef, dict, own, show]);
 
-  useEffect(() => {
-    if (!open) return;
-    const away = e => { if (!popRef.current?.contains(e.target)) setOpen(null); };
-    const esc = e => { if (e.key === 'Escape') setOpen(null); };
-    document.addEventListener('pointerdown', away); document.addEventListener('keydown', esc);
-    window.addEventListener('scroll', away, true); window.addEventListener('resize', away);
-    return () => {
-      document.removeEventListener('pointerdown', away); document.removeEventListener('keydown', esc);
-      window.removeEventListener('scroll', away, true); window.removeEventListener('resize', away);
-    };
-  }, [open]);
-
   // insertText, like every other change in this editor: Ctrl+Z takes it back
   const replace = s => {
     editorRef.current?.focus({ preventScroll: true });
@@ -107,12 +78,6 @@ export default function GlossSpell({ editorRef, onAdded }) {
     sel.removeAllRanges(); sel.addRange(open.range);
     document.execCommand('insertText', false, s);
     setOpen(null);
-  };
-  const add = async () => {
-    try {
-      const d = await apiAdminAddSpellWord(open.word);
-      setOwn(new Set(d.words)); setOpen(null); onAdded?.(open.word);
-    } catch (e) { setErr(`Not added: ${e.message}`); }
   };
 
   return (
@@ -123,14 +88,7 @@ export default function GlossSpell({ editorRef, onAdded }) {
           {bad.map((b, i) => <button key={i} type="button" className="gsp-word" onClick={() => show(b)}>{b.word}</button>)}
         </div>
       )}
-      {open && createPortal(
-        <div ref={popRef} className="gsp-pop" role="dialog" aria-label={`Spelling of ${open.word}`}
-             style={{ left: open.x, ...(open.y > window.innerHeight - 260 ? { bottom: window.innerHeight - open.top + 6 } : { top: open.y }) }}>
-          {open.options.length === 0 && <div className="gsp-none">No suggestion for “{open.word}”</div>}
-          {open.options.map(s => <button key={s} type="button" className="gsp-opt" onMouseDown={e => e.preventDefault()} onClick={() => replace(s)}>{s}</button>)}
-          {own && <button type="button" className="gsp-add" onMouseDown={e => e.preventDefault()} onClick={add}>Add “{open.word}” to my words</button>}
-          {err && <div className="gsp-none">{err}</div>}
-        </div>, document.body)}
+      {open && <SpellPop word={open.word} at={open.at} dict={dict} own={own} add={add} onPick={replace} onAdded={onAdded} onClose={close} />}
     </>
   );
 }

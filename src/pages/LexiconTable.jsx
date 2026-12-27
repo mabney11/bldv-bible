@@ -3,6 +3,10 @@ import { translit, LETTER_NAMES } from '../lib/books.js';
 import { paleoWordFlex, paleoCharNoMargin } from '../lib/paleoGlyphs.js';
 import { SCRIPTS } from '../lib/keyboards.js';
 import { letterSet, firstLetter, stripMarks } from '../lib/lexScripts.js';
+import { checkWords } from '../lib/glossSpell.js';
+import { useSpell } from '../lib/useSpell.js';
+import SpellField from '../components/SpellField.jsx';
+import { spellOk } from '../components/SpellAsk.jsx';
 
 // LexiconTable — the table view of one lexicon JSON file (an object of
 // key -> value) for /admin/lexicon. Laid out like the public /lexicon-page:
@@ -182,7 +186,8 @@ function EntryEditor({ initial, isNew, script, onApply, onCancel, onRemove, trac
   const [key, setKey] = useState(initial.key);
   const [value, setValue] = useState(initial.value);
   const [error, setError] = useState('');
-  const apply = () => {
+  const apply = async () => {
+    if (!initial.isJson && !(await spellOk(value))) return;
     const err = onApply(key, value, initial.isJson);
     if (err) setError(err);
   };
@@ -204,7 +209,7 @@ function EntryEditor({ initial, isNew, script, onApply, onCancel, onRemove, trac
       )}
       <label className="lax-field">
         <span>Value{initial.isJson ? ' (JSON)' : ''}</span>
-        <textarea dir="ltr" className="lax-ltr" spellCheck={false} rows={initial.isJson ? 6 : 2} value={value} onFocus={track}
+        <SpellField multiline check={!initial.isJson} dir="ltr" className="lax-ltr" spellCheck={false} rows={initial.isJson ? 6 : 2} value={value} onFocus={track}
                   onChange={e => { setValue(e.target.value); setError(''); }}
                   onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey && !initial.isJson) { e.preventDefault(); apply(); } }} />
       </label>
@@ -220,7 +225,14 @@ function EntryEditor({ initial, isNew, script, onApply, onCancel, onRemove, trac
   );
 }
 
-const Row = memo(function Row({ r, script, flash, onEdit, disabled }) {
+// a value with its misspelled words underlined (only while "misspelled" is on)
+function Marked({ text, bad }) {
+  const out = []; let last = 0;
+  for (const b of bad) { out.push(text.slice(last, b.start), <span key={b.start} className="spf-bad">{b.word}</span>); last = b.end; }
+  return <>{out}{text.slice(last)}</>;
+}
+
+const Row = memo(function Row({ r, script, flash, onEdit, disabled, bad }) {
   const showKey = r.key !== r.d.head;
   return (
     <div className={`lax-row${flash ? ' lax-flash' : ''}${r.d.group === 0 ? ' lax-note' : ''}`} data-lkey={r.key}>
@@ -234,7 +246,7 @@ const Row = memo(function Row({ r, script, flash, onEdit, disabled }) {
         {(showKey || !r.d.head) && <div className="lax-key" dir="ltr" title="the key, exactly as in the file">{r.key}</div>}
       </div>
       <div className={`lax-c-value${r.value === '' ? ' lax-blank' : ''}`} dir="ltr">
-        {r.value === '' ? 'blank' : valText(r.value)}
+        {r.value === '' ? 'blank' : bad ? <Marked text={valText(r.value)} bad={bad} /> : valText(r.value)}
       </div>
       <button className="lax-pencil" onClick={() => onEdit(r)} disabled={disabled} title="Edit key / value" aria-label={`Edit ${r.key}`}><Pencil /></button>
     </div>
@@ -247,6 +259,8 @@ export default function LexiconTable({ content, onChange, snIndex, translits, sc
   const [query, setQuery] = useState('');
   const dq = useDeferredValue(query);
   const [exact, setExact] = useState(false);          // exact-match toggle: the whole word / key / value, not a piece of it
+  const [onlyBad, setOnlyBad] = useState(false);      // only the entries whose value holds a misspelled word
+  const spell = useSpell(onlyBad);
   const [start, setStart] = useState(0);            // the window into `grouped` that is rendered: [start, start+limit)
   const [limit, setLimit] = useState(PAGE);
   const [editKey, setEditKey] = useState(null);       // origKey of the row being edited, or '' for a new entry
@@ -278,7 +292,18 @@ export default function LexiconTable({ content, onChange, snIndex, translits, sc
 
   const blankCount = useMemo(() => rows.reduce((n, r) => n + (r.value === '' ? 1 : 0), 0), [rows]);
 
-  const matches = useMemo(() => {
+  const badOf = useMemo(() => {                       // key -> its misspelled words; null = not asked for, or the word list is on its way
+    if (!onlyBad || !spell.dict) return null;
+    const m = new Map();
+    for (const r of rows) {
+      if (typeof r.value !== 'string' || r.key.startsWith('_')) continue;
+      const bad = checkWords(r.value, spell.dict, spell.own || undefined);
+      if (bad.length) m.set(r.key, bad);
+    }
+    return m;
+  }, [rows, onlyBad, spell.dict, spell.own]);
+
+  const found = useMemo(() => {
     const raw = dq.trim();
     if (!raw) return rows;
     const ql = raw.toLowerCase();
@@ -314,6 +339,8 @@ export default function LexiconTable({ content, onChange, snIndex, translits, sc
       return forms.some(f => f && (f.includes(qp) || (f.length >= 2 && qp.startsWith(f))));
     });
   }, [rows, dq, snIndex, exact]);
+  // the row being edited stays, even when its last wrong word was just added to the list
+  const matches = useMemo(() => (badOf ? found.filter(r => badOf.has(r.key) || r.key === editKey) : found), [found, badOf, editKey]);
 
   // Rows with a letter header wherever the letter changes. A row with no
   // letter of its own files under the previous one; each letter heads once.
@@ -339,7 +366,7 @@ export default function LexiconTable({ content, onChange, snIndex, translits, sc
     return base;
   }, [script, hasRail, anchorAt]);
 
-  useEffect(() => { setStart(0); setLimit(PAGE); }, [dq, script, exact]);
+  useEffect(() => { setStart(0); setLimit(PAGE); }, [dq, script, exact, onlyBad]);
 
   // Window starts line up with a letter header, so the first rows shown always
   // sit under their letter. anchorBefore(i) = the last header at or before i.
@@ -516,11 +543,15 @@ export default function LexiconTable({ content, onChange, snIndex, translits, sc
                   title="Exact match: only entries whose key, word, transliteration or value is exactly what you typed">
             {exact ? '☑' : '☐'} exact
           </button>
+          <button className={`txt-btn${onlyBad ? ' lax-on' : ''}`} onClick={() => setOnlyBad(x => !x)} aria-pressed={onlyBad}
+                  title="Show only the entries whose value holds a word that looks misspelled">
+            {onlyBad ? '☑' : '☐'} misspelled
+          </button>
           <button className={`txt-btn${kbdOpen ? ' lax-on' : ''}`} onClick={() => setKbdOpen(o => !o)} title="On-screen keyboard">⌨ keyboard</button>
           <button className="txt-btn" onClick={openNew} disabled={disabled}>+ Add entry</button>
           <span className="lax-count">
-            {dq.trim() ? `${matches.length.toLocaleString()} of ${rows.length.toLocaleString()}` : `${rows.length.toLocaleString()} entries`}
-            {!dq.trim() && blankCount > 0 ? ` · ${blankCount.toLocaleString()} blank` : ''}
+            {dq.trim() || onlyBad ? `${matches.length.toLocaleString()} of ${rows.length.toLocaleString()}` : `${rows.length.toLocaleString()} entries`}
+            {!dq.trim() && !onlyBad && blankCount > 0 ? ` · ${blankCount.toLocaleString()} blank` : ''}
           </span>
         </div>
 
@@ -574,9 +605,9 @@ export default function LexiconTable({ content, onChange, snIndex, translits, sc
               return <EntryEditor key={`e-${r.key}`} inline initial={initialFor(r.key)} script={script}
                                   onApply={onApply(r.key)} onCancel={() => setEditKey(null)} onRemove={onRemove(r.key)} track={track} />;
             }
-            return <Row key={`r-${r.key}`} r={r} script={script} flash={flashKey === r.key} onEdit={openEdit} disabled={disabled} />;
+            return <Row key={`r-${r.key}`} r={r} script={script} flash={flashKey === r.key} onEdit={openEdit} disabled={disabled} bad={badOf ? badOf.get(r.key) : undefined} />;
           })}
-          {!grouped.length && <div className="lex-state-msg">{dq.trim() ? 'No entry matches.' : 'This file has no entries yet.'}</div>}
+          {!grouped.length && <div className="lex-state-msg">{dq.trim() ? 'No entry matches.' : onlyBad ? 'Nothing looks misspelled.' : 'This file has no entries yet.'}</div>}
           {start + limit < grouped.length && (
             <button className="txt-btn lax-more" onClick={() => setLimit(l => l + PAGE)}>
               Show {Math.min(PAGE, grouped.length - start - limit).toLocaleString()} more ({(grouped.length - start - limit).toLocaleString()} left)

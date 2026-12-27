@@ -43,6 +43,21 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import Database from 'better-sqlite3';
 
+// A verse handed back to the baseline on the other side takes corpus.db's text as it stands (2026-12-27); original_text is the
+// English the verse held when it was first saved. No corpus.db beside the database, or an older image: original_text as before.
+let CORPUS = null, VERS = null;
+function baselineOf(b, c, v) {
+  try {
+    if (!CORPUS) {
+      const p = path.join(path.dirname(DB_PATH), 'corpus.db');
+      if (!fs.existsSync(p)) return null;
+      VERS = createRequire(import.meta.url)('./eng-versification.cjs');
+      CORPUS = new Database(p, { readonly: true }).prepare(`SELECT text FROM verses WHERE corpus='ENG' AND canon_id=? AND chapter=? AND verse=? LIMIT 1`);
+    }
+    const textOf = (B, C, V) => CORPUS.get(B, String(C), String(V))?.text || '';
+    return (b <= 39 ? VERS.composeText(b, c, v, textOf) : textOf(b, c, v)) || null;
+  } catch { return null; }
+}
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DB_PATH = process.env.TRANSLATION_DB || path.join(HERE, 'translation.db');
 const DATA_DIR = process.env.STUDIO_DATA_DIR || path.join(HERE, '.studio-sync', 'merged');
@@ -149,6 +164,7 @@ function apply(db, merged, ours, dry) {
   const upsert = db.prepare(`INSERT INTO translations(book_id, chapter, verse, status, text, rich_text, updated_at) VALUES(?,?,?,?,?,?,?)
     ON CONFLICT(book_id,chapter,verse) DO UPDATE SET status=excluded.status, text=excluded.text, rich_text=excluded.rich_text, updated_at=excluded.updated_at`);
   const setVerified = HAS_VERIFIED ? db.prepare(`UPDATE translations SET verified_at=? WHERE book_id=? AND chapter=? AND verse=?`) : { run() {} };
+  const setOriginal = db.prepare(`UPDATE translations SET original_text=? WHERE book_id=? AND chapter=? AND verse=?`);
   const delLinks = db.prepare(`DELETE FROM translation_links WHERE book_id=? AND chapter=? AND verse=? AND lang=?`);
   const insLink = db.prepare(`INSERT INTO translation_links(book_id, chapter, verse, lang, english_phrase, english_indices, token_ordinals, component_hint, color_index, sort_order) VALUES(?,?,?,?,?,?,?,?,?,?)`);
   const getHeading = db.prepare(`SELECT id FROM headings WHERE book_id=? AND level=? AND chapter=? AND verse=? AND sort_order=? ORDER BY id LIMIT 1`);
@@ -162,7 +178,7 @@ function apply(db, merged, ours, dry) {
       const cur = getVerse.get(b, c, v);
       if (cur && (cur.rich_text !== '' || cur.status !== 'none')) history.run(b, c, v, cur.status, cur.text, cur.rich_text, cur.updated_at || now(), cur.updated_by || '');   // the same snapshot a Studio save takes
       if (m) { upsert.run(b, c, v, m.status, m.text, m.rich_text, m.updated_at || now()); setBy.run(m.updated_by || '', b, c, v); setVerified.run(m.verified_at || null, b, c, v); }
-      else if (cur) { upsert.run(b, c, v, 'none', cur.original_text ?? cur.text, '', now()); setVerified.run(null, b, c, v); }   // un-edited on the other side: back to the corpus text (the history row keeps the old one)
+      else if (cur) { const base = baselineOf(b, c, v) ?? cur.original_text ?? cur.text; upsert.run(b, c, v, 'none', base, '', now()); setOriginal.run(base, b, c, v); setVerified.run(null, b, c, v); }   // un-edited on the other side: back to the corpus text (the history row keeps the old one)
     }
     for (const k of plan.links) {
       const [b, c, v, lang] = k.split(':'); const m = merged.links.get(k) || [];

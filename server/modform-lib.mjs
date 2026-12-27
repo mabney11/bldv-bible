@@ -363,7 +363,7 @@ export function verseWordsLoader(sdb) {
       // a preposition standing as its own word (אֵלָיו "to him", לְךָ "to you") has no root
       // component: the preposition is its head, the pronoun its suffix
       const root = all.find(x => isRootCss(x.css)) || (/prep/.test(r.pos || '') && all.find(x => x.css === 'mod-prep')) || all[all.length - 1];
-      words.push({ pos: r.pos || '', ord: r.ord, sn: r.sn ? 'H' + String(r.sn).replace(/^H+/i, '') : '', comps: all, form: formOf(all),
+      words.push({ pos: r.pos || '', morph: r.morph || '', ord: r.ord, sn: r.sn ? 'H' + String(r.sn).replace(/^H+/i, '') : '', comps: all, form: formOf(all),
                    rootTr: formOf([{ ...root, css: 'root' }]).toLowerCase(), isName: root.css === 'mod-nmpr' || /nmpr/.test(r.pos || ''),
                    snTr: (() => { const k = r.sn ? 'H' + String(r.sn).replace(/^H+/i, '') : ''; return ROOTS[k] ? formOf([{ paleo: ROOTS[k], css: 'root' }]).toLowerCase() : ''; })(),
                    mods: all.filter(x => x !== root).map(x => {

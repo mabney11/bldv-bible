@@ -3,6 +3,8 @@ import { getAdminStatus } from '../lib/localOverlay.js';
 import { apiAdminGetLexiconFile, apiAdminSaveLexiconFile } from '../lib/api.js';
 import './RootAdminEdit.css';
 import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
+import SpellField from './SpellField.jsx';
+import { spellOk } from './SpellAsk.jsx';
 
 // Admin-only: edit what a Strong's number is "Built from" — its parts (Strong's
 // number + gloss + optional spelling), the meaning sentence and the definition
@@ -66,7 +68,7 @@ export default function AnatomyAdminEdit({ sn, anatomy, onSaved }) {
     finally { setBusy(false); }
   };
 
-  const save = () => {
+  const save = async () => {
     const out = [];
     for (const p of parts) {
       if (!p.sn.trim() && !p.gloss.trim()) continue;
@@ -77,6 +79,7 @@ export default function AnatomyAdminEdit({ sn, anatomy, onSaved }) {
       if (p.translit.trim()) o.translit = p.translit.trim();
       out.push(o);
     }
+    if (!(await spellOk(...out.map(o => o.gloss), meaning, def))) return;
     const entry = { parts: out };
     if (meaning.trim()) entry.meaning = meaning.trim();
     if (def.trim()) entry.def = def.trim();
@@ -95,7 +98,7 @@ export default function AnatomyAdminEdit({ sn, anatomy, onSaved }) {
             <div key={i} className="aae-part">
               <input className="rae-input aae-sn" value={p.sn} placeholder="H1" onChange={e => setPart(i, 'sn', e.target.value)} />
               <input className="rae-input aae-tr" value={p.translit} placeholder="spelling (opt.)" title="How this part is written here, e.g. Abay — empty = the number's own transliteration" onChange={e => setPart(i, 'translit', e.target.value)} />
-              <input className="rae-input aae-gl" value={p.gloss} placeholder="gloss, e.g. My Father" onChange={e => setPart(i, 'gloss', e.target.value)} />
+              <SpellField wrapClass="aae-gl" className="rae-input" value={p.gloss} placeholder="gloss, e.g. My Father" onChange={e => setPart(i, 'gloss', e.target.value)} />
               <button type="button" className="aae-mini" onClick={() => move(i, -1)} disabled={i === 0} title="Move up">↑</button>
               <button type="button" className="aae-mini" onClick={() => move(i, 1)} disabled={i === parts.length - 1} title="Move down">↓</button>
               <button type="button" className="aae-mini aae-del x-remove-btn" onClick={() => setParts(ps => ps.filter((_, j) => j !== i))} title="Remove part" aria-label="Remove part"><RemoveMark /></button>
@@ -103,10 +106,10 @@ export default function AnatomyAdminEdit({ sn, anatomy, onSaved }) {
           ))}
           <button type="button" className="aae-mini aae-add" onClick={() => setParts(ps => [...ps, blankPart()])}>+ part</button>
           <label className="aae-lbl">Meaning (the parts read as a sentence)
-            <input className="rae-input" value={meaning} placeholder="My Father Knows" onChange={e => setMeaning(e.target.value)} />
+            <SpellField className="rae-input" value={meaning} placeholder="My Father Knows" onChange={e => setMeaning(e.target.value)} />
           </label>
           <label className="aae-lbl">Definition line (empty = the dictionary's)
-            <input className="rae-input" value={def} placeholder="Ab-Yadai, a son of Abaraham by Qatawarah" onChange={e => setDef(e.target.value)} />
+            <SpellField className="rae-input" value={def} placeholder="Ab-Yadai, a son of Abaraham by Qatawarah" onChange={e => setDef(e.target.value)} />
           </label>
           <div className="rae-btns">
             <button type="button" className="rae-btn rae-btn-blue" disabled={busy} onClick={save}>

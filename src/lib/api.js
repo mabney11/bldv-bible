@@ -184,6 +184,10 @@ export const apiTransHistory = (book, chapter, verse) =>
 export const apiTransRevertToHistory = (book_id, chapter, verse, history_id) => jsonFetch('/api/translate/history/revert', {
   method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ book_id, chapter, verse, history_id }),
 });
+// Back to the Hebrew baseline (the saved version goes to History first).
+export const apiTransRevertToBaseline = (book_id, chapter, verse) => jsonFetch('/api/translate/revert', {
+  method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ book_id, chapter, verse }),
+});
 export const apiTransDeleteHistory = (history_id, book, chapter, verse) =>
   jsonFetch(`/api/translate/history/${history_id}?book=${book}&chapter=${chapter}&verse=${verse}`, { method: 'DELETE' });
 export const apiTransLink = (payload) => jsonFetch('/api/translate/link', {

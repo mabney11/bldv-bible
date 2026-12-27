@@ -8,7 +8,7 @@
  *
  * sections: [{ title, verses: [{ verse, text }] }] — one section = a chapter; several = a collection.
  */
-import { verseRuns, CARD_THEMES, spaced, TEXT_WEIGHT, ROOT_WEIGHT } from './verseCard.js';
+import { verseRuns, CARD_THEMES, spaced, fitTitle, TEXT_WEIGHT, ROOT_WEIGHT } from './verseCard.js';
 
 export const SHEET_THEMES = {
   ...CARD_THEMES,
@@ -148,9 +148,10 @@ export function drawChapterSheet(canvas, o, { measureOnly = false } = {}) {
   let y = pad;
   if (o.heading) {
     const bp = 56 * u;
-    ctx.fillStyle = th.accent; ctx.font = `400 ${bp}px ${o.family}`;
+    const title = fitTitle(ctx, String(o.heading.book || '').toUpperCase(), { px: bp, family: o.family, maxW: W - pad * 2, oneLine: true });
+    ctx.fillStyle = th.accent; ctx.font = `400 ${title.px}px ${o.family}`;
     y += bp;
-    spaced(ctx, String(o.heading.book || '').toUpperCase(), W / 2, y, bp * 0.34, 'center');
+    spaced(ctx, title.lines[0], W / 2, y, title.tracking, 'center');
     if (o.heading.number != null) {
       const np = 210 * u;
       ctx.fillStyle = th.ink; ctx.font = `400 ${np}px ${o.family}`; ctx.textAlign = 'center';

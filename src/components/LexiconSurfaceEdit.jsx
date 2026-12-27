@@ -3,6 +3,8 @@ import { getAdminStatus } from '../lib/localOverlay.js';
 import { apiAdminGetLexiconFile, apiAdminSaveLexiconFile } from '../lib/api.js';
 import './RootAdminEdit.css';
 import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
+import SpellField from './SpellField.jsx';
+import { spellOk } from './SpellAsk.jsx';
 
 // Admin-only: set the lexicon value of a non-Hebrew word (Greek / Ge'ez / Latin /
 // Syriac) straight from its surface page. `file` and `lexKey` come from
@@ -39,6 +41,7 @@ export default function LexiconSurfaceEdit({ file, lexKey, current, onSaved }) {
   const save = async () => {
     const value = text.trim();
     if (!value) { setMsg({ err: 'Type a value first.' }); return; }
+    if (!(await spellOk(value))) return;
     setBusy(true); setMsg(null);
     try {
       const [{ upsertEntry }, f] = await Promise.all([
@@ -63,7 +66,7 @@ export default function LexiconSurfaceEdit({ file, lexKey, current, onSaved }) {
       </button>
       {open && (
         <div className="rae-panel">
-          <textarea className="rae-input" rows={2} dir="ltr" value={text} onChange={e => setText(e.target.value)}
+          <SpellField multiline className="rae-input" rows={2} dir="ltr" value={text} onChange={e => setText(e.target.value)}
                     onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); save(); } }}
                     placeholder="Value…" autoFocus />
           <div className="rae-btns">

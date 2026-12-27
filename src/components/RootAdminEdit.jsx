@@ -3,6 +3,8 @@ import { getAdminStatus } from '../lib/localOverlay.js';
 import { apiAdminGetLexiconFile, apiAdminSaveLexiconFile, apiAdminLexiconSnIndex } from '../lib/api.js';
 import './RootAdminEdit.css';
 import { CloseLabel, RemoveMark } from './CloseRemove.jsx';
+import SpellField from './SpellField.jsx';
+import { spellOk } from './SpellAsk.jsx';
 
 // Admin-only: set the value for the root being viewed — either as the root's
 // main lexicon value (lexicon.json, key = the root's letters) or as a
@@ -40,6 +42,7 @@ export default function RootAdminEdit({ root, sn, current, onSaved }) {
   const save = async (file, key) => {
     const value = text.trim();
     if (!value) { setMsg({ err: 'Type a value first.' }); return; }
+    if (!(await spellOk(value))) return;
     setBusy(file); setMsg(null);
     try {
       const [{ upsertEntry }, f, snIndex] = await Promise.all([
@@ -66,7 +69,7 @@ export default function RootAdminEdit({ root, sn, current, onSaved }) {
       </button>
       {open && (
         <div className="rae-panel">
-          <textarea className="rae-input" rows={2} value={text} onChange={e => setText(e.target.value)} placeholder="Value…" autoFocus />
+          <SpellField multiline className="rae-input" rows={2} value={text} onChange={e => setText(e.target.value)} placeholder="Value…" autoFocus />
           <div className="rae-btns">
             {/* homograph first — fieldy sets far more of those (2026-12-10) */}
             <button type="button" className="rae-btn rae-btn-gold" disabled={!!busy} onClick={() => save('homographs.json', hKey)}>

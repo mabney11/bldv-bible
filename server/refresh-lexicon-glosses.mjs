@@ -46,7 +46,7 @@ const RULE_FILES = ['baseline-gloss-labels.json', 'modifier-labels.json', 'name-
                     'strongs-location-overrides.json', 'strongs-renumber.json'].map(LEX).concat(path.join(__dirname, 'name-map-expanded.json'),
                     // the code that writes the glosses: when it changes, every verse is written again (2026-12-24: a fixed lookup
                     // otherwise only reached a verse the next time one of its own glosses changed)
-                    path.join(__dirname, 'merge-modforms.mjs'), path.join(__dirname, 'modform-lib.mjs'), path.join(__dirname, 'modifier-labels.cjs'));
+                    path.join(__dirname, 'merge-modforms.mjs'), path.join(__dirname, 'modform-lib.mjs'), path.join(__dirname, 'word-gloss.cjs'), path.join(__dirname, 'modifier-labels.cjs'));
 const t0 = Date.now();
 const say = m => console.log(`${new Date().toISOString().slice(11, 19)} ${m}`);
 for (const f of [CORPUS_DB, TRANS_DB, INDEX_DB]) if (!existsSync(f)) { console.error(`✗ ${f} not found`); process.exit(1); }

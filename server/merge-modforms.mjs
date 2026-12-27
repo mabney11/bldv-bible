@@ -39,7 +39,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as MF from './modform-lib.mjs';
 import * as LOL from './lex-owner-lib.mjs';
+import { createRequire } from 'node:module';
 import { loadRules as loadNameRules, divineGlosses, nameGlosses } from './name-form-lib.mjs';
+const { wordGloss } = createRequire(import.meta.url)('./word-gloss.cjs');   // THE gloss of a word: the word chips read it from the same function
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const argv = process.argv.slice(2);
@@ -416,7 +418,11 @@ if (CORPUS) {
     // his hebrew-extra entry, then the chip (only when it is a real gloss), else the root's paleo = his placeholder.
     const rk = head.true_root || head.paleo;
     const real = g => { const t = tidy(g); return t && !isPaleo(t) && !/^\[.*\]$/.test(t) ? t : ''; };
-    const src = homoOf(w, head) || (w.sn && real(HOMO[w.sn])) || real(LEX[rk]) || real(XLEX[rk]) || real(head.translation);
+    // One rule for the chip and the sentence (word-gloss.cjs, 2026-12-27: "Ilayak (my _ over yours [you])" stood over a chip
+    // that read "over [you]"). The chip's baked gloss only answers for a particle he has no entry for.
+    const src = real(wordGloss({ homographs: HOMO, lexicon: LEX, hebExtra: XLEX, roots: ROOTS },
+      { sn: w.sn, pos: w.pos, morph: w.morph, paleo: head.paleo, trueRoot: head.true_root, translits: [hf, w.snTr, w.rootTr] }).text)
+      || (/^mod-(prep|conj|art|nega|inrg)/.test(head.css || '') ? real(head.translation) : '');
     if (!src) return rk || '';   // his placeholder
     return dropTranslit(src, w, head) || tidy(src);   // a gloss that was only the transliteration keeps it — never an empty slot (2026-12-11)
   };
