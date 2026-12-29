@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "verifiedAt": "2026-12-26T15:21:17.533Z",
+  "verifiedAt": "2026-12-29T14:02:13.985Z",
   "fingerprint": {
     "dbPath": "C:\\Users\\fieldy\\dev\\projects\\the-scriptures-app\\paleo-studio\\server\\surface-index.db",
     "db": {
-      "size": 749568000,
-      "mtimeMs": 1798298428937.9526
+      "size": 722317312,
+      "mtimeMs": 1798552891420.944
     },
     "rootsHash": "aff98ff48db1c8051172917f00f9274acd58d2ea30a789eb465b5c684988fa53"
   }

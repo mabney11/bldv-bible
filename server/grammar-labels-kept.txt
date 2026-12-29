@@ -886,8 +886,10 @@
 𐤌𐤍𐤏𐤅𐤓𐤉𐤄𐤌	H5271	sp=subs|pdp=subs|gn=unknown|nu=pl|st=c|prs=3fs|uvf=absent|nme=WT	𐤌 from + 𐤍𐤏𐤅𐤓 𐤍𐤏𐤅𐤓 + 𐤉 [My/Of] + 𐤄 [Hers · feminine] + 𐤌 [Their]
 𐤍𐤏𐤓𐤊𐤅	H5288	sp=subs|pdp=subs|gn=m|nu=sg|st=c|prs=2ms|uvf=absent	𐤍𐤏𐤓 𐤍𐤏𐤓 + 𐤊 [Your] + 𐤅 [His]
 𐤁𐤒𐤔𐤕	H1245	sp=verb|pdp=verb|vs=piel|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤉 [He/it] + 𐤁𐤒𐤔 𐤁𐤒𐤔 + 𐤕 [Feminine]
+𐤉𐤍𐤒𐤅𐤌	H6965	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p1|gn=unknown|nu=pl|prs=absent|pfm=N|vbs=absent|uvf=absent|nme=absent	𐤉 [He/it] + 𐤍 [We] + 𐤒𐤅𐤌 rise up
 𐤅𐤌𐤓𐤀𐤉𐤄𐤍	H7200	sp=verb|pdp=verb|vs=qal|vt=ptca|gn=m|nu=pl|st=c|prs=3fs|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤌 𐤌𐤍𐤔𐤄 + 𐤓𐤀𐤄 see/look + 𐤉 [Plural] + 𐤄 [Her] + 𐤍 [Emphatic]
 𐤌𐤕𐤀𐤌𐤑𐤉𐤌	H553	sp=verb|pdp=verb|vs=piel|vt=impf|ps=p2|gn=m|nu=sg|prs=absent|pfm=T=|vbs=absent|uvf=absent|nme=absent	𐤌 𐤌𐤍𐤔𐤄 + 𐤕 [You] + 𐤀𐤌𐤑 𐤀𐤌𐤑 + 𐤉𐤌 [Plural]
+𐤋𐤌𐤇𐤉𐤉𐤕𐤌	H2416	sp=subs|pdp=subs|gn=m|nu=pl|st=c|prs=1cs|uvf=absent|nme=JM	𐤋 to/towards + 𐤌 from + 𐤇𐤉 life + 𐤉 [My] + 𐤕 [Plural (f)] + 𐤌 [Plural]
 𐤅𐤌𐤏𐤑𐤁𐤅𐤍	H6087	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=3ms|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤌 𐤌𐤍𐤔𐤄 + 𐤏𐤑𐤁 grief / pain / hurt + 𐤅 [Him] + 𐤍 [Emphatic]
 𐤁𐤏𐤕𐤅𐤍𐤅	H6256	sp=subs|pdp=subs|gn=unknown|nu=sg|st=c|prs=3ms|uvf=absent	𐤁 in + 𐤏𐤕 Time + 𐤅 [His] + 𐤍𐤅 [Us]
 𐤅𐤉𐤆𐤊𐤓𐤄𐤅	H2142	sp=verb|pdp=verb|vs=qal|vt=wayq|ps=p3|gn=m|nu=sg|prs=3fs|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤆𐤊𐤓 remember + 𐤄 [Her] + 𐤅 [Him]
@@ -897,7 +899,10 @@
 𐤕𐤉𐤕𐤍	H5414	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤕 [You] + 𐤉 [He/it] + 𐤍𐤕𐤍 gave
 𐤌𐤇𐤉𐤉𐤕𐤌	H2416	sp=subs|pdp=subs|gn=m|nu=pl|st=c|prs=1cs|uvf=absent|nme=JM	𐤌 from + 𐤇𐤉 life + 𐤉 [My] + 𐤕 [Plural (f)] + 𐤌 [Plural]
 𐤁𐤍𐤉𐤉𐤍	H1129	sp=verb|pdp=verb|vs=qal|vt=ptca|gn=m|nu=pl|st=c|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤁𐤍𐤄 build + 𐤉 [Plural · of] + 𐤉 [My] + 𐤍 [Emphatic]
+𐤕𐤉𐤐𐤅𐤋	H5307	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤕 [You] + 𐤉 [He/it] + 𐤍𐤐𐤅𐤋 fall / be cast down
+𐤅𐤕𐤉𐤔𐤁𐤓	H7665	sp=verb|pdp=verb|vs=nif|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=N|uvf=absent|nme=absent	𐤅 And + 𐤕 [You] + 𐤉 [He/it] + 𐤔𐤁𐤓 break
 𐤕𐤉𐤊𐤅𐤍	H3559	sp=verb|pdp=verb|vs=nif|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=N|uvf=absent|nme=absent	𐤕 [You] + 𐤉 [He/it] + 𐤊𐤅𐤍 𐤊𐤅𐤍
+𐤌𐤇𐤉𐤉𐤕𐤅	H2416	sp=subs|pdp=subs|gn=m|nu=pl|st=c|prs=1cs|uvf=absent|nme=JM	𐤌 from + 𐤇𐤉 life + 𐤉 [My] + 𐤕 [Plural (f)] + 𐤅 [Him]
 𐤋𐤌𐤇𐤉𐤉𐤕𐤅	H2416	sp=subs|pdp=subs|gn=m|nu=pl|st=c|prs=1cs|uvf=absent|nme=JM	𐤋 to/towards + 𐤌 from + 𐤇𐤉 life + 𐤉 [My] + 𐤕 [Plural (f)] + 𐤅 [Him]
 𐤅𐤁𐤉𐤕𐤉𐤊	H1004	sp=subs|pdp=subs|gn=m|nu=sg|st=c|prs=1cs|uvf=absent	𐤅 And + 𐤁𐤉𐤕 house + 𐤉 [My] + 𐤊 [Your]
 𐤌𐤀𐤅𐤉𐤁𐤉𐤉	H341	sp=verb|pdp=verb|vs=qal|vt=ptca|gn=m|nu=pl|st=c|prs=1cs|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤌 from + 𐤀𐤅𐤉𐤁 enemy + 𐤉 [My] + 𐤉 [My]
@@ -908,6 +913,7 @@
 𐤏𐤉𐤓𐤉𐤕	H5892	sp=subs|pdp=subs|gn=f|nu=sg|st=c|prs=1cs|uvf=absent	𐤏𐤉𐤓 City + 𐤉 [My] + 𐤕 [Plural (f)]
 𐤁𐤒𐤔𐤌	H1245	sp=verb|pdp=verb|vs=piel|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤉 [He/it] + 𐤁𐤒𐤔 Require + 𐤌 [Plural]
 𐤀𐤋𐤉𐤉𐤊	H410	sp=subs|pdp=subs|gn=m|nu=sg|st=c|prs=1cs|uvf=absent	𐤀𐤋 Al (Mighty One) + 𐤉 [My] + 𐤉 [My] + 𐤊 [Your]
+𐤅𐤕𐤉𐤒𐤁𐤓	H6912	sp=verb|pdp=verb|vs=nif|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=N|uvf=absent|nme=absent	𐤅 And + 𐤕 [You] + 𐤉 [He/it] + 𐤒𐤁𐤓 bury
 𐤕𐤉𐤒𐤇	H3947	sp=verb|pdp=verb|vs=qpas|vt=juss|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤕 [You] + 𐤉 [He/it] + 𐤋𐤒𐤇 take / seize
 𐤅𐤏𐤆𐤁𐤕	H5800	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤏𐤆𐤁 leave / forsake + 𐤕 [Plural (f)]
 𐤌𐤔𐤐𐤈𐤍𐤅	H8199	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤌 𐤌𐤍𐤔𐤄 + 𐤉 [He/it] + 𐤔𐤐𐤈 judge / judgement + 𐤍𐤅 [Us]
@@ -922,7 +928,6 @@
 𐤊𐤍𐤅𐤓𐤀𐤅𐤕𐤉𐤅	H7200	sp=verb|pdp=verb|vs=qal|vt=infc|prs=1cs|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤊𐤍 for sure + 𐤅 And + 𐤓𐤀𐤄 see/look + 𐤅𐤕 [Infinitive] + 𐤉 [My] + 𐤅 [Him]
 𐤁𐤋𐤒𐤇𐤌	H3947	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤁 in + 𐤉 [He/it] + 𐤋𐤒𐤇 take / seize + 𐤌 [Plural]
 𐤌𐤏𐤉𐤓𐤊𐤌	H5892	sp=subs|pdp=subs|gn=f|nu=sg|st=c|prs=2ms|uvf=absent	𐤌 from + 𐤏𐤉𐤓 City + 𐤊 [Your] + 𐤌 [Plural]
-𐤅𐤕𐤉𐤒𐤁𐤓	H6912	sp=verb|pdp=verb|vs=nif|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=N|uvf=absent|nme=absent	𐤅 And + 𐤕 [You] + 𐤉 [He/it] + 𐤒𐤁𐤓 bury
 𐤋𐤄𐤊𐤍𐤉𐤏𐤌	H3665	sp=verb|pdp=verb|vs=hif|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=H|uvf=absent|nme=absent	𐤋 to/towards + 𐤉 [He/it] + 𐤄 [Causing] + 𐤊𐤍𐤉𐤏 𐤊𐤍𐤏 + 𐤌 [Plural]
 𐤅𐤏𐤁𐤃𐤉𐤉	H5650	sp=subs|pdp=subs|gn=m|nu=sg|st=c|prs=1cs|uvf=absent	𐤅 And + 𐤏𐤁𐤃 servant + 𐤉 [My] + 𐤉 [My]
 𐤊𐤉𐤃𐤅𐤍𐤅	H3027	sp=subs|pdp=subs|gn=unknown|nu=sg|st=c|prs=3ms|uvf=absent	𐤊 as + 𐤉𐤃 hand + 𐤅 [His] + 𐤍𐤅 [Us]
@@ -934,22 +939,26 @@
 𐤀𐤇𐤉𐤉	H251	sp=subs|pdp=subs|gn=m|nu=sg|st=c|prs=1cs|uvf=absent	𐤀𐤇 brother/kinsman + 𐤉 [My] + 𐤉 [My]
 𐤅𐤉𐤐𐤔𐤉𐤈𐤅𐤄𐤅	H6584	sp=verb|pdp=verb|vs=hif|vt=wayq|ps=p3|gn=m|nu=pl|prs=3ms|pfm=J|vbs=H|uvf=absent|nme=absent	𐤅 And + 𐤉 [They] + 𐤐𐤔𐤉𐤈 Strip + 𐤅 [Him] + 𐤄𐤅 [His]
 𐤁𐤊𐤉𐤉𐤕𐤅	H1065	sp=subs|pdp=subs|gn=m|nu=sg|st=c|prs=1cs|uvf=absent	𐤁𐤊𐤉 𐤁𐤊𐤉 + 𐤉 [My] + 𐤕 [Plural (f)] + 𐤅 [Him]
+𐤌𐤕𐤉𐤏𐤑𐤉𐤌	H3289	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤌 [One who] + 𐤕 [Reflexive] + 𐤉 [He/it] + 𐤉𐤏𐤑 Counsel / Counselor + 𐤉𐤌 [Plural]
 𐤁𐤊𐤉𐤉𐤕𐤊	H1065	sp=subs|pdp=subs|gn=m|nu=sg|st=c|prs=1cs|uvf=absent	𐤁𐤊𐤉 𐤁𐤊𐤉 + 𐤉 [My] + 𐤕 [Plural (f)] + 𐤊 [Your]
 𐤌𐤋𐤇𐤉𐤉𐤅	H3895	sp=subs|pdp=subs|gn=unknown|nu=du|st=c|prs=1cs|uvf=absent	𐤌 𐤌𐤍𐤔𐤄 + 𐤋𐤇𐤉 𐤋𐤇𐤉 + 𐤉 [My] + 𐤅 [Him]
 𐤅𐤉𐤎𐤅𐤁𐤁𐤄𐤅	H5437	sp=verb|pdp=verb|vs=poel|vt=impf|ps=p3|gn=m|nu=pl|prs=3fs|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [They] + 𐤎𐤅𐤁𐤁 surround / encompass + 𐤄 [Her] + 𐤅 [Him]
 𐤅𐤀𐤍𐤒𐤅𐤌	H6965	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p1|gn=unknown|nu=pl|prs=absent|pfm=N|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤀 [I] + 𐤍 [We] + 𐤒𐤅𐤌 rise up
 𐤅𐤊𐤌𐤅𐤄𐤅	H3644	sp=prep|pdp=prep|prs=3fs|uvf=absent	𐤅 And + 𐤊𐤌𐤅 𐤊𐤌𐤅 + 𐤄 [Her] + 𐤅 [Him]
+𐤀𐤉𐤉𐤎𐤓𐤊	H3256	sp=verb|pdp=verb|vs=piel|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤀 [I] + 𐤉 [He/it] + 𐤉𐤎𐤓 𐤉𐤎𐤓 + 𐤊 [Your]
 𐤏𐤐𐤏𐤐𐤉𐤍𐤅	H6079	sp=subs|pdp=subs|gn=m|nu=du|st=c|prs=1cs|uvf=absent	𐤏𐤐𐤏𐤐 𐤏𐤐𐤏𐤐 + 𐤉 [My] + 𐤍𐤅 [Us]
 𐤁𐤉𐤕𐤉𐤊	H1004	sp=subs|pdp=subs|gn=m|nu=sg|st=c|prs=1cs|uvf=absent	𐤁𐤉𐤕 house + 𐤉 [My] + 𐤊 [Your]
+𐤅𐤕𐤉𐤔𐤀𐤓	H7604	sp=verb|pdp=verb|vs=nif|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=N|uvf=absent|nme=absent	𐤅 And + 𐤕 [You] + 𐤉 [He/it] + 𐤔𐤀𐤓 Remained
 𐤐𐤕𐤓𐤕	H6622	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤉 [He/it] + 𐤐𐤕𐤓 𐤐𐤕𐤓 + 𐤕 [Plural (f)]
 𐤌𐤕𐤋𐤄𐤈𐤉𐤌	H3857	sp=verb|pdp=verb|vs=piel|vt=impf|ps=p3|gn=f|nu=sg|prs=absent|pfm=T=|vbs=absent|uvf=absent|nme=absent	𐤌 𐤌𐤍𐤔𐤄 + 𐤕 [She/it] + 𐤋𐤄𐤈 Flaming + 𐤉𐤌 [Plural]
 𐤌𐤋𐤊𐤅𐤕𐤉𐤊	H4438	sp=subs|pdp=subs|gn=f|nu=sg|st=c|prs=1cs|uvf=absent|was=H4437	𐤌𐤋𐤊𐤅𐤕  + 𐤉 [My] + 𐤊 [Your]
 𐤅𐤍𐤇𐤌𐤕	H5162	sp=verb|pdp=verb|vs=nif|vt=weqt|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=N|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤍 [Passive] + 𐤍𐤇𐤌 turn away / repent + 𐤕 [Plural (f)]
 𐤕𐤉𐤌𐤋𐤈	H4422	sp=verb|pdp=verb|vs=nif|vt=juss|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=N|uvf=absent|nme=absent	𐤕 [You] + 𐤉 [He/it] + 𐤌𐤋𐤈 𐤌𐤋𐤈
 𐤌𐤑𐤀𐤍𐤅𐤄𐤅	H4672	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p1|gn=unknown|nu=pl|prs=3ms|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤌𐤑𐤀 find / discover + 𐤍 [Him] + 𐤅  + 𐤄𐤅 [His]
+𐤋𐤌𐤇𐤉𐤉𐤕𐤍𐤅	H2416	sp=subs|pdp=subs|gn=m|nu=pl|st=c|prs=1cs|uvf=absent|nme=JM	𐤋 to/towards + 𐤌 from + 𐤇𐤉 life + 𐤉 [My] + 𐤕 [Plural (f)] + 𐤍𐤅 [Us]
 𐤀𐤇𐤅𐤕𐤉𐤊𐤌	H269	sp=subs|pdp=subs|gn=f|nu=pl|st=c|prs=2fs|uvf=absent|nme=WT	𐤀𐤇𐤅𐤕 Sister + 𐤅𐤕𐤉 [Plural (f) · of] + 𐤊 [Your (f)] + 𐤌 [Plural]
 𐤉𐤋𐤃𐤉𐤍𐤅	H3206	sp=subs|pdp=subs|gn=m|nu=pl|st=c|prs=1cs|uvf=absent|nme=JM	𐤉𐤋𐤃 young man + 𐤉 [My] + 𐤍𐤅 [Us]
-𐤋𐤌𐤇𐤉𐤉𐤕𐤍𐤅	H2416	sp=subs|pdp=subs|gn=m|nu=pl|st=c|prs=1cs|uvf=absent|nme=JM	𐤋 to/towards + 𐤌 from + 𐤇𐤉 life + 𐤉 [My] + 𐤕 [Plural (f)] + 𐤍𐤅 [Us]
+𐤕𐤂𐤁𐤓	H1396	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤕 [You] + 𐤉 [He/it] + 𐤂𐤁𐤓 Prevail / Overcome
 𐤔𐤋𐤐𐤕𐤉	H8025	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤉 [He/it] + 𐤔𐤋𐤐 𐤔𐤋𐤐 + 𐤕 [Plural (f)] + 𐤉 [My]
 𐤍𐤕𐤉𐤉𐤓𐤀	H3372	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤍 [We] + 𐤕 [Reflexive] + 𐤉 [He/it] + 𐤉𐤓𐤀 Fear / Be Afraid
 𐤊𐤌𐤏𐤓𐤊𐤕	H6186	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤊 as + 𐤌 𐤌𐤍𐤔𐤄 + 𐤉 [He/it] + 𐤏𐤓𐤊 arrange / set in order + 𐤕 [Plural (f)]
@@ -959,16 +968,20 @@
 𐤌𐤏𐤓𐤊𐤕𐤌	H6186	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤌 [One who] + 𐤉 [He/it] + 𐤏𐤓𐤊 arrange / set in order + 𐤕 [Plural (f)] + 𐤌 [Plural]
 𐤉𐤅𐤔𐤁𐤉𐤄𐤌	H3427	sp=verb|pdp=verb|vs=qal|vt=ptca|gn=m|nu=pl|st=c|prs=3fs|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤉𐤅𐤔𐤁 inhabit/dwell + 𐤉 [Plural] + 𐤄 [Her] + 𐤌 [Plural]
 𐤕𐤔𐤋𐤉𐤊𐤅𐤄𐤅	H7993	sp=verb|pdp=verb|vs=hif|vt=impf|ps=p2|gn=m|nu=pl|prs=3ms|pfm=T=|vbs=H|uvf=absent|nme=absent	𐤕 [You all] + 𐤔𐤋𐤉𐤊 𐤔𐤋𐤊 + 𐤅 [Him] + 𐤄𐤅 [His]
+𐤅𐤕𐤒𐤁𐤋𐤌	H6901	sp=verb|pdp=verb|vs=piel|vt=impv|ps=p2|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤕 [You] + 𐤒𐤁𐤋 Take / Choose + 𐤌 [Plural]
 𐤁𐤁𐤒𐤔𐤌	H1245	sp=verb|pdp=verb|vs=piel|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤁 in + 𐤉 [He/it] + 𐤁𐤒𐤔 Require + 𐤌 [Plural]
 𐤁𐤌𐤑𐤀𐤌	H4672	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤁 in + 𐤉 [He/it] + 𐤌𐤑𐤀 find / discover + 𐤌 [Plural]
 𐤅𐤉𐤊𐤁𐤃𐤅𐤄𐤅	H3513	sp=verb|pdp=verb|vs=piel|vt=impv|ps=p2|gn=m|nu=pl|prs=3ms|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤊𐤁𐤃 Harden / Honor + 𐤅 [You all] + 𐤅 [Him]
+𐤅𐤉𐤋𐤇𐤑𐤌	H3905	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤉 [He/it] + 𐤋𐤇𐤑 𐤋𐤇𐤑 + 𐤌 [Plural]
 𐤁𐤄𐤂𐤉𐤏𐤌	H5060	sp=verb|pdp=verb|vs=hif|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=H|uvf=absent|nme=absent	𐤁 in + 𐤉 [He/it] + 𐤄 [Causing] + 𐤍𐤂𐤉𐤏 touch + 𐤌 [Plural]
 𐤅𐤀𐤎𐤓𐤅	H5493	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=unknown|nu=pl|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤀 [I] + 𐤎𐤅𐤓 Remove / turn away + 𐤅 [They]
 𐤌𐤌𐤕𐤊𐤅𐤍𐤕	H3559	sp=verb|pdp=verb|vs=nif|vt=impf|ps=p2|gn=m|nu=sg|prs=absent|pfm=T=|vbs=N|uvf=absent|nme=absent	𐤌 𐤌𐤍𐤔𐤄 + 𐤌 𐤌𐤍𐤔𐤄 + 𐤕 [You] + 𐤊𐤅𐤍 𐤊𐤅𐤍 + 𐤕 [Plural (f)]
 𐤅𐤀𐤌𐤅𐤕𐤌	H517	sp=subs|pdp=subs|gn=f|nu=sg|st=c|prs=3ms|uvf=absent	𐤅 And + 𐤀𐤌 mother + 𐤅 [His] + 𐤕 [Plural (f)] + 𐤌 [Plural]
 𐤁𐤔𐤊𐤁𐤌	H7901	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤁 in + 𐤉 [He/it] + 𐤔𐤊𐤁 𐤔𐤊𐤁 + 𐤌 [Plural]
+𐤅𐤕𐤉𐤔𐤋𐤇	H7971	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤕 [You] + 𐤉 [He/it] + 𐤔𐤋𐤇 send
 𐤅𐤉𐤔𐤓𐤐𐤄𐤅	H8313	sp=verb|pdp=verb|vs=qal|vt=wayq|ps=p3|gn=m|nu=sg|prs=3fs|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤔𐤓𐤐 𐤔𐤓𐤐 + 𐤄 [Her] + 𐤅 [Him]
 𐤅𐤉𐤀𐤊𐤋𐤅𐤄𐤅	H398	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p3|gn=m|nu=pl|prs=3fs|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [They] + 𐤀𐤊𐤋 eat + 𐤅 [Plural] + 𐤄 [Her] + 𐤅 [Him]
+𐤅𐤕𐤉𐤎𐤂𐤓	H5462	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤕 [You] + 𐤉 [He/it] + 𐤎𐤂𐤓 Seal / Close
 𐤁𐤄𐤉		sp=prep|pdp=prep|prs=3fs|uvf=absent	𐤁 within him + 𐤄 [Her] + 𐤉 [My]
 𐤆𐤁𐤇𐤉𐤍𐤅	H2077	sp=subs|pdp=subs|gn=m|nu=sg|st=c|prs=1cs|uvf=absent	𐤆𐤁𐤇 Sacrifice + 𐤉 [My] + 𐤍𐤅 [Us]
 𐤅𐤉𐤔𐤊𐤓𐤅𐤄𐤅	H7937	sp=verb|pdp=verb|vs=piel|vt=wayq|ps=p3|gn=m|nu=sg|prs=3ms|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤔𐤊𐤓 𐤔𐤊𐤓 + 𐤅 [Him] + 𐤄𐤅 [His]
@@ -1501,6 +1514,7 @@
 𐤄𐤍𐤔𐤇𐤈𐤉𐤌	H7819	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤄 The + 𐤍 [We] + 𐤉 [He/it] + 𐤔𐤇𐤈 𐤔𐤇𐤈 + 𐤉𐤌 [Plural]
 𐤄𐤌𐤕𐤋𐤊𐤃𐤉𐤌	H3920	sp=verb|pdp=verb|vs=nif|vt=impf|ps=p3|gn=f|nu=sg|prs=absent|pfm=T=|vbs=N|uvf=absent|nme=absent	𐤄 (interrogative) + 𐤌 from + 𐤕 [She/it] + 𐤋𐤊𐤃 𐤋𐤊𐤃 + 𐤉𐤌 [Plural]
 𐤅𐤄𐤍𐤉𐤎𐤌	H5127	sp=verb|pdp=verb|vs=hif|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=H|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤄 [Causing] + 𐤍𐤅𐤉𐤎 𐤍𐤅𐤎 + 𐤌 [Their]
+𐤉𐤆𐤊𐤅	H2141	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=unknown|nu=pl|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤉 [He/it] + 𐤆𐤊𐤊 pure / clean + 𐤅 [His]
 𐤔𐤁𐤅𐤉		sp=prep|pdp=prep|prs=3ms|uvf=absent	𐤔 [𐤔] + 𐤁 within him + 𐤅 [Him] + 𐤉 [My]
 𐤅𐤄𐤓𐤂𐤔𐤅𐤕	H7283	sp=verb|pdp=verb|vs=hif|vt=perf|ps=p3|gn=m|nu=pl|prs=absent|pfm=absent|vbs=H|uvf=absent|nme=absent|was=H7284	𐤅 And + 𐤄 [Causing] + 𐤓𐤂𐤔  + 𐤅 [His] + 𐤕 [Feminine]
 𐤌𐤐𐤏𐤋𐤅	H6466	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤌 from + 𐤉 [He/it] + 𐤐𐤏𐤋 𐤐𐤏𐤋 + 𐤅 [His]
@@ -1541,7 +1555,6 @@
 𐤔𐤏𐤓𐤅𐤕𐤉𐤍𐤅	H6168	sp=verb|pdp=verb|vs=piel|vt=infa|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤔 [𐤔] + 𐤏𐤓𐤄 𐤏𐤓𐤄 + 𐤅𐤕 [Plural (f)] + 𐤉 [My/Of] + 𐤍𐤅 [Our]
 𐤋𐤁𐤇𐤉𐤓𐤉𐤍𐤅	H972	sp=adjv|pdp=adjv|gn=m|nu=sg|st=c|prs=1cs|uvf=absent	𐤋 to/towards + 𐤁𐤇𐤉𐤓 𐤁𐤇𐤉𐤓 + 𐤉 [My/Of] + 𐤍𐤅 [Our]
 𐤌𐤐𐤋𐤂𐤅𐤕	H6385	sp=verb|pdp=verb|vs=piel|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤌 from + 𐤉 [He/it] + 𐤐𐤋𐤂 𐤐𐤋𐤂 + 𐤅𐤕 [Plural (f)]
-𐤉𐤍𐤒𐤅𐤌	H6965	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p1|gn=unknown|nu=pl|prs=absent|pfm=N|vbs=absent|uvf=absent|nme=absent	𐤉 [He/it] + 𐤍 [We] + 𐤒𐤅𐤌 rise up
 𐤄𐤌𐤕𐤓𐤅𐤌𐤌𐤕	H7311	sp=verb|pdp=verb|vs=poel|vt=impf|ps=p3|gn=f|nu=sg|prs=absent|pfm=T=|vbs=absent|uvf=absent|nme=absent	𐤄 (interrogative) + 𐤌 from + 𐤕 [She/it] + 𐤓𐤅𐤌 will lift up + 𐤌 [Their] + 𐤕 [Feminine]
 𐤐𐤕𐤅𐤇𐤉𐤄𐤌	H6603	sp=subs|pdp=subs|gn=m|nu=pl|st=c|prs=3fs|uvf=absent|nme=JM	𐤐𐤕𐤅𐤇 𐤐𐤕𐤅𐤇 + 𐤉 [My/Of] + 𐤄 [Hers · feminine] + 𐤌 [Their]
 𐤅𐤋𐤐𐤍𐤉𐤄𐤍	H6440	sp=subs|pdp=subs|gn=unknown|nu=pl|st=c|prs=3fs|uvf=absent|nme=WT	𐤅 And + 𐤋 to/towards + 𐤐𐤍𐤉𐤌 face/presence/surface + 𐤄 [Hers · feminine] + 𐤍 [Emphatic]
@@ -2031,7 +2044,6 @@
 𐤅𐤍𐤔𐤒𐤐𐤕	H8259	sp=verb|pdp=verb|vs=nif|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=N|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤍 [We] + 𐤔𐤒𐤐 𐤔𐤒𐤐 + 𐤕 [Feminine]
 𐤅𐤕𐤕𐤏𐤋𐤅	H5927	sp=verb|pdp=verb|vs=hif|vt=impf|ps=p2|gn=m|nu=pl|prs=absent|pfm=T=|vbs=H|uvf=absent|nme=absent	𐤅 And + 𐤕 [She/it] + 𐤕 [She/it] + 𐤏𐤋𐤄 go up / offer + 𐤅 [His]
 𐤌𐤂𐤃𐤋𐤉𐤄𐤌	H4026	sp=subs|pdp=subs|gn=unknown|nu=pl|st=c|prs=3fs|uvf=absent|nme=WT	𐤌𐤂𐤃𐤋 𐤌𐤂𐤃𐤋 + 𐤉 [My/Of] + 𐤄 [Hers · feminine] + 𐤌 [Their]
-𐤅𐤕𐤒𐤁𐤋𐤌	H6901	sp=verb|pdp=verb|vs=piel|vt=impv|ps=p2|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤕 [She/it] + 𐤒𐤁𐤋 𐤒𐤁𐤋 + 𐤌 [Their]
 𐤅𐤕𐤔𐤉𐤌𐤄𐤅	H7760	sp=verb|pdp=verb|vs=qal|vt=impv|ps=p2|gn=m|nu=sg|prs=3fs|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤕 [She/it] + 𐤔𐤅𐤉𐤌 place / establish / appoint + 𐤄 [Hers · feminine] + 𐤅 [His]
 𐤁𐤍𐤌𐤋𐤈𐤉𐤌	H4422	sp=verb|pdp=verb|vs=nif|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=N|uvf=absent|nme=absent	𐤁 in + 𐤉 [He/it] + 𐤍 [We] + 𐤌𐤋𐤈 𐤌𐤋𐤈 + 𐤉𐤌 [Plural]
 𐤅𐤋𐤔𐤌𐤓𐤌	H8104	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤋 to/towards + 𐤉 [He/it] + 𐤔𐤌𐤓 keep/guard + 𐤌 [Their]
@@ -2227,5 +2239,11 @@
 𐤅𐤉𐤇𐤓𐤐𐤅𐤌	H2778	sp=verb|pdp=verb|vs=piel|vt=perf|ps=p3|gn=unknown|nu=pl|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤇𐤓𐤐 𐤇𐤓𐤐 + 𐤅 [His] + 𐤌 [Their]
 𐤅𐤉𐤀𐤎𐤓𐤄𐤅	H5493	sp=verb|pdp=verb|vs=qal|vt=coho|ps=p1|gn=unknown|nu=sg|prs=absent|pfm=>|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤀 [I] + 𐤎𐤅𐤓 𐤎𐤅𐤓 + 𐤄 [Hers · feminine] + 𐤅 [His]
 𐤌𐤔𐤈𐤓𐤉𐤄𐤌	H2961	sp=adjv|pdp=adjv|gn=f|nu=sg|st=a|prs=absent|uvf=absent	𐤌 from + 𐤔 [𐤔] + 𐤈𐤓𐤉 𐤈𐤓𐤉 + 𐤄 [Hers · feminine] + 𐤌 [Their]
+𐤅𐤍𐤕𐤉𐤉𐤓𐤀	H3372	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤍 [We] + 𐤕 [Reflexive] + 𐤉 [He/it] + 𐤉𐤓𐤀 Fear / Be Afraid
+𐤅𐤍𐤕𐤇𐤊𐤌	H2449	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤍 [We] + 𐤕 [Reflexive] + 𐤉 [He/it] + 𐤇𐤊𐤌 Wise
+𐤍𐤕𐤐𐤔𐤈	H6584	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤍 [We] + 𐤕 [Reflexive] + 𐤉 [He/it] + 𐤐𐤔𐤈 Strip
+𐤅𐤃𐤁𐤒𐤅𐤕𐤅	H1692	sp=verb|pdp=verb|vs=qal|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤅 And + 𐤉 [He/it] + 𐤃𐤁𐤒 cleave / cling + 𐤅𐤕 [Plural (f)] + 𐤅 [Him]
+𐤔𐤀𐤉𐤓𐤏𐤅	H7462	sp=verb|pdp=verb|vs=qal|vt=juss|ps=p3|gn=m|nu=pl|prs=absent|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤔 [𐤔] + 𐤀 [I] + 𐤉 [They] + 𐤓𐤏𐤄 Shepherd + 𐤅 [Plural]
+𐤍𐤕𐤓𐤇𐤒	H7368	sp=verb|pdp=verb|vs=piel|vt=perf|ps=p3|gn=m|nu=sg|prs=absent|pfm=absent|vbs=absent|uvf=absent|nme=absent	𐤍 [We] + 𐤕 [Reflexive] + 𐤉 [He/it] + 𐤓𐤇𐤒 𐤓𐤇𐤒
 𐤔𐤀𐤉𐤓𐤏	H3415	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p3|gn=m|nu=sg|prs=absent|pfm=J|vbs=absent|uvf=absent|nme=absent	𐤔 [𐤔] + 𐤀 [I] + 𐤉 [He/it] + 𐤉𐤓𐤏 𐤉𐤓𐤏
 𐤌𐤕𐤇𐤉𐤋𐤉𐤌	H2342	sp=verb|pdp=verb|vs=qal|vt=impf|ps=p3|gn=f|nu=sg|prs=absent|pfm=T=|vbs=absent|uvf=absent|nme=absent	𐤌 𐤌𐤍𐤔𐤄 + 𐤕 [She/it] + 𐤇𐤅𐤉𐤋 𐤇𐤅𐤋 + 𐤉𐤌 [Plural]

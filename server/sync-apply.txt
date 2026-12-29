@@ -5,22 +5,24 @@ index:  C:\Users\fieldy\dev\projects\the-scriptures-app\paleo-studio\server\surf
   index BHS: 490,052 occurrences / 39 books
   index HEB: 1,483,765 occurrences / 166 books
 
-  tokens_nt: 1,368,549 rows
+  tokens_nt: 1,415,730 rows
   columns:   book_id, chapter, verse, token_ordinal, word_raw, pos, morph, strongs, source_id
 
 ── WHAT CHANGES ─────────────────────────────────────────────────────────
-  rows:   tokens_nt 1,368,549  ->  projection 1,415,730
-  verses: in both 69,825, only in tokens_nt 0, only in the index 2,022
-  of the shared verses, 69,825 (100.0%) tokenize identically
-  where they do, Strong's agree on 1,335,064 and DISAGREE on 6 (0.0%)
+  rows:   tokens_nt 1,415,730  ->  projection 1,415,730
+  verses: in both 71,847, only in tokens_nt 0, only in the index 0
+  of the shared verses, 71,847 (100.0%) tokenize identically
+  where they do, Strong's agree on 1,381,803 and DISAGREE on 8 (0.0%)
 
   Disagreements (the index value is the one the reader already shows):
-    41:13:11.5 𐤀𐤋  tokens_nt=H413  index=H408
-    42:8:49.11 𐤀𐤋  tokens_nt=H413  index=H408
-    42:12:11.10 𐤀𐤋  tokens_nt=H413  index=H408
-    42:12:22.8 𐤀𐤋  tokens_nt=H413  index=H408
-    50:4:6.1 𐤀𐤋  tokens_nt=H413  index=H408
-    200:1:36.3 𐤀𐤋  tokens_nt=H413  index=H408
+    41:13:11.5 𐤀𐤋  tokens_nt=H408  index=H413
+    42:8:49.11 𐤀𐤋  tokens_nt=H408  index=H413
+    42:12:11.10 𐤀𐤋  tokens_nt=H408  index=H413
+    42:12:22.8 𐤀𐤋  tokens_nt=H408  index=H413
+    45:3:31.2 𐤄𐤌𐤁𐤈𐤋𐤉𐤌  tokens_nt=H2919  index=H988
+    48:3:17.24 𐤅𐤋𐤁𐤈𐤋  tokens_nt=H2919  index=H988
+    50:4:6.1 𐤀𐤋  tokens_nt=H408  index=H413
+    200:1:36.3 𐤀𐤋  tokens_nt=H408  index=H413
 
 ── TRANSLATION LINKS ────────────────────────────────────────────────────
   35,546 links total, 331 bound to HEB.
@@ -42,7 +44,7 @@ index:  C:\Users\fieldy\dev\projects\the-scriptures-app\paleo-studio\server\surf
 
 ── APPLYING ─────────────────────────────────────────────────────────────
   tokens_nt rebuilt: 1,415,730 rows projected from the index.
-  previous table kept as tokens_nt_pre_sync_20261229 — delete it yourself once satisfied.
+  previous table kept as tokens_nt_pre_sync_20261229_2 — delete it yourself once satisfied.
   81 link(s) left untouched — see the list above.
 
 ── NEXT ─────────────────────────────────────────────────────────────────

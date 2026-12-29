@@ -1,15 +1,54 @@
 ref	word	witness	prefixes [preformative] stem tails	SN	stem is
+45:3:31	𐤄𐤌𐤁𐤈𐤋𐤉𐤌	hand	𐤄+[𐤌] 𐤁𐤈𐤋 𐤉𐤌	H988	root
+45:6:18	𐤔𐤇𐤓𐤓𐤕𐤌	hand	 𐤇𐤓𐤓 𐤕𐤌	H2715a	root
+45:8:2	𐤔𐤇𐤓𐤓𐤄	hand	 𐤇𐤓𐤓 𐤄	H2715a	root
+45:8:21	𐤕𐤔𐤇𐤓𐤓	hand	[𐤕] 𐤇𐤓𐤓 	H2715a	root
+46:7:22	𐤌𐤔𐤇𐤓𐤓	hand	[𐤌] 𐤇𐤓𐤓 	H2715a	root
+48:3:17	𐤅𐤋𐤁𐤈𐤋	hand	𐤅+𐤋 𐤁𐤈𐤋 	H988	root
+48:5:1	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+66:2:17	𐤀𐤀𐤊𐤉𐤋𐤍𐤅	hand	[𐤀] 𐤀𐤊𐤉𐤋 𐤍𐤅	H398	matres
+66:2:17	𐤄𐤂𐤍𐤅𐤆	hand	𐤄 𐤂𐤍𐤅𐤆 	H1595	matres
+69:5:44	𐤅𐤉𐤕𐤐𐤅𐤔	spelling	𐤅+[𐤉] 𐤕𐤐𐤅𐤔 	H8610	form
+69:14:3	𐤅𐤉𐤕𐤐𐤅𐤔	spelling	𐤅+[𐤉] 𐤕𐤐𐤅𐤔 	H8610	form
+100:1:22	𐤉𐤍𐤒𐤅𐤌	spelling	[𐤉] 𐤍𐤒𐤅𐤌 	H6965	form
+100:1:25	𐤅𐤉𐤔𐤐𐤅𐤊	spelling	𐤅+[𐤉] 𐤔𐤐𐤅𐤊 	H8210	form
+100:2:2	𐤅𐤋𐤄𐤊𐤀𐤉𐤁	spelling	𐤅+𐤋+[𐤄] 𐤊𐤀𐤉𐤁 	H3510	matres
 100:2:3	𐤅𐤋𐤐𐤔𐤅𐤏	spelling	𐤅+𐤋 𐤐𐤔𐤅𐤏 	H6588	matres
+100:2:8	𐤅𐤋𐤃𐤓𐤃𐤓𐤉𐤌	english	𐤅+𐤋 𐤃𐤓𐤃𐤓 𐤉𐤌	H1863	root
+100:2:8	𐤅𐤋𐤁𐤓𐤒𐤅𐤍𐤉𐤌	english	𐤅+𐤋 𐤁𐤓𐤒𐤅𐤍 𐤉𐤌	H1303	matres
+100:2:9	𐤅𐤋𐤐𐤔𐤅𐤏	spelling	𐤅+𐤋 𐤐𐤔𐤅𐤏 	H6588	matres
 100:2:16	𐤅𐤑𐤉𐤋𐤄	spelling	𐤅 𐤑𐤉𐤋𐤄 	H6741	matres
+100:2:17	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
 100:2:18	𐤅𐤑𐤉𐤋𐤄	spelling	𐤅 𐤑𐤉𐤋𐤄 	H6741	matres
 100:2:19	𐤌𐤑𐤅𐤅𐤕𐤅	spelling	 𐤌𐤑𐤅𐤅𐤕 𐤅	H4695	matres
+100:2:20	𐤁𐤕𐤅𐤀𐤓𐤌	spelling	𐤁 𐤕𐤅𐤀𐤓 𐤌	H8389	matres
+100:2:20	𐤉𐤅𐤐𐤉𐤉𐤍	english	 𐤉𐤅𐤐𐤉𐤉 𐤍	H3308	matres
 100:2:35	𐤅𐤑𐤉𐤋𐤄	spelling	𐤅 𐤑𐤉𐤋𐤄 	H6741	matres
+100:3:1	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+100:3:5	𐤅𐤉𐤀𐤎𐤅𐤐	spelling	𐤅+[𐤉] 𐤀𐤎𐤅𐤐 	H622	matres
+100:3:6	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
+100:3:7	𐤅𐤉𐤕𐤀𐤎𐤐𐤅	spelling	𐤅+[𐤉𐤕] 𐤀𐤎𐤐 𐤅	H622	root
+100:3:7	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
+100:3:17	𐤅𐤋𐤄𐤉𐤁𐤃𐤋	english	𐤅+𐤋+[𐤄] 𐤉𐤁𐤃𐤋 	H914	form
+100:3:17	𐤅𐤋𐤄𐤉𐤎𐤕𐤓	english	𐤅+𐤋+[𐤄] 𐤉𐤎𐤕𐤓 	H5641	form
+100:3:30	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
+100:4:6	𐤋𐤌𐤇𐤉𐤉𐤕𐤌	spelling	𐤋 𐤌𐤇𐤉𐤉 𐤕+𐤌	H2416	form
 100:4:16	𐤅𐤐𐤔𐤅𐤏	english	𐤅 𐤐𐤔𐤅𐤏 	H6588	matres
+100:5:33	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:5:34	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:6:4	𐤄𐤓𐤅𐤁𐤑𐤉𐤌	english	[𐤄] 𐤓𐤅𐤁𐤑 𐤉𐤌	H7257	matres
+100:6:11	𐤅𐤉𐤁𐤓𐤒𐤅	spelling	𐤅+[𐤉] 𐤁𐤓𐤒 𐤅	H1299	root
+100:6:11	𐤄𐤁𐤄𐤉𐤋	spelling	[𐤄] 𐤁𐤄𐤉𐤋 	H926	matres
+100:6:19	𐤋𐤄𐤊𐤇𐤉𐤃	spelling	𐤋+[𐤄] 𐤊𐤇𐤉𐤃 	H3582	matres
 100:6:20	𐤕𐤇𐤐𐤑𐤅	spelling	[𐤕] 𐤇𐤐𐤑 𐤅	H2654	root
 100:7:23	𐤅𐤋𐤐𐤔𐤅𐤏	spelling	𐤅+𐤋 𐤐𐤔𐤅𐤏 	H6588	matres
+100:7:33	𐤁𐤌𐤋𐤇𐤌𐤅𐤕𐤉𐤅	spelling	𐤁 𐤌𐤋𐤇𐤌𐤅𐤕 𐤉+𐤅	H4421	form
 100:7:35	𐤀𐤅𐤄𐤁𐤉𐤅	spelling	 𐤀𐤅𐤄𐤁 𐤉+𐤅	H157	form
 100:7:37	𐤁𐤌𐤒𐤅𐤌𐤅𐤕𐤌	spelling	𐤁+[𐤌] 𐤒𐤅𐤌 𐤅𐤕+𐤌	H6965	root
 100:7:42	𐤉𐤅𐤏𐤑𐤉𐤅	spelling	 𐤉𐤅𐤏𐤑 𐤉+𐤅	H3289	form
+100:8:3	𐤀𐤅𐤃𐤅𐤕𐤉𐤅	spelling	 𐤀𐤅𐤃𐤅𐤕 𐤉+𐤅	H182	root
+100:8:4	𐤅𐤉𐤄𐤓𐤅𐤂	spelling	𐤅+[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
+100:8:10	𐤅𐤍𐤉𐤔𐤀	english	𐤅+[𐤍] 𐤉𐤔𐤀 	H5375	form
 100:8:11	𐤅𐤍𐤔𐤐𐤅𐤈	english	𐤅+[𐤍] 𐤔𐤐𐤅𐤈 	H8199	form
 100:8:11	𐤁𐤇𐤅𐤊𐤌𐤕𐤍𐤅	english	𐤁 𐤇𐤅𐤊𐤌𐤕 𐤍𐤅	H2454	matres
 100:8:17	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
@@ -18,22 +57,58 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:8:28	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
 100:8:30	𐤅𐤀𐤐𐤑𐤓	english	𐤅+[𐤀] 𐤐𐤑𐤓 	H6484	root
 100:8:35	𐤌𐤇𐤉𐤉𐤕𐤌	english	 𐤌𐤇𐤉𐤉 𐤕+𐤌	H2416	form
+100:9:4	𐤅𐤌𐤍𐤉𐤒𐤕𐤅	spelling	𐤅+[𐤌] 𐤍𐤉𐤒 𐤕+𐤅	H5134	matres
+100:9:8	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+100:9:8	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+100:9:14	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+100:9:17	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+100:9:28	𐤕𐤉𐤐𐤅𐤋	spelling	[𐤕] 𐤉𐤐𐤅𐤋 	H5307	form
+100:9:28	𐤅𐤕𐤉𐤔𐤁𐤓	english	𐤅+[𐤕] 𐤉𐤔𐤁𐤓 	H7665	form
 100:9:35	𐤅𐤍𐤏𐤁𐤅𐤃	english	𐤅+[𐤍] 𐤏𐤁𐤅𐤃 	H5647	matres
 100:10:2	𐤄𐤐𐤉𐤑	spelling	[𐤄] 𐤐𐤉𐤑 	H6327	matres
 100:10:12	𐤃𐤅𐤁𐤍𐤉	english	 𐤃𐤅𐤁𐤍 𐤉	H1769	matres
+100:10:17	𐤃𐤅𐤃𐤍𐤉𐤌	english	 𐤃𐤅𐤃𐤍 𐤉𐤌	H1719	matres
+100:10:18	𐤅𐤋𐤋𐤔𐤅𐤍𐤅𐤕𐤌	english	𐤅+𐤋 𐤋𐤔𐤅𐤍 𐤅𐤕+𐤌	H3956	root
+100:10:18	𐤀𐤅𐤃𐤅𐤕𐤌	spelling	 𐤀𐤅𐤃𐤅𐤕 𐤌	H182	root
+100:10:21	𐤅𐤊𐤎𐤋𐤅𐤇𐤉𐤌	english	𐤅 𐤊𐤎𐤋𐤅𐤇𐤉𐤌 	H3695	matres
+100:11:6	𐤅𐤇𐤉𐤃𐤔	english	𐤅 𐤇𐤉𐤃𐤔 	H2318	matres
+100:11:6	𐤀𐤅𐤃𐤅𐤕𐤉𐤅	spelling	 𐤀𐤅𐤃𐤅𐤕 𐤉+𐤅	H182	root
 100:12:5	𐤉𐤔𐤓𐤅𐤐	english	[𐤉] 𐤔𐤓𐤅𐤐 	H8313	form
+100:12:7	𐤅𐤄𐤂𐤉𐤁𐤅𐤓𐤉𐤌	spelling	𐤅+𐤄 𐤂𐤉𐤁𐤅𐤓 𐤉𐤌	H1368	matres
+100:12:12	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
+100:12:13	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
 100:12:25	𐤅𐤉𐤅𐤅𐤕𐤓	spelling	𐤅 𐤉𐤅𐤅𐤕𐤓 	H3498	matres
+100:12:27	𐤅𐤍𐤉𐤕𐤓	english	𐤅+[𐤍] 𐤉𐤕𐤓 	H8446	form
 100:12:39	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
 100:12:42	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+100:12:45	𐤇𐤉𐤉𐤋𐤉𐤅	spelling	 𐤇𐤉𐤉𐤋 𐤉+𐤅	H2428	matres
+100:12:45	𐤅𐤑𐤁𐤀𐤅𐤕𐤉𐤅	spelling	𐤅 𐤑𐤁𐤀𐤅𐤕 𐤉+𐤅	H6635	form
+100:12:48	𐤁𐤕𐤅𐤀𐤓	spelling	𐤁 𐤕𐤅𐤀𐤓 	H8389	matres
+100:12:53	𐤅𐤇𐤉𐤉𐤋𐤉𐤅	spelling	𐤅 𐤇𐤉𐤉𐤋 𐤉+𐤅	H2428	matres
 100:12:55	𐤉𐤄𐤓𐤅𐤂	spelling	[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
 100:12:56	𐤄𐤐𐤉𐤕𐤓𐤅𐤍	english	𐤄 𐤐𐤉𐤕𐤓𐤅𐤍 	H6623	matres
 100:12:57	𐤕𐤉𐤊𐤅𐤍	english	[𐤕] 𐤉𐤊𐤅𐤍 	H3559	form
 100:12:62	𐤅𐤕𐤔𐤊𐤊	english	𐤅+[𐤕] 𐤔𐤊𐤊 	H7918	root
 100:12:67	𐤅𐤏𐤅𐤔𐤓	english	𐤅 𐤏𐤅𐤔𐤓 	H6239	matres
+100:12:68	𐤅𐤏𐤁𐤅𐤃	english	𐤅 𐤏𐤁𐤅𐤃 	H5647	matres
+100:13:4	𐤌𐤑𐤅𐤅𐤕𐤉	spelling	 𐤌𐤑𐤅𐤅𐤕 𐤉	H4695	matres
 100:13:25	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:14:1	𐤌𐤇𐤉𐤉𐤕𐤅	spelling	 𐤌𐤇𐤉𐤉 𐤕+𐤅	H2416	form
+100:14:2	𐤌𐤇𐤉𐤉𐤕𐤅	spelling	 𐤌𐤇𐤉𐤉 𐤕+𐤅	H2416	form
+100:14:13	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
+100:14:15	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
+100:14:24	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
+100:15:3	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:15:11	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
+100:15:14	𐤌𐤉𐤅𐤐𐤉𐤄	spelling	𐤌 𐤉𐤅𐤐𐤉𐤄 	H3303	matres
+100:15:15	𐤌𐤉𐤅𐤐𐤉𐤄	spelling	𐤌 𐤉𐤅𐤐𐤉𐤄 	H3303	matres
+100:15:16	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:15:17	𐤌𐤔𐤐𐤇𐤅𐤕𐤉𐤍𐤅	spelling	 𐤌𐤔𐤐𐤇𐤅𐤕 𐤉+𐤍𐤅	H4940	form
 100:15:22	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
+100:15:26	𐤅𐤉𐤕𐤓𐤇𐤒	spelling	𐤅+[𐤉𐤕] 𐤓𐤇𐤒 	H7368	root
 100:15:30	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:16:7	𐤀𐤉𐤕𐤅	english	 𐤀𐤉𐤕 𐤅	H225	matres
+100:16:8	𐤍𐤇𐤎𐤓	spelling	[𐤍] 𐤇𐤎𐤓 	H2637	root
 100:16:14	𐤌𐤓𐤊𐤅𐤔𐤉𐤍𐤅	english	𐤌 𐤓𐤊𐤅𐤔 𐤉+𐤍𐤅	H7399	root
 100:16:28	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:17:4	𐤉𐤕𐤇𐤕𐤍𐤅	english	[𐤉𐤕] 𐤇𐤕𐤍 𐤅	H2859	root
@@ -42,7 +117,10 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:17:6	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
 100:17:6	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
 100:17:6	𐤁𐤕𐤅𐤀𐤓	spelling	𐤁 𐤕𐤅𐤀𐤓 	H8389	matres
+100:18:1	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:18:5	𐤅𐤉𐤅𐤔𐤉𐤁𐤌	spelling	𐤅 𐤉𐤅𐤔𐤉𐤁 𐤌	H3427	matres
 100:18:10	𐤍𐤔𐤋𐤇𐤅	spelling	[𐤍] 𐤔𐤋𐤇 𐤅	H7971	root
+100:18:14	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:18:16	𐤎𐤇𐤅𐤓𐤕𐤅	spelling	 𐤎𐤇𐤅𐤓 𐤕+𐤅	H5503	matres
 100:18:16	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
 100:18:16	𐤅𐤍𐤉𐤂𐤔𐤅	spelling	𐤅+[𐤍] 𐤉𐤂𐤔𐤅 	H5066	form
@@ -50,48 +128,90 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:18:16	𐤄𐤎𐤇𐤅𐤓𐤄	spelling	𐤄 𐤎𐤇𐤅𐤓𐤄 	H5506	matres
 100:18:17	𐤄𐤎𐤇𐤅𐤓𐤄	spelling	𐤄 𐤎𐤇𐤅𐤓𐤄 	H5506	matres
 100:18:17	𐤅𐤍𐤉𐤂𐤔𐤅	spelling	𐤅+[𐤍] 𐤉𐤂𐤔𐤅 	H5066	form
+100:18:27	𐤅𐤔𐤅𐤕𐤄	spelling	𐤅 𐤔𐤅𐤕𐤄 	H8354	matres
+100:18:36	𐤀𐤍𐤉𐤇	spelling	[𐤀] 𐤍𐤉𐤇 	H5117	matres
 100:18:39	𐤀𐤍𐤉𐤇	spelling	[𐤀] 𐤍𐤉𐤇 	H5117	matres
 100:19:12	𐤄𐤎𐤃𐤅𐤌𐤉	spelling	𐤄 𐤎𐤃𐤅𐤌 𐤉	H5467	matres
 100:19:13	𐤄𐤎𐤃𐤅𐤌𐤉	spelling	𐤄 𐤎𐤃𐤅𐤌 𐤉	H5467	matres
+100:19:14	𐤄𐤎𐤃𐤅𐤌𐤉	spelling	𐤄 𐤎𐤃𐤅𐤌 𐤉	H5467	matres
 100:19:15	𐤄𐤎𐤃𐤅𐤌𐤉	spelling	𐤄 𐤎𐤃𐤅𐤌 𐤉	H5467	matres
 100:19:16	𐤄𐤎𐤃𐤅𐤌𐤉	spelling	𐤄 𐤎𐤃𐤅𐤌 𐤉	H5467	matres
 100:19:16	𐤄𐤎𐤃𐤅𐤌𐤉	spelling	𐤄 𐤎𐤃𐤅𐤌 𐤉	H5467	matres
+100:19:18	𐤄𐤎𐤃𐤅𐤌𐤉	spelling	𐤄 𐤎𐤃𐤅𐤌 𐤉	H5467	matres
+100:19:22	𐤄𐤎𐤃𐤅𐤌𐤉	spelling	𐤄 𐤎𐤃𐤅𐤌 𐤉	H5467	matres
+100:19:25	𐤌𐤇𐤉𐤉𐤕𐤅	spelling	 𐤌𐤇𐤉𐤉 𐤕+𐤅	H2416	form
+100:19:30	𐤅𐤔𐤅𐤕𐤄	spelling	𐤅 𐤔𐤅𐤕𐤄 	H8354	matres
+100:19:38	𐤅𐤄𐤔𐤊𐤌𐤕𐤉	english	𐤅+𐤄 𐤔𐤊𐤌 𐤕+𐤉	H7925	root
+100:19:49	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:19:49	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
 100:19:52	𐤅𐤉𐤄𐤐𐤅𐤊	spelling	𐤅+[𐤉] 𐤄𐤐𐤅𐤊 	H2015	form
+100:19:55	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
+100:19:57	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
 100:19:60	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
 100:19:60	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
 100:20:2	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:20:14	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:20:20	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:20:27	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:20:28	𐤍𐤊𐤀𐤁𐤉𐤌	english	[𐤍] 𐤊𐤀𐤁 𐤉𐤌	H3510	root
 100:21:3	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:21:19	𐤀𐤅𐤄𐤋𐤉𐤌	spelling	 𐤀𐤅𐤄𐤋 𐤉𐤌	H168	matres
+100:21:19	𐤅𐤇𐤅𐤍𐤉𐤌	spelling	𐤅 𐤇𐤅𐤍𐤉𐤌 	H2600	matres
 100:21:21	𐤅𐤇𐤅𐤍𐤄	english	𐤅 𐤇𐤅𐤍𐤄 	H2583	matres
 100:21:22	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:21:25	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:21:26	𐤅𐤏𐤉𐤉𐤐	english	𐤅 𐤏𐤉𐤉𐤐 	H5774	matres
 100:21:30	𐤅𐤃𐤉𐤁𐤓𐤕	spelling	𐤅 𐤃𐤉𐤁𐤓 𐤕	H1697	matres
+100:21:33	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:21:35	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:21:35	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:21:36	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:21:40	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:21:45	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:21:48	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:22:1	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:22:19	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
 100:22:43	𐤕𐤕𐤐𐤀𐤓	spelling	[𐤕𐤕] 𐤐𐤀𐤓 	H6286	root
+100:22:46	𐤋𐤄𐤔𐤈𐤉𐤍	english	𐤋+𐤄 𐤔𐤈𐤉𐤍 	H7854	matres
+100:22:49	𐤕𐤉𐤕𐤍	spelling	[𐤕] 𐤉𐤕𐤍 	H5414	form
 100:22:50	𐤒𐤅𐤓𐤁𐤍𐤅𐤕	spelling	 𐤒𐤅𐤓𐤁𐤍 𐤅𐤕	H7133	matres
+100:23:3	𐤀𐤐𐤓𐤉𐤃	english	[𐤀] 𐤐𐤓𐤉𐤃 	H6504	matres
+100:23:4	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:23:11	𐤉𐤑𐤌𐤀	spelling	[𐤉] 𐤑𐤌𐤀 	H6770	root
 100:23:18	𐤅𐤕𐤀𐤇𐤆𐤄𐤅	spelling	𐤅+[𐤕] 𐤀𐤇𐤆𐤄 𐤅	H270	form
 100:23:20	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
 100:23:22	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:23:28	𐤋𐤄𐤕𐤏𐤅𐤕𐤅	english	𐤋 𐤄𐤕𐤏𐤅 𐤕+𐤅	H8582	form
 100:23:36	𐤅𐤈𐤁𐤅𐤏	english	𐤅 𐤈𐤁𐤅𐤏 	H2883	matres
+100:23:61	𐤅𐤀𐤍𐤅𐤏	english	𐤅+[𐤀] 𐤍𐤅𐤏 	H5128	root
 100:23:62	𐤕𐤔𐤋𐤉𐤊	spelling	[𐤕] 𐤔𐤋𐤉𐤊 	H7993	matres
+100:23:83	𐤅𐤕𐤃𐤅𐤌	spelling	𐤅+[𐤕] 𐤃𐤅𐤌 	H1826	form
 100:23:86	𐤀𐤋𐤉𐤉𐤊	spelling	 𐤀𐤋𐤉 𐤉+𐤊	H410	form
 100:24:1	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:24:5	𐤕𐤇𐤐𐤅𐤑	spelling	[𐤕] 𐤇𐤐𐤅𐤑 	H2654	matres
 100:24:6	𐤕𐤇𐤐𐤅𐤑	spelling	[𐤕] 𐤇𐤐𐤅𐤑 	H2654	matres
+100:24:7	𐤅𐤉𐤔𐤒𐤅𐤋	spelling	𐤅+[𐤉] 𐤔𐤒𐤅𐤋 	H8254	form
 100:24:10	𐤉𐤓𐤉𐤊𐤅	spelling	 𐤉𐤓𐤉𐤊 𐤅	H3409	matres
+100:24:12	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:24:13	𐤅𐤉𐤒𐤁𐤅𐤓	spelling	𐤅+[𐤉] 𐤒𐤁𐤅𐤓 	H6912	form
+100:24:13	𐤅𐤕𐤉𐤒𐤁𐤓	spelling	𐤅+[𐤕] 𐤉𐤒𐤁𐤓 	H6912	form
+100:24:15	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:24:17	𐤁𐤊𐤉𐤕𐤄	english	 𐤁𐤊𐤉𐤕 𐤄	H1068	root
 100:24:30	𐤕𐤉𐤒𐤇	english	[𐤕] 𐤉𐤒𐤇 	H3947	form
 100:24:38	𐤀𐤅𐤃𐤅𐤕𐤉𐤅	spelling	 𐤀𐤅𐤃𐤅𐤕 𐤉+𐤅	H182	root
 100:25:8	𐤅𐤇𐤅𐤍𐤉𐤌	spelling	𐤅 𐤇𐤅𐤍𐤉𐤌 	H2600	matres
+100:26:1	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:26:4	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:26:5	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:26:5	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:26:8	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:26:12	𐤉𐤏𐤁𐤅𐤃	spelling	[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+100:26:17	𐤀𐤅𐤄𐤋𐤉𐤌	spelling	 𐤀𐤅𐤄𐤋 𐤉𐤌	H168	matres
+100:26:17	𐤅𐤋𐤅𐤌𐤃	english	𐤅 𐤋𐤅𐤌𐤃 	H3925	matres
 100:26:21	𐤇𐤌𐤅𐤃𐤅𐤕𐤉𐤅	english	 𐤇𐤌𐤅𐤃𐤅𐤕 𐤉+𐤅	H2530	form
 100:26:27	𐤌𐤑𐤅𐤅𐤕𐤉𐤅	spelling	 𐤌𐤑𐤅𐤅𐤕 𐤉+𐤅	H4695	matres
+100:26:34	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+100:26:35	𐤅𐤉𐤍𐤑𐤇𐤌	spelling	𐤅+[𐤉] 𐤍𐤑𐤇 𐤌	H5329	root
 100:26:39	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
 100:26:39	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
 100:27:2	𐤂𐤉𐤁𐤅𐤓𐤉𐤅	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉+𐤅	H1368	matres
@@ -99,17 +219,30 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:27:9	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:27:10	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:27:12	𐤅𐤉𐤕𐤇𐤊𐤌	spelling	𐤅+[𐤉𐤕] 𐤇𐤊𐤌 	H2449	root
+100:27:14	𐤅𐤉𐤊𐤕𐤅𐤁	english	𐤅+[𐤉] 𐤊𐤕𐤅𐤁 	H3789	form
 100:28:4	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:28:4	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:28:7	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:28:9	𐤀𐤉𐤔𐤕𐤉	english	 𐤀𐤉𐤔 𐤕+𐤉	H376	root
+100:28:10	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:28:11	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:28:11	𐤅𐤁𐤀𐤉𐤔𐤕𐤅	english	𐤅+𐤁 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:28:13	𐤅𐤋𐤒𐤑𐤅𐤓	english	𐤅+𐤋 𐤒𐤑𐤅𐤓 	H7105	matres
+100:28:16	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:28:18	𐤅𐤉𐤋𐤌𐤅𐤃	spelling	𐤅+[𐤉] 𐤋𐤌𐤅𐤃 	H3925	matres
 100:28:20	𐤅𐤂𐤅𐤍𐤁	english	𐤅 𐤂𐤅𐤍𐤁 	H1589	matres
 100:28:27	𐤀𐤌𐤄𐤅𐤕𐤉𐤅	english	 𐤀𐤌𐤄𐤅𐤕 𐤉+𐤅	H519	form
+100:28:28	𐤕𐤀𐤅𐤌𐤅𐤕	english	 𐤕𐤀𐤅𐤌 𐤅𐤕	H8380	root
+100:28:28	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
 100:29:3	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:29:11	𐤅𐤉𐤋𐤌𐤅𐤃	spelling	𐤅+[𐤉] 𐤋𐤌𐤅𐤃 	H3925	matres
+100:29:11	𐤌𐤑𐤅𐤅𐤕𐤉𐤅	spelling	 𐤌𐤑𐤅𐤅𐤕 𐤉+𐤅	H4695	matres
 100:29:12	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:29:12	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:29:14	𐤅𐤌𐤒𐤑𐤉𐤐𐤉𐤌	english	𐤅+[𐤌] 𐤒𐤑𐤉𐤐 𐤉𐤌	H7107	matres
+100:29:15	𐤅𐤉𐤒𐤅𐤑𐤅	english	𐤅+[𐤉] 𐤒𐤅𐤑 𐤅	H6973	root
 100:29:24	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:29:29	𐤅𐤁𐤏𐤅𐤔𐤓	spelling	𐤅+𐤁 𐤏𐤅𐤔𐤓 	H6240	matres
 100:29:33	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
 100:29:35	𐤅𐤉𐤔𐤋𐤅𐤐	english	𐤅+[𐤉] 𐤔𐤋𐤅𐤐 	H8025	matres
 100:29:41	𐤅𐤉𐤊𐤌𐤓𐤅	spelling	𐤅+[𐤉] 𐤊𐤌𐤓 𐤅	H3648	root
@@ -119,21 +252,44 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:30:13	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:30:14	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
 100:30:27	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
+100:30:28	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
+100:30:29	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:31:10	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:31:12	𐤕𐤇𐤐𐤅𐤑	spelling	[𐤕] 𐤇𐤐𐤅𐤑 	H2654	matres
 100:31:13	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
 100:31:18	𐤅𐤆𐤁𐤅𐤋𐤅𐤍	spelling	𐤅 𐤆𐤁𐤅𐤋𐤅𐤍 	H2074	root
+100:31:26	𐤕𐤉𐤕𐤍	spelling	[𐤕] 𐤉𐤕𐤍 	H5414	form
+100:31:26	𐤔𐤄𐤍𐤒𐤅𐤃	english	𐤔+𐤄 𐤍𐤒𐤅𐤃 	H5348	matres
+100:31:31	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+100:31:31	𐤄𐤈𐤋𐤅𐤀𐤅𐤕	english	[𐤄] 𐤈𐤋𐤅𐤀 𐤅𐤕	H2921	matres
 100:31:33	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
 100:31:41	𐤅𐤄𐤌𐤋𐤉𐤇𐤅	english	𐤅+𐤄 𐤌𐤋𐤉𐤇 𐤅	H4417	matres
+100:31:43	𐤅𐤒𐤉𐤁𐤋	english	𐤅 𐤒𐤉𐤁𐤋 	H6901	matres
+100:31:43	𐤄𐤕𐤅𐤀𐤓	spelling	𐤄 𐤕𐤅𐤀𐤓 	H8389	matres
+100:31:50	𐤄𐤀𐤅𐤄𐤋𐤉𐤌	english	𐤄 𐤀𐤅𐤄𐤋 𐤉𐤌	H168	matres
 100:31:53	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
 100:31:76	𐤅𐤀𐤅𐤃𐤅𐤕𐤉𐤊	english	𐤅 𐤀𐤅𐤃𐤅𐤕 𐤉+𐤊	H182	root
+100:31:77	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
+100:32:2	𐤉𐤇𐤔𐤅𐤁	spelling	[𐤉] 𐤇𐤔𐤅𐤁 	H2803	matres
+100:32:4	𐤅𐤀𐤏𐤁𐤅𐤃	english	𐤅+[𐤀] 𐤏𐤁𐤅𐤃 	H5647	matres
 100:32:6	𐤉𐤇𐤔𐤅𐤁	spelling	[𐤉] 𐤇𐤔𐤅𐤁 	H2803	matres
+100:32:9	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
+100:32:9	𐤅𐤁𐤏𐤅𐤔𐤓	spelling	𐤅+𐤁 𐤏𐤅𐤔𐤓 	H6240	matres
 100:32:25	𐤕𐤕𐤒𐤓𐤁𐤅	english	[𐤕𐤕] 𐤒𐤓𐤁 𐤅	H7126	root
+100:32:29	𐤓𐤅𐤊𐤁𐤉𐤌	spelling	 𐤓𐤅𐤊𐤁 𐤉𐤌	H7395	matres
 100:32:33	𐤅𐤉𐤏𐤍𐤅𐤄𐤅	spelling	𐤅 𐤉𐤏𐤍𐤅𐤄 𐤅	H3284	matres
+100:32:65	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
+100:32:68	𐤈𐤓𐤇𐤌	english	 𐤈𐤓𐤇 𐤌	H2960	root
+100:32:70	𐤈𐤓𐤇𐤊	english	 𐤈𐤓𐤇 𐤊	H2960	root
+100:33:11	𐤅𐤉𐤅𐤔𐤉𐤁𐤄	spelling	𐤅 𐤉𐤅𐤔𐤉𐤁 𐤄	H3427	matres
 100:33:30	𐤍𐤔𐤋𐤇	spelling	[𐤍] 𐤔𐤋𐤇 	H7971	root
+100:33:42	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
 100:33:45	𐤑𐤉𐤅𐤉𐤍𐤅	english	 𐤑𐤉𐤅𐤉 𐤍𐤅	H6728	matres
 100:33:48	𐤅𐤉𐤀𐤅𐤕𐤅	spelling	𐤅+[𐤉] 𐤀𐤅𐤕 𐤅	H225	root
 100:33:49	𐤉𐤀𐤅𐤕𐤅	english	[𐤉] 𐤀𐤅𐤕 𐤅	H225	root
+100:33:50	𐤅𐤉𐤀𐤅𐤕𐤅	spelling	𐤅+[𐤉] 𐤀𐤅𐤕 𐤅	H225	root
+100:34:1	𐤅𐤇𐤌𐤉𐤔𐤄	spelling	𐤅 𐤇𐤌𐤉𐤔 𐤄	H2568	matres
+100:34:16	𐤌𐤁𐤅𐤒𐤔𐤍𐤅	english	[𐤌] 𐤁𐤅𐤒𐤔 𐤍𐤅	H1245	matres
 100:34:19	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
 100:34:30	𐤅𐤉𐤄𐤓𐤅𐤂	spelling	𐤅+[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
 100:34:35	𐤅𐤇𐤌𐤉𐤔𐤄	spelling	𐤅 𐤇𐤌𐤉𐤔 𐤄	H2568	matres
@@ -141,32 +297,55 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:34:43	𐤅𐤍𐤍𐤒𐤌𐤄	spelling	𐤅+[𐤍] 𐤍𐤒𐤌 𐤄	H5358	root
 100:34:44	𐤉𐤅𐤏𐤑𐤉𐤅	spelling	 𐤉𐤅𐤏𐤑 𐤉+𐤅	H3289	form
 100:34:44	𐤉𐤅𐤏𐤑𐤉𐤅	spelling	 𐤉𐤅𐤏𐤑 𐤉+𐤅	H3289	form
+100:34:47	𐤉𐤅𐤏𐤑𐤉𐤅	spelling	 𐤉𐤅𐤏𐤑 𐤉+𐤅	H3289	form
+100:34:51	𐤅𐤕𐤒𐤑𐤉𐤐𐤅	english	𐤅+[𐤕] 𐤒𐤑𐤉𐤐 𐤅	H7107	matres
 100:34:54	𐤉𐤉𐤓𐤏	english	[𐤉] 𐤉𐤓𐤏 	H7489	form
+100:34:70	𐤕𐤉𐤐𐤅𐤋	spelling	[𐤕] 𐤉𐤐𐤅𐤋 	H5307	form
 100:35:1	𐤋𐤄𐤕𐤉𐤉𐤏𐤑	english	𐤋+[𐤄𐤕] 𐤉𐤉𐤏𐤑 	H3289	matres
 100:36:5	𐤅𐤕𐤉𐤒𐤁𐤓	spelling	𐤅+[𐤕] 𐤉𐤒𐤁𐤓 	H6912	form
+100:36:15	𐤅𐤄𐤊𐤄𐤅𐤍𐤄	spelling	𐤅+𐤄 𐤊𐤄𐤅𐤍𐤄 	H3550	matres
+100:36:15	𐤅𐤄𐤊𐤄𐤅𐤍𐤄	spelling	𐤅+𐤄 𐤊𐤄𐤅𐤍𐤄 	H3550	matres
 100:36:17	𐤅𐤆𐤁𐤅𐤋𐤅𐤍	spelling	𐤅 𐤆𐤁𐤅𐤋𐤅𐤍 	H2074	root
 100:37:11	𐤅𐤍𐤍𐤒𐤌𐤄	spelling	𐤅+[𐤍] 𐤍𐤒𐤌 𐤄	H5358	root
+100:37:29	𐤉𐤇𐤈𐤉𐤀	spelling	[𐤉] 𐤇𐤈𐤉𐤀 	H2398	matres
 100:37:38	𐤅𐤉𐤒𐤁𐤋	spelling	𐤅+[𐤉] 𐤒𐤁𐤋 	H6901	root
+100:37:42	𐤁𐤒𐤉𐤔𐤅𐤀𐤉𐤌	spelling	𐤁 𐤒𐤉𐤔𐤅𐤀 𐤉𐤌	H7180	matres
 100:38:6	𐤅𐤉𐤄𐤓𐤅𐤂	spelling	𐤅+[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
+100:38:11	𐤔𐤋𐤅𐤐𐤅𐤕	spelling	𐤔 𐤋𐤅𐤐𐤅𐤕 	H3943	matres
+100:38:19	𐤂𐤁𐤅𐤄𐤄	spelling	 𐤂𐤁𐤅𐤄 𐤄	H1364	matres
 100:38:20	𐤅𐤏𐤅𐤌𐤒	english	𐤅 𐤏𐤅𐤌𐤒 	H6013	matres
+100:38:23	𐤍𐤕𐤒𐤁𐤑𐤅	english	[𐤍𐤕] 𐤒𐤁𐤑 𐤅	H6908	root
 100:38:39	𐤅𐤉𐤕𐤐𐤅𐤔	spelling	𐤅+[𐤉] 𐤕𐤐𐤅𐤔 	H8610	form
+100:38:46	𐤅𐤉𐤄𐤓𐤅𐤂	spelling	𐤅+[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
 100:38:50	𐤉𐤓𐤃𐤅𐤐	spelling	[𐤉] 𐤓𐤃𐤅𐤐 	H7291	matres
 100:39:16	𐤂𐤏𐤔𐤕𐤄	english	 𐤂𐤏𐤔 𐤕+𐤄	H1608	root
 100:39:21	𐤁𐤒𐤉𐤔𐤅𐤀𐤉𐤌	spelling	𐤁 𐤒𐤉𐤔𐤅𐤀 𐤉𐤌	H7180	matres
 100:39:25	𐤋𐤇𐤋𐤔𐤉𐤌	spelling	𐤋 𐤇𐤋𐤔 𐤉𐤌	H2522	root
+100:39:26	𐤅𐤍𐤍𐤒𐤌𐤄	spelling	𐤅+[𐤍] 𐤍𐤒𐤌 𐤄	H5358	root
 100:39:31	𐤔𐤋𐤅𐤐𐤅𐤕	spelling	𐤔 𐤋𐤅𐤐𐤅𐤕 	H3943	matres
+100:39:34	𐤅𐤉𐤄𐤓𐤅𐤂	spelling	𐤅+[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
 100:39:37	𐤔𐤋𐤅𐤐𐤅𐤕	spelling	𐤔 𐤋𐤅𐤐𐤅𐤕 	H3943	matres
+100:39:39	𐤅𐤄𐤂𐤉𐤁𐤅𐤓	spelling	𐤅+𐤄 𐤂𐤉𐤁𐤅𐤓 	H1368	matres
 100:39:40	𐤅𐤕𐤊𐤀𐤁	spelling	𐤅+[𐤕] 𐤊𐤀𐤁 	H3510	root
 100:39:44	𐤍𐤓𐤀𐤉𐤌	spelling	[𐤍] 𐤓𐤀𐤉𐤌 	H7200	form
+100:39:46	𐤍𐤓𐤀𐤉𐤌	spelling	[𐤍] 𐤓𐤀𐤉𐤌 	H7200	form
 100:39:47	𐤅𐤆𐤁𐤅𐤋𐤅𐤍	spelling	𐤅 𐤆𐤁𐤅𐤋𐤅𐤍 	H2074	root
 100:39:61	𐤅𐤄𐤂𐤉𐤁𐤅𐤓	spelling	𐤅+𐤄 𐤂𐤉𐤁𐤅𐤓 	H1368	matres
 100:39:64	𐤋𐤏𐤓𐤅𐤁	spelling	𐤋 𐤏𐤓𐤅𐤁 	H6153	matres
+100:40:7	𐤂𐤁𐤅𐤄𐤉𐤌	spelling	 𐤂𐤁𐤅𐤄 𐤉𐤌	H1364	matres
 100:40:26	𐤅𐤍𐤕𐤇𐤍𐤍	spelling	𐤅+[𐤍𐤕] 𐤇𐤍𐤍 	H2603	root
 100:40:33	𐤅𐤃𐤉𐤁𐤓𐤕	spelling	𐤅 𐤃𐤉𐤁𐤓 𐤕	H1697	matres
 100:41:10	𐤅𐤉𐤎𐤁𐤁𐤅𐤄	english	𐤅+[𐤉] 𐤎𐤁𐤁𐤅 𐤄	H5437	form
+100:41:16	𐤄𐤕𐤇𐤔𐤅𐤁	english	[𐤄𐤕] 𐤇𐤔𐤅𐤁 	H2803	matres
+100:41:27	𐤌𐤊𐤕𐤅𐤍𐤕	english	𐤌 𐤊𐤕𐤅𐤍𐤕 	H3801	matres
 100:41:30	𐤉𐤔𐤒𐤅𐤄𐤅	english	[𐤉] 𐤔𐤒𐤅𐤄 𐤅	H8248	matres
 100:41:30	𐤉𐤊𐤎𐤅𐤄𐤅	english	[𐤉] 𐤊𐤎𐤅𐤄 𐤅	H3680	matres
 100:41:33	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
+100:42:2	𐤌𐤕𐤉𐤏𐤑𐤉𐤌	spelling	[𐤌𐤕] 𐤉𐤏𐤑 𐤉𐤌	H3289	root
+100:42:10	𐤍𐤀𐤆𐤉𐤍	english	[𐤍] 𐤀𐤆𐤉𐤍 	H238	form
+100:42:17	𐤅𐤉𐤌𐤓𐤅𐤃	english	𐤅+[𐤉] 𐤌𐤓𐤅𐤃 	H4775	matres
+100:42:17	𐤉𐤌𐤓𐤅𐤃	english	[𐤉] 𐤌𐤓𐤅𐤃 	H4775	matres
+100:42:17	𐤕𐤇𐤐𐤑𐤅	spelling	[𐤕] 𐤇𐤐𐤑 𐤅	H2654	root
 100:42:22	𐤂𐤍𐤁𐤅𐤄𐤅	spelling	 𐤂𐤍𐤁𐤅𐤄 𐤅	H1591	matres
 100:42:27	𐤅𐤉𐤋𐤀𐤄	english	𐤅+[𐤉] 𐤋𐤀𐤄 	H3811	root
 100:42:27	𐤅𐤉𐤏𐤍𐤅𐤄𐤅	spelling	𐤅 𐤉𐤏𐤍𐤅𐤄 𐤅	H3284	matres
@@ -174,27 +353,55 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:42:38	𐤁𐤊𐤉𐤉𐤕𐤊	english	 𐤁𐤊𐤉𐤉 𐤕+𐤊	H1065	form
 100:42:40	𐤅𐤕𐤃𐤅𐤌	spelling	𐤅+[𐤕] 𐤃𐤅𐤌 	H1826	form
 100:42:43	𐤅𐤉𐤏𐤍𐤅𐤄𐤅	spelling	𐤅 𐤉𐤏𐤍𐤅𐤄 𐤅	H3284	matres
+100:42:44	𐤅𐤉𐤁𐤓𐤒𐤅	spelling	𐤅+[𐤉] 𐤁𐤓𐤒 𐤅	H1299	root
 100:43:4	𐤅𐤌𐤕𐤉𐤉𐤏𐤑𐤉𐤌	english	𐤅+[𐤌𐤕] 𐤉𐤉𐤏𐤑 𐤉𐤌	H3289	matres
+100:43:5	𐤅𐤉𐤏𐤍𐤅𐤄𐤅	spelling	𐤅 𐤉𐤏𐤍𐤅𐤄 𐤅	H3284	matres
+100:43:9	𐤋𐤄𐤕𐤉𐤏𐤑	spelling	𐤋+[𐤄𐤕] 𐤉𐤏𐤑 	H3289	root
 100:43:11	𐤁𐤊𐤕𐤅𐤍𐤕𐤅	spelling	𐤁 𐤊𐤕𐤅𐤍𐤕 𐤅	H3801	matres
 100:43:19	𐤅𐤍𐤊𐤉𐤓	english	𐤅 𐤍𐤊𐤉𐤓 	H5234	matres
 100:43:23	𐤍𐤈𐤓𐤐𐤕	english	[𐤍] 𐤈𐤓𐤐 𐤕	H2963	root
+100:43:24	𐤌𐤕𐤒𐤕	english	 𐤌𐤕𐤒 𐤕	H4985	root
+100:43:26	𐤅𐤎𐤐𐤅𐤓	spelling	𐤅 𐤎𐤐𐤅𐤓 	H5608	matres
+100:43:27	𐤏𐤅𐤍𐤅𐤕𐤉𐤉	english	 𐤏𐤅𐤍𐤅𐤕 𐤉+𐤉	H5771	form
+100:43:36	𐤍𐤅𐤆𐤋𐤅𐤕	spelling	 𐤍𐤅𐤆𐤋 𐤅𐤕	H5140	matres
 100:43:37	𐤅𐤀𐤍𐤒𐤅𐤌	english	𐤅+[𐤀] 𐤍𐤒𐤅𐤌 	H6965	form
+100:44:2	𐤄𐤕𐤇𐤐𐤑𐤅	spelling	[𐤄𐤕] 𐤇𐤐𐤑 𐤅	H2654	root
 100:44:4	𐤍𐤇𐤐𐤅𐤑	english	[𐤍] 𐤇𐤐𐤅𐤑 	H2654	matres
+100:44:6	𐤕𐤇𐤐𐤑𐤅	spelling	[𐤕] 𐤇𐤐𐤑 𐤅	H2654	root
+100:44:7	𐤕𐤇𐤐𐤑𐤅	spelling	[𐤕] 𐤇𐤐𐤑 𐤅	H2654	root
+100:44:10	𐤅𐤉𐤔𐤒𐤅𐤋	spelling	𐤅+[𐤉] 𐤔𐤒𐤅𐤋 	H8254	form
+100:44:10	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
+100:44:16	𐤅𐤕𐤇𐤌𐤅𐤃	english	𐤅+[𐤕] 𐤇𐤌𐤅𐤃 	H2530	matres
+100:44:16	𐤉𐤅𐤐𐤉𐤅	spelling	 𐤉𐤅𐤐𐤉 𐤅	H3308	matres
 100:44:17	𐤅𐤕𐤅𐤀𐤓𐤊	english	𐤅 𐤕𐤅𐤀𐤓 𐤊	H8389	matres
+100:44:24	𐤀𐤉𐤉𐤎𐤓𐤊	english	[𐤀] 𐤉𐤉𐤎𐤓 𐤊	H3256	form
+100:44:30	𐤁𐤉𐤅𐤐𐤉	english	𐤁 𐤉𐤅𐤐𐤉 	H3308	matres
 100:44:32	𐤌𐤉𐤅𐤐𐤉𐤅	english	𐤌 𐤉𐤅𐤐𐤉 𐤅	H3308	matres
+100:44:33	𐤉𐤊𐤅𐤋𐤕𐤌	english	 𐤉𐤊𐤅𐤋 𐤕+𐤌	H3201	form
 100:44:34	𐤄𐤕𐤅𐤀𐤓	spelling	𐤄 𐤕𐤅𐤀𐤓 	H8389	matres
 100:44:35	𐤋𐤄𐤎𐤉𐤕𐤅	spelling	𐤋+[𐤄] 𐤎𐤉𐤕 𐤅	H5496	matres
 100:44:38	𐤀𐤋𐤉𐤉𐤊	spelling	 𐤀𐤋𐤉 𐤉+𐤊	H410	form
+100:44:40	𐤅𐤉𐤅𐤔𐤉𐤁𐤄	spelling	𐤅 𐤉𐤅𐤔𐤉𐤁 𐤄	H3427	matres
 100:44:45	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:44:47	𐤉𐤕𐤌𐤋𐤀	spelling	[𐤉𐤕] 𐤌𐤋𐤀 	H4390	root
+100:44:48	𐤅𐤕𐤉𐤔𐤀𐤓	spelling	𐤅+[𐤕] 𐤉𐤔𐤀𐤓 	H7604	form
+100:44:59	𐤅𐤀𐤇𐤆𐤉𐤒	english	𐤅+[𐤀] 𐤇𐤆𐤉𐤒 	H2388	matres
+100:44:60	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
+100:44:60	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:44:61	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:44:62	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:44:75	𐤉𐤅𐤕𐤍	spelling	[𐤉] 𐤅𐤕𐤍 	H5414	form
+100:44:78	𐤅𐤀𐤌𐤎𐤓𐤊	english	𐤅+[𐤀] 𐤌𐤎𐤓 𐤊	H4560	root
 100:44:80	𐤋𐤄𐤎𐤉𐤕𐤅	spelling	𐤋+[𐤄] 𐤎𐤉𐤕 𐤅	H5496	matres
+100:45:2	𐤅𐤑𐤅𐤇𐤓	spelling	𐤅 𐤑𐤅𐤇𐤓 	H6714	matres
 100:45:19	𐤅𐤆𐤁𐤅𐤋𐤅𐤍	spelling	𐤅 𐤆𐤁𐤅𐤋𐤅𐤍 	H2074	root
+100:45:22	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:45:24	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:45:29	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:46:7	𐤕𐤇𐤐𐤑𐤅	spelling	[𐤕] 𐤇𐤐𐤑 𐤅	H2654	root
 100:46:8	𐤅𐤉𐤁𐤔𐤉𐤋𐤅	english	𐤅+[𐤉] 𐤁𐤔𐤉𐤋 𐤅	H1310	matres
 100:46:11	𐤕𐤇𐤐𐤅𐤑	spelling	[𐤕] 𐤇𐤐𐤅𐤑 	H2654	matres
+100:47:8	𐤉𐤔𐤌𐤅𐤓	spelling	[𐤉] 𐤔𐤌𐤅𐤓 	H8104	form
 100:47:12	𐤅𐤒𐤅𐤍𐤍	english	𐤅 𐤒𐤅𐤍 𐤍	H6969	root
 100:47:14	𐤅𐤉𐤁𐤓𐤅𐤄𐤅	english	𐤅+[𐤉] 𐤁𐤓𐤅𐤄 𐤅	H1262	matres
 100:47:18	𐤕𐤇𐤐𐤅𐤑	spelling	[𐤕] 𐤇𐤐𐤅𐤑 	H2654	matres
@@ -203,35 +410,71 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:47:30	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
 100:48:10	𐤔𐤃𐤅𐤐𐤅𐤕	english	 𐤔𐤃𐤅𐤐 𐤅𐤕	H7710	matres
 100:48:16	𐤁𐤐𐤕𐤓𐤅𐤍	spelling	𐤁 𐤐𐤕𐤓𐤅𐤍 	H6623	root
+100:48:25	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
+100:48:26	𐤅𐤄𐤇𐤓𐤈𐤅𐤌𐤉𐤌	spelling	𐤅+𐤄 𐤇𐤓𐤈𐤅𐤌 𐤉𐤌	H2748	matres
 100:48:29	𐤁𐤇𐤓𐤈𐤅𐤌𐤉	english	𐤁 𐤇𐤓𐤈𐤅𐤌 𐤉	H2748	matres
+100:48:40	𐤉𐤁𐤄𐤋	spelling	[𐤉] 𐤁𐤄𐤋 	H926	root
+100:48:43	𐤅𐤄𐤊𐤉𐤎𐤀	english	𐤅+𐤄 𐤊𐤉𐤎𐤀 	H3678	matres
 100:48:49	𐤅𐤀𐤑𐤅𐤅𐤄	spelling	𐤅+[𐤀] 𐤑𐤅𐤅𐤄 	H6680	matres
 100:48:53	𐤉𐤇𐤔𐤅𐤁	spelling	[𐤉] 𐤇𐤔𐤅𐤁 	H2803	matres
 100:48:58	𐤅𐤉𐤔𐤉𐤌𐤅𐤄𐤅	spelling	𐤅 𐤉𐤔𐤉𐤌𐤅𐤄 𐤅	H3451	matres
 100:49:3	𐤕𐤉𐤌𐤋𐤈	spelling	[𐤕] 𐤉𐤌𐤋𐤈 	H4422	form
 100:49:5	𐤕𐤉𐤌𐤋𐤈	spelling	[𐤕] 𐤉𐤌𐤋𐤈 	H4422	form
 100:49:7	𐤕𐤇𐤐𐤅𐤑	spelling	[𐤕] 𐤇𐤐𐤅𐤑 	H2654	matres
+100:49:8	𐤀𐤔𐤉𐤕𐤄𐤅	english	[𐤀] 𐤔𐤉𐤕𐤄 𐤅	H7896	form
 100:49:13	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:49:22	𐤁𐤊𐤉𐤎𐤀	english	𐤁 𐤊𐤉𐤎𐤀 	H3678	matres
+100:49:26	𐤔𐤋𐤅𐤐𐤅𐤕	spelling	𐤔 𐤋𐤅𐤐𐤅𐤕 	H3943	matres
+100:49:26	𐤁𐤕𐤅𐤀𐤓	spelling	𐤁 𐤕𐤅𐤀𐤓 	H8389	matres
+100:49:26	𐤅𐤁𐤉𐤅𐤐𐤉𐤅	spelling	𐤅+𐤁 𐤉𐤅𐤐𐤉 𐤅	H3308	matres
+100:49:32	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
 100:49:34	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
 100:49:41	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
+100:50:4	𐤅𐤂𐤉𐤁𐤅𐤓𐤉𐤌	english	𐤅 𐤂𐤉𐤁𐤅𐤓 𐤉𐤌	H1368	matres
+100:50:8	𐤅𐤉𐤔𐤉𐤌𐤅𐤄𐤅	spelling	𐤅 𐤉𐤔𐤉𐤌𐤅𐤄 𐤅	H3451	matres
+100:50:9	𐤅𐤑𐤉𐤅𐤅𐤄	english	𐤅 𐤑𐤉𐤅𐤅𐤄 	H6680	matres
+100:50:13	𐤋𐤌𐤇𐤉𐤉𐤕𐤌	spelling	𐤋 𐤌𐤇𐤉𐤉 𐤕+𐤌	H2416	form
 100:50:14	𐤅𐤉𐤎𐤕𐤅𐤌	english	𐤅+[𐤉] 𐤎𐤕𐤅𐤌 	H5640	form
+100:50:22	𐤋𐤑𐤁𐤅𐤓	spelling	𐤋 𐤑𐤁𐤅𐤓 	H6651	matres
 100:50:33	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
 100:50:37	𐤉𐤏𐤁𐤉𐤓𐤅	spelling	[𐤉] 𐤏𐤁𐤉𐤓 𐤅	H5674	matres
 100:51:6	𐤍𐤁𐤒𐤔𐤄𐤅	english	[𐤍] 𐤁𐤒𐤔𐤄𐤅 	H1245	form
 100:51:19	𐤉𐤅𐤐𐤉𐤅	spelling	 𐤉𐤅𐤐𐤉 𐤅	H3308	matres
+100:51:21	𐤋𐤌𐤇𐤉𐤉𐤕𐤍𐤅	spelling	𐤋 𐤌𐤇𐤉𐤉 𐤕+𐤍𐤅	H2416	form
+100:51:28	𐤂𐤍𐤁𐤅𐤄𐤅	spelling	 𐤂𐤍𐤁𐤅𐤄 𐤅	H1591	matres
+100:51:31	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
+100:51:31	𐤅𐤉𐤏𐤍𐤅𐤄𐤅	spelling	𐤅 𐤉𐤏𐤍𐤅𐤄 𐤅	H3284	matres
+100:51:34	𐤌𐤂𐤉𐤁𐤅𐤓𐤉𐤅	english	𐤌 𐤂𐤉𐤁𐤅𐤓 𐤉+𐤅	H1368	matres
+100:51:38	𐤂𐤉𐤁𐤅𐤓𐤉𐤅	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉+𐤅	H1368	matres
+100:51:38	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
+100:51:38	𐤔𐤋𐤅𐤐𐤅𐤕	spelling	𐤔 𐤋𐤅𐤐𐤅𐤕 	H3943	matres
+100:51:39	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:51:40	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
+100:51:43	𐤅𐤉𐤀𐤎𐤅𐤓	spelling	𐤅+[𐤉] 𐤀𐤎𐤅𐤓 	H631	form
 100:51:51	𐤁𐤌𐤅𐤊𐤓𐤉𐤍𐤅	english	𐤁 𐤌𐤅𐤊𐤓 𐤉+𐤍𐤅	H4376	matres
+100:52:9	𐤅𐤉𐤊𐤌𐤓𐤅	spelling	𐤅+[𐤉] 𐤊𐤌𐤓 𐤅	H3648	root
 100:52:13	𐤁𐤉𐤅𐤐𐤉𐤅	english	𐤁 𐤉𐤅𐤐𐤉 𐤅	H3308	matres
 100:52:13	𐤅𐤁𐤕𐤅𐤀𐤓𐤅	english	𐤅+𐤁 𐤕𐤅𐤀𐤓 𐤅	H8389	matres
+100:52:18	𐤋𐤌𐤇𐤉𐤉𐤕𐤍𐤅	spelling	𐤋 𐤌𐤇𐤉𐤉 𐤕+𐤍𐤅	H2416	form
+100:52:25	𐤕𐤕𐤐𐤓𐤃𐤅	spelling	[𐤕𐤕] 𐤐𐤓𐤃 𐤅	H6504	root
 100:52:30	𐤋𐤌𐤇𐤉𐤉𐤕𐤍𐤅	spelling	𐤋 𐤌𐤇𐤉𐤉 𐤕+𐤍𐤅	H2416	form
 100:52:31	𐤅𐤀𐤑𐤅𐤅𐤄	spelling	𐤅+[𐤀] 𐤑𐤅𐤅𐤄 	H6680	matres
 100:52:34	𐤄𐤔𐤉𐤁𐤅𐤕𐤉𐤅	spelling	 𐤄𐤔𐤉𐤁𐤅𐤕 𐤉+𐤅	H7725	form
+100:52:37	𐤕𐤂𐤁𐤓	spelling	[𐤕] 𐤂𐤁𐤓 	H1396	root
+100:53:11	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
 100:53:12	𐤅𐤆𐤁𐤅𐤋𐤅𐤍	spelling	𐤅 𐤆𐤁𐤅𐤋𐤅𐤍 	H2074	root
 100:53:14	𐤌𐤍𐤅𐤕𐤉𐤄𐤌	english	𐤌𐤍+𐤅 𐤕𐤉𐤄 𐤌	H8429	matres
+100:53:20	𐤅𐤉𐤕𐤇𐤊𐤌	spelling	𐤅+[𐤉𐤕] 𐤇𐤊𐤌 	H2449	root
 100:53:29	𐤂𐤉𐤁𐤅𐤓𐤉𐤅	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉+𐤅	H1368	matres
+100:53:32	𐤅𐤉𐤍𐤏𐤋	english	𐤅+[𐤉] 𐤍𐤏𐤋 	H5274	root
+100:54:9	𐤅𐤕𐤕𐤐𐤀𐤓	spelling	𐤅+[𐤕𐤕] 𐤐𐤀𐤓 	H6286	root
+100:54:9	𐤂𐤉𐤁𐤅𐤓𐤉𐤉	english	 𐤂𐤉𐤁𐤅𐤓 𐤉+𐤉	H1368	matres
+100:54:9	𐤕𐤈𐤁𐤏	spelling	[𐤕] 𐤈𐤁𐤏 	H2883	root
 100:54:10	𐤄𐤔𐤉𐤁𐤅𐤕𐤉𐤄	spelling	 𐤄𐤔𐤉𐤁𐤅𐤕 𐤉+𐤄	H7725	form
+100:54:16	𐤅𐤉𐤕𐤂𐤅𐤋𐤋	spelling	𐤅+[𐤉𐤕] 𐤂𐤅𐤋𐤋 	H1556	matres
 100:54:18	𐤕𐤉𐤕𐤍	spelling	[𐤕] 𐤉𐤕𐤍 	H5414	form
 100:54:25	𐤀𐤔𐤓𐤅𐤐	spelling	[𐤀] 𐤔𐤓𐤅𐤐 	H8313	form
+100:54:27	𐤁𐤊𐤕𐤅𐤍𐤕𐤅	spelling	𐤁 𐤊𐤕𐤅𐤍𐤕 𐤅	H3801	matres
 100:54:28	𐤅𐤉𐤒𐤁𐤋𐤄	spelling	𐤅+[𐤉] 𐤒𐤁𐤋 𐤄	H6901	root
 100:54:31	𐤕𐤕𐤐𐤀𐤓𐤅	english	[𐤕𐤕] 𐤐𐤀𐤓 𐤅	H6286	root
 100:54:33	𐤅𐤎𐤐𐤅𐤓	spelling	𐤅 𐤎𐤐𐤅𐤓 	H5608	matres
@@ -241,6 +484,8 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:54:36	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
 100:54:37	𐤔𐤅𐤅𐤒𐤉	english	 𐤔𐤅𐤅𐤒 𐤉	H7785	matres
 100:54:37	𐤉𐤓𐤉𐤊𐤅	spelling	 𐤉𐤓𐤉𐤊 𐤅	H3409	matres
+100:54:38	𐤉𐤇𐤓𐤉𐤁	spelling	[𐤉] 𐤇𐤓𐤉𐤁 	H2717	matres
+100:54:39	𐤓𐤅𐤊𐤁𐤉	spelling	 𐤓𐤅𐤊𐤁 𐤉	H7393	matres
 100:54:47	𐤅𐤂𐤅𐤔𐤍	english	𐤅 𐤂𐤅𐤔 𐤍	H1487	root
 100:54:50	𐤕𐤇𐤐𐤅𐤑	spelling	[𐤕] 𐤇𐤐𐤅𐤑 	H2654	matres
 100:54:50	𐤕𐤇𐤐𐤅𐤑	spelling	[𐤕] 𐤇𐤐𐤅𐤑 	H2654	matres
@@ -252,24 +497,43 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:54:74	𐤄𐤇𐤉𐤉𐤋𐤉𐤌	spelling	𐤄 𐤇𐤉𐤉𐤋 𐤉𐤌	H2428	matres
 100:54:74	𐤅𐤄𐤂𐤉𐤁𐤅𐤓𐤉𐤌	spelling	𐤅+𐤄 𐤂𐤉𐤁𐤅𐤓 𐤉𐤌	H1368	matres
 100:54:80	𐤅𐤒𐤈𐤅𐤓𐤕	spelling	𐤅 𐤒𐤈𐤅𐤓𐤕 	H7004	matres
+100:54:83	𐤍𐤅𐤔𐤀𐤅𐤕	english	[𐤍] 𐤅𐤔𐤀𐤅 𐤕	H5375	form
+100:54:84	𐤅𐤒𐤈𐤅𐤓𐤕	spelling	𐤅 𐤒𐤈𐤅𐤓𐤕 	H7004	matres
 100:54:85	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
+100:54:92	𐤁𐤊𐤉𐤍𐤅𐤓	spelling	𐤁 𐤊𐤉𐤍𐤅𐤓 	H3658	matres
+100:54:93	𐤁𐤊𐤉𐤍𐤅𐤓	spelling	𐤁 𐤊𐤉𐤍𐤅𐤓 	H3658	matres
+100:54:93	𐤅𐤃𐤉𐤁𐤓𐤕	spelling	𐤅 𐤃𐤉𐤁𐤓 𐤕	H1697	matres
+100:54:95	𐤅𐤕𐤍𐤂𐤍	spelling	𐤅+[𐤕] 𐤍𐤂𐤍 	H5059	root
 100:54:96	𐤅𐤕𐤍𐤂𐤍	spelling	𐤅+[𐤕] 𐤍𐤂𐤍 	H5059	root
+100:54:99	𐤅𐤕𐤍𐤂𐤍	spelling	𐤅+[𐤕] 𐤍𐤂𐤍 	H5059	root
 100:54:104	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
 100:55:7	𐤂𐤉𐤁𐤅𐤓𐤉𐤅	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉+𐤅	H1368	matres
+100:55:9	𐤌𐤐𐤅𐤆𐤓𐤉𐤌	spelling	[𐤌] 𐤐𐤅𐤆𐤓 𐤉𐤌	H6340	matres
+100:55:18	𐤅𐤉𐤅𐤔𐤉𐤁𐤌	spelling	𐤅 𐤉𐤅𐤔𐤉𐤁 𐤌	H3427	matres
 100:55:20	𐤅𐤆𐤁𐤅𐤋𐤅𐤍	spelling	𐤅 𐤆𐤁𐤅𐤋𐤅𐤍 	H2074	root
 100:55:30	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
+100:55:31	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
 100:56:12	𐤅𐤆𐤁𐤅𐤋𐤅𐤍	spelling	𐤅 𐤆𐤁𐤅𐤋𐤅𐤍 	H2074	root
+100:56:18	𐤕𐤏𐤑𐤁	spelling	[𐤕] 𐤏𐤑𐤁 	H6087	root
+100:56:22	𐤅𐤉𐤀𐤎𐤅𐤐	spelling	𐤅+[𐤉] 𐤀𐤎𐤅𐤐 	H622	matres
 100:56:30	𐤅𐤎𐤅𐤐𐤃𐤉𐤌	spelling	𐤅 𐤎𐤅𐤐𐤃 𐤉𐤌	H5594	matres
 100:56:30	𐤌𐤒𐤅𐤍𐤍𐤉𐤌	spelling	𐤌 𐤒𐤅𐤍𐤍 𐤉𐤌	H7075	matres
+100:56:36	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
+100:56:36	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
 100:56:38	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:56:64	𐤅𐤉𐤏𐤍𐤅𐤄𐤅	spelling	𐤅 𐤉𐤏𐤍𐤅𐤄 𐤅	H3284	matres
 100:57:1	𐤍𐤒𐤁𐤓	spelling	[𐤍] 𐤒𐤁𐤓 	H6912	root
 100:57:2	𐤅𐤕𐤂𐤁𐤓	spelling	𐤅+[𐤕] 𐤂𐤁𐤓 	H1396	root
 100:57:2	𐤅𐤉𐤀𐤎𐤅𐤓	spelling	𐤅+[𐤉] 𐤀𐤎𐤅𐤓 	H631	form
+100:57:9	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:57:19	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:57:19	𐤓𐤅𐤊𐤁𐤉	spelling	 𐤓𐤅𐤊𐤁 𐤉	H7393	matres
+100:57:21	𐤅𐤍𐤍𐤒𐤌𐤄	spelling	𐤅+[𐤍] 𐤍𐤒𐤌 𐤄	H5358	root
+100:57:30	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:57:32	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:57:40	𐤉𐤌𐤋𐤉𐤊𐤅	english	[𐤉] 𐤌𐤋𐤉𐤊 𐤅	H4427	matres
+100:57:43	𐤅𐤁𐤃𐤅𐤋𐤇	spelling	𐤅 𐤁𐤃𐤅𐤋𐤇 	H916	matres
+100:58:5	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
 100:58:18	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:58:19	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:59:2	𐤅𐤆𐤁𐤅𐤋𐤅𐤍	spelling	𐤅 𐤆𐤁𐤅𐤋𐤅𐤍 	H2074	root
@@ -282,17 +546,27 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:61:10	𐤅𐤉𐤕𐤇𐤊𐤌	spelling	𐤅+[𐤉𐤕] 𐤇𐤊𐤌 	H2449	root
 100:61:10	𐤅𐤉𐤒𐤎𐤅𐤌	english	𐤅+[𐤉] 𐤒𐤎𐤅𐤌 	H7080	matres
 100:61:10	𐤇𐤉𐤉𐤋𐤅𐤕	spelling	 𐤇𐤉𐤉𐤋 𐤅𐤕	H2428	matres
+100:61:11	𐤅𐤉𐤕𐤉𐤉𐤀𐤔	spelling	𐤅+[𐤉𐤕] 𐤉𐤉𐤀𐤔 	H2976	matres
+100:61:12	𐤍𐤕𐤉𐤉𐤀𐤔	english	[𐤍𐤕] 𐤉𐤉𐤀𐤔 	H2976	matres
 100:61:13	𐤅𐤉𐤕𐤏𐤔𐤓	english	𐤅+[𐤉𐤕] 𐤏𐤔𐤓 	H6238	root
 100:61:15	𐤅𐤉𐤄𐤓𐤅𐤂	spelling	𐤅+[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
 100:61:19	𐤁𐤄𐤔𐤕𐤍𐤅𐤕	english	𐤁+[𐤄] 𐤔𐤕𐤍 𐤅𐤕	H8366	root
+100:61:21	𐤀𐤅𐤃𐤅𐤕𐤉𐤄	spelling	 𐤀𐤅𐤃𐤅𐤕 𐤉+𐤄	H182	root
+100:61:21	𐤅𐤋𐤓𐤇𐤅𐤑	spelling	𐤅+𐤋 𐤓𐤇𐤅𐤑 	H7364	matres
+100:61:22	𐤅𐤕𐤕𐤓𐤐𐤀	english	𐤅+[𐤕𐤕] 𐤓𐤐𐤀 	H7495	root
+100:62:1	𐤅𐤉𐤔𐤉𐤌𐤅𐤄𐤅	spelling	𐤅 𐤉𐤔𐤉𐤌𐤅𐤄 𐤅	H3451	matres
 100:62:2	𐤅𐤉𐤅𐤔𐤌	spelling	𐤅+[𐤉] 𐤅𐤔𐤌 	H7760	form
 100:62:3	𐤅𐤉𐤅𐤔𐤌	spelling	𐤅+[𐤉] 𐤅𐤔𐤌 	H7760	form
 100:62:4	𐤅𐤉𐤅𐤔𐤌	spelling	𐤅+[𐤉] 𐤅𐤔𐤌 	H7760	form
+100:62:5	𐤅𐤉𐤅𐤔𐤌	spelling	𐤅+[𐤉] 𐤅𐤔𐤌 	H7760	form
 100:62:23	𐤅𐤉𐤔𐤉𐤌𐤅𐤄𐤅	spelling	𐤅 𐤉𐤔𐤉𐤌𐤅𐤄 𐤅	H3451	matres
 100:62:24	𐤅𐤉𐤅𐤔𐤌	spelling	𐤅+[𐤉] 𐤅𐤔𐤌 	H7760	form
 100:63:4	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:64:7	𐤉𐤕𐤉𐤉𐤏𐤑	english	[𐤉𐤕] 𐤉𐤉𐤏𐤑 	H3289	matres
 100:64:8	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
+100:64:28	𐤅𐤉𐤕𐤇𐤊𐤌	spelling	𐤅+[𐤉𐤕] 𐤇𐤊𐤌 	H2449	root
+100:64:29	𐤍𐤕𐤊𐤍𐤄	english	[𐤍] 𐤕𐤊𐤍 𐤄	H3559	form
+100:64:29	𐤅𐤉𐤕𐤉𐤉𐤀𐤔	spelling	𐤅+[𐤉𐤕] 𐤉𐤉𐤀𐤔 	H2976	matres
 100:65:5	𐤅𐤍𐤔𐤌𐤉𐤃𐤌	english	𐤅+[𐤍] 𐤔𐤌𐤉𐤃 𐤌	H8045	matres
 100:65:10	𐤅𐤄𐤕𐤒𐤁𐤑𐤕𐤌	english	𐤅+[𐤄𐤕] 𐤒𐤁𐤑 𐤕+𐤌	H6908	root
 100:65:13	𐤅𐤋𐤔𐤅𐤈𐤓𐤉𐤌	spelling	𐤅+𐤋 𐤔𐤅𐤈𐤓 𐤉𐤌	H7860	matres
@@ -302,79 +576,137 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:65:33	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
 100:65:35	𐤅𐤉𐤏𐤁𐤉𐤃𐤅	spelling	𐤅+[𐤉] 𐤏𐤁𐤉𐤃 𐤅	H5647	matres
 100:65:37	𐤌𐤉𐤓𐤓𐤅	spelling	 𐤌𐤉𐤓𐤓 𐤅	H4843	matres
+100:65:38	𐤉𐤏𐤁𐤉𐤃𐤅	spelling	[𐤉] 𐤏𐤁𐤉𐤃 𐤅	H5647	matres
+100:65:38	𐤉𐤐𐤓𐤅𐤑𐤅	spelling	[𐤉] 𐤐𐤓𐤅𐤑 𐤅	H6555	matres
+100:66:6	𐤅𐤉𐤊𐤁𐤉𐤃𐤅	spelling	𐤅+[𐤉] 𐤊𐤁𐤉𐤃 𐤅	H3513	matres
+100:66:9	𐤉𐤐𐤓𐤅𐤑𐤅	spelling	[𐤉] 𐤐𐤓𐤅𐤑 𐤅	H6555	matres
 100:66:20	𐤉𐤓𐤉𐤀𐤉𐤌	spelling	 𐤉𐤓𐤉𐤀 𐤉𐤌	H3372	matres
+100:66:31	𐤅𐤄𐤌𐤉𐤉𐤋𐤃𐤅𐤕	english	𐤅+𐤄 𐤌𐤉𐤉𐤋𐤃𐤅𐤕 	H4138	matres
+100:67:3	𐤌𐤉𐤓𐤓𐤅	spelling	 𐤌𐤉𐤓𐤓 𐤅	H4843	matres
+100:67:7	𐤌𐤂𐤉𐤁𐤅𐤓𐤉	spelling	𐤌 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:67:17	𐤐𐤉𐤕𐤓𐤅	english	 𐤐𐤉𐤕𐤓 𐤅	H6622	matres
 100:67:19	𐤉𐤇𐤓𐤉𐤁	spelling	[𐤉] 𐤇𐤓𐤉𐤁 	H2717	matres
+100:67:23	𐤉𐤅𐤏𐤑𐤉𐤊	spelling	 𐤉𐤅𐤏𐤑 𐤉+𐤊	H3289	form
+100:67:24	𐤉𐤅𐤏𐤑𐤉𐤅	spelling	 𐤉𐤅𐤏𐤑 𐤉+𐤅	H3289	form
 100:67:25	𐤅𐤐𐤕𐤓𐤅𐤍𐤅	spelling	𐤅 𐤐𐤕𐤓𐤅𐤍 𐤅	H6623	root
 100:67:28	𐤅𐤍𐤉𐤒𐤄	spelling	𐤅 𐤍𐤉𐤒𐤄 	H5352	matres
 100:67:29	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:67:29	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:67:30	𐤅𐤉𐤍𐤂𐤏𐤄𐤅	english	𐤅+[𐤉] 𐤍𐤂𐤏𐤄 𐤅	H5060	form
 100:67:30	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:67:33	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:67:37	𐤅𐤍𐤉𐤒𐤄	spelling	𐤅 𐤍𐤉𐤒𐤄 	H5352	matres
 100:67:53	𐤆𐤊𐤅𐤓𐤉𐤄𐤌	spelling	 𐤆𐤊𐤅𐤓𐤉𐤄 𐤌	H2148	matres
 100:67:55	𐤅𐤋𐤎𐤅𐤊𐤅	english	𐤅+𐤋 𐤎𐤅𐤊 𐤅	H5480	root
 100:67:55	𐤅𐤋𐤄𐤇𐤕𐤋𐤅	english	𐤅+𐤋+[𐤄] 𐤇𐤕𐤋 𐤅	H2853	root
 100:67:55	𐤇𐤋𐤅𐤒𐤉	english	 𐤇𐤋𐤅𐤒 𐤉	H2506	matres
 100:67:55	𐤉𐤕𐤊𐤎𐤄	english	[𐤉𐤕] 𐤊𐤎𐤄 	H3680	root
+100:67:56	𐤁𐤇𐤌𐤅𐤋	english	𐤁 𐤇𐤌𐤅𐤋 	H2550	matres
+100:67:56	𐤅𐤕𐤒𐤁𐤋𐤌	spelling	𐤅+[𐤕] 𐤒𐤁𐤋 𐤌	H6901	root
+100:68:2	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:68:2	𐤅𐤉𐤔𐤉𐤁𐤉𐤄	english	𐤅 𐤉𐤔𐤉𐤁 𐤉+𐤄	H3437	form
 100:68:3	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:68:25	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:68:28	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
+100:68:29	𐤆𐤊𐤅𐤓𐤉𐤄𐤌	spelling	 𐤆𐤊𐤅𐤓𐤉𐤄 𐤌	H2148	matres
 100:68:30	𐤅𐤌𐤍𐤉𐤒𐤕𐤅	spelling	𐤅+[𐤌] 𐤍𐤉𐤒 𐤕+𐤅	H5134	matres
+100:69:6	𐤉𐤏𐤁𐤅𐤃	spelling	[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
 100:69:7	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:70:6	𐤉𐤇𐤔𐤅𐤁	spelling	[𐤉] 𐤇𐤔𐤅𐤁 	H2803	matres
 100:70:10	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:70:12	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:70:14	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
 100:70:17	𐤁𐤄𐤓𐤏𐤉𐤁	english	𐤁+𐤄 𐤓𐤏𐤉𐤁 	H7458	matres
 100:70:33	𐤅𐤉𐤊𐤁𐤃𐤅𐤄𐤅	spelling	𐤅+[𐤉] 𐤊𐤁𐤃𐤅𐤄𐤅 	H3513	form
 100:71:5	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:71:5	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:71:13	𐤅𐤁𐤂𐤉𐤋𐤅𐤋𐤉	english	𐤅+𐤁 𐤂𐤉𐤋𐤅𐤋 𐤉	H1544	matres
+100:71:16	𐤅𐤉𐤋𐤇𐤑𐤌	english	𐤅+[𐤉] 𐤋𐤇𐤑 𐤌	H3905	root
+100:71:16	𐤅𐤉𐤃𐤇𐤒𐤌	english	𐤅+[𐤉] 𐤃𐤇𐤒 𐤌	H1766	root
+100:72:10	𐤒𐤉𐤁𐤑𐤅	english	 𐤒𐤉𐤁𐤑 𐤅	H6908	matres
+100:72:12	𐤄𐤇𐤉𐤉𐤋𐤉𐤌	spelling	𐤄 𐤇𐤉𐤉𐤋 𐤉𐤌	H2428	matres
 100:72:14	𐤅𐤄𐤇𐤉𐤉𐤋𐤉𐤌	english	𐤅+𐤄 𐤇𐤉𐤉𐤋 𐤉𐤌	H2428	matres
+100:72:20	𐤌𐤋𐤄𐤉𐤋𐤇𐤌	english	𐤌+𐤋+[𐤄] 𐤉𐤋𐤇𐤌 	H3898	form
+100:72:20	𐤅𐤉𐤑𐤅𐤓𐤅	spelling	𐤅+[𐤉] 𐤑𐤅𐤓 𐤅	H6696	root
 100:72:27	𐤅𐤂𐤁𐤅𐤄	spelling	𐤅 𐤂𐤁𐤅𐤄 	H1364	matres
+100:72:29	𐤅𐤇𐤉𐤉𐤋𐤉𐤅	spelling	𐤅 𐤇𐤉𐤉𐤋 𐤉+𐤅	H2428	matres
 100:72:31	𐤇𐤉𐤉𐤋𐤉𐤌	spelling	 𐤇𐤉𐤉𐤋 𐤉𐤌	H2428	matres
+100:72:40	𐤅𐤄𐤁𐤃𐤅𐤋𐤇	english	𐤅+𐤄 𐤁𐤃𐤅𐤋𐤇 	H916	matres
 100:73:10	𐤄𐤇𐤉𐤉𐤋𐤉𐤌	spelling	𐤄 𐤇𐤉𐤉𐤋 𐤉𐤌	H2428	matres
 100:73:11	𐤏𐤉𐤁𐤓𐤅	english	 𐤏𐤉𐤁𐤓 𐤅	H5674	matres
 100:73:27	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:73:29	𐤅𐤄𐤌𐤊𐤔𐤐𐤉𐤌	spelling	𐤅+𐤄+[𐤌] 𐤊𐤔𐤐 𐤉𐤌	H3784	root
 100:73:34	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:73:43	𐤅𐤉𐤊𐤍𐤉𐤏𐤅	spelling	𐤅+[𐤉] 𐤊𐤍𐤉𐤏 𐤅	H3665	matres
 100:74:3	𐤅𐤉𐤊𐤍𐤉𐤏	spelling	𐤅+[𐤉] 𐤊𐤍𐤉𐤏 	H3665	matres
+100:74:12	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
+100:74:14	𐤉𐤅𐤐𐤉𐤄	english	 𐤉𐤅𐤐𐤉 𐤄	H3308	matres
+100:74:14	𐤕𐤅𐤀𐤓𐤄	spelling	 𐤕𐤅𐤀𐤓 𐤄	H8389	matres
+100:74:22	𐤅𐤉𐤄𐤓𐤅𐤂	spelling	𐤅+[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
 100:75:2	𐤍𐤔𐤋𐤌	spelling	[𐤍] 𐤔𐤋𐤌 	H7999	root
 100:75:5	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:75:5	𐤉𐤓𐤃𐤅𐤐	spelling	[𐤉] 𐤓𐤃𐤅𐤐 	H7291	matres
+100:75:13	𐤅𐤋𐤄𐤉𐤋𐤇𐤌	english	𐤅+𐤋+[𐤄] 𐤉𐤋𐤇𐤌 	H3898	form
 100:75:22	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:76:19	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
 100:76:27	𐤅𐤉𐤊𐤁𐤉𐤃	spelling	𐤅+[𐤉] 𐤊𐤁𐤉𐤃 	H3513	matres
+100:76:29	𐤅𐤇𐤓𐤈𐤅𐤌𐤉𐤅	english	𐤅 𐤇𐤓𐤈𐤅𐤌 𐤉+𐤅	H2748	matres
+100:76:29	𐤉𐤅𐤕𐤍	spelling	[𐤉] 𐤅𐤕𐤍 	H5414	form
+100:76:32	𐤅𐤇𐤌𐤉𐤔𐤄	spelling	𐤅 𐤇𐤌𐤉𐤔 𐤄	H2568	matres
 100:76:33	𐤓𐤅𐤐𐤀𐤉	english	 𐤓𐤅𐤐𐤀 𐤉	H7495	matres
 100:76:37	𐤅𐤉𐤕𐤏𐤑𐤋𐤅	english	𐤅+[𐤉𐤕] 𐤏𐤑𐤋 𐤅	H6101	root
+100:76:40	𐤋𐤓𐤊𐤅𐤁	spelling	𐤋 𐤓𐤊𐤅𐤁 	H7398	root
 100:76:42	𐤅𐤂𐤁𐤅𐤄	spelling	𐤅 𐤂𐤁𐤅𐤄 	H1364	matres
 100:76:42	𐤅𐤏𐤅𐤌𐤒	english	𐤅 𐤏𐤅𐤌𐤒 	H6009	matres
 100:76:44	𐤍𐤊𐤀𐤁	english	[𐤍] 𐤊𐤀𐤁 	H3510	root
 100:76:45	𐤋𐤓𐤊𐤅𐤁	spelling	𐤋 𐤓𐤊𐤅𐤁 	H7398	root
 100:76:47	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:76:49	𐤉𐤅𐤏𐤑𐤉𐤅	spelling	 𐤉𐤅𐤏𐤑 𐤉+𐤅	H3289	form
 100:76:50	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
+100:76:52	𐤅𐤍𐤌𐤄𐤓	english	𐤅+[𐤍] 𐤌𐤄𐤓 	H4116	root
+100:76:53	𐤁𐤕𐤅𐤀𐤓	spelling	𐤁 𐤕𐤅𐤀𐤓 	H8389	matres
 100:76:59	𐤁𐤑𐤅𐤏𐤍	english	𐤁 𐤑𐤅𐤏𐤍 	H6814	matres
+100:77:6	𐤁𐤕𐤅𐤀𐤓	spelling	𐤁 𐤕𐤅𐤀𐤓 	H8389	matres
+100:77:8	𐤅𐤉𐤊𐤁𐤉𐤃	spelling	𐤅+[𐤉] 𐤊𐤁𐤉𐤃 	H3513	matres
+100:77:20	𐤌𐤄𐤁𐤍𐤉𐤉𐤍	english	𐤌+𐤄 𐤁𐤍𐤉 𐤉+𐤍	H1121	form
 100:77:26	𐤅𐤑𐤉𐤐𐤅𐤓𐤄	english	𐤅 𐤑𐤉𐤐𐤅𐤓𐤄 	H6855	matres
 100:77:26	𐤌𐤊𐤋𐤊𐤋𐤕𐤅	english	 𐤌𐤊𐤋𐤊𐤋 𐤕+𐤅	H3557	form
+100:77:43	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+100:77:49	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:79:5	𐤅𐤃𐤉𐤁𐤓𐤕	spelling	𐤅 𐤃𐤉𐤁𐤓 𐤕	H1697	matres
 100:79:7	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:79:8	𐤀𐤉𐤔𐤕𐤅	spelling	 𐤀𐤉𐤔 𐤕+𐤅	H376	root
 100:79:13	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
 100:79:19	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
+100:79:20	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
 100:79:22	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
 100:79:25	𐤕𐤇𐤐𐤑𐤅	spelling	[𐤕] 𐤇𐤐𐤑 𐤅	H2654	root
 100:79:25	𐤅𐤉𐤏𐤍𐤅𐤄𐤅	spelling	𐤅 𐤉𐤏𐤍𐤅𐤄 𐤅	H3284	matres
 100:79:27	𐤅𐤄𐤇𐤓𐤈𐤅𐤌𐤉𐤌	spelling	𐤅+𐤄 𐤇𐤓𐤈𐤅𐤌 𐤉𐤌	H2748	matres
+100:79:28	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
+100:79:28	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
 100:79:29	𐤌𐤈𐤉𐤄𐤌	english	 𐤌𐤈𐤉𐤄 𐤌	H4294	matres
+100:79:31	𐤅𐤍𐤁𐤇𐤍𐤄	english	𐤅+[𐤍] 𐤁𐤇𐤍 𐤄	H974	root
 100:79:40	𐤌𐤈𐤅𐤕𐤉𐤍𐤅	spelling	 𐤌𐤈𐤅𐤕 𐤉+𐤍𐤅	H4294	form
 100:79:40	𐤌𐤈𐤅𐤕𐤉𐤍𐤅	spelling	 𐤌𐤈𐤅𐤕 𐤉+𐤍𐤅	H4294	form
 100:79:50	𐤅𐤉𐤅𐤔𐤉𐤁𐤊	spelling	𐤅 𐤉𐤅𐤔𐤉𐤁 𐤊	H3427	matres
 100:79:53	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
+100:79:56	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
 100:80:3	𐤅𐤉𐤄𐤐𐤅𐤊	spelling	𐤅+[𐤉] 𐤄𐤐𐤅𐤊 	H2015	form
 100:80:4	𐤅𐤋𐤔𐤀𐤅𐤁	spelling	𐤅+𐤋 𐤔𐤀𐤅𐤁 	H7579	matres
 100:80:5	𐤕𐤁𐤔𐤉𐤋𐤄	english	[𐤕] 𐤁𐤔𐤉𐤋 𐤄	H1310	matres
 100:80:6	𐤅𐤉𐤔𐤓𐤅𐤑	english	𐤅+[𐤉] 𐤔𐤓𐤅𐤑 	H8317	matres
+100:80:8	𐤕𐤁𐤔𐤉𐤋𐤌	english	[𐤕] 𐤁𐤔𐤉𐤋 𐤌	H1310	matres
+100:80:8	𐤅𐤉𐤆𐤉𐤏𐤅	spelling	𐤅 𐤉𐤆𐤉𐤏 𐤅	H3154	matres
+100:80:14	𐤅𐤇𐤅𐤋𐤃	english	𐤅 𐤇𐤅𐤋𐤃 	H2467	matres
+100:80:17	𐤄𐤐𐤓𐤏𐤅𐤔𐤉𐤌	english	𐤄 𐤐𐤓𐤏𐤅𐤔 𐤉𐤌	H6550	matres
+100:80:19	𐤅𐤉𐤍𐤏𐤋𐤅	english	𐤅+[𐤉] 𐤍𐤏𐤋 𐤅	H5274	root
+100:80:21	𐤅𐤕𐤉𐤔𐤋𐤇	english	𐤅+[𐤕] 𐤉𐤔𐤋𐤇 	H7971	form
 100:80:33	𐤅𐤇𐤓𐤂𐤅𐤋	english	𐤅 𐤇𐤓𐤂𐤅𐤋 	H2728	matres
 100:80:35	𐤅𐤉𐤄𐤐𐤅𐤊	spelling	𐤅+[𐤉] 𐤄𐤐𐤅𐤊 	H2015	form
+100:80:41	𐤁𐤊𐤅𐤓𐤉𐤄𐤌	spelling	 𐤁𐤊𐤅𐤓𐤉𐤄 𐤌	H1062	matres
 100:80:46	𐤁𐤊𐤅𐤓𐤉𐤄𐤌	spelling	 𐤁𐤊𐤅𐤓𐤉𐤄 𐤌	H1062	matres
+100:80:48	𐤁𐤊𐤅𐤓𐤉𐤄𐤌	spelling	 𐤁𐤊𐤅𐤓𐤉𐤄 𐤌	H1062	matres
 100:80:51	𐤀𐤋𐤉𐤉𐤊	spelling	 𐤀𐤋𐤉 𐤉+𐤊	H410	form
 100:80:51	𐤀𐤋𐤉𐤉𐤊	spelling	 𐤀𐤋𐤉 𐤉+𐤊	H410	form
 100:80:53	𐤁𐤊𐤅𐤓𐤉𐤄𐤌	spelling	 𐤁𐤊𐤅𐤓𐤉𐤄 𐤌	H1062	matres
@@ -385,32 +717,148 @@ ref	word	witness	prefixes [preformative] stem tails	SN	stem is
 100:81:9	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
 100:81:12	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
 100:81:15	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
+100:81:16	𐤅𐤉𐤕𐤀𐤆𐤓𐤅	english	𐤅+[𐤉𐤕] 𐤀𐤆𐤓 𐤅	H247	root
+100:81:17	𐤅𐤕𐤂𐤁𐤓	spelling	𐤅+[𐤕] 𐤂𐤁𐤓 	H1396	root
+100:81:18	𐤃𐤉𐤁𐤓𐤅	spelling	 𐤃𐤉𐤁𐤓 𐤅	H1697	matres
+100:81:18	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
 100:81:22	𐤅𐤉𐤀𐤎𐤅𐤓	spelling	𐤅+[𐤉] 𐤀𐤎𐤅𐤓 	H631	form
 100:81:28	𐤄𐤕𐤉𐤉𐤑𐤁𐤅	english	[𐤄𐤕] 𐤉𐤉𐤑𐤁 𐤅	H3320	matres
+100:81:39	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
+100:81:53	𐤒𐤅𐤎𐤌𐤉𐤌	spelling	 𐤒𐤅𐤎𐤌 𐤉𐤌	H7080	matres
+100:81:57	𐤅𐤉𐤊𐤕𐤅𐤁	english	𐤅+[𐤉] 𐤊𐤕𐤅𐤁 	H3789	form
 100:82:25	𐤅𐤉𐤐𐤎𐤅𐤋	english	𐤅+[𐤉] 𐤐𐤎𐤅𐤋 	H6458	matres
+100:82:25	𐤅𐤉𐤊𐤕𐤅𐤁	english	𐤅+[𐤉] 𐤊𐤕𐤅𐤁 	H3789	form
+100:82:29	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:83:1	𐤄𐤒𐤅𐤓𐤁𐤍𐤅𐤕	spelling	𐤄 𐤒𐤅𐤓𐤁𐤍 𐤅𐤕	H7133	matres
 100:83:9	𐤄𐤒𐤅𐤓𐤁𐤍𐤅𐤕	spelling	𐤄 𐤒𐤅𐤓𐤁𐤍 𐤅𐤕	H7133	matres
 100:83:17	𐤅𐤁𐤇𐤅𐤃𐤔	spelling	𐤅+𐤁 𐤇𐤅𐤃𐤔 	H2320	matres
+100:83:18	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
+100:83:32	𐤅𐤕𐤉𐤎𐤂𐤓	english	𐤅+[𐤕] 𐤉𐤎𐤂𐤓 	H5462	form
+100:84:17	𐤅𐤉𐤄𐤓𐤅𐤂	spelling	𐤅+[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
 100:84:21	𐤅𐤉𐤄𐤓𐤅𐤂	spelling	𐤅+[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
 100:84:24	𐤅𐤕𐤉𐤒𐤁𐤓	spelling	𐤅+[𐤕] 𐤉𐤒𐤁𐤓 	H6912	form
 100:84:32	𐤅𐤀𐤄𐤓𐤅𐤍	spelling	𐤅 𐤀𐤄𐤓𐤅𐤍 	H175	root
 100:85:7	𐤕𐤉𐤕𐤍	spelling	[𐤕] 𐤉𐤕𐤍 	H5414	form
 100:85:10	𐤅𐤉𐤄𐤓𐤅𐤂	spelling	𐤅+[𐤉] 𐤄𐤓𐤅𐤂 	H2026	matres
 100:85:21	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
+100:85:25	𐤉𐤓𐤉𐤃𐤕	spelling	 𐤉𐤓𐤉𐤃 𐤕	H3381	matres
+100:85:57	𐤅𐤉𐤇𐤌𐤅𐤃	english	𐤅+[𐤉] 𐤇𐤌𐤅𐤃 	H2530	matres
+100:85:57	𐤉𐤇𐤐𐤅𐤑	spelling	[𐤉] 𐤇𐤐𐤅𐤑 	H2654	matres
+100:87:7	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
 100:87:10	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
 100:88:4	𐤉𐤕𐤉𐤉𐤑𐤁	spelling	[𐤉𐤕] 𐤉𐤉𐤑𐤁 	H3320	matres
 100:88:15	𐤅𐤄𐤊𐤅𐤄𐤍𐤉𐤌	spelling	𐤅+𐤄 𐤊𐤅𐤄𐤍 𐤉𐤌	H3548	matres
 100:88:16	𐤑𐤉𐤅𐤄𐤅	spelling	 𐤑𐤉𐤅𐤄 𐤅	H6680	matres
+100:88:17	𐤅𐤄𐤊𐤅𐤄𐤍𐤉𐤌	spelling	𐤅+𐤄 𐤊𐤅𐤄𐤍 𐤉𐤌	H3548	matres
+100:88:33	𐤅𐤉𐤀𐤎𐤅𐤐	spelling	𐤅+[𐤉] 𐤀𐤎𐤅𐤐 	H622	matres
+100:88:36	𐤁𐤍𐤅𐤕𐤉𐤅	spelling	 𐤁𐤍𐤅𐤕 𐤉+𐤅	H1323	form
+100:88:39	𐤂𐤉𐤁𐤅𐤓𐤉	spelling	 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:88:53	𐤅𐤉𐤏𐤍𐤅𐤄𐤅	spelling	𐤅 𐤉𐤏𐤍𐤅𐤄 𐤅	H3284	matres
+100:88:54	𐤅𐤋𐤔𐤀𐤅𐤁	spelling	𐤅+𐤋 𐤔𐤀𐤅𐤁 	H7579	matres
+100:88:63	𐤋𐤏𐤓𐤅𐤁	spelling	𐤋 𐤏𐤓𐤅𐤁 	H6153	matres
 100:89:8	𐤁𐤆𐤁𐤅𐤋	english	𐤁 𐤆𐤁𐤅𐤋 	H2073	root
+100:89:11	𐤌𐤓𐤅𐤂𐤆𐤊	english	[𐤌] 𐤓𐤅𐤂𐤆 𐤊	H7264	matres
+100:89:16	𐤁𐤎𐤅𐤐𐤕𐤊	english	𐤁 𐤎𐤅𐤐 𐤕+𐤊	H5486	root
 100:89:21	𐤌𐤋𐤈𐤕𐤍𐤅	english	 𐤌𐤋𐤈 𐤕+𐤍𐤅	H4422	root
 100:89:21	𐤅𐤕𐤄𐤃𐤐𐤌	english	𐤅+[𐤕] 𐤄𐤃𐤐 𐤌	H1920	root
+100:89:22	𐤉𐤓𐤃𐤅𐤐	spelling	[𐤉] 𐤓𐤃𐤅𐤐 	H7291	matres
+100:89:42	𐤕𐤔𐤓𐤅𐤐	english	[𐤕] 𐤔𐤓𐤅𐤐 	H8313	form
+100:89:47	𐤋𐤏𐤃𐤅𐤋𐤌	english	𐤋 𐤏𐤃𐤅𐤋𐤌 	H5725	matres
+100:90:2	𐤌𐤂𐤉𐤁𐤅𐤓𐤉	spelling	𐤌 𐤂𐤉𐤁𐤅𐤓 𐤉	H1368	matres
 100:90:4	𐤅𐤕𐤂𐤁𐤓	spelling	𐤅+[𐤕] 𐤂𐤁𐤓 	H1396	root
 100:90:33	𐤅𐤋𐤔𐤅𐤐𐤈𐤉𐤅	english	𐤅+𐤋 𐤔𐤅𐤐𐤈 𐤉+𐤅	H8199	form
 100:90:33	𐤔𐤅𐤐𐤈𐤉𐤅	english	 𐤔𐤅𐤐𐤈 𐤉+𐤅	H8199	form
+100:90:43	𐤅𐤆𐤁𐤅𐤋𐤅𐤍	spelling	𐤅 𐤆𐤁𐤅𐤋𐤅𐤍 	H2074	root
 100:90:44	𐤍𐤒𐤁𐤓	spelling	[𐤍] 𐤒𐤁𐤓 	H6912	root
 100:90:47	𐤅𐤉𐤏𐤁𐤅𐤃	spelling	𐤅+[𐤉] 𐤏𐤁𐤅𐤃 	H5647	matres
+102:8:12	𐤅𐤉𐤔𐤉𐤌𐤅𐤄𐤅	spelling	𐤅 𐤉𐤔𐤉𐤌𐤅𐤄 𐤅	H3451	matres
+111:2:21	𐤅𐤉𐤔𐤉𐤌𐤅𐤄𐤅	spelling	𐤅 𐤉𐤔𐤉𐤌𐤅𐤄 𐤅	H3451	matres
+139:7:36	𐤉𐤏𐤅𐤓𐤓	spelling	[𐤉] 𐤏𐤅𐤓𐤓 	H5782	form
+146:11:0	𐤄𐤂𐤍𐤅𐤆	hand	𐤄 𐤂𐤍𐤅𐤆 	H1595	matres
+146:23:0	𐤄𐤂𐤍𐤅𐤆	hand	𐤄 𐤂𐤍𐤅𐤆 	H1595	matres
+149:12:23	𐤅𐤉𐤔𐤉𐤌𐤅𐤄𐤅	spelling	𐤅 𐤉𐤔𐤉𐤌𐤅𐤄 𐤅	H3451	matres
+217:1:123	𐤉𐤏𐤅𐤓𐤓	spelling	[𐤉] 𐤏𐤅𐤓𐤓 	H5782	form
+217:1:332	𐤋𐤔𐤇𐤓𐤓	hand	𐤋 𐤇𐤓𐤓 	H2715a	root
+217:1:373	𐤅𐤉𐤕𐤐𐤅𐤔	spelling	𐤅+[𐤉] 𐤕𐤐𐤅𐤔 	H8610	form
+217:1:419	𐤋𐤔𐤇𐤓𐤓	hand	𐤋 𐤇𐤓𐤓 	H2715a	root
+217:1:429	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+219:1:155	𐤄𐤌𐤔𐤇𐤓𐤓𐤉𐤌	hand	𐤄+[𐤌] 𐤇𐤓𐤓 𐤉𐤌	H2715a	root
+219:1:156	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+219:1:582	𐤄𐤌𐤔𐤇𐤓𐤓𐤉𐤌	hand	𐤄+[𐤌] 𐤇𐤓𐤓 𐤉𐤌	H2715a	root
+219:1:601	𐤄𐤌𐤔𐤇𐤓𐤓𐤉𐤌	hand	𐤄+[𐤌] 𐤇𐤓𐤓 𐤉𐤌	H2715a	root
+219:1:646	𐤄𐤌𐤔𐤇𐤓𐤓𐤉𐤌	hand	𐤄+[𐤌] 𐤇𐤓𐤓 𐤉𐤌	H2715a	root
+219:1:673	𐤄𐤌𐤔𐤇𐤓𐤓𐤉𐤌	hand	𐤄+[𐤌] 𐤇𐤓𐤓 𐤉𐤌	H2715a	root
+219:2:101	𐤌𐤔𐤇𐤓𐤓	hand	[𐤌] 𐤇𐤓𐤓 	H2715a	root
+219:4:493	𐤄𐤌𐤔𐤇𐤓𐤓𐤉𐤌	hand	𐤄+[𐤌] 𐤇𐤓𐤓 𐤉𐤌	H2715a	root
+219:4:493	𐤄𐤌𐤔𐤇𐤓𐤓𐤉𐤌	hand	𐤄+[𐤌] 𐤇𐤓𐤓 𐤉𐤌	H2715a	root
+219:6:416	𐤄𐤌𐤔𐤇𐤓𐤓𐤉𐤌	hand	𐤄+[𐤌] 𐤇𐤓𐤓 𐤉𐤌	H2715a	root
+220:2:138	𐤉𐤔𐤇𐤓𐤓	hand	[𐤉] 𐤇𐤓𐤓 	H2715a	root
+220:2:138	𐤋𐤔𐤇𐤓𐤓	hand	𐤋 𐤇𐤓𐤓 	H2715a	root
+220:2:235	𐤕𐤔𐤇𐤓𐤓	hand	[𐤕] 𐤇𐤓𐤓 	H2715a	root
+220:2:268	𐤅𐤉𐤔𐤇𐤓𐤓	hand	𐤅+[𐤉] 𐤇𐤓𐤓 	H2715a	root
+220:2:311	𐤋𐤔𐤇𐤓𐤓	hand	𐤋 𐤇𐤓𐤓 	H2715a	root
+220:2:313	𐤋𐤔𐤇𐤓𐤓	hand	𐤋 𐤇𐤓𐤓 	H2715a	root
+220:3:253	𐤋𐤀𐤊𐤉𐤋𐤕	hand	𐤋 𐤀𐤊𐤉𐤋 𐤕	H398	matres
+220:4:22	𐤅𐤋𐤔𐤇𐤓𐤓	hand	𐤅+𐤋 𐤇𐤓𐤓 	H2715a	root
+220:4:28	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+220:5:187	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+220:5:263	𐤅𐤉𐤔𐤇𐤓𐤓	hand	𐤅+[𐤉] 𐤇𐤓𐤓 	H2715a	root
+220:6:15	𐤅𐤉𐤔𐤉𐤌𐤅𐤄𐤅	spelling	𐤅 𐤉𐤔𐤉𐤌𐤅𐤄 𐤅	H3451	matres
+220:6:42	𐤋𐤔𐤇𐤓𐤓	hand	𐤋 𐤇𐤓𐤓 	H2715a	root
+220:7:158	𐤉𐤏𐤅𐤓𐤓	spelling	[𐤉] 𐤏𐤅𐤓𐤓 	H5782	form
+220:7:273	𐤋𐤔𐤇𐤓𐤓	hand	𐤋 𐤇𐤓𐤓 	H2715a	root
+220:7:297	𐤁𐤔𐤇𐤓𐤓𐤅	hand	𐤁 𐤇𐤓𐤓 𐤅	H2715a	root
+220:8:46	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+220:9:50	𐤅𐤉𐤔𐤇𐤓𐤓𐤄	hand	𐤅+[𐤉] 𐤇𐤓𐤓 𐤄	H2715a	root
+220:12:21	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+220:12:434	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+220:13:213	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+220:14:76	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+220:14:97	𐤔𐤇𐤓𐤓𐤄	hand	 𐤇𐤓𐤓 𐤄	H2715a	root
+220:15:21	𐤉𐤏𐤅𐤓𐤓	spelling	[𐤉] 𐤏𐤅𐤓𐤓 	H5782	form
+220:16:26	𐤅𐤉𐤔𐤇𐤓𐤓𐤌	hand	𐤅+[𐤉] 𐤇𐤓𐤓 𐤌	H2715a	root
+220:17:146	𐤄𐤌𐤔𐤇𐤓𐤓𐤉𐤌	hand	𐤄+[𐤌] 𐤇𐤓𐤓 𐤉𐤌	H2715a	root
+220:17:324	𐤌𐤔𐤇𐤓𐤓𐤉	hand	[𐤌] 𐤇𐤓𐤓 𐤉	H2715a	root
+220:17:332	𐤌𐤌𐤔𐤇𐤓𐤓𐤉𐤅	hand	𐤌+[𐤌] 𐤇𐤓𐤓 𐤉+𐤅	H2715a	root
+220:18:38	𐤔𐤇𐤓𐤓	hand	 𐤇𐤓𐤓 	H2715a	root
+220:18:69	𐤌𐤔𐤇𐤓𐤓𐤕	hand	[𐤌] 𐤇𐤓𐤓 𐤕	H2715a	root
+220:19:242	𐤁𐤔𐤇𐤓𐤓𐤌	hand	𐤁 𐤇𐤓𐤓 𐤌	H2715a	root
+220:19:362	𐤄𐤌𐤔𐤇𐤓𐤓𐤉𐤌	hand	𐤄+[𐤌] 𐤇𐤓𐤓 𐤉𐤌	H2715a	root
+220:20:135	𐤅𐤌𐤔𐤇𐤓𐤓𐤉	hand	𐤅+[𐤌] 𐤇𐤓𐤓 𐤉	H2715a	root
+220:20:215	𐤔𐤇𐤓𐤓𐤌	hand	 𐤇𐤓𐤓 𐤌	H2715a	root
+221:1:2	𐤍𐤇𐤓𐤁𐤄	spelling	[𐤍] 𐤇𐤓𐤁 𐤄	H2717	root
+221:1:2	𐤄𐤇𐤉𐤉𐤋𐤉𐤌	spelling	𐤄 𐤇𐤉𐤉𐤋 𐤉𐤌	H2428	matres
+221:1:6	𐤅𐤄𐤌𐤕𐤅𐤒𐤍𐤕	english	𐤅+𐤄+[𐤌] 𐤕𐤅𐤒𐤍 𐤕	H8626	matres
+221:1:7	𐤕𐤌𐤉𐤄𐤄	english	 𐤕𐤌𐤉𐤄 𐤄	H8539	matres
+221:1:19	𐤄𐤌𐤔𐤅𐤁𐤇	english	𐤄+[𐤌] 𐤔𐤅𐤁𐤇 	H7623	matres
+221:1:20	𐤅𐤍𐤇𐤒𐤅𐤓	english	𐤅+[𐤍] 𐤇𐤒𐤅𐤓 	H2713	form
+221:1:22	𐤄𐤎𐤃𐤓	spelling	𐤄 𐤎𐤃𐤓 	H5468	root
+221:1:30	𐤏𐤍𐤉𐤉𐤍𐤉	spelling	 𐤏𐤍𐤉𐤉𐤍 𐤉	H6045	matres
+221:1:40	𐤅𐤍𐤕𐤉𐤉𐤓𐤀	english	𐤅+[𐤍𐤕] 𐤉𐤉𐤓𐤀 	H3372	form
+221:1:40	𐤉𐤋𐤏𐤉𐤂𐤅	spelling	[𐤉] 𐤋𐤏𐤉𐤂 𐤅	H3932	matres
+221:1:40	𐤅𐤍𐤕𐤇𐤊𐤌	english	𐤅+[𐤍𐤕] 𐤇𐤊𐤌 	H2449	root
+221:1:44	𐤍𐤕𐤐𐤔𐤈	english	[𐤍𐤕] 𐤐𐤔𐤈 	H6584	root
+221:1:44	𐤁𐤂𐤉𐤓𐤅𐤔𐤍𐤅	english	𐤁 𐤂𐤉𐤓𐤅𐤔𐤍 𐤅	H1648	matres
+221:1:49	𐤁𐤏𐤍𐤉𐤉𐤍𐤉	spelling	𐤁 𐤏𐤍𐤉𐤉𐤍 𐤉	H6045	matres
+221:1:50	𐤉𐤕𐤉𐤉𐤔𐤓	english	[𐤉𐤕] 𐤉𐤉𐤔𐤓 	H3474	form
+221:1:51	𐤅𐤃𐤁𐤒𐤅𐤕𐤅	english	𐤅 𐤃𐤁𐤒 𐤅𐤕+𐤅	H1692	root
+221:1:51	𐤅𐤄𐤌𐤒𐤓𐤉𐤌	english	𐤅+𐤄 𐤌𐤒𐤓 𐤉𐤌	H4726	matres
+221:1:51	𐤔𐤀𐤉𐤓𐤏𐤅	english	𐤔+[𐤀] 𐤉𐤓𐤏𐤅 	H7462	form
+221:1:54	𐤅𐤏𐤅𐤍𐤔𐤌	english	𐤅 𐤏𐤅𐤍𐤔 𐤌	H6064	matres
+221:1:54	𐤍𐤕𐤓𐤇𐤒	english	[𐤍𐤕] 𐤓𐤇𐤒 	H7368	root
+221:1:55	𐤁𐤏𐤒𐤉𐤃𐤕	english	𐤁 𐤏𐤒𐤉𐤃 𐤕	H6123	matres
+221:1:57	𐤉𐤏𐤅𐤓𐤓	spelling	[𐤉] 𐤏𐤅𐤓𐤓 	H5782	form
 221:1:58	𐤔𐤀𐤉𐤓𐤏	spelling	𐤔+[𐤀] 𐤉𐤓𐤏 	H3415	root
+221:1:58	𐤉𐤏𐤅𐤓𐤓	spelling	[𐤉] 𐤏𐤅𐤓𐤓 	H5782	form
 221:1:59	𐤔𐤀𐤉𐤓𐤏	spelling	𐤔+[𐤀] 𐤉𐤓𐤏 	H3415	root
+221:1:59	𐤅𐤍𐤃𐤁𐤒	english	𐤅+[𐤍] 𐤃𐤁𐤒 	H1692	root
 221:1:60	𐤔𐤀𐤉𐤓𐤏	spelling	𐤔+[𐤀] 𐤉𐤓𐤏 	H3415	root
+221:1:62	𐤁𐤊𐤋𐤋	english	𐤁 𐤊𐤋𐤋 	H3636	root
 221:1:64	𐤌𐤐𐤉𐤓𐤅𐤔𐤉	english	[𐤌] 𐤐𐤉𐤓𐤅𐤔 𐤉	H6567	matres
 221:1:64	𐤔𐤐𐤉𐤓𐤔𐤅	english	𐤔 𐤐𐤉𐤓𐤔 𐤅	H6567	matres
+221:1:66	𐤁𐤃𐤓𐤅𐤔	english	𐤁 𐤃𐤓𐤅𐤔 	H1868	matres
+221:1:66	𐤉𐤌𐤔𐤊	spelling	[𐤉] 𐤌𐤔𐤊 	H4900	root
+221:1:69	𐤋𐤄𐤕𐤐𐤔𐤈	spelling	𐤋+[𐤄𐤕] 𐤐𐤔𐤈 	H6584	root
+221:1:70	𐤅𐤈𐤅𐤁𐤅𐤕𐤉𐤅	spelling	𐤅 𐤈𐤅𐤁𐤅𐤕 𐤉+𐤅	H2896	form
+221:1:72	𐤅𐤉𐤃𐤓𐤉𐤊𐤍𐤅	spelling	𐤅+[𐤉] 𐤃𐤓𐤉𐤊 𐤍𐤅	H1869	matres
+221:1:73	𐤅𐤉𐤃𐤓𐤉𐤊𐤍𐤅	spelling	𐤅+[𐤉] 𐤃𐤓𐤉𐤊 𐤍𐤅	H1869	matres

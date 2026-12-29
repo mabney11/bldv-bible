@@ -71,7 +71,10 @@ fieldy: "Jasher doesnt need its own html. I want the text available in my BLD re
 - Every word (89,125) has a reading: Strong's kept where it fits the word's English in its verse, else the number of that spelling / root that does.
 - AIT = mirror source 'ai-heb' (corpus.db ENG text_src, src paleo-studio:jasher-from-hebrew).
 - 41 verses the print lacks have Hebrew made from the English (src paleo-studio:from-english). server/jasher/README.md.
-Tested with the real build, merge-modforms and gates on a cut-down corpus (OT + Matthew + Jasher); not run on the full databases or seen in a browser.
+- heb-settled.db: import-jasher.py drops EVERY 100|/221| row; one etched word left makes heb-align skip the verse's other words.
+- heb-align's tokens_nt fallback ignores rows projected from the index (sync-heb-tokens): they are the last build's output, so an index built
+  after a sync differed from one built before it (Rebake stopped on two Josephus words). Two builds in a row are now identical.
+Tested 2026-12-29 on a full copy of the HEB + ENG corpus: index, sync, all 17 render-all --surface steps, mirror, second build, Rebake and deploy gates. Not seen in a browser.
 
 ## ONE GLOSS PER WORD, EVERYWHERE — word-gloss.cjs; "↺ HEBREW BASELINE" IN THE STUDIO (2026-12-27)
 fieldy (Numbers 24:20 𐤏𐤃𐤉 H5703 "Forever" in the reader, "ornament / adornment" on the Roots page): "things should be consistent everywhere".

@@ -1609,12 +1609,15 @@ function buildHebSurfaces(o) {
     // on whitespace; tokens_nt has its own ingest), so they are NOT guaranteed
     // to line up token-for-token, and a mismatch must never silently attach
     // the wrong word's tag.
+    // 2026-12-29: rows sync-heb-tokens.mjs projected from surface-index.db are the LAST BUILD'S OWN OUTPUT, not a witness:
+    // read back here, a build after a sync took 4,269 readings from the build before it (re-parsed, so 𐤔𐤄𐤎𐤃𐤓 opened with
+    // 𐤔𐤄 "lamb") and gave a different index than the same build before the sync. Only rows with a source of their own count.
     let ntTokenStmt = null;
     try {
         src.prepare('SELECT 1 FROM tokens_nt LIMIT 1').get();
         ntTokenStmt = src.prepare(`
             SELECT word_raw, pos, morph, strongs FROM tokens_nt
-            WHERE book_id = ? AND chapter = ? AND verse = ? AND token_ordinal = ?
+            WHERE book_id = ? AND chapter = ? AND verse = ? AND token_ordinal = ? AND source_id != 'PROJECTED-FROM-SURFACE-INDEX'
         `);
     } catch { /* tokens_nt not built yet — fallback simply never fires */ }
     let ntTokensNtFallback = 0;
@@ -1636,7 +1639,7 @@ function buildHebSurfaces(o) {
     // both occur twice per verse here) can't be double-claimed.
     const ntVerseStmt = ntTokenStmt && src.prepare(`
         SELECT token_ordinal, word_raw, pos, morph, strongs FROM tokens_nt
-        WHERE book_id = ? AND chapter = ? AND verse = ? ORDER BY token_ordinal
+        WHERE book_id = ? AND chapter = ? AND verse = ? AND source_id != 'PROJECTED-FROM-SURFACE-INDEX' ORDER BY token_ordinal
     `);
 
     const buildFallbackComp = (headParsed, headSN, headPos, headMorph, prefixComponents) => {
