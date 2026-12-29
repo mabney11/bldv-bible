@@ -477,7 +477,7 @@ if (CORPUS) {
       if (MECH && ws.length) {
         mechEng = ORIG.get(`${r.c}|${+r.ch}|${+r.v}`) || r.src || '';
         const ho = ordOf.get(`${r.c}|${+r.ch}|${+r.v}`) || [+r.ch, +r.v];   // the tokens' own numbering, which the marks are keyed by
-        let t = MF.mechanicalText(MF.mechanicalPairs(ws, mechHead), MF.punctFor(r.c, ho[0], ho[1]));
+        let t = MF.mechanicalText(MF.mechanicalPairs(MF.withOwnEnglish(r.c, ho[0], ho[1], ws), mechHead), MF.punctFor(r.c, ho[0], ho[1]));
         t = divineGlosses(t, NR).fixed;
         { const ng = nameGlosses(t, NR, ORIG.get(`${r.c}|${+r.ch}|${+r.v}`) || ''); if (ng.hits.length) { t = ng.fixed; namesGlossed += ng.hits.length; } }
         t = MF.respellRetired(t);

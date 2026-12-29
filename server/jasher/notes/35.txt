@@ -1,0 +1,47 @@
+UNSURE 35:9 על "all" — printed על רכושו after את; read as כל
+UNSURE 35:11 וחמורו "and his precious one" — the letters say "and his donkey"; read as וחמודו beside "his only one"
+UNSURE 35:23 לא "not" — כי לא לגשת, read as לבלתי גשת "so as not to draw near"
+UNSURE 35:24 המ "with" — the letters say "they"; read as עם
+UNSURE 36:3 ימים "days" — "days and six months"; ימים may mean a full year here
+UNSURE 36:6 הוא "for that one" — הוא ודבורה מניקתה, letters say "he/it and Deborah"; read as the mourning being for both women
+UNSURE 36:28 הימים "the Yemim" — the disputed word of Genesis 36:24, kept as a name
+NOTE 36:18, 36:22, 36:25: ונפתלי--אלה, קרח--אלה, עירם--אלה are each one joined token in words.json, so one bracket holds two words
+NOTE 36:36 the Hebrew has only Dishon, Oholibamah, Uz and Aran; the old English adds other names
+MISSING 37:31 the Hebrew passes from the returning arrows (37:30) straight to "And Jashub saw that all his men had fled" (37:36)
+MISSING 37:32 same gap
+MISSING 37:33 same gap
+MISSING 37:34 same gap
+MISSING 37:35 same gap
+UNSURE 37:5 ישובו "they will return" — taken as "do so again"
+UNSURE 37:14 אל שדי — written as the name El Shaddai
+UNSURE 37:24 הושיעהו "save us" — the letters say "save him"
+UNSURE 37:47 בנפשותם "with their souls" — taken as "at the cost of their souls"
+UNSURE 38:16 המת "putting to death" — spelled as the infinitive beside אל תמיתנו "do not put us to death"
+UNSURE 38:22 וייראו "and saw" — spelled like "and feared"; כי לא מצאו asks for "saw"
+UNSURE 38:22 עראותם "when they saw" — misprint of כראותם
+MISSING 40:11 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:12 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:13 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:14 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:15 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:16 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:17 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:18 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:19 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:20 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:21 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:22 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+MISSING 40:23 the Hebrew jumps from the end of 40:10 into the middle of 40:24
+NOTE 40:24 only its last nine words survive (the end of the king of Hebron's message); its first half is lost in the same gap
+MISSING 40:36 nothing between 40:35 (spies sent) and 40:37; the spies' report in 40:35 is lost too
+UNSURE 38:38 וכמעט אשר לא "all but" — idiom, also 39:10, 39:40, 39:43
+UNSURE 38:50 אלכ "a thousand" — misprint of אלפ
+UNSURE 39:12 האנשים "the men" — the letters say men; the story (and old English) speaks of the women on the roofs
+UNSURE 39:29 בשמים "into the heavens" — he leaped up into the air
+UNSURE 39:31 עלי "at him" — misprint of עליו
+UNSURE 39:49 מים "on the west" — read as miyam "from the sea side"
+UNSURE 39:55 עלי "the weapons of" — misprint of כלי
+UNSURE 40:7 גבוהים "high" — may be a misprint of גבורים "mighty"
+UNSURE 40:29 הני "the sons of" — misprint of בני
+NOTE doubled words kept as printed: 39:45 אשר ירדו, 40:42 לא הביאו
+NOTE 39:11 בנימיעקב is one joined token, so one bracket reads "the sons of Jacob"

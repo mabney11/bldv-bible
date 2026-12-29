@@ -43,6 +43,7 @@ SOURCES = [
     ('web', 'World English Bible', 'public domain'),
     ('whiston', 'Josephus, translated by William Whiston (1737)', 'public domain, via the Perseus Digital Library'),
     ('ai-geez', "AI translation (Claude) from the Ge'ez", 'made for this site'),
+    ('ai-heb', 'AI translation (Claude) from the Hebrew', 'made for this site'),
     ('pd', 'The public-domain English this book was loaded from', ''),
     ('claude', 'AI translation (Claude), in the manner of the KJV', 'for verses with no other English'),
 ]
@@ -52,6 +53,7 @@ def src_kind(src):
     if s.startswith('ebible:eng-web') or s.startswith('paleo-studio:odes'): return 'web'
     if s.startswith('perseus:tlg0526'): return 'whiston'
     if s == 'paleo-studio:ai-original-translation': return 'ai-geez'
+    if s == 'paleo-studio:jasher-from-hebrew': return 'ai-heb'
     return 'pd'
 
 # ── English vocabulary (every word any public-domain version uses) + KJV spellings of names ──
@@ -209,7 +211,7 @@ for b in sorted(site):
                 rows.append((b, c, v, K[v].strip(), 'kjv')); stats['kjv'] += 1; continue
             ts, s = loaded.get((b, c, v), ('', None))
             if ts.strip():
-                t = clean(ts, b in DIRTY)
+                t = ts.strip() if src_kind(s) == 'ai-heb' else clean(ts, b in DIRTY)   # plain English already
                 if t:
                     rows.append((b, c, v, t, src_kind(s))); stats[src_kind(s)] += 1; continue
             if (b, c, v) in fill:
@@ -239,5 +241,5 @@ with open(os.path.join(SERVER, 'english-mirror-gaps.txt'), 'w', encoding='utf-8'
     for b in sorted(gaps, key=lambda x: -len(gaps[x])):
         f.write(f"\n{b} {names.get(b, '')}: {len(gaps[b])}\n  " + ' '.join(f'{c}:{v}' for c, v in gaps[b]) + '\n')
 print(f"mirror: {len(rows):,} verses -> {OUT}  (glossed-word books cleaned harder: {len(DIRTY)})")
-for k in ('kjv', 'web', 'whiston', 'ai-geez', 'pd', 'claude', 'gap', 'apoc-chapter-kjv', 'apoc-chapter-loaded', 'pair-unwrapped', 'pair-paleo', 'name', 'term'):
+for k in ('kjv', 'web', 'whiston', 'ai-geez', 'ai-heb', 'pd', 'claude', 'gap', 'apoc-chapter-kjv', 'apoc-chapter-loaded', 'pair-unwrapped', 'pair-paleo', 'name', 'term'):
     print(f"  {k}: {stats[k]:,}")

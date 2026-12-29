@@ -363,7 +363,7 @@ export function verseWordsLoader(sdb) {
       // a preposition standing as its own word (אֵלָיו "to him", לְךָ "to you") has no root
       // component: the preposition is its head, the pronoun its suffix
       const root = all.find(x => isRootCss(x.css)) || (/prep/.test(r.pos || '') && all.find(x => x.css === 'mod-prep')) || all[all.length - 1];
-      words.push({ pos: r.pos || '', morph: r.morph || '', ord: r.ord, sn: r.sn ? 'H' + String(r.sn).replace(/^H+/i, '') : '', comps: all, form: formOf(all),
+      words.push({ raw: r.word_raw, pos: r.pos || '', morph: r.morph || '', ord: r.ord, sn: r.sn ? 'H' + String(r.sn).replace(/^H+/i, '') : '', comps: all, form: formOf(all),
                    rootTr: formOf([{ ...root, css: 'root' }]).toLowerCase(), isName: root.css === 'mod-nmpr' || /nmpr/.test(r.pos || ''),
                    snTr: (() => { const k = r.sn ? 'H' + String(r.sn).replace(/^H+/i, '') : ''; return ROOTS[k] ? formOf([{ paleo: ROOTS[k], css: 'root' }]).toLowerCase() : ''; })(),
                    mods: all.filter(x => x !== root).map(x => {
@@ -1333,6 +1333,7 @@ export function mechanicalPairs(words, headGloss, labels = loadBaselineLabels())
   const unitForm = u => u.length === 1 ? hyphenatedForm(u[0].form) : (unitName(u) || u.map(w => w.form).join('-'));
   const unitMedial = u => u.length === 1 ? medialForm(u[0].comps) : unitForm(u) + '-';
   const glossOfUnit = u => {
+    if (u.every(w => w.en !== undefined)) return u.map(w => w.en).filter(Boolean).join(' ');   // its English in this verse (withOwnEnglish)
     if (u.length === 1) return glossOfWord(u[0]);
     // the compound's own name: one head for all its words, their modifications around it
     const heads = u.map(headOf);
@@ -1367,6 +1368,24 @@ export function mechanicalPairs(words, headGloss, labels = loadBaselineLabels())
     groups.push({ form, words: g.flat(), gloss: g.map(glossOfUnit).filter(Boolean).join(' ') });
   }
   return groups;
+}
+/** A book translated from its own Hebrew word by word (fieldy 2026-12-27, Jasher: "I want the text available in my BLD reader"):
+ *  lexicon/heb-ai-readings/<canon>.json with "baseline": true holds each word's English in ITS verse (`en`); its untouched
+ *  verses are written with that instead of the lexicon gloss / placeholder. Only when the verse's words are the words read. */
+const _OWN = new Map();
+export function withOwnEnglish(b, c, v, words) {
+  if (!_OWN.has(b)) { let d = null; try { const t = readFileSync(path.join(__dirname, 'lexicon', 'heb-ai-readings', `${b}.json`), 'utf8'); if (/"baseline":\s*true/.test(t.slice(0, 2000))) d = JSON.parse(t).readings; } catch { /* none */ }
+    if (d) { const n = new Map(); for (const k of Object.keys(d)) { const q = k.slice(0, k.lastIndexOf('|')); n.set(q, (n.get(q) || 0) + 1); } d = { r: d, n }; }
+    _OWN.set(b, d); }
+  const own = _OWN.get(b); if (!own || !words.length) return words;
+  const at = `${+c}|${+v}`, n = own.n.get(at) || 0;
+  const L = x => String(x || '').replace(/[^\u{10900}-\u{10915}]/gu, '');
+  if (words.some((w, i) => !(w.ord > (i ? words[i - 1].ord : 0)) || L((own.r[`${at}|${w.ord}`] || {}).w) !== L(w.raw))) return words;
+  let from = 1;
+  return words.map((w, i) => {   // a one-letter word joined into the next one brings its English along
+    const to = i === words.length - 1 ? n : w.ord, en = []; for (let o = from; o <= to; o++) en.push(own.r[`${at}|${o}`].en);
+    from = to + 1; return { ...w, en: en.filter(Boolean).join(' ') };
+  });
 }
 /** The verse's own punctuation and quotation marks (lexicon/heb-punctuation/<canon>.json: read verse by verse by an AI on the
  *  Hebrew, or set by fieldy — heb-punct/README.md), keyed by token ordinal; null = none stored. c, v = the tokens' numbering. */

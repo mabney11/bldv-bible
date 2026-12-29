@@ -2901,9 +2901,10 @@ if (hebResult) {
     const isSubseq = (a, b) => { const A = [...a], B = [...b]; let i = 0; for (const ch of B) if (i < A.length && A[i] === ch) i++; return i === A.length; };
     const WORD_CSS = { prep: 'mod-prep', conj: 'mod-conj', nega: 'mod-nega', prps: 'mod-prps', advb: 'mod-advb', inrg: 'mod-inrg', intj: 'mod-intj', prde: 'mod-prde' };
     const ai = new Map();   // "b|c|v|ord" -> reading
+    const fromOwn = new Set();   // books translated from their own Hebrew ("baseline": true — Jasher, 2026-12-27): no Greek to be measured against
     if (fs.existsSync(AIDIR)) for (const f of fs.readdirSync(AIDIR)) {
         const m = /^(\d+)\.json$/.exec(f); if (!m) continue;
-        try { const d = JSON.parse(fs.readFileSync(path.join(AIDIR, f), 'utf8')); aiStat.files++;
+        try { const d = JSON.parse(fs.readFileSync(path.join(AIDIR, f), 'utf8')); aiStat.files++; if (d.baseline === true) fromOwn.add(+m[1]);
               for (const [k, r] of Object.entries(d.readings || {})) { ai.set(`${m[1]}|${k}`, r); aiStat.readings++; } } catch (e) { console.warn(`  ⚠ ${f}: ${e.message}`); }
     }
     if (ai.size) {
@@ -2914,7 +2915,7 @@ if (hebResult) {
         // words keep their settled reading) and the build says so; a number the dictionary marks Aramaic is refused per word.
         const chOf = o => `${o.book_id}|${o.chapter}`, trust = new Map();
         for (const o of hebResult.occurrences) {
-            if (o.source !== 'HEB' || !/^(greek|hand)$/.test(o.evidence || '') || !o.strongs) continue;
+            if (o.source !== 'HEB' || fromOwn.has(+o.book_id) || !/^(greek|hand)$/.test(o.evidence || '') || !o.strongs) continue;
             const r = ai.get(`${o.book_id}|${o.chapter}|${o.verse}|${o.token_ordinal}`); if (!r || r.w !== o.word_raw) continue;
             const t = trust.get(chOf(o)) || trust.set(chOf(o), { n: 0, ok: 0 }).get(chOf(o));
             t.n++; if (String(r.sn) === String(o.strongs)) t.ok++;

@@ -141,10 +141,1819 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 69:15:26	𐤔𐤏𐤄	H8159->H8160	exact:𐤔𐤏𐤄 -> bhs:𐤔𐤏𐤄	hand
 78:3:21	𐤁𐤄𐤅𐤄	H3068->H1943	plene:𐤁𐤉𐤄𐤅𐤄 -> proclitic:𐤁+𐤄𐤅𐤄	hand
 79:1:64	𐤊𐤍𐤏𐤍𐤉	H3651->H3669	particle:𐤊𐤍+𐤏𐤍𐤉 -> exact:𐤊𐤍𐤏𐤍𐤉	hand
-100:2:6	𐤔𐤏𐤄	H8159->H8160	exact:𐤔𐤏𐤄 -> bhs:𐤔𐤏𐤄	hand
-100:7:6	𐤊𐤍𐤏𐤍𐤉	H3651->H3669	particle:𐤊𐤍+𐤏𐤍𐤉 -> exact:𐤊𐤍𐤏𐤍𐤉	hand
-100:10:20	𐤊𐤍𐤏𐤍𐤉	H3651->H3669	particle:𐤊𐤍+𐤏𐤍𐤉 -> exact:𐤊𐤍𐤏𐤍𐤉	hand
-100:11:12	𐤊𐤍𐤏𐤍𐤉	H3651->H3669	particle:𐤊𐤍+𐤏𐤍𐤉 -> exact:𐤊𐤍𐤏𐤍𐤉	hand
+100:1:2	𐤅𐤉𐤐𐤇	H6315->H5301	exact:𐤅𐤉𐤐𐤇 -> exact:𐤅𐤉𐤐𐤇	auto
+100:1:2	𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+100:1:5	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:1:7	𐤋𐤏𐤁𐤃𐤄	H5656->H5673	exact:𐤋𐤏𐤁𐤃𐤄 -> root:𐤋 𐤏𐤁𐤃𐤄 	auto
+100:1:8	𐤑𐤅𐤌	H6685->H6680	exact:𐤑𐤅𐤌 -> exact:𐤑𐤅𐤌	auto
+100:1:9	𐤑𐤅𐤌	H6685->H6680	exact:𐤑𐤅𐤌 -> exact:𐤑𐤅𐤌	auto
+100:1:11	𐤑𐤅𐤌	H6685->H6680	exact:𐤑𐤅𐤌 -> exact:𐤑𐤅𐤌	auto
+100:1:12	𐤌𐤂𐤍	H4043->H1588	exact:𐤌𐤂𐤍 -> exact:𐤌𐤂𐤍	auto
+100:1:13	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:1:13	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:1:14	𐤀𐤇𐤅𐤆𐤄	H2372->H272	plene:𐤀𐤇𐤆𐤄 -> plene:𐤀𐤇𐤆𐤄	auto
+100:1:14	𐤓𐤅𐤏𐤄	H7451->H7462	plene:𐤓𐤏𐤄 -> plene:𐤓𐤏𐤄	hand
+100:1:15	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+100:1:15	𐤌𐤁𐤊𐤅𐤓𐤅𐤕	H4519->H1060	affixed:𐤌+𐤁𐤊𐤅𐤓+𐤅𐤕 -> suffix:𐤌𐤁𐤊𐤅𐤓+𐤅𐤕	auto
+100:1:15	𐤅𐤉𐤔𐤏	H3467->H8159	exact:𐤅𐤉𐤔𐤏 -> exact:𐤅𐤉𐤔𐤏	auto
+100:1:17	𐤓𐤅𐤏𐤄	H7451->H7462	plene:𐤓𐤏𐤄 -> plene:𐤓𐤏𐤄	hand
+100:1:20	𐤐𐤓𐤉𐤌	H6499->H6529	exact:𐤐𐤓𐤉𐤌 -> exact:𐤐𐤓𐤉𐤌	auto
+100:1:22	𐤄𐤃𐤉𐤉𐤍	H1839->H1777	plene:𐤄𐤃𐤍𐤉 -> root:𐤄 𐤃𐤉𐤉𐤍 	auto
+100:1:23	𐤌𐤎𐤕𐤓𐤉𐤊	H4519->H5642	affixed:𐤌+𐤎𐤕𐤓𐤉+𐤊 -> root:𐤌 𐤎𐤕𐤓 𐤉+𐤊	auto
+100:1:31	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:1:31	𐤃𐤁𐤓	H1697->H1696	exact:𐤃𐤁𐤓 -> exact:𐤃𐤁𐤓	auto
+100:1:31	𐤒𐤁𐤓𐤕	H6900->H6912	exact:𐤒𐤁𐤓𐤕 -> suffix:𐤒𐤁𐤓+𐤕	auto
+100:1:32	𐤌𐤅𐤕𐤊	H8432->H4194	plene:𐤌𐤕𐤅𐤊 -> suffix:𐤌𐤅𐤕+𐤊	auto
+100:1:34	𐤋𐤄𐤍𐤉𐤇𐤅	H3240->H5117	exact:𐤋𐤄𐤍𐤉𐤇𐤅 -> proclitic:𐤋+𐤄𐤍𐤉𐤇𐤅	auto
+100:1:35	𐤄𐤇𐤉𐤋	H2428->H2342	exact:𐤄𐤇𐤉𐤋 -> root:𐤄 𐤇𐤉𐤋 	auto
+100:1:35	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:1:35	𐤄𐤍𐤇	H3240->H5117	exact:𐤄𐤍𐤇 -> plene:𐤄𐤍𐤉𐤇𐤅	auto
+100:1:35	𐤍𐤃	H5067->H5110	exact:𐤍𐤃 -> bhs:𐤍𐤃	auto
+100:2:2	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:2:2	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:2:3	𐤇𐤓𐤅𐤍	H2740->H2787	exact:𐤇𐤓𐤅𐤍 -> suffix:𐤇𐤓𐤅+𐤍	auto
+100:2:6	𐤔𐤋𐤉𐤔	H3426->H7992	proclitic:𐤔+𐤋+𐤉𐤔 -> plene:𐤔𐤋𐤉𐤔𐤉	auto
+100:2:8	𐤆𐤅𐤓𐤏𐤉𐤌	H2232->H2233	suffix:𐤆𐤅𐤓𐤏+𐤉𐤌 -> root: 𐤆𐤅𐤓𐤏 𐤉𐤌	auto
+100:2:11	𐤅𐤉𐤔𐤊𐤋	H5528->H7921	proclitic:𐤅+𐤉𐤔𐤊𐤋 -> root:𐤅+𐤉 𐤔𐤊𐤋 	auto
+100:2:11	𐤁𐤓𐤅𐤇𐤅𐤕	H1272->H7307	plene:𐤁𐤓𐤇𐤕 -> proclitic:𐤁+𐤓𐤅𐤇𐤅𐤕	auto
+100:2:13	𐤋𐤅𐤇𐤅𐤕	H2421->H3871	plene:𐤋𐤇𐤉𐤅𐤕 -> suffix:𐤋𐤅𐤇+𐤅𐤕	auto
+100:2:16	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:2:18	𐤉𐤅𐤁𐤋	H2986->H3104	exact:𐤉𐤅𐤁𐤋 -> exact:𐤉𐤅𐤁𐤋	auto
+100:2:20	𐤅𐤌𐤓𐤀𐤉𐤄𐤍	H4758->H7200	exact:𐤅𐤌𐤓𐤀𐤉𐤄𐤍 -> affixed:𐤅+𐤌+𐤓𐤀𐤉𐤄+𐤍	auto
+100:2:21	𐤁𐤄𐤔𐤒𐤅𐤕	H8242->H8249	affixed:𐤁+𐤄𐤔𐤒+𐤅𐤕 -> root:𐤁+𐤄 𐤔𐤒𐤅 𐤕	auto
+100:2:22	𐤅𐤄𐤏𐤒𐤓𐤅𐤕	H6136->H6135	affixed:𐤅+𐤄+𐤏𐤒𐤓+𐤅𐤕 -> affixed:𐤅+𐤄+𐤏𐤒𐤓+𐤅𐤕	auto
+100:2:23	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+100:2:25	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:2:26	𐤓𐤅𐤏𐤄	H7451->H7462	plene:𐤓𐤏𐤄 -> plene:𐤓𐤏𐤄	hand
+100:2:35	𐤅𐤔𐤁𐤕𐤉	H7725->H7867	exact:𐤅𐤔𐤁𐤕𐤉 -> exact:𐤅𐤔𐤁𐤕𐤉	auto
+100:2:35	𐤃𐤏𐤕	H1847->H3045	exact:𐤃𐤏𐤕 -> exact:𐤃𐤏𐤕	auto
+100:2:36	𐤋𐤃𐤁𐤓	H1696->H1697	exact:𐤋𐤃𐤁𐤓 -> exact:𐤋𐤃𐤁𐤓	auto
+100:2:36	𐤇𐤓𐤅𐤍	H2740->H2787	exact:𐤇𐤓𐤅𐤍 -> suffix:𐤇𐤓𐤅+𐤍	auto
+100:2:37	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:2:37	𐤅𐤉𐤋𐤃	H3206->H3205	exact:𐤅𐤉𐤋𐤃 -> exact:𐤅𐤉𐤋𐤃	auto
+100:3:1	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:3:2	𐤅𐤁𐤁𐤉𐤍𐤄	H996->H998	affixed:𐤅+𐤁+𐤁𐤉𐤍+𐤄 -> proclitic:𐤅+𐤁𐤁𐤉𐤍𐤄	auto
+100:3:3	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+100:3:6	𐤌𐤒𐤅𐤌𐤅𐤕	H4519->H4725	affixed:𐤌+𐤒𐤅𐤌+𐤅𐤕 -> plene:𐤌𐤒𐤌𐤅𐤕	auto
+100:3:9	𐤋𐤃𐤁𐤓	H1696->H1697	exact:𐤋𐤃𐤁𐤓 -> exact:𐤋𐤃𐤁𐤓	auto
+100:3:14	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:3:14	𐤁𐤒𐤁𐤅𐤓𐤕	H6914->H6900	plene:𐤁𐤒𐤁𐤓𐤕 -> proclitic:𐤁+𐤒𐤁𐤅𐤓𐤕	auto
+100:3:20	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+100:3:20	𐤁𐤉𐤒𐤔𐤅	H3369->H1245	proclitic:𐤁+𐤉𐤒𐤔𐤅 -> root: 𐤁𐤉𐤒𐤔 𐤅	auto
+100:3:20	𐤌𐤉𐤓𐤀𐤕	H4519->H3374	affixed:𐤌+𐤉𐤓𐤀+𐤕 -> proclitic:𐤌+𐤉𐤓𐤀𐤕	auto
+100:3:23	𐤋𐤄𐤏𐤋𐤅𐤕𐤅	H5930->H5954	affixed:𐤋+𐤄+𐤏𐤋𐤅𐤕+𐤅 -> root:𐤋 𐤄𐤏𐤋𐤅 𐤕+𐤅	auto
+100:3:26	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:3:27	𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+100:3:29	𐤓𐤅𐤀𐤉𐤌	H7214->H7200	plene:𐤓𐤀𐤌 -> plene:𐤓𐤀𐤌	auto
+100:3:36	𐤅𐤓𐤊𐤁𐤉	H7392->H7393	plene:𐤅𐤉𐤓𐤊𐤁 -> proclitic:𐤅+𐤓𐤊𐤁𐤉	auto
+100:3:37	𐤌𐤔𐤌	H8033->H7760	exact:𐤌𐤔𐤌 -> proclitic:𐤌+𐤔𐤌	auto
+100:4:6	𐤆𐤓𐤏𐤅	H2233->H2232	exact:𐤆𐤓𐤏𐤅 -> exact:𐤆𐤓𐤏𐤅	auto
+100:4:7	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:4:9	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:4:10	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:4:11	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:4:11	𐤃𐤅𐤃𐤅	H1734->H1730	exact:𐤃𐤅𐤃𐤅 -> exact:𐤃𐤅𐤃𐤅	hand
+100:4:12	𐤆𐤓𐤏𐤅	H2233->H2232	exact:𐤆𐤓𐤏𐤅 -> exact:𐤆𐤓𐤏𐤅	auto
+100:4:14	𐤅𐤌𐤏𐤑𐤁𐤅𐤍	H6093->H6087	exact:𐤅𐤌𐤏𐤑𐤁𐤅𐤍 -> affixed:𐤅+𐤌+𐤏𐤑𐤁𐤅+𐤍	auto
+100:4:16	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:4:18	𐤌𐤁𐤄𐤌𐤕	H4519->H929	affixed:𐤌+𐤁+𐤄𐤌+𐤕 -> plene:𐤌𐤁𐤄𐤌𐤅𐤕	auto
+100:5:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:5:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:5:2	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:5:2	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:5:6	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+100:5:7	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:5:8	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:5:17	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:5:22	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:5:27	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:5:28	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:5:34	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:6:2	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:6:4	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:6:4	𐤄𐤐𐤕𐤇	H6607->H6605	exact:𐤄𐤐𐤕𐤇 -> proclitic:𐤄+𐤐𐤕𐤇	auto
+100:6:7	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:6:12	𐤇𐤓𐤅𐤍	H2740->H2787	exact:𐤇𐤓𐤅𐤍 -> suffix:𐤇𐤓𐤅+𐤍	auto
+100:6:12	𐤔𐤕𐤅	H8354->H7896	exact:𐤔𐤕𐤅 -> exact:𐤔𐤕𐤅	auto
+100:6:18	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:6:20	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:6:21	𐤅𐤔𐤁𐤍𐤅	H1121->H7725	affixed:𐤅+𐤔+𐤁𐤍+𐤅 -> proclitic:𐤅+𐤔𐤁𐤍𐤅	auto
+100:6:21	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:6:22	𐤔𐤌	H8033->H7760	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:6:28	𐤅𐤄𐤐𐤅𐤊	H7163->H2015	proclitic:𐤅+𐤄𐤐𐤅𐤊 -> proclitic:𐤅+𐤄𐤐𐤅𐤊	auto
+100:6:28	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:6:28	𐤅𐤄𐤍𐤄	H2009->H2008	exact:𐤅𐤄𐤍𐤄 -> exact:𐤅𐤄𐤍𐤄	auto
+100:6:28	𐤊𐤄𐤐𐤅𐤊	H7163->H2015	proclitic:𐤊+𐤄𐤐𐤅𐤊 -> proclitic:𐤊+𐤄𐤐𐤅𐤊	auto
+100:6:29	𐤅𐤄𐤕𐤉𐤁𐤄	H8421->H8392	affixed:𐤅+𐤄𐤕𐤉𐤁+𐤄 -> root:𐤅+𐤄 𐤕𐤉𐤁𐤄 	auto
+100:6:30	𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+100:6:30	𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤉𐤓𐤀𐤄 -> exact:𐤉𐤓𐤀𐤄	auto
+100:6:31	𐤁𐤍𐤅	H1121->H935	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+100:6:31	𐤌𐤔𐤁𐤓𐤉	H4867->H7668	exact:𐤌𐤔𐤁𐤓𐤉 -> affixed:𐤌+𐤔𐤁𐤓+𐤉	auto
+100:6:31	𐤏𐤍𐤍𐤅	H6051->H6030	exact:𐤏𐤍𐤍𐤅 -> exact:𐤏𐤍𐤍𐤅	auto
+100:6:31	𐤏𐤍𐤍𐤅	H6051->H6030	exact:𐤏𐤍𐤍𐤅 -> exact:𐤏𐤍𐤍𐤅	auto
+100:6:36	𐤌𐤌𐤀𐤎𐤓𐤉	H4519->H632	affixed:𐤌+𐤌+𐤀𐤎𐤓+𐤉 -> affixed:𐤌+𐤌+𐤀𐤎𐤓+𐤉	auto
+100:6:38	𐤋𐤔𐤁𐤕𐤅	H1323->H3427	proclitic:𐤋+𐤔+𐤁𐤕𐤅 -> exact:𐤋𐤔𐤁𐤕𐤅	auto
+100:6:38	𐤇𐤓𐤁𐤅	H2719->H2717	exact:𐤇𐤓𐤁𐤅 -> exact:𐤇𐤓𐤁𐤅	auto
+100:6:40	𐤃𐤁𐤓	H1697->H1696	exact:𐤃𐤁𐤓 -> exact:𐤃𐤁𐤓	auto
+100:6:41	𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤉𐤔𐤁𐤅 -> exact:𐤉𐤔𐤁𐤅	auto
+100:7:13	𐤀𐤌𐤓𐤉	H561->H567	exact:𐤀𐤌𐤓𐤉 -> exact:𐤀𐤌𐤓𐤉	auto
+100:7:19	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:7:19	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:7:19	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:7:20	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:7:26	𐤅𐤁𐤌𐤅𐤕	H1120->H4194	exact:𐤅𐤁𐤌𐤅𐤕 -> exact:𐤅𐤁𐤌𐤅𐤕	auto
+100:7:39	𐤔𐤁	H7725->H7867	exact:𐤔𐤁 -> exact:𐤔𐤁	auto
+100:7:39	𐤌𐤋𐤊𐤅𐤕	H4438->H4427	exact:𐤌𐤋𐤊𐤅𐤕 -> suffix:𐤌𐤋𐤊+𐤅𐤕	auto
+100:7:42	𐤀𐤅𐤕	H226->H185	exact:𐤀𐤅𐤕 -> exact:𐤀𐤅𐤕	auto
+100:7:45	𐤌𐤍𐤇𐤅𐤕	H4496->H4503	exact:𐤌𐤍𐤇𐤅𐤕 -> plene:𐤌𐤍𐤇𐤕𐤅	auto
+100:7:47	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:7:47	𐤌𐤀𐤁𐤉𐤅	H4124->H1	plene:𐤌𐤅𐤀𐤁 -> proclitic:𐤌+𐤀𐤁𐤉𐤅	auto
+100:7:51	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:8:7	𐤄𐤏𐤋𐤌𐤕𐤌	H5964->H5956	affixed:𐤄+𐤏𐤋𐤌𐤕+𐤌 -> root:𐤄 𐤏𐤋𐤌 𐤕+𐤌	auto
+100:8:10	𐤁𐤌𐤓𐤅𐤑𐤄	H7521->H7323	proclitic:𐤁+𐤌+𐤓𐤅𐤑𐤄 -> affixed:𐤁+𐤌+𐤓𐤅𐤑+𐤄	auto
+100:8:13	𐤅𐤁𐤍𐤉𐤍𐤅	H1129->H1121	exact:𐤅𐤁𐤍𐤉𐤍𐤅 -> exact:𐤅𐤁𐤍𐤉𐤍𐤅	hand
+100:8:16	𐤌𐤇𐤉𐤓𐤅	H4279->H4242	plene:𐤌𐤇𐤓 -> suffix:𐤌𐤇𐤉𐤓+𐤅	auto
+100:8:18	𐤀𐤅𐤋𐤌	H197->H199	exact:𐤀𐤅𐤋𐤌 -> exact:𐤀𐤅𐤋𐤌	hand
+100:8:20	𐤌𐤇𐤉𐤓𐤅	H4279->H4242	plene:𐤌𐤇𐤓 -> suffix:𐤌𐤇𐤉𐤓+𐤅	auto
+100:8:21	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:8:25	𐤊𐤃𐤁𐤓	H1697->H1696	exact:𐤊𐤃𐤁𐤓 -> exact:𐤊𐤃𐤁𐤓	auto
+100:8:26	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:8:26	𐤌𐤇𐤉𐤓𐤅	H4279->H4242	plene:𐤌𐤇𐤓 -> suffix:𐤌𐤇𐤉𐤓+𐤅	auto
+100:8:26	𐤁𐤌𐤅𐤕𐤉	H1116->H4194	exact:𐤁𐤌𐤅𐤕𐤉 -> plene:𐤁𐤌𐤅𐤕	auto
+100:8:32	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:8:33	𐤌𐤇𐤉𐤓𐤅	H4279->H4242	plene:𐤌𐤇𐤓 -> suffix:𐤌𐤇𐤉𐤓+𐤅	auto
+100:8:36	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:9:2	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:9:3	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:9:3	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:9:4	𐤏𐤔𐤓	H6240->H6218	exact:𐤏𐤔𐤓 -> bhs:𐤏𐤔𐤓	auto
+100:9:6	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:9:6	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:9:21	𐤅𐤌𐤁𐤑𐤓	H6862->H4013	proclitic:𐤅+𐤌+𐤁𐤑𐤓 -> exact:𐤅𐤌𐤁𐤑𐤓	hand
+100:9:21	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:9:21	𐤅𐤍𐤌𐤋𐤅𐤊	H4135->H4427	affixed:𐤅+𐤍𐤌𐤋𐤅+𐤊 -> root:𐤅+𐤍 𐤌𐤋𐤅𐤊 	auto
+100:9:23	𐤓𐤇𐤁𐤄	H7341->H7337	exact:𐤓𐤇𐤁𐤄 -> suffix:𐤓𐤇𐤁+𐤄	auto
+100:9:24	𐤋𐤋𐤁𐤅𐤍	H3837->H3835	plene:𐤋𐤋𐤁𐤍 -> plene:𐤋𐤋𐤁𐤍	auto
+100:9:24	𐤄𐤋𐤁𐤍𐤄	H3842->H3843	exact:𐤄𐤋𐤁𐤍𐤄 -> exact:𐤄𐤋𐤁𐤍𐤄	auto
+100:9:25	𐤁𐤍𐤉𐤉𐤍	H996->H1129	plene:𐤁𐤉𐤍𐤉𐤍𐤅 -> root: 𐤁𐤍𐤉 𐤉+𐤍	auto
+100:9:27	𐤉𐤂𐤉𐤏	H3018->H5060	exact:𐤉𐤂𐤉𐤏 -> exact:𐤉𐤂𐤉𐤏	auto
+100:9:27	𐤅𐤄𐤋𐤁𐤍𐤉𐤌	H3836->H3843	exact:𐤅𐤄𐤋𐤁𐤍𐤉𐤌 -> proclitic:𐤅+𐤄𐤋𐤁𐤍𐤉𐤌	auto
+100:9:27	𐤋𐤏𐤅𐤋𐤉𐤌	H5769->H5943	plene:𐤋𐤏𐤋𐤌 -> root:𐤋 𐤏𐤅𐤋𐤉 𐤌	auto
+100:9:27	𐤅𐤄𐤋𐤁𐤍𐤉𐤌	H3836->H3843	exact:𐤅𐤄𐤋𐤁𐤍𐤉𐤌 -> proclitic:𐤅+𐤄𐤋𐤁𐤍𐤉𐤌	auto
+100:9:31	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+100:9:38	𐤌𐤄𐤋𐤊	H4109->H1981	exact:𐤌𐤄𐤋𐤊 -> exact:𐤌𐤄𐤋𐤊	auto
+100:10:6	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:10:6	𐤋𐤇𐤋𐤒𐤉𐤌	H2506->H2505	proclitic:𐤋+𐤇𐤋𐤒𐤉𐤌 -> suffix:𐤋𐤇𐤋𐤒+𐤉𐤌	auto
+100:10:10	𐤁𐤅𐤆𐤓	H2114->H967	proclitic:𐤁+𐤅+𐤆𐤓 -> plene:𐤁𐤆𐤓	auto
+100:10:10	𐤁𐤅𐤆𐤓	H2114->H967	proclitic:𐤁+𐤅+𐤆𐤓 -> plene:𐤁𐤆𐤓	auto
+100:10:18	𐤋𐤔𐤌𐤅𐤕	H4194->H8034	proclitic:𐤋+𐤔+𐤌𐤅𐤕 -> exact:𐤋𐤔𐤌𐤅𐤕	auto
+100:10:22	𐤇𐤅𐤍𐤉𐤌	H2600->H2583	plene:𐤇𐤍𐤌 -> bhs:𐤇𐤅𐤍𐤉𐤌	auto
+100:10:30	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:10:30	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:10:31	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:10:34	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:11:2	𐤁𐤁𐤍𐤉𐤉𐤍	H1121->H1146	plene:𐤁𐤁𐤍𐤉𐤍𐤅 -> root:𐤁 𐤁𐤍𐤉𐤉𐤍 	auto
+100:11:6	𐤁𐤁𐤍𐤉𐤉𐤍	H1121->H1146	plene:𐤁𐤁𐤍𐤉𐤍𐤅 -> root:𐤁 𐤁𐤍𐤉𐤉𐤍 	auto
+100:11:7	𐤌𐤀𐤁𐤉𐤅	H4124->H1	plene:𐤌𐤅𐤀𐤁 -> proclitic:𐤌+𐤀𐤁𐤉𐤅	auto
+100:11:16	𐤁𐤓𐤀𐤅𐤕𐤅	H1254->H7200	plene:𐤁𐤓𐤀𐤕𐤉 -> plene:𐤁𐤓𐤀𐤕𐤉	auto
+100:11:18	𐤄𐤇𐤃𐤓	H2315->H2314	exact:𐤄𐤇𐤃𐤓 -> root:𐤄 𐤇𐤃𐤓 	auto
+100:11:18	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:11:23	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:11:24	𐤀𐤓𐤑𐤄	H776->H7521	exact:𐤀𐤓𐤑𐤄 -> exact:𐤀𐤓𐤑𐤄	auto
+100:11:29	𐤄𐤇𐤃𐤓𐤄	H2315->H2314	exact:𐤄𐤇𐤃𐤓𐤄 -> root:𐤄 𐤇𐤃𐤓 𐤄	auto
+100:11:29	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:11:33	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:11:33	𐤄𐤇𐤃𐤓𐤄	H2315->H2314	exact:𐤄𐤇𐤃𐤓𐤄 -> root:𐤄 𐤇𐤃𐤓 𐤄	auto
+100:11:35	𐤁𐤇𐤃𐤓	H2315->H2314	exact:𐤁𐤇𐤃𐤓 -> root:𐤁 𐤇𐤃𐤓 	auto
+100:11:35	𐤄𐤇𐤃𐤓𐤄	H2315->H2314	exact:𐤄𐤇𐤃𐤓𐤄 -> root:𐤄 𐤇𐤃𐤓 𐤄	auto
+100:11:36	𐤄𐤇𐤃𐤓𐤄	H2315->H2314	exact:𐤄𐤇𐤃𐤓𐤄 -> root:𐤄 𐤇𐤃𐤓 𐤄	auto
+100:11:37	𐤄𐤇𐤃𐤓	H2315->H2314	exact:𐤄𐤇𐤃𐤓 -> root:𐤄 𐤇𐤃𐤓 	auto
+100:11:43	𐤃𐤁𐤓	H1697->H1696	exact:𐤃𐤁𐤓 -> exact:𐤃𐤁𐤓	auto
+100:11:44	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:11:47	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:11:47	𐤇𐤓𐤅𐤍	H2740->H2787	exact:𐤇𐤓𐤅𐤍 -> suffix:𐤇𐤓𐤅+𐤍	auto
+100:11:58	𐤊𐤌𐤏𐤔𐤄	H4639->H6211	exact:𐤊𐤌𐤏𐤔𐤄 -> affixed:𐤊+𐤌+𐤏𐤔+𐤄	auto
+100:11:58	𐤊𐤌𐤏𐤔𐤄	H4639->H6211	exact:𐤊𐤌𐤏𐤔𐤄 -> affixed:𐤊+𐤌+𐤏𐤔+𐤄	auto
+100:11:58	𐤇𐤓𐤅𐤍	H2740->H2787	exact:𐤇𐤓𐤅𐤍 -> suffix:𐤇𐤓𐤅+𐤍	auto
+100:11:60	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:11:60	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:12:6	𐤊𐤁𐤔𐤍	H8127->H3536	proclitic:𐤊+𐤁+𐤔𐤍 -> exact:𐤊𐤁𐤔𐤍	hand
+100:12:6	𐤁𐤊𐤁𐤔𐤍	H3532->H3536	affixed:𐤁+𐤊𐤁𐤔+𐤍 -> proclitic:𐤁+𐤊𐤁𐤔𐤍	auto
+100:12:10	𐤌𐤓𐤄	H4751->H4784	exact:𐤌𐤓𐤄 -> exact:𐤌𐤓𐤄	auto
+100:12:13	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:12:13	𐤅𐤕𐤌𐤓𐤄	H8561->H4784	exact:𐤅𐤕𐤌𐤓𐤄 -> suffix:𐤅𐤕𐤌𐤓+𐤄	auto
+100:12:13	𐤌𐤇𐤉𐤓𐤅	H4279->H4242	plene:𐤌𐤇𐤓 -> suffix:𐤌𐤇𐤉𐤓+𐤅	auto
+100:12:14	𐤓𐤇𐤌𐤉𐤉	H7358->H7355	plene:𐤓𐤇𐤌 -> plene:𐤓𐤇𐤌	auto
+100:12:15	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:12:16	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:12:17	𐤌𐤓𐤄	H4751->H4784	exact:𐤌𐤓𐤄 -> exact:𐤌𐤓𐤄	auto
+100:12:26	𐤁𐤔𐤁𐤉𐤁	H7725->H7631	plene:𐤁𐤔𐤅𐤁𐤁𐤉 -> root:𐤁 𐤔𐤁𐤉𐤁 	auto
+100:12:28	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:12:29	𐤔𐤁𐤉𐤁	H7632->H7631	exact:𐤔𐤁𐤉𐤁 -> bhs:𐤔𐤁𐤉𐤁	auto
+100:12:32	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:12:38	𐤅𐤏𐤁𐤃𐤅𐤄𐤅	H5657->H5647	plene:𐤅𐤏𐤁𐤃𐤄 -> plene:𐤅𐤏𐤁𐤃𐤄	auto
+100:12:38	𐤅𐤉𐤑𐤓	H6696->H3335	exact:𐤅𐤉𐤑𐤓 -> exact:𐤅𐤉𐤑𐤓	auto
+100:12:38	𐤌𐤇𐤋𐤄	H4244->H4245	exact:𐤌𐤇𐤋𐤄 -> exact:𐤌𐤇𐤋𐤄	hand
+100:12:44	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:12:45	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:12:45	𐤊𐤁𐤔𐤍	H8127->H3536	proclitic:𐤊+𐤁+𐤔𐤍 -> exact:𐤊𐤁𐤔𐤍	hand
+100:12:46	𐤅𐤉𐤓𐤀	H7200->H3373	exact:𐤅𐤉𐤓𐤀 -> exact:𐤅𐤉𐤓𐤀	auto
+100:12:48	𐤋𐤁𐤅𐤔𐤌	H8034->H3831	proclitic:𐤋+𐤁+𐤅𐤔𐤌 -> root: 𐤋𐤁𐤅𐤔 𐤌	auto
+100:12:50	𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤉𐤓𐤀𐤄 -> exact:𐤉𐤓𐤀𐤄	auto
+100:12:57	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:12:60	𐤌𐤄𐤓	H2022->H4116	exact:𐤌𐤄𐤓 -> exact:𐤌𐤄𐤓	auto
+100:12:61	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
+100:12:62	𐤇𐤌𐤕	H2574->H2534	exact:𐤇𐤌𐤕 -> exact:𐤇𐤌𐤕	hand
+100:12:63	𐤃𐤁𐤓𐤅	H1696->H1697	exact:𐤃𐤁𐤓𐤅 -> exact:𐤃𐤁𐤓𐤅	auto
+100:12:67	𐤏𐤁𐤓𐤄	H5674->H5678	exact:𐤏𐤁𐤓𐤄 -> exact:𐤏𐤁𐤓𐤄	auto
+100:13:1	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:13:3	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:13:3	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:13:4	𐤅𐤄𐤐𐤋𐤕𐤉	H6432->H5307	exact:𐤅𐤄𐤐𐤋𐤕𐤉 -> exact:𐤅𐤄𐤐𐤋𐤕𐤉	auto
+100:13:5	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
+100:13:5	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:13:9	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:13:9	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:13:12	𐤏𐤔𐤓	H6240->H6218	exact:𐤏𐤔𐤓 -> bhs:𐤏𐤔𐤓	auto
+100:13:12	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:13:13	𐤅𐤍𐤐𐤅𐤑𐤅	H5310->H6327	suffix:𐤅𐤍𐤐𐤅𐤑+𐤅 -> affixed:𐤅+𐤍𐤐𐤅𐤑+𐤅	auto
+100:13:18	𐤌𐤍𐤄𐤓	H2022->H5104	particle:𐤌𐤍+𐤄𐤓 -> exact:𐤌𐤍𐤄𐤓	hand
+100:13:19	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:13:20	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:13:26	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:13:28	𐤌𐤅𐤓𐤄	H3384->H4784	exact:𐤌𐤅𐤓𐤄 -> bhs:𐤌𐤅𐤓𐤄	auto
+100:14:6	𐤅𐤁𐤓𐤏𐤁	H7458->H7456	exact:𐤅𐤁𐤓𐤏𐤁 -> proclitic:𐤅+𐤁+𐤓𐤏𐤁	auto
+100:14:6	𐤔𐤍𐤕𐤅	H8141->H8142	exact:𐤔𐤍𐤕𐤅 -> suffix:𐤔𐤍𐤕+𐤅	auto
+100:14:9	𐤄𐤇𐤉𐤅𐤕	H2416->H2421	exact:𐤄𐤇𐤉𐤅𐤕 -> suffix:𐤄𐤇𐤉𐤅+𐤕	auto
+100:14:10	𐤋𐤌𐤇𐤉𐤉𐤕𐤅	H4229->H2416	plene:𐤋𐤌𐤇𐤅𐤕 -> root:𐤋 𐤌𐤇𐤉𐤉 𐤕+𐤅	auto
+100:14:13	𐤌𐤏𐤓𐤅𐤕	H6172->H4631	proclitic:𐤌+𐤏𐤓𐤅𐤕 -> exact:𐤌𐤏𐤓𐤅𐤕	hand
+100:14:15	𐤏𐤅𐤔𐤓	H6240->H6239	plene:𐤏𐤔𐤓 -> plene:𐤏𐤔𐤓	auto
+100:14:24	𐤅𐤌𐤔𐤉	H4187->H4897	exact:𐤅𐤌𐤔𐤉 -> exact:𐤅𐤌𐤔𐤉	hand
+100:14:24	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:14:24	𐤏𐤅𐤔𐤓𐤅	H6240->H6223	plene:𐤏𐤔𐤓 -> root: 𐤏𐤅𐤔𐤓 𐤅	auto
+100:14:25	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:14:31	𐤅𐤁𐤏𐤅𐤓𐤌𐤄	H5785->H6175	affixed:𐤅+𐤁+𐤏𐤅𐤓𐤌+𐤄 -> root:𐤅+𐤁 𐤏𐤅𐤓𐤌 𐤄	auto
+100:15:8	𐤔𐤅𐤏𐤓𐤉	H8165->H8179	plene:𐤔𐤏𐤉𐤓 -> root: 𐤔𐤅𐤏𐤓 𐤉	auto
+100:15:10	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:15:11	𐤕𐤉𐤁𐤕	H8392->H8421	plene:𐤕𐤁𐤕 -> root: 𐤕𐤉𐤁 𐤕	auto
+100:15:11	𐤌𐤏𐤔𐤓𐤄	H6235->H4643	exact:𐤌𐤏𐤔𐤓𐤄 -> suffix:𐤌𐤏𐤔𐤓+𐤄	auto
+100:15:15	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:15:15	𐤄𐤌𐤁𐤔𐤓𐤉𐤌	H1320->H1319	proclitic:𐤄+𐤌+𐤁𐤔𐤓𐤉𐤌 -> suffix:𐤄𐤌𐤁𐤔𐤓+𐤉𐤌	auto
+100:15:20	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:15:20	𐤅𐤉𐤓𐤀	H7200->H3373	exact:𐤅𐤉𐤓𐤀 -> exact:𐤅𐤉𐤓𐤀	auto
+100:15:21	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:15:22	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:15:24	𐤊𐤌𐤏𐤔𐤄	H4639->H6211	exact:𐤊𐤌𐤏𐤔𐤄 -> affixed:𐤊+𐤌+𐤏𐤔+𐤄	auto
+100:15:27	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:15:28	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:15:31	𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤍𐤏𐤓𐤄 -> exact:𐤍𐤏𐤓𐤄	hand
+100:15:36	𐤊𐤔𐤁𐤕	H1323->H3427	proclitic:𐤊+𐤔+𐤁𐤕 -> exact:𐤊𐤔𐤁𐤕	auto
+100:15:45	𐤄𐤌𐤒𐤍𐤄	H4736->H4735	exact:𐤄𐤌𐤒𐤍𐤄 -> exact:𐤄𐤌𐤒𐤍𐤄	auto
+100:15:47	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+100:16:5	𐤇𐤌𐤓	H2563->H2564	exact:𐤇𐤌𐤓 -> exact:𐤇𐤌𐤓	auto
+100:16:6	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:16:12	𐤌𐤏𐤔𐤓	H4643->H6218	exact:𐤌𐤏𐤔𐤓 -> root:𐤌 𐤏𐤔𐤓 	auto
+100:16:13	𐤔𐤁𐤄	H3427->H7617	exact:𐤔𐤁𐤄 -> exact:𐤔𐤁𐤄	auto
+100:16:13	𐤌𐤏𐤁𐤃𐤉𐤄𐤌	H4566->H5650	exact:𐤌𐤏𐤁𐤃𐤉𐤄𐤌 -> proclitic:𐤌+𐤏𐤁𐤃𐤉𐤄𐤌	auto
+100:16:14	𐤌𐤀𐤅𐤉𐤁𐤉𐤉	H4519->H341	affixed:𐤌+𐤀𐤅𐤉𐤁𐤉+𐤉 -> suffix:𐤌𐤀𐤅𐤉𐤁𐤉+𐤉	auto
+100:16:15	𐤃𐤁𐤓	H1697->H1696	exact:𐤃𐤁𐤓 -> exact:𐤃𐤁𐤓	auto
+100:16:19	𐤒𐤍𐤉𐤉𐤍𐤅	H7018->H7075	plene:𐤒𐤉𐤍𐤍 -> root: 𐤒𐤍𐤉𐤉𐤍 𐤅	auto
+100:16:21	𐤋𐤓𐤔𐤕𐤌	H7568->H3423	proclitic:𐤋+𐤓𐤔𐤕𐤌 -> suffix:𐤋𐤓𐤔𐤕+𐤌	auto
+100:16:24	𐤄𐤂𐤓	H1481->H5064	exact:𐤄𐤂𐤓 -> bhs:𐤄𐤂𐤓	auto
+100:16:25	𐤋𐤌𐤃𐤄	H4060->H3925	proclitic:𐤋+𐤌𐤃𐤄 -> suffix:𐤋𐤌𐤃+𐤄	auto
+100:16:25	𐤋𐤉𐤌𐤃𐤄	H4058->H3928	affixed:𐤋+𐤉𐤌𐤃+𐤄 -> root: 𐤋𐤉𐤌𐤃 𐤄	auto
+100:16:25	𐤇𐤎𐤓𐤄	H2641->H2637	exact:𐤇𐤎𐤓𐤄 -> root: 𐤇𐤎𐤓 𐤄	auto
+100:16:27	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:16:29	𐤄𐤂𐤓	H1481->H5064	exact:𐤄𐤂𐤓 -> bhs:𐤄𐤂𐤓	auto
+100:16:33	𐤅𐤕𐤏𐤍𐤄	H6030->H6031	proclitic:𐤅+𐤕𐤏𐤍𐤄 -> exact:𐤅𐤕𐤏𐤍𐤄	auto
+100:16:34	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:16:36	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:17:2	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:17:2	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:17:7	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:17:8	𐤔𐤁𐤅𐤏𐤕𐤌	H7659->H7621	plene:𐤔𐤁𐤏𐤕𐤉𐤌 -> suffix:𐤔𐤁𐤅𐤏𐤕+𐤌	auto
+100:17:8	𐤔𐤁𐤅𐤏𐤕𐤌	H7659->H7621	plene:𐤔𐤁𐤏𐤕𐤉𐤌 -> suffix:𐤔𐤁𐤅𐤏𐤕+𐤌	auto
+100:17:9	𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤍𐤏𐤓𐤄 -> exact:𐤍𐤏𐤓𐤄	hand
+100:17:15	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:17:16	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:17:19	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:18:3	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:18:9	𐤋𐤀𐤊𐤅𐤋	H398->H400	exact:𐤋𐤀𐤊𐤅𐤋 -> root:𐤋 𐤀𐤊𐤅𐤋 	auto
+100:18:12	𐤓𐤇𐤁𐤄	H7341->H7337	exact:𐤓𐤇𐤁𐤄 -> suffix:𐤓𐤇𐤁+𐤄	auto
+100:18:14	𐤔𐤌𐤇𐤕𐤌	H2368->H8055	proclitic:𐤔+𐤌+𐤇𐤕𐤌 -> suffix:𐤔𐤌𐤇𐤕+𐤌	auto
+100:18:14	𐤁𐤀𐤔𐤕	H784->H802	affixed:𐤁+𐤀𐤔+𐤕 -> plene:𐤁𐤀𐤔𐤕𐤅	auto
+100:18:15	𐤋𐤀𐤄𐤋𐤄	H170->H168	proclitic:𐤋+𐤀𐤄𐤋𐤄 -> proclitic:𐤋+𐤀𐤄𐤋𐤄	auto
+100:18:18	𐤑𐤁𐤅𐤏𐤄	H6641->H6648	suffix:𐤑𐤁𐤅𐤏+𐤄 -> root: 𐤑𐤁𐤅𐤏 𐤄	auto
+100:18:19	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:18:20	𐤌𐤀𐤉𐤍	H369->H370	exact:𐤌𐤀𐤉𐤍 -> exact:𐤌𐤀𐤉𐤍	hand
+100:18:21	𐤋𐤇𐤌𐤅𐤓𐤉	H2563->H2543	plene:𐤋𐤇𐤌𐤓 -> suffix:𐤋𐤇𐤌𐤅𐤓+𐤉	auto
+100:18:24	𐤔𐤁	H7725->H3427	exact:𐤔𐤁 -> exact:𐤔𐤁	auto
+100:18:24	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:18:27	𐤇𐤌𐤅𐤓𐤅	H2563->H2543	plene:𐤇𐤌𐤓 -> plene:𐤇𐤌𐤓	auto
+100:18:27	𐤃𐤌𐤉	H1818->H1824	exact:𐤃𐤌𐤉 -> exact:𐤃𐤌𐤉	auto
+100:18:28	𐤇𐤌𐤅𐤓𐤅	H2563->H2543	plene:𐤇𐤌𐤓 -> plene:𐤇𐤌𐤓	auto
+100:18:29	𐤄𐤑𐤁𐤅𐤏𐤄	H6641->H6648	affixed:𐤄+𐤑𐤁𐤅𐤏+𐤄 -> root:𐤄 𐤑𐤁𐤅𐤏 𐤄	auto
+100:18:30	𐤑𐤁𐤅𐤏𐤄	H6641->H6648	suffix:𐤑𐤁𐤅𐤏+𐤄 -> root: 𐤑𐤁𐤅𐤏 𐤄	auto
+100:18:32	𐤁𐤔𐤊𐤓𐤉	H7941->H7939	affixed:𐤁+𐤔𐤊𐤓+𐤉 -> plene:𐤁𐤔𐤊𐤓𐤅	auto
+100:18:34	𐤌𐤐𐤅𐤕𐤓𐤉	H6604->H6622	plene:𐤌𐤐𐤕𐤅𐤓 -> affixed:𐤌+𐤐𐤅𐤕𐤓+𐤉	auto
+100:18:39	𐤁𐤔𐤊𐤓𐤉	H7941->H7939	affixed:𐤁+𐤔𐤊𐤓+𐤉 -> plene:𐤁𐤔𐤊𐤓𐤅	auto
+100:18:42	𐤇𐤌𐤅𐤓𐤅	H2563->H2543	plene:𐤇𐤌𐤓 -> plene:𐤇𐤌𐤓	auto
+100:18:43	𐤄𐤇𐤓𐤁𐤄	H2724->H2723	exact:𐤄𐤇𐤓𐤁𐤄 -> proclitic:𐤄+𐤇𐤓𐤁𐤄	auto
+100:19:3	𐤌𐤉𐤈𐤅𐤕	H4133->H4291	plene:𐤌𐤈𐤕 -> plene:𐤌𐤈𐤕	auto
+100:19:3	𐤁𐤍𐤅𐤉𐤅𐤕	H1131->H1129	suffix:𐤁𐤍𐤅𐤉+𐤅𐤕 -> suffix:𐤁𐤍𐤅𐤉+𐤅𐤕	auto
+100:19:4	𐤄𐤌𐤉𐤈𐤄	H5186->H4296	proclitic:𐤄+𐤌+𐤉𐤈𐤄 -> root:𐤄 𐤌𐤉𐤈𐤄 	auto
+100:19:4	𐤒𐤑𐤓	H7116->H7114	exact:𐤒𐤑𐤓 -> exact:𐤒𐤑𐤓	auto
+100:19:5	𐤄𐤌𐤉𐤈𐤄	H5186->H4296	proclitic:𐤄+𐤌+𐤉𐤈𐤄 -> root:𐤄 𐤌𐤉𐤈𐤄 	auto
+100:19:5	𐤄𐤌𐤉𐤈𐤄	H5186->H4296	proclitic:𐤄+𐤌+𐤉𐤈𐤄 -> root:𐤄 𐤌𐤉𐤈𐤄 	auto
+100:19:5	𐤋𐤔𐤏𐤓𐤉	H7778->H8179	exact:𐤋𐤔𐤏𐤓𐤉 -> exact:𐤋𐤔𐤏𐤓𐤉	hand
+100:19:6	𐤅𐤏𐤍𐤅	H6031->H6030	exact:𐤅𐤏𐤍𐤅 -> exact:𐤅𐤏𐤍𐤅	auto
+100:19:8	𐤉𐤔𐤁	H3427->H7617	exact:𐤉𐤔𐤁 -> bhs:𐤉𐤔𐤁	auto
+100:19:8	𐤁𐤓𐤏𐤁	H7458->H7456	exact:𐤁𐤓𐤏𐤁 -> proclitic:𐤁+𐤓𐤏𐤁	auto
+100:19:10	𐤄𐤔𐤉𐤇𐤉𐤌	H2421->H7880	affixed:𐤄+𐤔+𐤉𐤇𐤉+𐤌 -> plene:𐤄𐤔𐤉𐤇𐤌	auto
+100:19:18	𐤔𐤊𐤓	H7941->H7939	exact:𐤔𐤊𐤓 -> exact:𐤔𐤊𐤓	hand
+100:19:23	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:19:23	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:19:24	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:19:24	𐤐𐤋𐤈𐤉𐤕	H6413->H6407	plene:𐤐𐤋𐤉𐤈𐤕 -> root: 𐤐𐤋𐤈𐤉 𐤕	auto
+100:19:24	𐤐𐤋𐤈𐤉𐤕	H6413->H6407	plene:𐤐𐤋𐤉𐤈𐤕 -> root: 𐤐𐤋𐤈𐤉 𐤕	auto
+100:19:25	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:19:26	𐤐𐤋𐤈𐤉𐤕	H6413->H6407	plene:𐤐𐤋𐤉𐤈𐤕 -> root: 𐤐𐤋𐤈𐤉 𐤕	auto
+100:19:26	𐤌𐤅𐤔𐤋𐤊	H4910->H7993	suffix:𐤌𐤅𐤔𐤋+𐤊 -> plene:𐤌𐤔𐤋𐤊	auto
+100:19:26	𐤁𐤓𐤏𐤁	H7458->H7456	exact:𐤁𐤓𐤏𐤁 -> proclitic:𐤁+𐤓𐤏𐤁	auto
+100:19:26	𐤋𐤌𐤇𐤉𐤉𐤕𐤅	H4229->H2416	plene:𐤋𐤌𐤇𐤅𐤕 -> root:𐤋 𐤌𐤇𐤉𐤉 𐤕+𐤅	auto
+100:19:29	𐤇𐤉𐤄	H2416->H2421	exact:𐤇𐤉𐤄 -> exact:𐤇𐤉𐤄	auto
+100:19:29	𐤁𐤓𐤏𐤁	H7458->H7456	exact:𐤁𐤓𐤏𐤁 -> proclitic:𐤁+𐤓𐤏𐤁	auto
+100:19:30	𐤌𐤅𐤔𐤁	H4186->H3427	exact:𐤌𐤅𐤔𐤁 -> proclitic:𐤌+𐤅𐤔𐤁	auto
+100:19:31	𐤐𐤋𐤈𐤉𐤕	H6413->H6407	plene:𐤐𐤋𐤉𐤈𐤕 -> root: 𐤐𐤋𐤈𐤉 𐤕	auto
+100:19:32	𐤐𐤋𐤈𐤉𐤕	H6413->H6407	plene:𐤐𐤋𐤉𐤈𐤕 -> root: 𐤐𐤋𐤈𐤉 𐤕	auto
+100:19:33	𐤐𐤋𐤈𐤉𐤕	H6413->H6407	plene:𐤐𐤋𐤉𐤈𐤕 -> root: 𐤐𐤋𐤈𐤉 𐤕	auto
+100:19:34	𐤐𐤋𐤈𐤉𐤕	H6413->H6407	plene:𐤐𐤋𐤉𐤈𐤕 -> root: 𐤐𐤋𐤈𐤉 𐤕	auto
+100:19:36	𐤀𐤃𐤌𐤄	H127->H1821	exact:𐤀𐤃𐤌𐤄 -> root:𐤀 𐤃𐤌𐤄 	auto
+100:19:36	𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤍𐤏𐤓𐤄 -> exact:𐤍𐤏𐤓𐤄	hand
+100:19:36	𐤀𐤃𐤌𐤄	H127->H1821	exact:𐤀𐤃𐤌𐤄 -> root:𐤀 𐤃𐤌𐤄 	auto
+100:19:37	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:19:41	𐤄𐤐𐤓𐤄	H6510->H6565	exact:𐤄𐤐𐤓𐤄 -> exact:𐤄𐤐𐤓𐤄	auto
+100:19:42	𐤄𐤃𐤁𐤅𐤓𐤉𐤌	H1697->H1682	plene:𐤄𐤃𐤁𐤓𐤉𐤌 -> plene:𐤄𐤃𐤁𐤓𐤉𐤌	auto
+100:19:42	𐤄𐤃𐤁𐤅𐤓𐤉𐤌	H1697->H1682	plene:𐤄𐤃𐤁𐤓𐤉𐤌 -> plene:𐤄𐤃𐤁𐤓𐤉𐤌	auto
+100:19:42	𐤁𐤔𐤓𐤄	H1309->H1320	exact:𐤁𐤔𐤓𐤄 -> exact:𐤁𐤔𐤓𐤄	auto
+100:19:43	𐤄𐤃𐤁𐤅𐤓𐤉𐤌	H1697->H1682	plene:𐤄𐤃𐤁𐤓𐤉𐤌 -> plene:𐤄𐤃𐤁𐤓𐤉𐤌	auto
+100:19:43	𐤌𐤓𐤇𐤌	H7358->H7355	exact:𐤌𐤓𐤇𐤌 -> exact:𐤌𐤓𐤇𐤌	auto
+100:19:44	𐤅𐤔𐤋𐤅𐤕	H7962->H7961	exact:𐤅𐤔𐤋𐤅𐤕 -> affixed:𐤅+𐤔𐤋𐤅+𐤕	auto
+100:19:52	𐤏𐤉𐤓𐤉𐤕	H6172->H5892	plene:𐤏𐤓𐤅𐤕 -> suffix:𐤏𐤉𐤓𐤉+𐤕	auto
+100:19:52	𐤁𐤄𐤐𐤉𐤊𐤕	H6310->H2016	affixed:𐤁+𐤄+𐤐𐤉𐤊+𐤕 -> root:𐤁 𐤄𐤐𐤉𐤊 𐤕	auto
+100:19:54	𐤀𐤑𐤁𐤏𐤅𐤕	H676->H677	exact:𐤀𐤑𐤁𐤏𐤅𐤕 -> root: 𐤀𐤑𐤁𐤏 𐤅𐤕	auto
+100:19:54	𐤋𐤇𐤊𐤅	H2441->H3897	proclitic:𐤋+𐤇𐤊𐤅 -> root: 𐤋𐤇𐤊 𐤅	auto
+100:19:57	𐤁𐤔𐤁𐤕	H7676->H3427	exact:𐤁𐤔𐤁𐤕 -> exact:𐤁𐤔𐤁𐤕	auto
+100:19:58	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:19:58	𐤌𐤀𐤁𐤉𐤄	H4519->H4125	affixed:𐤌+𐤀𐤁𐤉+𐤄 -> plene:𐤌𐤅𐤀𐤁𐤉𐤄	auto
+100:19:60	𐤅𐤉𐤔𐤁	H7725->H7617	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:20:1	𐤌𐤀𐤋𐤅𐤍𐤉	H438->H436	plene:𐤌𐤀𐤋𐤅𐤍 -> proclitic:𐤌+𐤀𐤋𐤅𐤍𐤉	auto
+100:20:3	𐤊𐤔𐤁𐤕	H1323->H3427	proclitic:𐤊+𐤔+𐤁𐤕 -> exact:𐤊𐤔𐤁𐤕	auto
+100:20:14	𐤁𐤏𐤅𐤋𐤕	H1172->H1166	plene:𐤁𐤏𐤋𐤕 -> plene:𐤁𐤏𐤋𐤕	auto
+100:20:15	𐤊𐤑𐤅𐤓𐤕	H6697->H6699	affixed:𐤊+𐤑𐤅𐤓+𐤕 -> proclitic:𐤊+𐤑𐤅𐤓𐤕	auto
+100:20:17	𐤊𐤅𐤇𐤌	H2527->H3581	plene:𐤊𐤇𐤌 -> plene:𐤊𐤇𐤌	auto
+100:20:18	𐤅𐤌𐤇𐤓𐤃𐤄	H2732->H2731	proclitic:𐤅+𐤌𐤇𐤓𐤃𐤄 -> proclitic:𐤅+𐤌+𐤇𐤓𐤃𐤄	auto
+100:20:22	𐤅𐤊𐤀𐤁	H1->H3511	exact:𐤅𐤊𐤀𐤁 -> exact:𐤅𐤊𐤀𐤁	hand
+100:20:23	𐤉𐤒𐤓𐤄	H3368->H7136	exact:𐤉𐤒𐤓𐤄 -> exact:𐤉𐤒𐤓𐤄	auto
+100:20:25	𐤀𐤌𐤅𐤕	H520->H4191	exact:𐤀𐤌𐤅𐤕 -> exact:𐤀𐤌𐤅𐤕	auto
+100:20:27	𐤅𐤉𐤒𐤓	H7136->H3366	exact:𐤅𐤉𐤒𐤓 -> exact:𐤅𐤉𐤒𐤓	auto
+100:21:2	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:21:4	𐤄𐤂𐤌𐤋	H1581->H1580	exact:𐤄𐤂𐤌𐤋 -> exact:𐤄𐤂𐤌𐤋	auto
+100:21:5	𐤄𐤂𐤌𐤋	H1581->H1580	exact:𐤄𐤂𐤌𐤋 -> exact:𐤄𐤂𐤌𐤋	auto
+100:21:7	𐤄𐤂𐤌𐤋	H1581->H1580	exact:𐤄𐤂𐤌𐤋 -> exact:𐤄𐤂𐤌𐤋	auto
+100:21:12	𐤓𐤅𐤁𐤄	H7227->H7236	plene:𐤓𐤁𐤄 -> plene:𐤓𐤁𐤄	auto
+100:21:13	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:21:15	𐤄𐤀𐤌𐤄	H520->H519	exact:𐤄𐤀𐤌𐤄 -> exact:𐤄𐤀𐤌𐤄	auto
+100:21:16	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:21:17	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:21:26	𐤉𐤂𐤏	H5060->H3023	exact:𐤉𐤂𐤏 -> exact:𐤉𐤂𐤏	auto
+100:21:27	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:21:27	𐤁𐤀𐤄𐤋𐤄	H170->H168	proclitic:𐤁+𐤀𐤄𐤋𐤄 -> proclitic:𐤁+𐤀𐤄𐤋𐤄	auto
+100:21:27	𐤔𐤀𐤋𐤄	H7585->H7592	exact:𐤔𐤀𐤋𐤄 -> exact:𐤔𐤀𐤋𐤄	auto
+100:21:29	𐤌𐤀𐤄𐤋𐤄	H170->H168	proclitic:𐤌+𐤀𐤄𐤋𐤄 -> proclitic:𐤌+𐤀𐤄𐤋𐤄	auto
+100:21:30	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:21:31	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:21:33	𐤌𐤑𐤉𐤃𐤅	H6718->H6679	exact:𐤌𐤑𐤉𐤃𐤅 -> root:𐤌 𐤑𐤉𐤃 𐤅	auto
+100:21:34	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:21:34	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:21:34	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:21:36	𐤅𐤉𐤁𐤍	H1129->H995	exact:𐤅𐤉𐤁𐤍 -> exact:𐤅𐤉𐤁𐤍	auto
+100:21:38	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:21:41	𐤌𐤄𐤓	H2022->H4116	exact:𐤌𐤄𐤓 -> exact:𐤌𐤄𐤓	auto
+100:21:41	𐤀𐤄𐤋𐤄	H170->H168	exact:𐤀𐤄𐤋𐤄 -> exact:𐤀𐤄𐤋𐤄	auto
+100:21:42	𐤋𐤀𐤊𐤅𐤋	H398->H400	exact:𐤋𐤀𐤊𐤅𐤋 -> root:𐤋 𐤀𐤊𐤅𐤋 	auto
+100:21:43	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:21:44	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:21:46	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:21:47	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:22:4	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:22:4	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:22:4	𐤅𐤉𐤇𐤐𐤓𐤅	H2659->H2658	exact:𐤅𐤉𐤇𐤐𐤓𐤅 -> exact:𐤅𐤉𐤇𐤐𐤓𐤅	auto
+100:22:6	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:22:10	𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤉𐤔𐤁𐤅 -> exact:𐤉𐤔𐤁𐤅	auto
+100:22:11	𐤔𐤁𐤏	H7651->H7646	exact:𐤔𐤁𐤏 -> exact:𐤔𐤁𐤏	auto
+100:22:11	𐤔𐤏𐤓𐤉𐤌	H8184->H8179	exact:𐤔𐤏𐤓𐤉𐤌 -> exact:𐤔𐤏𐤓𐤉𐤌	auto
+100:22:11	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:22:11	𐤅𐤔𐤁𐤏	H7651->H7646	exact:𐤅𐤔𐤁𐤏 -> exact:𐤅𐤔𐤁𐤏	auto
+100:22:12	𐤋𐤏𐤅𐤁𐤓𐤉𐤌	H5680->H5674	plene:𐤋𐤏𐤁𐤓𐤉𐤌 -> plene:𐤋𐤏𐤁𐤓𐤉𐤌	auto
+100:22:13	𐤓𐤏𐤁	H7458->H7457	exact:𐤓𐤏𐤁 -> exact:𐤓𐤏𐤁	auto
+100:22:13	𐤅𐤔𐤁𐤏	H7651->H7646	exact:𐤅𐤔𐤁𐤏 -> exact:𐤅𐤔𐤁𐤏	auto
+100:22:21	𐤅𐤌𐤃𐤍𐤉	H4519->H4092	affixed:𐤅+𐤌+𐤃𐤍+𐤉 -> root:𐤅 𐤌𐤃𐤍𐤉 	auto
+100:22:23	𐤅𐤁𐤍𐤅𐤍	H5126->H1121	proclitic:𐤅+𐤁+𐤍𐤅𐤍 -> suffix:𐤅𐤁𐤍𐤅+𐤍	auto
+100:22:35	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:22:38	𐤌𐤄𐤋𐤀𐤄	H1973->H1972	exact:𐤌𐤄𐤋𐤀𐤄 -> root:𐤌 𐤄𐤋𐤀 𐤄	auto
+100:22:41	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:22:44	𐤏𐤅𐤋𐤄	H5766->H5930	exact:𐤏𐤅𐤋𐤄 -> exact:𐤏𐤅𐤋𐤄	auto
+100:22:45	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:22:45	𐤁𐤃𐤁𐤓	H1697->H1696	exact:𐤁𐤃𐤁𐤓 -> exact:𐤁𐤃𐤁𐤓	auto
+100:22:47	𐤌𐤀𐤉𐤍	H369->H370	exact:𐤌𐤀𐤉𐤍 -> exact:𐤌𐤀𐤉𐤍	hand
+100:22:50	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:22:52	𐤏𐤅𐤋𐤄	H5766->H5930	exact:𐤏𐤅𐤋𐤄 -> exact:𐤏𐤅𐤋𐤄	auto
+100:22:52	𐤏𐤆	H5797->H5795	exact:𐤏𐤆 -> exact:𐤏𐤆	auto
+100:22:52	𐤄𐤂𐤌𐤋	H1581->H1580	exact:𐤄𐤂𐤌𐤋 -> exact:𐤄𐤂𐤌𐤋	auto
+100:22:54	𐤅𐤉𐤓𐤀	H7200->H3373	exact:𐤅𐤉𐤓𐤀 -> exact:𐤅𐤉𐤓𐤀	auto
+100:22:54	𐤄𐤒𐤓𐤁	H7130->H7126	exact:𐤄𐤒𐤓𐤁 -> exact:𐤄𐤒𐤓𐤁	auto
+100:22:54	𐤄𐤒𐤓𐤁	H7130->H7126	exact:𐤄𐤒𐤓𐤁 -> exact:𐤄𐤒𐤓𐤁	auto
+100:22:54	𐤏𐤅𐤋𐤄	H5766->H5930	exact:𐤏𐤅𐤋𐤄 -> exact:𐤏𐤅𐤋𐤄	auto
+100:23:4	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:23:5	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
+100:23:11	𐤄𐤔𐤒𐤄	H7262->H8248	proclitic:𐤄+𐤔𐤒𐤄 -> bhs:𐤄𐤔𐤒𐤄	auto
+100:23:15	𐤌𐤏𐤁𐤃𐤉𐤄𐤌	H4566->H5650	exact:𐤌𐤏𐤁𐤃𐤉𐤄𐤌 -> proclitic:𐤌+𐤏𐤁𐤃𐤉𐤄𐤌	auto
+100:23:20	𐤏𐤅𐤋𐤄	H5766->H5930	exact:𐤏𐤅𐤋𐤄 -> exact:𐤏𐤅𐤋𐤄	auto
+100:23:22	𐤏𐤅𐤋𐤄	H5766->H5930	exact:𐤏𐤅𐤋𐤄 -> exact:𐤏𐤅𐤋𐤄	auto
+100:23:27	𐤊𐤓𐤏𐤄	H7462->H7451	exact:𐤊𐤓𐤏𐤄 -> proclitic:𐤊+𐤓𐤏𐤄	auto
+100:23:29	𐤁𐤇𐤅𐤓	H977->H970	exact:𐤁𐤇𐤅𐤓 -> exact:𐤁𐤇𐤅𐤓	auto
+100:23:30	𐤄𐤊𐤎𐤉𐤋	H3684->H3688	exact:𐤄𐤊𐤎𐤉𐤋 -> root:𐤄 𐤊𐤎𐤉𐤋 	auto
+100:23:31	𐤄𐤉𐤒𐤓𐤄	H7136->H3365	plene:𐤄𐤒𐤓𐤄 -> proclitic:𐤄+𐤉𐤒𐤓𐤄	auto
+100:23:32	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:23:37	𐤌𐤌𐤑𐤅𐤅𐤕	H4519->H4687	affixed:𐤌+𐤌+𐤑𐤅+𐤅𐤕 -> plene:𐤌𐤌𐤑𐤅𐤕	auto
+100:23:43	𐤓𐤅𐤀𐤉𐤌	H7214->H7200	plene:𐤓𐤀𐤌 -> plene:𐤓𐤀𐤌	auto
+100:23:54	𐤋𐤄𐤉𐤌𐤉𐤍	H3117->H3231	affixed:𐤋+𐤄+𐤉𐤌𐤉+𐤍 -> plene:𐤋𐤄𐤌𐤉𐤍	auto
+100:23:54	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:23:55	𐤌𐤁𐤔𐤓𐤉	H8269->H1320	proclitic:𐤌+𐤁+𐤔𐤓𐤉 -> exact:𐤌𐤁𐤔𐤓𐤉	auto
+100:23:62	𐤌𐤀𐤐𐤓𐤉	H211->H665	plene:𐤌𐤀𐤅𐤐𐤉𐤓 -> affixed:𐤌+𐤀𐤐𐤓+𐤉	auto
+100:23:62	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:23:62	𐤁𐤔𐤁𐤕𐤄	H7673->H7725	proclitic:𐤁+𐤔𐤁𐤕𐤄 -> affixed:𐤁+𐤔𐤁𐤕+𐤄	auto
+100:23:67	𐤓𐤇𐤅𐤌	H7348->H7349	exact:𐤓𐤇𐤅𐤌 -> exact:𐤓𐤇𐤅𐤌	hand
+100:23:67	𐤁𐤓𐤀𐤕	H7200->H1254	exact:𐤁𐤓𐤀𐤕 -> exact:𐤁𐤓𐤀𐤕	auto
+100:23:73	𐤌𐤌𐤀𐤎𐤓𐤅	H631->H632	proclitic:𐤌+𐤌+𐤀𐤎𐤓𐤅 -> affixed:𐤌+𐤌+𐤀𐤎𐤓+𐤅	auto
+100:23:75	𐤅𐤕𐤓𐤑𐤄	H8656->H7521	exact:𐤅𐤕𐤓𐤑𐤄 -> proclitic:𐤅+𐤕𐤓𐤑𐤄	auto
+100:23:77	𐤌𐤓𐤇𐤌	H7358->H7355	exact:𐤌𐤓𐤇𐤌 -> exact:𐤌𐤓𐤇𐤌	auto
+100:23:80	𐤔𐤔𐤅𐤍𐤉	H7800->H8342	plene:𐤔𐤅𐤔𐤍 -> suffix:𐤔𐤔𐤅𐤍+𐤉	auto
+100:23:80	𐤅𐤕𐤐𐤉𐤋𐤄	H5307->H8605	affixed:𐤅+𐤕𐤐𐤉𐤋+𐤄 -> root:𐤅 𐤕𐤐𐤉𐤋𐤄 	auto
+100:23:81	𐤌𐤕𐤍𐤇𐤌𐤕	H8576->H8575	proclitic:𐤌+𐤕𐤍𐤇𐤌𐤕 -> root:𐤌 𐤕𐤍𐤇𐤌 𐤕	auto
+100:23:84	𐤁𐤁𐤍𐤄	H1129->H1121	proclitic:𐤁+𐤁𐤍𐤄 -> proclitic:𐤁+𐤁𐤍𐤄	auto
+100:23:85	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:23:85	𐤌𐤏𐤁𐤃𐤉𐤄	H5662->H5650	proclitic:𐤌+𐤏𐤁𐤃𐤉𐤄 -> suffix:𐤌𐤏𐤁𐤃𐤉+𐤄	auto
+100:23:86	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:23:86	𐤌𐤔𐤌𐤇𐤕𐤄	H4288->H8055	proclitic:𐤌+𐤔+𐤌𐤇𐤕𐤄 -> affixed:𐤌+𐤔𐤌𐤇𐤕+𐤄	auto
+100:24:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:24:3	𐤁𐤌𐤁𐤇𐤓	H977->H4004	proclitic:𐤁+𐤌+𐤁𐤇𐤓 -> root:𐤁 𐤌𐤁𐤇𐤓 	auto
+100:24:5	𐤋𐤀𐤇𐤅𐤆𐤕	H272->H270	plene:𐤋𐤀𐤇𐤆𐤕 -> affixed:𐤋+𐤀𐤇𐤅𐤆+𐤕	auto
+100:24:7	𐤋𐤃𐤁𐤓	H1696->H1697	exact:𐤋𐤃𐤁𐤓 -> exact:𐤋𐤃𐤁𐤓	auto
+100:24:10	𐤋𐤀𐤇𐤅𐤆𐤕	H272->H270	plene:𐤋𐤀𐤇𐤆𐤕 -> affixed:𐤋+𐤀𐤇𐤅𐤆+𐤕	auto
+100:24:12	𐤋𐤀𐤇𐤅𐤆𐤕	H272->H270	plene:𐤋𐤀𐤇𐤆𐤕 -> affixed:𐤋+𐤀𐤇𐤅𐤆+𐤕	auto
+100:24:13	𐤊𐤒𐤁𐤅𐤓	H6913->H6912	plene:𐤊𐤒𐤁𐤓 -> proclitic:𐤊+𐤒𐤁𐤅𐤓	auto
+100:24:15	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:24:17	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:24:17	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:24:23	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:24:26	𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤉𐤔𐤁𐤅 -> bhs:𐤉𐤔𐤁𐤅	auto
+100:24:26	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:24:26	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
+100:24:29	𐤄𐤐𐤒𐤉𐤃	H6485->H6496	exact:𐤄𐤐𐤒𐤉𐤃 -> exact:𐤄𐤐𐤒𐤉𐤃	auto
+100:24:36	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:24:40	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:24:40	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:24:45	𐤃𐤅𐤃𐤅	H1734->H1730	exact:𐤃𐤅𐤃𐤅 -> exact:𐤃𐤅𐤃𐤅	hand
+100:25:18	𐤃𐤅𐤌𐤄	H1745->H1819	exact:𐤃𐤅𐤌𐤄 -> exact:𐤃𐤅𐤌𐤄	hand
+100:25:19	𐤓𐤊𐤔	H7408->H7399	exact:𐤓𐤊𐤔 -> exact:𐤓𐤊𐤔	auto
+100:25:23	𐤅𐤏𐤁𐤃	H5665->H5650	exact:𐤅𐤏𐤁𐤃 -> exact:𐤅𐤏𐤁𐤃	hand
+100:25:24	𐤃𐤅𐤌𐤄	H1745->H1819	exact:𐤃𐤅𐤌𐤄 -> exact:𐤃𐤅𐤌𐤄	hand
+100:25:25	𐤅𐤏𐤁𐤃	H5665->H5650	exact:𐤅𐤏𐤁𐤃 -> exact:𐤅𐤏𐤁𐤃	hand
+100:25:25	𐤅𐤏𐤁𐤃	H5665->H5650	exact:𐤅𐤏𐤁𐤃 -> exact:𐤅𐤏𐤁𐤃	hand
+100:25:27	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:25:27	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
+100:25:28	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:26:1	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:26:2	𐤁𐤉𐤌𐤉𐤄	H4100->H3117	plene:𐤁𐤌𐤄 -> proclitic:𐤁+𐤉𐤌𐤉𐤄	auto
+100:26:3	𐤏𐤌𐤅𐤃	H5982->H5975	exact:𐤏𐤌𐤅𐤃 -> plene:𐤏𐤌𐤃𐤉	auto
+100:26:4	𐤊𐤁𐤓	H3529->H3528	exact:𐤊𐤁𐤓 -> exact:𐤊𐤁𐤓	hand
+100:26:4	𐤆𐤓𐤏𐤉	H2220->H2233	exact:𐤆𐤓𐤏𐤉 -> exact:𐤆𐤓𐤏𐤉	auto
+100:26:4	𐤄𐤏𐤒𐤓𐤅𐤕	H6136->H6135	affixed:𐤄+𐤏𐤒𐤓+𐤅𐤕 -> affixed:𐤄+𐤏𐤒𐤓+𐤅𐤕	auto
+100:26:9	𐤅𐤉𐤑𐤓	H6696->H6887	exact:𐤅𐤉𐤑𐤓 -> exact:𐤅𐤉𐤑𐤓	auto
+100:26:12	𐤌𐤋𐤀𐤅𐤌	H4519->H3816	affixed:𐤌+𐤋+𐤀𐤅+𐤌 -> plene:𐤌𐤋𐤀𐤌	auto
+100:26:17	𐤅𐤌𐤑𐤅𐤕	H4682->H4687	exact:𐤅𐤌𐤑𐤅𐤕 -> exact:𐤅𐤌𐤑𐤅𐤕	auto
+100:26:27	𐤅𐤋𐤉𐤌𐤃𐤕	H4058->H3925	affixed:𐤅+𐤋+𐤉𐤌𐤃+𐤕 -> root:𐤅 𐤋𐤉𐤌𐤃 𐤕	auto
+100:26:28	𐤀𐤎𐤅𐤓	H631->H5493	exact:𐤀𐤎𐤅𐤓 -> exact:𐤀𐤎𐤅𐤓	auto
+100:26:29	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:26:34	𐤌𐤏𐤅𐤃𐤅	H4519->H4150	affixed:𐤌+𐤏𐤅𐤃+𐤅 -> root: 𐤌𐤏𐤅𐤃 𐤅	auto
+100:26:37	𐤅𐤋𐤔𐤁𐤅𐤏	H7620->H7646	proclitic:𐤅+𐤋+𐤔𐤁𐤅𐤏 -> root:𐤅+𐤋 𐤔𐤁𐤅𐤏 	auto
+100:27:5	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:27:5	𐤅𐤄𐤍𐤄	H2009->H2008	exact:𐤅𐤄𐤍𐤄 -> exact:𐤅𐤄𐤍𐤄	auto
+100:27:6	𐤑𐤅𐤃𐤉𐤌	H6720->H6679	plene:𐤑𐤉𐤃𐤌 -> suffix:𐤑𐤅𐤃+𐤉𐤌	auto
+100:27:11	𐤅𐤉𐤂𐤏	H5060->H3023	exact:𐤅𐤉𐤂𐤏 -> exact:𐤅𐤉𐤂𐤏	auto
+100:27:11	𐤅𐤉𐤑𐤓	H6696->H6887	exact:𐤅𐤉𐤑𐤓 -> exact:𐤅𐤉𐤑𐤓	auto
+100:27:11	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:27:13	𐤋𐤀𐤇𐤅𐤆𐤕	H272->H270	plene:𐤋𐤀𐤇𐤆𐤕 -> affixed:𐤋+𐤀𐤇𐤅𐤆+𐤕	auto
+100:27:15	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:27:17	𐤋𐤇𐤋𐤒𐤉𐤌	H2506->H2505	proclitic:𐤋+𐤇𐤋𐤒𐤉𐤌 -> suffix:𐤋𐤇𐤋𐤒+𐤉𐤌	auto
+100:28:2	𐤅𐤔𐤁	H7725->H3427	exact:𐤅𐤔𐤁 -> exact:𐤅𐤔𐤁	auto
+100:28:3	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:28:4	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:28:8	𐤌𐤂𐤃𐤅𐤋𐤉𐤄𐤌	H4519->H1420	affixed:𐤌+𐤂𐤃𐤅𐤋𐤉𐤄+𐤌 -> root:𐤌 𐤂𐤃𐤅𐤋𐤉𐤄 𐤌	auto
+100:28:9	𐤀𐤌𐤅𐤕	H520->H4191	exact:𐤀𐤌𐤅𐤕 -> exact:𐤀𐤌𐤅𐤕	auto
+100:28:12	𐤆𐤊𐤓	H2145->H2142	exact:𐤆𐤊𐤓 -> exact:𐤆𐤊𐤓	auto
+100:28:13	𐤋𐤆𐤓𐤅𐤏	H2233->H2232	plene:𐤋𐤆𐤓𐤏𐤅 -> root:𐤋 𐤆𐤓𐤅𐤏 	auto
+100:28:18	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:28:18	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:28:21	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:28:23	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:28:24	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:28:26	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:28:26	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:28:26	𐤀𐤇𐤉𐤄	H281->H251	exact:𐤀𐤇𐤉𐤄 -> exact:𐤀𐤇𐤉𐤄	hand
+100:28:28	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:28:29	𐤀𐤇𐤉𐤄	H281->H251	exact:𐤀𐤇𐤉𐤄 -> exact:𐤀𐤇𐤉𐤄	hand
+100:29:2	𐤅𐤔𐤁𐤕𐤉	H7725->H7867	exact:𐤅𐤔𐤁𐤕𐤉 -> exact:𐤅𐤔𐤁𐤕𐤉	auto
+100:29:4	𐤌𐤄𐤓	H2022->H4116	exact:𐤌𐤄𐤓 -> exact:𐤌𐤄𐤓	auto
+100:29:5	𐤌𐤑𐤉𐤃𐤅	H6718->H6679	exact:𐤌𐤑𐤉𐤃𐤅 -> root:𐤌 𐤑𐤉𐤃 𐤅	auto
+100:29:6	𐤌𐤑𐤉𐤃𐤅	H6718->H6679	exact:𐤌𐤑𐤉𐤃𐤅 -> root:𐤌 𐤑𐤉𐤃 𐤅	auto
+100:29:7	𐤌𐤑𐤉𐤃𐤉	H6718->H6679	exact:𐤌𐤑𐤉𐤃𐤉 -> root:𐤌 𐤑𐤉𐤃 𐤉	auto
+100:29:8	𐤌𐤑𐤉𐤃𐤅	H6718->H6679	exact:𐤌𐤑𐤉𐤃𐤅 -> root:𐤌 𐤑𐤉𐤃 𐤅	auto
+100:29:11	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:29:13	𐤅𐤉𐤅𐤔𐤁	H3427->H7725	exact:𐤅𐤉𐤅𐤔𐤁 -> exact:𐤅𐤉𐤅𐤔𐤁	auto
+100:29:17	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:29:17	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:29:18	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:29:23	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:29:23	𐤇𐤌𐤕	H2574->H2534	exact:𐤇𐤌𐤕 -> exact:𐤇𐤌𐤕	hand
+100:29:25	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:29:26	𐤄𐤄𐤁𐤋	H1892->H1891	exact:𐤄𐤄𐤁𐤋 -> root:𐤄 𐤄𐤁𐤋 	auto
+100:29:27	𐤋𐤌𐤃𐤕	H4060->H3925	exact:𐤋𐤌𐤃𐤕 -> exact:𐤋𐤌𐤃𐤕	hand
+100:29:30	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:29:31	𐤅𐤀𐤓𐤁𐤕	H699->H696	exact:𐤅𐤀𐤓𐤁𐤕 -> root:𐤅 𐤀𐤓𐤁 𐤕	auto
+100:29:43	𐤃𐤅𐤃𐤅	H1734->H1730	exact:𐤃𐤅𐤃𐤅 -> exact:𐤃𐤅𐤃𐤅	hand
+100:30:2	𐤅𐤄𐤐𐤋𐤕𐤉	H6432->H5307	exact:𐤅𐤄𐤐𐤋𐤕𐤉 -> exact:𐤅𐤄𐤐𐤋𐤕𐤉	auto
+100:30:3	𐤄𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤄𐤌𐤓𐤀𐤄 -> proclitic:𐤄+𐤌𐤓𐤀𐤄	auto
+100:30:3	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:30:4	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:30:5	𐤌𐤀𐤉𐤍	H369->H370	exact:𐤌𐤀𐤉𐤍 -> exact:𐤌𐤀𐤉𐤍	hand
+100:30:6	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:30:7	𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+100:30:7	𐤓𐤅𐤏𐤄	H7451->H7462	plene:𐤓𐤏𐤄 -> plene:𐤓𐤏𐤄	hand
+100:30:9	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:30:10	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:30:12	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:30:13	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:30:13	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:30:13	𐤅𐤉𐤐𐤕	H3315->H6601	exact:𐤅𐤉𐤐𐤕 -> exact:𐤅𐤉𐤐𐤕	hand
+100:30:13	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:30:14	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:30:14	𐤋𐤃𐤁𐤓	H1696->H1697	exact:𐤋𐤃𐤁𐤓 -> exact:𐤋𐤃𐤁𐤓	auto
+100:30:14	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:30:15	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:30:18	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:30:18	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:30:18	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:30:19	𐤏𐤅𐤔𐤓	H6240->H6239	plene:𐤏𐤔𐤓 -> plene:𐤏𐤔𐤓	auto
+100:30:22	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:30:23	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:30:27	𐤓𐤊𐤔	H7408->H7399	exact:𐤓𐤊𐤔 -> exact:𐤓𐤊𐤔	auto
+100:30:27	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:30:28	𐤄𐤇𐤅𐤓𐤉𐤌	H2764->H2752	plene:𐤄𐤇𐤓𐤌 -> root:𐤄 𐤇𐤅𐤓𐤉 𐤌	auto
+100:31:7	𐤄𐤌𐤓𐤏𐤉𐤌	H4519->H4828	affixed:𐤄+𐤌+𐤓𐤏+𐤉𐤌 -> proclitic:𐤄+𐤌𐤓𐤏𐤉𐤌	auto
+100:31:9	𐤄𐤌𐤓𐤏𐤉𐤌	H4519->H4828	affixed:𐤄+𐤌+𐤓𐤏+𐤉𐤌 -> proclitic:𐤄+𐤌𐤓𐤏𐤉𐤌	auto
+100:31:9	𐤊𐤃𐤁𐤓	H1697->H1696	exact:𐤊𐤃𐤁𐤓 -> exact:𐤊𐤃𐤁𐤓	auto
+100:31:10	𐤄𐤌𐤓𐤏𐤉𐤌	H4519->H4828	affixed:𐤄+𐤌+𐤓𐤏+𐤉𐤌 -> proclitic:𐤄+𐤌𐤓𐤏𐤉𐤌	auto
+100:31:12	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:31:13	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:31:20	𐤏𐤍𐤉𐤉	H6040->H6041	exact:𐤏𐤍𐤉𐤉 -> exact:𐤏𐤍𐤉𐤉	hand
+100:31:21	𐤀𐤎𐤐	H623->H622	exact:𐤀𐤎𐤐 -> exact:𐤀𐤎𐤐	hand
+100:31:23	𐤃𐤉𐤁𐤓𐤄	H1683->H1696	plene:𐤃𐤁𐤓𐤄 -> plene:𐤃𐤁𐤓𐤄	auto
+100:31:24	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:31:24	𐤉𐤔𐤁	H3427->H7725	exact:𐤉𐤔𐤁 -> exact:𐤉𐤔𐤁	auto
+100:31:24	𐤅𐤔𐤋𐤇𐤍𐤉	H7979->H7971	affixed:𐤅+𐤔𐤋𐤇𐤍+𐤉 -> plene:𐤅𐤉𐤔𐤋𐤇𐤍𐤅	auto
+100:31:26	𐤁𐤔𐤊𐤓𐤉	H7941->H3733	affixed:𐤁+𐤔𐤊𐤓+𐤉 -> affixed:𐤁+𐤔+𐤊𐤓+𐤉	auto
+100:31:27	𐤌𐤑𐤀𐤍𐤅	H4672->H6629	exact:𐤌𐤑𐤀𐤍𐤅 -> exact:𐤌𐤑𐤀𐤍𐤅	auto
+100:31:28	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:31:28	𐤓𐤅𐤏𐤄	H7451->H7462	plene:𐤓𐤏𐤄 -> plene:𐤓𐤏𐤄	hand
+100:31:28	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:31:30	𐤔𐤁𐤄	H3427->H7725	exact:𐤔𐤁𐤄 -> exact:𐤔𐤁𐤄	auto
+100:31:31	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:31:31	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:31:33	𐤁𐤇𐤌𐤅𐤓	H2563->H2543	plene:𐤁𐤇𐤌𐤓 -> proclitic:𐤁+𐤇𐤌𐤅𐤓	auto
+100:31:34	𐤏𐤅𐤔𐤓	H6240->H6239	plene:𐤏𐤔𐤓 -> plene:𐤏𐤔𐤓	auto
+100:31:34	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:31:35	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:31:36	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:31:37	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:31:41	𐤄𐤋𐤅𐤇	H3895->H3871	plene:𐤄𐤋𐤇𐤉 -> proclitic:𐤄+𐤋𐤅𐤇	auto
+100:31:41	𐤄𐤋𐤅𐤇	H3895->H3871	plene:𐤄𐤋𐤇𐤉 -> proclitic:𐤄+𐤋𐤅𐤇	auto
+100:31:41	𐤍𐤓𐤅𐤕	H5369->H5216	suffix:𐤍𐤓+𐤅𐤕 -> plene:𐤍𐤓𐤕	hand
+100:31:43	𐤊𐤑𐤅𐤓𐤕	H6697->H6699	affixed:𐤊+𐤑𐤅𐤓+𐤕 -> proclitic:𐤊+𐤑𐤅𐤓𐤕	auto
+100:31:43	𐤌𐤀𐤁𐤉𐤄	H4519->H1	affixed:𐤌+𐤀𐤁𐤉+𐤄 -> proclitic:𐤌+𐤀𐤁𐤉𐤄	auto
+100:31:47	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:31:51	𐤋𐤏𐤃	H5703->H5707	exact:𐤋𐤏𐤃 -> exact:𐤋𐤏𐤃	auto
+100:31:51	𐤕𐤏𐤍𐤄	H6030->H6031	exact:𐤕𐤏𐤍𐤄 -> exact:𐤕𐤏𐤍𐤄	auto
+100:31:54	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:31:56	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:31:57	𐤔𐤐𐤇𐤅𐤕𐤉	H6346->H8198	affixed:𐤔+𐤐𐤇𐤅𐤕+𐤉 -> bhs:𐤔𐤐𐤇𐤅𐤕𐤉	hand
+100:31:60	𐤓𐤊𐤔	H7408->H7399	exact:𐤓𐤊𐤔 -> exact:𐤓𐤊𐤔	auto
+100:31:61	𐤅𐤋𐤁𐤍𐤅𐤕𐤉	H1129->H1323	suffix:𐤅𐤋𐤁𐤍𐤅𐤕+𐤉 -> affixed:𐤅+𐤋𐤁𐤍𐤅𐤕+𐤉	auto
+100:31:63	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
+100:31:68	𐤁𐤌𐤓𐤅𐤑𐤄	H7521->H7323	proclitic:𐤁+𐤌+𐤓𐤅𐤑𐤄 -> affixed:𐤁+𐤌+𐤓𐤅𐤑+𐤄	auto
+100:31:71	𐤁𐤌𐤅𐤑𐤀𐤅	H4161->H4672	proclitic:𐤁+𐤌𐤅𐤑𐤀𐤅 -> root:𐤁 𐤌𐤅𐤑𐤀 𐤅	auto
+100:31:72	𐤓𐤀𐤌	H7214->H7200	exact:𐤓𐤀𐤌 -> exact:𐤓𐤀𐤌	hand
+100:31:72	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:32:3	𐤌𐤅𐤍𐤉𐤌	H4488->H4489	plene:𐤌𐤍𐤉𐤌 -> plene:𐤌𐤍𐤉𐤌	auto
+100:32:4	𐤏𐤍𐤉𐤉	H6040->H6041	exact:𐤏𐤍𐤉𐤉 -> exact:𐤏𐤍𐤉𐤉	hand
+100:32:5	𐤅𐤏𐤁𐤃	H5665->H5650	exact:𐤅𐤏𐤁𐤃 -> exact:𐤅𐤏𐤁𐤃	hand
+100:32:9	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:32:9	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:32:10	𐤏𐤅𐤔𐤓𐤅	H6240->H6223	plene:𐤏𐤔𐤓 -> root: 𐤏𐤅𐤔𐤓 𐤅	auto
+100:32:11	𐤅𐤀𐤃𐤅𐤌	H122->H1826	exact:𐤅𐤀𐤃𐤅𐤌 -> root:𐤅+𐤀 𐤃𐤅𐤌 	auto
+100:32:15	𐤅𐤉𐤑𐤓	H6696->H6887	exact:𐤅𐤉𐤑𐤓 -> exact:𐤅𐤉𐤑𐤓	auto
+100:32:18	𐤏𐤅𐤔𐤓	H6240->H6239	plene:𐤏𐤔𐤓 -> plene:𐤏𐤔𐤓	auto
+100:32:18	𐤔𐤀𐤋𐤕𐤉	H7596->H7592	exact:𐤔𐤀𐤋𐤕𐤉 -> exact:𐤔𐤀𐤋𐤕𐤉	auto
+100:32:24	𐤅𐤄𐤌𐤒𐤍𐤄	H4736->H4735	proclitic:𐤅+𐤄𐤌𐤒𐤍𐤄 -> proclitic:𐤅+𐤄𐤌𐤒𐤍𐤄	auto
+100:32:24	𐤄𐤇𐤑𐤉	H2678->H2677	exact:𐤄𐤇𐤑𐤉 -> exact:𐤄𐤇𐤑𐤉	hand
+100:32:24	𐤄𐤇𐤑𐤉	H2678->H2677	exact:𐤄𐤇𐤑𐤉 -> exact:𐤄𐤇𐤑𐤉	hand
+100:32:29	𐤅𐤉𐤃𐤌𐤅	H1826->H1819	exact:𐤅𐤉𐤃𐤌𐤅 -> root:𐤅+𐤉 𐤃𐤌𐤅 	auto
+100:32:29	𐤍𐤃𐤌𐤄	H1820->H1819	exact:𐤍𐤃𐤌𐤄 -> bhs:𐤍𐤃𐤌𐤄	auto
+100:32:30	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:32:32	𐤊𐤌𐤏𐤔𐤄	H4639->H6211	exact:𐤊𐤌𐤏𐤔𐤄 -> affixed:𐤊+𐤌+𐤏𐤔+𐤄	auto
+100:32:33	𐤀𐤅𐤋𐤌	H197->H199	exact:𐤀𐤅𐤋𐤌 -> exact:𐤀𐤅𐤋𐤌	hand
+100:32:36	𐤊𐤌𐤏𐤔𐤄	H4639->H6211	exact:𐤊𐤌𐤏𐤔𐤄 -> affixed:𐤊+𐤌+𐤏𐤔+𐤄	auto
+100:32:40	𐤔𐤍𐤀𐤕	H8130->H8135	exact:𐤔𐤍𐤀𐤕 -> bhs:𐤔𐤍𐤀𐤕	auto
+100:32:41	𐤄𐤌𐤒𐤍𐤄	H4736->H4735	exact:𐤄𐤌𐤒𐤍𐤄 -> exact:𐤄𐤌𐤒𐤍𐤄	auto
+100:32:43	𐤏𐤃𐤓𐤉𐤌	H5739->H6186	exact:𐤏𐤃𐤓𐤉𐤌 -> suffix:𐤏𐤃𐤓𐤉+𐤌	auto
+100:32:47	𐤌𐤏𐤁𐤓	H5676->H4569	exact:𐤌𐤏𐤁𐤓 -> exact:𐤌𐤏𐤁𐤓	auto
+100:32:51	𐤇𐤑𐤅𐤕	H7155->H2676	exact:𐤇𐤑𐤅𐤕 -> exact:𐤇𐤑𐤅𐤕	hand
+100:32:54	𐤀𐤓𐤑𐤄	H776->H7521	exact:𐤀𐤓𐤑𐤄 -> exact:𐤀𐤓𐤑𐤄	auto
+100:32:55	𐤇𐤌𐤕	H2574->H2534	exact:𐤇𐤌𐤕 -> exact:𐤇𐤌𐤕	hand
+100:32:57	𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤉𐤓𐤀𐤄 -> exact:𐤉𐤓𐤀𐤄	auto
+100:32:61	𐤊𐤃𐤁𐤓	H1697->H1696	exact:𐤊𐤃𐤁𐤓 -> exact:𐤊𐤃𐤁𐤓	auto
+100:32:61	𐤌𐤀𐤉𐤍	H369->H370	exact:𐤌𐤀𐤉𐤍 -> exact:𐤌𐤀𐤉𐤍	hand
+100:32:63	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:32:66	𐤄𐤌𐤒𐤍𐤄	H4736->H4735	exact:𐤄𐤌𐤒𐤍𐤄 -> exact:𐤄𐤌𐤒𐤍𐤄	auto
+100:32:66	𐤁𐤔𐤊𐤓	H7941->H7939	proclitic:𐤁+𐤔𐤊𐤓 -> plene:𐤁𐤔𐤊𐤓𐤅	auto
+100:32:68	𐤁𐤌𐤓𐤅𐤑𐤄	H7521->H7323	proclitic:𐤁+𐤌+𐤓𐤅𐤑𐤄 -> affixed:𐤁+𐤌+𐤓𐤅𐤑+𐤄	auto
+100:32:69	𐤀𐤋𐤊𐤄	H3541->H3212	particle:𐤀𐤋+𐤊𐤄 -> exact:𐤀𐤋𐤊𐤄	hand
+100:33:8	𐤀𐤌𐤄	H520->H517	exact:𐤀𐤌𐤄 -> exact:𐤀𐤌𐤄	auto
+100:33:8	𐤄𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤄𐤍𐤏𐤓𐤄 -> proclitic:𐤄+𐤍𐤏𐤓𐤄	auto
+100:33:8	𐤄𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤄𐤍𐤏𐤓𐤄 -> proclitic:𐤄+𐤍𐤏𐤓𐤄	auto
+100:33:9	𐤀𐤌𐤄	H520->H517	exact:𐤀𐤌𐤄 -> exact:𐤀𐤌𐤄	auto
+100:33:9	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:33:15	𐤓𐤅𐤏𐤉𐤌	H7451->H7462	plene:𐤓𐤏𐤉𐤌 -> plene:𐤓𐤏𐤉𐤌	hand
+100:33:16	𐤍𐤏𐤓𐤅𐤕	H5291->H5288	exact:𐤍𐤏𐤓𐤅𐤕 -> suffix:𐤍𐤏𐤓+𐤅𐤕	auto
+100:33:16	𐤌𐤓𐤏𐤉𐤅	H7451->H4828	plene:𐤌𐤓𐤏 -> root: 𐤌𐤓𐤏 𐤉+𐤅	auto
+100:33:16	𐤄𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤄𐤍𐤏𐤓𐤄 -> proclitic:𐤄+𐤍𐤏𐤓𐤄	auto
+100:33:17	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:33:17	𐤏𐤁𐤓𐤉𐤕	H5678->H5680	plene:𐤏𐤁𐤓𐤕𐤉 -> suffix:𐤏𐤁𐤓𐤉+𐤕	hand
+100:33:19	𐤁𐤃𐤁𐤓	H1697->H1696	exact:𐤁𐤃𐤁𐤓 -> exact:𐤁𐤃𐤁𐤓	auto
+100:33:19	𐤁𐤅𐤀𐤅	H176->H935	proclitic:𐤁+𐤅+𐤀𐤅 -> exact:𐤁𐤅𐤀𐤅	hand
+100:33:19	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:33:20	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:33:20	𐤁𐤇𐤓𐤉	H2750->H970	exact:𐤁𐤇𐤓𐤉 -> bhs:𐤁𐤇𐤓𐤉	auto
+100:33:20	𐤄𐤌𐤒𐤍𐤄	H4736->H4735	exact:𐤄𐤌𐤒𐤍𐤄 -> exact:𐤄𐤌𐤒𐤍𐤄	auto
+100:33:21	𐤁𐤇𐤓𐤉	H2750->H970	exact:𐤁𐤇𐤓𐤉 -> bhs:𐤁𐤇𐤓𐤉	auto
+100:33:23	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:33:25	𐤔𐤁𐤅	H7725->H3427	exact:𐤔𐤁𐤅 -> exact:𐤔𐤁𐤅	auto
+100:33:26	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:33:27	𐤁𐤕𐤊𐤌	H8432->H1323	exact:𐤁𐤕𐤊𐤌 -> suffix:𐤁𐤕𐤊+𐤌	auto
+100:33:28	𐤄𐤓𐤁𐤅	H7235->H7238	exact:𐤄𐤓𐤁𐤅 -> root:𐤄 𐤓𐤁𐤅 	auto
+100:33:30	𐤃𐤁𐤓𐤅	H1696->H1697	exact:𐤃𐤁𐤓𐤅 -> exact:𐤃𐤁𐤓𐤅	auto
+100:33:32	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:33:32	𐤁𐤃𐤁𐤓	H1697->H1696	exact:𐤁𐤃𐤁𐤓 -> exact:𐤁𐤃𐤁𐤓	auto
+100:33:34	𐤅𐤋𐤏𐤉𐤓𐤌	H5903->H5894	proclitic:𐤅+𐤋+𐤏𐤉𐤓𐤌 -> affixed:𐤅+𐤋+𐤏𐤉𐤓+𐤌	auto
+100:33:38	𐤊𐤅𐤀𐤁𐤉𐤌	H1->H935	affixed:𐤊+𐤅+𐤀𐤁𐤉+𐤌 -> affixed:𐤊+𐤅+𐤀𐤁𐤉+𐤌	auto
+100:33:43	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:33:44	𐤍𐤀𐤅𐤕	H4999->H225	exact:𐤍𐤀𐤅𐤕 -> exact:𐤍𐤀𐤅𐤕	auto
+100:33:47	𐤏𐤉𐤓𐤌	H5903->H5892	exact:𐤏𐤉𐤓𐤌 -> exact:𐤏𐤉𐤓𐤌	hand
+100:33:47	𐤏𐤉𐤓𐤌	H5903->H5892	exact:𐤏𐤉𐤓𐤌 -> exact:𐤏𐤉𐤓𐤌	hand
+100:33:49	𐤋𐤃𐤁𐤓	H1696->H1697	exact:𐤋𐤃𐤁𐤓 -> exact:𐤋𐤃𐤁𐤓	auto
+100:33:50	𐤏𐤉𐤓𐤌	H5903->H5892	exact:𐤏𐤉𐤓𐤌 -> exact:𐤏𐤉𐤓𐤌	hand
+100:33:51	𐤏𐤉𐤓𐤌	H5903->H5892	exact:𐤏𐤉𐤓𐤌 -> exact:𐤏𐤉𐤓𐤌	hand
+100:33:51	𐤅𐤌𐤇𐤓𐤕𐤅	H4519->H4283	affixed:𐤅+𐤌+𐤇𐤓𐤕+𐤅 -> root:𐤅 𐤌𐤇𐤓𐤕 𐤅	auto
+100:33:52	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:33:52	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:34:3	𐤀𐤌𐤅𐤕𐤌	H520->H517	plene:𐤀𐤌𐤕𐤉𐤌 -> root: 𐤀𐤌𐤅 𐤕+𐤌	auto
+100:34:10	𐤏𐤁𐤓𐤉𐤕	H5678->H5680	plene:𐤏𐤁𐤓𐤕𐤉 -> suffix:𐤏𐤁𐤓𐤉+𐤕	hand
+100:34:10	𐤏𐤉𐤓𐤌	H5903->H5892	exact:𐤏𐤉𐤓𐤌 -> exact:𐤏𐤉𐤓𐤌	hand
+100:34:13	𐤅𐤉𐤓𐤀𐤅	H7200->H3372	exact:𐤅𐤉𐤓𐤀𐤅 -> exact:𐤅𐤉𐤓𐤀𐤅	auto
+100:34:16	𐤃𐤁𐤓𐤉𐤍𐤅	H1696->H1697	plene:𐤃𐤁𐤓𐤍𐤅 -> plene:𐤃𐤁𐤓𐤍𐤅	auto
+100:34:17	𐤅𐤔𐤁𐤍𐤅	H1121->H7725	affixed:𐤅+𐤔+𐤁𐤍+𐤅 -> proclitic:𐤅+𐤔𐤁𐤍𐤅	auto
+100:34:18	𐤇𐤊𐤅	H2441->H2442	exact:𐤇𐤊𐤅 -> exact:𐤇𐤊𐤅	auto
+100:34:19	𐤏𐤉𐤓𐤌	H5903->H5892	exact:𐤏𐤉𐤓𐤌 -> exact:𐤏𐤉𐤓𐤌	hand
+100:34:20	𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤍𐤏𐤓𐤄 -> exact:𐤍𐤏𐤓𐤄	hand
+100:34:20	𐤀𐤇𐤉𐤄	H281->H251	exact:𐤀𐤇𐤉𐤄 -> exact:𐤀𐤇𐤉𐤄	hand
+100:34:21	𐤏𐤉𐤓𐤌	H5903->H5892	exact:𐤏𐤉𐤓𐤌 -> exact:𐤏𐤉𐤓𐤌	hand
+100:34:35	𐤔𐤁𐤅	H7725->H7617	exact:𐤔𐤁𐤅 -> exact:𐤔𐤁𐤅	auto
+100:34:36	𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤍𐤏𐤓𐤄 -> exact:𐤍𐤏𐤓𐤄	hand
+100:34:36	𐤅𐤉𐤐𐤕	H3315->H6601	exact:𐤅𐤉𐤐𐤕 -> exact:𐤅𐤉𐤐𐤕	hand
+100:34:36	𐤅𐤉𐤐𐤕	H3315->H6601	exact:𐤅𐤉𐤐𐤕 -> exact:𐤅𐤉𐤐𐤕	hand
+100:34:36	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:34:36	𐤔𐤁𐤅	H7725->H7617	exact:𐤔𐤁𐤅 -> exact:𐤔𐤁𐤅	auto
+100:34:37	𐤔𐤁𐤅	H7725->H7617	exact:𐤔𐤁𐤅 -> exact:𐤔𐤁𐤅	auto
+100:34:38	𐤇𐤓𐤁𐤄	H2723->H2717	exact:𐤇𐤓𐤁𐤄 -> exact:𐤇𐤓𐤁𐤄	auto
+100:34:38	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:34:40	𐤋𐤃𐤁𐤓	H1696->H1697	exact:𐤋𐤃𐤁𐤓 -> exact:𐤋𐤃𐤁𐤓	auto
+100:34:42	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:34:44	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:34:45	𐤄𐤔𐤍𐤉𐤌	H8141->H8147	exact:𐤄𐤔𐤍𐤉𐤌 -> exact:𐤄𐤔𐤍𐤉𐤌	auto
+100:34:54	𐤉𐤑𐤓	H3335->H6887	exact:𐤉𐤑𐤓 -> exact:𐤉𐤑𐤓	auto
+100:34:70	𐤅𐤌𐤔𐤁𐤉𐤕𐤌	H7617->H7673	proclitic:𐤅+𐤌+𐤔𐤁𐤉𐤕𐤌 -> affixed:𐤅+𐤌𐤔𐤁𐤉𐤕+𐤌	auto
+100:34:70	𐤋𐤄𐤐𐤍𐤅𐤕	H6438->H6437	proclitic:𐤋+𐤄𐤐𐤍𐤅𐤕 -> proclitic:𐤋+𐤄𐤐𐤍𐤅𐤕	auto
+100:35:2	𐤅𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤅𐤉𐤓𐤀𐤄 -> exact:𐤅𐤉𐤓𐤀𐤄	auto
+100:35:3	𐤁𐤌𐤅𐤕	H1116->H4191	exact:𐤁𐤌𐤅𐤕 -> exact:𐤁𐤌𐤅𐤕	hand
+100:35:4	𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤉𐤓𐤀𐤄 -> exact:𐤉𐤓𐤀𐤄	auto
+100:35:6	𐤁𐤉𐤒𐤔𐤅	H3369->H1245	proclitic:𐤁+𐤉𐤒𐤔𐤅 -> root: 𐤁𐤉𐤒𐤔 𐤅	auto
+100:35:9	𐤅𐤉𐤔𐤁	H7725->H7617	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:35:9	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:35:11	𐤏𐤅𐤋𐤄	H5766->H5930	exact:𐤏𐤅𐤋𐤄 -> exact:𐤏𐤅𐤋𐤄	auto
+100:35:14	𐤆𐤊𐤓	H2145->H2142	exact:𐤆𐤊𐤓 -> exact:𐤆𐤊𐤓	auto
+100:35:16	𐤄𐤂𐤁𐤉𐤓	H1397->H1396	plene:𐤄𐤂𐤁𐤓 -> bhs:𐤄𐤂𐤁𐤉𐤓	auto
+100:35:17	𐤁𐤏𐤉𐤓𐤌	H1165->H5894	exact:𐤁𐤏𐤉𐤓𐤌 -> affixed:𐤁+𐤏𐤉𐤓+𐤌	auto
+100:35:21	𐤅𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤅𐤉𐤓𐤀𐤄 -> exact:𐤅𐤉𐤓𐤀𐤄	auto
+100:35:23	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:35:24	𐤄𐤋𐤇𐤌𐤅	H3899->H3898	proclitic:𐤄+𐤋𐤇𐤌𐤅 -> exact:𐤄𐤋𐤇𐤌𐤅	hand
+100:36:1	𐤅𐤔𐤁	H7725->H3427	exact:𐤅𐤔𐤁 -> exact:𐤅𐤔𐤁	auto
+100:36:3	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:36:6	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:36:6	𐤔𐤌	H8033->H8085	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:36:10	𐤒𐤁𐤓𐤕	H6900->H6912	exact:𐤒𐤁𐤓𐤕 -> suffix:𐤒𐤁𐤓+𐤕	auto
+100:36:11	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:36:12	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:36:14	𐤇𐤌𐤄	H2534->H2528	exact:𐤇𐤌𐤄 -> bhs:𐤇𐤌𐤄	auto
+100:36:15	𐤇𐤉𐤋𐤋	H2491->H2490	plene:𐤇𐤋𐤋 -> plene:𐤇𐤋𐤋	auto
+100:36:15	𐤇𐤉𐤋𐤋	H2491->H2490	plene:𐤇𐤋𐤋 -> plene:𐤇𐤋𐤋	auto
+100:36:19	𐤅𐤉𐤔𐤁	H7725->H7617	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:36:20	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:36:25	𐤏𐤉𐤓𐤌	H5903->H5892	exact:𐤏𐤉𐤓𐤌 -> exact:𐤏𐤉𐤓𐤌	hand
+100:36:28	𐤁𐤓𐤏𐤅𐤕𐤅	H7451->H7462	plene:𐤁𐤓𐤏𐤕𐤅 -> plene:𐤁𐤓𐤏𐤕𐤅	auto
+100:36:29	𐤓𐤅𐤏𐤄	H7451->H7462	plene:𐤓𐤏𐤄 -> plene:𐤓𐤏𐤄	hand
+100:36:30	𐤓𐤅𐤏𐤄	H7451->H7462	plene:𐤓𐤏𐤄 -> plene:𐤓𐤏𐤄	hand
+100:36:32	𐤌𐤇𐤑𐤉𐤌	H2671->H2677	proclitic:𐤌+𐤇𐤑𐤉𐤌 -> proclitic:𐤌+𐤇𐤑𐤉𐤌	auto
+100:36:32	𐤅𐤌𐤇𐤑𐤉𐤌	H2671->H2677	proclitic:𐤅+𐤌+𐤇𐤑𐤉𐤌 -> suffix:𐤅𐤌𐤇𐤑𐤉+𐤌	auto
+100:36:33	𐤍𐤂𐤔𐤄	H5065->H5066	suffix:𐤍𐤂𐤔+𐤄 -> suffix:𐤍𐤂𐤔+𐤄	hand
+100:36:35	𐤋𐤇𐤐𐤔	H2670->H2664	plene:𐤋𐤇𐤐𐤔𐤉 -> proclitic:𐤋+𐤇𐤐𐤔	auto
+100:36:35	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:36:38	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:37:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:37:2	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:37:2	𐤅𐤔𐤌𐤍	H8081->H8082	exact:𐤅𐤔𐤌𐤍 -> exact:𐤅𐤔𐤌𐤍	auto
+100:37:4	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:37:7	𐤎𐤅𐤎𐤉	H5485->H5483	exact:𐤎𐤅𐤎𐤉 -> suffix:𐤎𐤅𐤎+𐤉	hand
+100:37:10	𐤋𐤔𐤁𐤏	H7648->H7651	exact:𐤋𐤔𐤁𐤏 -> exact:𐤋𐤔𐤁𐤏	auto
+100:37:11	𐤁𐤏𐤉𐤓𐤌	H1165->H5894	exact:𐤁𐤏𐤉𐤓𐤌 -> affixed:𐤁+𐤏𐤉𐤓+𐤌	auto
+100:37:12	𐤌𐤏𐤁𐤃𐤉𐤄𐤌	H4566->H5650	exact:𐤌𐤏𐤁𐤃𐤉𐤄𐤌 -> proclitic:𐤌+𐤏𐤁𐤃𐤉𐤄𐤌	auto
+100:37:20	𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤉𐤓𐤀𐤄 -> exact:𐤉𐤓𐤀𐤄	auto
+100:37:24	𐤅𐤏𐤍𐤍𐤅	H6051->H6030	proclitic:𐤅+𐤏𐤍𐤍𐤅 -> proclitic:𐤅+𐤏𐤍𐤍𐤅	auto
+100:37:29	𐤌𐤋𐤇𐤌𐤅𐤕𐤉𐤅	H4519->H4421	affixed:𐤌+𐤋+𐤇𐤌𐤅𐤕𐤉+𐤅 -> root: 𐤌𐤋𐤇𐤌𐤅𐤕 𐤉+𐤅	auto
+100:37:31	𐤇𐤑𐤉𐤅	H2677->H2671	exact:𐤇𐤑𐤉𐤅 -> exact:𐤇𐤑𐤉𐤅	auto
+100:37:32	𐤀𐤓𐤑𐤄	H776->H7323	exact:𐤀𐤓𐤑𐤄 -> exact:𐤀𐤓𐤑𐤄	auto
+100:37:33	𐤌𐤊𐤅𐤇	H3198->H3581	plene:𐤌𐤅𐤊𐤉𐤇 -> proclitic:𐤌+𐤊𐤅𐤇	auto
+100:37:37	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:37:45	𐤄𐤂𐤅𐤉𐤉𐤄	H1471->H1465	affixed:𐤄+𐤂𐤅𐤉𐤉+𐤄 -> root:𐤄 𐤂𐤅𐤉𐤉𐤄 	auto
+100:37:46	𐤄𐤔𐤌𐤅𐤍𐤄	H8082->H8083	plene:𐤄𐤔𐤌𐤍𐤄 -> proclitic:𐤄+𐤔𐤌𐤅𐤍𐤄	auto
+100:37:47	𐤌𐤊𐤉𐤌	H3220->H5221	proclitic:𐤌+𐤊+𐤉𐤌 -> exact:𐤌𐤊𐤉𐤌	auto
+100:37:47	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:38:1	𐤁𐤇𐤑	H2351->H2671	plene:𐤁𐤇𐤅𐤑 -> proclitic:𐤁+𐤇𐤑	auto
+100:38:5	𐤌𐤊𐤉𐤌	H3220->H5221	proclitic:𐤌+𐤊+𐤉𐤌 -> exact:𐤌𐤊𐤉𐤌	auto
+100:38:6	𐤎𐤅𐤎𐤉	H5485->H5483	exact:𐤎𐤅𐤎𐤉 -> suffix:𐤎𐤅𐤎+𐤉	hand
+100:38:6	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:38:8	𐤅𐤉𐤇𐤓	H2734->H2787	exact:𐤅𐤉𐤇𐤓 -> exact:𐤅𐤉𐤇𐤓	auto
+100:38:9	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:38:11	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:38:13	𐤄𐤔𐤍𐤉𐤉𐤌	H8141->H8147	plene:𐤄𐤔𐤍𐤉𐤌 -> plene:𐤄𐤔𐤍𐤉𐤌	auto
+100:38:17	𐤄𐤔𐤋𐤋	H7998->H7997	exact:𐤄𐤔𐤋𐤋 -> root:𐤄 𐤔𐤋𐤋 	auto
+100:38:18	𐤔𐤋𐤋	H7998->H7997	exact:𐤔𐤋𐤋 -> bhs:𐤔𐤋𐤋	auto
+100:38:18	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:38:19	𐤅𐤁𐤑𐤅𐤓𐤄	H6697->H1219	affixed:𐤅+𐤁+𐤑𐤅𐤓+𐤄 -> proclitic:𐤅+𐤁𐤑𐤅𐤓𐤄	auto
+100:38:19	𐤏𐤌𐤅𐤒	H5987->H6013	exact:𐤏𐤌𐤅𐤒 -> plene:𐤏𐤌𐤒	auto
+100:38:20	𐤊𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤊+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤊 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:38:30	𐤋𐤐𐤕𐤅𐤇	H6607->H6605	plene:𐤋𐤐𐤕𐤇 -> plene:𐤋𐤐𐤕𐤇	auto
+100:38:38	𐤄𐤔𐤍𐤉𐤌	H8141->H8147	exact:𐤄𐤔𐤍𐤉𐤌 -> exact:𐤄𐤔𐤍𐤉𐤌	auto
+100:38:45	𐤅𐤉𐤇𐤓	H2734->H2787	exact:𐤅𐤉𐤇𐤓 -> exact:𐤅𐤉𐤇𐤓	auto
+100:38:46	𐤄𐤔𐤌𐤅𐤍𐤄	H8082->H8083	plene:𐤄𐤔𐤌𐤍𐤄 -> proclitic:𐤄+𐤔𐤌𐤅𐤍𐤄	auto
+100:38:52	𐤔𐤋𐤋	H7998->H7997	exact:𐤔𐤋𐤋 -> bhs:𐤔𐤋𐤋	auto
+100:39:4	𐤌𐤀𐤍𐤔𐤉𐤄𐤌	H4519->H376	affixed:𐤌+𐤀𐤍𐤔𐤉𐤄+𐤌 -> affixed:𐤌+𐤀𐤍𐤔𐤉𐤄+𐤌	auto
+100:39:4	𐤋𐤁𐤅𐤆	H937->H962	exact:𐤋𐤁𐤅𐤆 -> exact:𐤋𐤁𐤅𐤆	auto
+100:39:8	𐤅𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤅𐤉𐤓𐤀𐤄 -> exact:𐤅𐤉𐤓𐤀𐤄	auto
+100:39:12	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:39:12	𐤄𐤔𐤋𐤋	H7998->H7997	exact:𐤄𐤔𐤋𐤋 -> root:𐤄 𐤔𐤋𐤋 	auto
+100:39:15	𐤅𐤁𐤑𐤅𐤓𐤄	H6697->H1219	affixed:𐤅+𐤁+𐤑𐤅𐤓+𐤄 -> proclitic:𐤅+𐤁𐤑𐤅𐤓𐤄	auto
+100:39:17	𐤋𐤐𐤕𐤅𐤇	H6607->H6605	plene:𐤋𐤐𐤕𐤇 -> plene:𐤋𐤐𐤕𐤇	auto
+100:39:22	𐤋𐤐𐤕𐤅𐤇	H6607->H6605	plene:𐤋𐤐𐤕𐤇 -> plene:𐤋𐤐𐤕𐤇	auto
+100:39:22	𐤅𐤋𐤄𐤋𐤇𐤌	H3899->H3898	exact:𐤅𐤋𐤄𐤋𐤇𐤌 -> exact:𐤅𐤋𐤄𐤋𐤇𐤌	hand
+100:39:25	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:39:25	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:39:29	𐤁𐤇𐤌𐤕	H2574->H2534	exact:𐤁𐤇𐤌𐤕 -> exact:𐤁𐤇𐤌𐤕	hand
+100:39:31	𐤁𐤇𐤓𐤁𐤅𐤕	H2723->H2719	exact:𐤁𐤇𐤓𐤁𐤅𐤕 -> exact:𐤁𐤇𐤓𐤁𐤅𐤕	hand
+100:39:32	𐤇𐤋𐤑𐤍𐤅	H2503->H2502	suffix:𐤇𐤋𐤑+𐤍𐤅 -> suffix:𐤇𐤋𐤑+𐤍𐤅	auto
+100:39:34	𐤄𐤇𐤓𐤁𐤅𐤕	H2723->H2719	exact:𐤄𐤇𐤓𐤁𐤅𐤕 -> proclitic:𐤄+𐤇𐤓𐤁𐤅𐤕	auto
+100:39:37	𐤁𐤇𐤓𐤁𐤅𐤕	H2723->H2719	exact:𐤁𐤇𐤓𐤁𐤅𐤕 -> exact:𐤁𐤇𐤓𐤁𐤅𐤕	hand
+100:39:41	𐤁𐤇𐤌𐤕	H2574->H2534	exact:𐤁𐤇𐤌𐤕 -> exact:𐤁𐤇𐤌𐤕	hand
+100:39:42	𐤋𐤄𐤁𐤓𐤉𐤇𐤌	H1280->H1272	proclitic:𐤋+𐤄𐤁𐤓𐤉𐤇𐤌 -> root:𐤋+𐤄 𐤁𐤓𐤉𐤇 𐤌	auto
+100:39:44	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:39:46	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:39:47	𐤁𐤇𐤌𐤕	H2574->H2534	exact:𐤁𐤇𐤌𐤕 -> exact:𐤁𐤇𐤌𐤕	hand
+100:39:51	𐤅𐤉𐤓𐤁	H7378->H7235	exact:𐤅𐤉𐤓𐤁 -> exact:𐤅𐤉𐤓𐤁	auto
+100:39:51	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:39:52	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:39:54	𐤌𐤊𐤉𐤌	H3220->H5221	proclitic:𐤌+𐤊+𐤉𐤌 -> exact:𐤌𐤊𐤉𐤌	auto
+100:39:55	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:39:55	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:39:57	𐤀𐤓𐤑𐤄	H776->H7323	exact:𐤀𐤓𐤑𐤄 -> exact:𐤀𐤓𐤑𐤄	auto
+100:39:58	𐤄𐤂𐤅𐤉𐤄	H3014->H1465	plene:𐤄𐤂𐤄 -> root:𐤄 𐤂𐤅𐤉𐤄 	auto
+100:39:60	𐤁𐤇𐤌𐤕	H2574->H2534	exact:𐤁𐤇𐤌𐤕 -> exact:𐤁𐤇𐤌𐤕	hand
+100:39:61	𐤁𐤓𐤀𐤅𐤕𐤅	H1254->H7200	plene:𐤁𐤓𐤀𐤕𐤉 -> plene:𐤁𐤓𐤀𐤕𐤉	auto
+100:39:61	𐤁𐤍𐤅𐤎	H1149->H5127	plene:𐤁𐤍𐤎 -> root:𐤁 𐤍𐤅𐤎 	auto
+100:39:63	𐤄𐤇𐤓𐤁𐤅𐤕	H2723->H2719	exact:𐤄𐤇𐤓𐤁𐤅𐤕 -> proclitic:𐤄+𐤇𐤓𐤁𐤅𐤕	auto
+100:39:63	𐤁𐤀𐤅𐤓𐤊	H216->H753	exact:𐤁𐤀𐤅𐤓𐤊 -> plene:𐤁𐤀𐤓𐤊	auto
+100:39:65	𐤔𐤋𐤋	H7998->H7997	exact:𐤔𐤋𐤋 -> bhs:𐤔𐤋𐤋	auto
+100:40:1	𐤔𐤋𐤋	H7998->H7997	exact:𐤔𐤋𐤋 -> bhs:𐤔𐤋𐤋	auto
+100:40:2	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:2	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:2	𐤏𐤅𐤋𐤉𐤌	H5769->H5927	plene:𐤏𐤅𐤋𐤌 -> bhs:𐤏𐤅𐤋𐤉𐤌	auto
+100:40:2	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:2	𐤁𐤌𐤏𐤋𐤕	H5930->H4609	proclitic:𐤁+𐤌+𐤏𐤋𐤕 -> exact:𐤁𐤌𐤏𐤋𐤕	auto
+100:40:2	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:3	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:3	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:5	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:5	𐤇𐤓𐤃𐤄	H2731->H2729	exact:𐤇𐤓𐤃𐤄 -> exact:𐤇𐤓𐤃𐤄	hand
+100:40:5	𐤅𐤁𐤄𐤋𐤄	H928->H926	proclitic:𐤅+𐤁𐤄𐤋𐤄 -> root:𐤅 𐤁𐤄𐤋 𐤄	auto
+100:40:5	𐤁𐤌𐤇𐤔𐤊	H2822->H4285	proclitic:𐤁+𐤌+𐤇𐤔𐤊 -> exact:𐤁𐤌𐤇𐤔𐤊	hand
+100:40:6	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:7	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:9	𐤄𐤍𐤂𐤔𐤉𐤌	H5065->H5066	exact:𐤄𐤍𐤂𐤔𐤉𐤌 -> exact:𐤄𐤍𐤂𐤔𐤉𐤌	hand
+100:40:11	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:12	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:13	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:13	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:14	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:16	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:40:18	𐤋𐤑𐤅𐤓	H6697->H6696	exact:𐤋𐤑𐤅𐤓 -> exact:𐤋𐤑𐤅𐤓	hand
+100:40:19	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:40:22	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:40:24	𐤁𐤇𐤓𐤁𐤅𐤕	H2723->H2719	exact:𐤁𐤇𐤓𐤁𐤅𐤕 -> exact:𐤁𐤇𐤓𐤁𐤅𐤕	hand
+100:40:28	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:40:34	𐤌𐤏𐤁𐤃𐤉𐤄𐤌	H4566->H5650	exact:𐤌𐤏𐤁𐤃𐤉𐤄𐤌 -> proclitic:𐤌+𐤏𐤁𐤃𐤉𐤄𐤌	auto
+100:40:34	𐤅𐤓𐤂𐤋𐤅	H7272->H7270	proclitic:𐤅+𐤓𐤂𐤋𐤅 -> exact:𐤅𐤓𐤂𐤋𐤅	hand
+100:40:34	𐤁𐤌𐤕𐤉	H1116->H4962	exact:𐤁𐤌𐤕𐤉 -> exact:𐤁𐤌𐤕𐤉	hand
+100:40:36	𐤌𐤀𐤍𐤔𐤉𐤄𐤌	H4519->H376	affixed:𐤌+𐤀𐤍𐤔𐤉𐤄+𐤌 -> affixed:𐤌+𐤀𐤍𐤔𐤉𐤄+𐤌	auto
+100:40:39	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:40:46	𐤁𐤍𐤅	H1121->H935	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+100:40:50	𐤔𐤁𐤅	H7725->H7617	exact:𐤔𐤁𐤅 -> exact:𐤔𐤁𐤅	auto
+100:40:50	𐤌𐤔𐤁𐤏𐤕	H4519->H7651	affixed:𐤌+𐤔𐤁𐤏+𐤕 -> proclitic:𐤌+𐤔𐤁𐤏𐤕	auto
+100:40:50	𐤄𐤔𐤋𐤋	H7998->H7997	exact:𐤄𐤔𐤋𐤋 -> root:𐤄 𐤔𐤋𐤋 	auto
+100:41:1	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:41:1	𐤓𐤅𐤏𐤉𐤌	H7451->H7462	plene:𐤓𐤏𐤉𐤌 -> plene:𐤓𐤏𐤉𐤌	hand
+100:41:1	𐤅𐤔𐤌𐤍	H8081->H8082	exact:𐤅𐤔𐤌𐤍 -> exact:𐤅𐤔𐤌𐤍	auto
+100:41:2	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:41:2	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:41:3	𐤋𐤀𐤇𐤅𐤆𐤕	H272->H270	plene:𐤋𐤀𐤇𐤆𐤕 -> affixed:𐤋+𐤀𐤇𐤅𐤆+𐤕	auto
+100:41:3	𐤒𐤁𐤓	H6913->H6912	exact:𐤒𐤁𐤓 -> exact:𐤒𐤁𐤓	auto
+100:41:6	𐤉𐤓𐤀	H3372->H7200	exact:𐤉𐤓𐤀 -> exact:𐤉𐤓𐤀	auto
+100:41:6	𐤅𐤉𐤔𐤁𐤇	H3431->H7623	proclitic:𐤅+𐤉𐤔𐤁𐤇 -> proclitic:𐤅+𐤉𐤔𐤁𐤇	auto
+100:41:10	𐤌𐤀𐤋𐤌𐤉𐤌	H481->H485	exact:𐤌𐤀𐤋𐤌𐤉𐤌 -> proclitic:𐤌+𐤀𐤋𐤌𐤉𐤌	auto
+100:41:18	𐤓𐤅𐤏𐤉𐤌	H7451->H7462	plene:𐤓𐤏𐤉𐤌 -> plene:𐤓𐤏𐤉𐤌	hand
+100:41:18	𐤓𐤅𐤏𐤉𐤌	H7451->H7462	plene:𐤓𐤏𐤉𐤌 -> plene:𐤓𐤏𐤉𐤌	hand
+100:41:18	𐤄𐤌𐤒𐤍𐤄	H4736->H4735	exact:𐤄𐤌𐤒𐤍𐤄 -> exact:𐤄𐤌𐤒𐤍𐤄	auto
+100:41:20	𐤓𐤅𐤏𐤉𐤌	H7451->H7462	plene:𐤓𐤏𐤉𐤌 -> plene:𐤓𐤏𐤉𐤌	hand
+100:41:22	𐤕𐤅𐤏𐤄	H8442->H8582	exact:𐤕𐤅𐤏𐤄 -> exact:𐤕𐤅𐤏𐤄	auto
+100:41:22	𐤓𐤅𐤏𐤉𐤌	H7451->H7462	plene:𐤓𐤏𐤉𐤌 -> plene:𐤓𐤏𐤉𐤌	hand
+100:41:22	𐤓𐤅𐤏𐤉𐤌	H7451->H7462	plene:𐤓𐤏𐤉𐤌 -> plene:𐤓𐤏𐤉𐤌	hand
+100:41:23	𐤓𐤅𐤏𐤉𐤌	H7451->H7462	plene:𐤓𐤏𐤉𐤌 -> plene:𐤓𐤏𐤉𐤌	hand
+100:41:26	𐤐𐤍𐤉𐤍𐤅	H6437->H6440	exact:𐤐𐤍𐤉𐤍𐤅 -> exact:𐤐𐤍𐤉𐤍𐤅	auto
+100:41:28	𐤍𐤇𐤔𐤉𐤌	H5173->H5175	exact:𐤍𐤇𐤔𐤉𐤌 -> exact:𐤍𐤇𐤔𐤉𐤌	hand
+100:41:28	𐤅𐤄𐤏𐤒𐤓𐤁𐤉𐤌	H4610->H6137	proclitic:𐤅+𐤄+𐤏𐤒𐤓𐤁𐤉𐤌 -> proclitic:𐤅+𐤄+𐤏𐤒𐤓𐤁𐤉𐤌	auto
+100:41:28	𐤄𐤏𐤒𐤓𐤁𐤉𐤌	H4610->H6137	proclitic:𐤄+𐤏𐤒𐤓𐤁𐤉𐤌 -> proclitic:𐤄+𐤏𐤒𐤓𐤁𐤉𐤌	auto
+100:41:30	𐤅𐤒𐤅𐤓𐤀	H6981->H7122	exact:𐤅𐤒𐤅𐤓𐤀 -> plene:𐤅𐤉𐤒𐤓𐤀	auto
+100:41:30	𐤔𐤌𐤕𐤌	H8034->H7760	exact:𐤔𐤌𐤕𐤌 -> exact:𐤔𐤌𐤕𐤌	auto
+100:41:30	𐤓𐤏𐤁	H7458->H7457	exact:𐤓𐤏𐤁 -> exact:𐤓𐤏𐤁	auto
+100:41:32	𐤌𐤃𐤁𐤓	H4057->H1697	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+100:41:34	𐤁𐤊𐤉𐤉𐤕𐤅	H439->H1065	plene:𐤁𐤊𐤅𐤕 -> root: 𐤁𐤊𐤉𐤉 𐤕+𐤅	auto
+100:41:34	𐤁𐤊𐤉𐤉𐤕𐤅	H439->H1065	plene:𐤁𐤊𐤅𐤕 -> root: 𐤁𐤊𐤉𐤉 𐤕+𐤅	auto
+100:42:1	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:42:1	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:42:2	𐤀𐤓𐤇𐤕	H737->H736	exact:𐤀𐤓𐤇𐤕 -> exact:𐤀𐤓𐤇𐤕	auto
+100:42:3	𐤀𐤓𐤇𐤕	H737->H736	exact:𐤀𐤓𐤇𐤕 -> exact:𐤀𐤓𐤇𐤕	auto
+100:42:5	𐤁𐤃𐤁𐤓	H1697->H1696	exact:𐤁𐤃𐤁𐤓 -> exact:𐤁𐤃𐤁𐤓	auto
+100:42:5	𐤀𐤓𐤇𐤕	H737->H736	exact:𐤀𐤓𐤇𐤕 -> exact:𐤀𐤓𐤇𐤕	auto
+100:42:5	𐤌𐤃𐤉𐤍𐤉𐤌	H4079->H4092	exact:𐤌𐤃𐤉𐤍𐤉𐤌 -> root: 𐤌𐤃𐤉𐤍𐤉 𐤌	auto
+100:42:6	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:42:7	𐤔𐤌𐤊	H8034->H7760	exact:𐤔𐤌𐤊 -> exact:𐤔𐤌𐤊	auto
+100:42:8	𐤔𐤌𐤍𐤅	H8034->H7760	exact:𐤔𐤌𐤍𐤅 -> exact:𐤔𐤌𐤍𐤅	auto
+100:42:8	𐤌𐤓𐤃	H4778->H4775	exact:𐤌𐤓𐤃 -> exact:𐤌𐤓𐤃	auto
+100:42:8	𐤁𐤍𐤅	H1121->H935	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+100:42:9	𐤉𐤔𐤓𐤕	H3477->H8334	suffix:𐤉𐤔𐤓+𐤕 -> bhs:𐤉𐤔𐤓𐤕	auto
+100:42:9	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:42:17	𐤔𐤌𐤕𐤌	H8034->H7760	exact:𐤔𐤌𐤕𐤌 -> exact:𐤔𐤌𐤕𐤌	auto
+100:42:18	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:42:20	𐤒𐤍𐤅	H7064->H7069	exact:𐤒𐤍𐤅 -> exact:𐤒𐤍𐤅	auto
+100:42:20	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:42:22	𐤂𐤁𐤅𐤓𐤕	H1404->H1369	plene:𐤂𐤁𐤓𐤕𐤉 -> plene:𐤂𐤁𐤓𐤕𐤉	auto
+100:42:22	𐤁𐤊𐤅𐤇𐤌	H2526->H3581	proclitic:𐤁+𐤊+𐤅𐤇𐤌 -> affixed:𐤁+𐤊𐤅𐤇+𐤌	auto
+100:42:23	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:42:23	𐤀𐤓𐤇𐤕	H737->H736	exact:𐤀𐤓𐤇𐤕 -> exact:𐤀𐤓𐤇𐤕	auto
+100:42:23	𐤋𐤀𐤓𐤇𐤕	H737->H736	proclitic:𐤋+𐤀𐤓𐤇𐤕 -> proclitic:𐤋+𐤀𐤓𐤇𐤕	auto
+100:42:26	𐤌𐤀𐤁𐤉𐤅	H4124->H1	plene:𐤌𐤅𐤀𐤁 -> proclitic:𐤌+𐤀𐤁𐤉𐤅	auto
+100:42:26	𐤓𐤊𐤁	H7393->H7392	exact:𐤓𐤊𐤁 -> exact:𐤓𐤊𐤁	auto
+100:42:27	𐤌𐤄𐤉𐤔𐤌𐤏𐤀𐤋𐤉𐤌	H4519->H3459	affixed:𐤌+𐤄+𐤉𐤔𐤌𐤏𐤀𐤋+𐤉𐤌 -> proclitic:𐤌+𐤄𐤉𐤔𐤌𐤏𐤀𐤋𐤉𐤌	auto
+100:42:28	𐤏𐤅𐤍𐤉	H5771->H6040	exact:𐤏𐤅𐤍𐤉 -> bhs:𐤏𐤅𐤍𐤉	auto
+100:42:31	𐤌𐤓𐤇𐤌	H7358->H7355	exact:𐤌𐤓𐤇𐤌 -> exact:𐤌𐤓𐤇𐤌	auto
+100:42:32	𐤋𐤇𐤉𐤉	H2416->H3895	exact:𐤋𐤇𐤉𐤉 -> exact:𐤋𐤇𐤉𐤉	auto
+100:42:33	𐤌𐤀𐤁𐤉	H4124->H1	plene:𐤌𐤅𐤀𐤁 -> proclitic:𐤌+𐤀𐤁𐤉	auto
+100:42:33	𐤌𐤓𐤇𐤌	H7358->H7355	exact:𐤌𐤓𐤇𐤌 -> exact:𐤌𐤓𐤇𐤌	auto
+100:42:35	𐤅𐤍𐤇𐤌𐤉𐤄𐤅	H5166->H5165	affixed:𐤅+𐤍𐤇𐤌𐤉𐤄+𐤅 -> root:𐤅 𐤍𐤇𐤌𐤉𐤄 𐤅	auto
+100:42:36	𐤅𐤉𐤃𐤅𐤌	H3027->H1826	suffix:𐤅𐤉𐤃𐤅+𐤌 -> root:𐤅+𐤉 𐤃𐤅𐤌 	auto
+100:42:37	𐤌𐤃𐤁𐤓	H4057->H1697	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+100:42:38	𐤅𐤉𐤑𐤓	H6696->H6887	exact:𐤅𐤉𐤑𐤓 -> exact:𐤅𐤉𐤑𐤓	auto
+100:42:41	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:42:41	𐤌𐤄𐤉𐤔𐤌𐤏𐤀𐤋𐤉𐤌	H4519->H3459	affixed:𐤌+𐤄+𐤉𐤔𐤌𐤏𐤀𐤋+𐤉𐤌 -> proclitic:𐤌+𐤄𐤉𐤔𐤌𐤏𐤀𐤋𐤉𐤌	auto
+100:42:42	𐤏𐤅𐤔𐤓	H6240->H6239	plene:𐤏𐤔𐤓 -> plene:𐤏𐤔𐤓	auto
+100:42:44	𐤏𐤅𐤍𐤉	H5771->H6040	exact:𐤏𐤅𐤍𐤉 -> bhs:𐤏𐤅𐤍𐤉	auto
+100:42:44	𐤅𐤉𐤉𐤎𐤓𐤌	H5493->H3256	plene:𐤅𐤉𐤎𐤓𐤌 -> affixed:𐤅+𐤉𐤉𐤎𐤓+𐤌	auto
+100:42:44	𐤄𐤓𐤏𐤌	H7462->H7481	plene:𐤄𐤓𐤏𐤉𐤌 -> plene:𐤄𐤓𐤏𐤉𐤌	hand
+100:42:46	𐤓𐤇𐤌	H7358->H7355	exact:𐤓𐤇𐤌 -> exact:𐤓𐤇𐤌	auto
+100:42:51	𐤌𐤃𐤓𐤊𐤉𐤍𐤅	H4519->H1870	affixed:𐤌+𐤃𐤓𐤊𐤉+𐤍𐤅 -> proclitic:𐤌+𐤃𐤓𐤊𐤉𐤍𐤅	auto
+100:43:2	𐤏𐤅𐤍𐤄	H5771->H6030	exact:𐤏𐤅𐤍𐤄 -> exact:𐤏𐤅𐤍𐤄	auto
+100:43:3	𐤌𐤉𐤓𐤀𐤄	H4758->H3374	plene:𐤌𐤓𐤀𐤄 -> proclitic:𐤌+𐤉𐤓𐤀𐤄	auto
+100:43:10	𐤁𐤃𐤌𐤅	H3027->H1818	plene:𐤁𐤉𐤃𐤌 -> proclitic:𐤁+𐤃𐤌𐤅	auto
+100:43:14	𐤄𐤌𐤒𐤍𐤄	H4736->H4735	exact:𐤄𐤌𐤒𐤍𐤄 -> exact:𐤄𐤌𐤒𐤍𐤄	auto
+100:43:14	𐤈𐤁𐤅𐤋𐤄	H2882->H2881	plene:𐤈𐤁𐤋𐤉𐤄𐤅 -> root: 𐤈𐤁𐤅𐤋 𐤄	auto
+100:43:16	𐤅𐤉𐤃𐤅𐤌	H3027->H1826	suffix:𐤅𐤉𐤃𐤅+𐤌 -> root:𐤅+𐤉 𐤃𐤅𐤌 	auto
+100:43:18	𐤒𐤓𐤅𐤏𐤉𐤌	H7168->H7167	plene:𐤒𐤓𐤏𐤉𐤌 -> plene:𐤒𐤓𐤏𐤉𐤌	auto
+100:43:20	𐤈𐤓𐤅𐤐	H2964->H2963	plene:𐤈𐤓𐤐 -> plene:𐤈𐤓𐤐	hand
+100:43:20	𐤈𐤅𐤓𐤐	H2964->H2963	plene:𐤈𐤓𐤐 -> plene:𐤈𐤓𐤐	auto
+100:43:24	𐤌𐤅𐤕𐤊	H8432->H4194	plene:𐤌𐤕𐤅𐤊 -> suffix:𐤌𐤅𐤕+𐤊	auto
+100:43:25	𐤅𐤀𐤉𐤐𐤄	H374->H375	exact:𐤅𐤀𐤉𐤐𐤄 -> exact:𐤅𐤀𐤉𐤐𐤄	hand
+100:43:28	𐤅𐤉𐤐𐤇	H6315->H5301	exact:𐤅𐤉𐤐𐤇 -> exact:𐤅𐤉𐤐𐤇	auto
+100:43:30	𐤅𐤉𐤃𐤅𐤌	H3027->H1826	suffix:𐤅𐤉𐤃𐤅+𐤌 -> root:𐤅+𐤉 𐤃𐤅𐤌 	auto
+100:43:32	𐤌𐤋𐤇𐤉𐤉𐤅	H2416->H3895	proclitic:𐤌+𐤋+𐤇𐤉𐤉𐤅 -> affixed:𐤌+𐤋𐤇𐤉𐤉+𐤅	auto
+100:43:32	𐤅𐤃𐤅𐤌𐤌	H1748->H1826	exact:𐤅𐤃𐤅𐤌𐤌 -> affixed:𐤅+𐤃𐤅𐤌+𐤌	auto
+100:43:36	𐤅𐤒𐤁𐤓𐤕𐤉𐤄	H6913->H6912	proclitic:𐤅+𐤒𐤁𐤓𐤕𐤉𐤄 -> affixed:𐤅+𐤒𐤁𐤓𐤕𐤉+𐤄	auto
+100:43:37	𐤅𐤑𐤉𐤃𐤅	H6718->H6679	proclitic:𐤅+𐤑𐤉𐤃𐤅 -> root:𐤅 𐤑𐤉𐤃 𐤅	auto
+100:43:47	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:44:1	𐤒𐤍𐤅	H7064->H7069	exact:𐤒𐤍𐤅 -> exact:𐤒𐤍𐤅	auto
+100:44:2	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:44:3	𐤅𐤋𐤄𐤐𐤒𐤉𐤃	H6485->H6496	proclitic:𐤅+𐤋+𐤄𐤐𐤒𐤉𐤃 -> proclitic:𐤅+𐤋+𐤄𐤐𐤒𐤉𐤃	auto
+100:44:8	𐤌𐤅𐤊𐤓𐤅	H3738->H4376	proclitic:𐤌+𐤅+𐤊𐤓𐤅 -> root: 𐤌𐤅𐤊𐤓 𐤅	auto
+100:44:8	𐤃𐤁𐤓𐤅	H1696->H1697	exact:𐤃𐤁𐤓𐤅 -> exact:𐤃𐤁𐤓𐤅	auto
+100:44:14	𐤁𐤇𐤅𐤓	H977->H970	exact:𐤁𐤇𐤅𐤓 -> exact:𐤁𐤇𐤅𐤓	auto
+100:44:15	𐤅𐤌𐤔𐤓𐤕	H8334->H4883	proclitic:𐤅+𐤌𐤔𐤓𐤕 -> root:𐤅 𐤌𐤔𐤓 𐤕	auto
+100:44:15	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:44:16	𐤁𐤀𐤔𐤕	H784->H802	affixed:𐤁+𐤀𐤔+𐤕 -> plene:𐤁𐤀𐤔𐤕𐤅	auto
+100:44:18	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:44:22	𐤌𐤀𐤌𐤓	H3982->H561	exact:𐤌𐤀𐤌𐤓 -> root:𐤌 𐤀𐤌𐤓 	auto
+100:44:23	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:44:25	𐤌𐤌𐤀𐤎𐤓𐤉𐤊	H4519->H631	affixed:𐤌+𐤌+𐤀𐤎𐤓𐤉+𐤊 -> affixed:𐤌+𐤌+𐤀𐤎𐤓𐤉+𐤊	auto
+100:44:26	𐤁𐤇𐤅𐤋𐤉	H2344->H2483	plene:𐤁𐤇𐤅𐤋 -> root:𐤁 𐤇𐤅𐤋𐤉 	auto
+100:44:26	𐤌𐤕𐤀𐤅𐤕𐤅	H4519->H8378	affixed:𐤌+𐤕𐤀𐤅𐤕+𐤅 -> affixed:𐤌+𐤕𐤀𐤅𐤕+𐤅	auto
+100:44:29	𐤋𐤀𐤊𐤋𐤌	H400->H398	proclitic:𐤋+𐤀𐤊𐤋𐤌 -> suffix:𐤋𐤀𐤊𐤋+𐤌	auto
+100:44:32	𐤃𐤌𐤍	H1828->H1818	exact:𐤃𐤌𐤍 -> suffix:𐤃𐤌+𐤍	auto
+100:44:33	𐤅𐤀𐤌𐤅𐤕	H520->H4191	proclitic:𐤅+𐤀𐤌𐤅𐤕 -> proclitic:𐤅+𐤀𐤌𐤅𐤕	auto
+100:44:34	𐤁𐤉𐤕𐤉𐤊	H8432->H1004	plene:𐤁𐤕𐤅𐤊 -> suffix:𐤁𐤉𐤕𐤉+𐤊	auto
+100:44:37	𐤅𐤇𐤅𐤋𐤄	H2341->H2470	plene:𐤅𐤇𐤅𐤉𐤋𐤄 -> proclitic:𐤅+𐤇𐤅𐤋𐤄	auto
+100:44:38	𐤐𐤕𐤉	H6612->H6601	exact:𐤐𐤕𐤉 -> exact:𐤐𐤕𐤉	auto
+100:44:39	𐤋𐤇𐤋𐤅𐤕	H2470->H2342	exact:𐤋𐤇𐤋𐤅𐤕 -> affixed:𐤋+𐤇𐤋𐤅+𐤕	auto
+100:44:41	𐤌𐤄𐤕𐤀𐤅𐤄	H6914->H8378	proclitic:𐤌+𐤄𐤕𐤀𐤅𐤄 -> proclitic:𐤌+𐤄+𐤕𐤀𐤅𐤄	auto
+100:44:43	𐤌𐤀𐤃𐤅𐤍𐤉𐤊	H4519->H113	affixed:𐤌+𐤀𐤃𐤅𐤍𐤉+𐤊 -> root:𐤌 𐤀𐤃𐤅𐤍 𐤉+𐤊	auto
+100:44:43	𐤉𐤒𐤓𐤊	H7136->H3366	exact:𐤉𐤒𐤓𐤊 -> suffix:𐤉𐤒𐤓+𐤊	auto
+100:44:43	𐤌𐤀𐤃𐤅𐤍𐤉𐤊	H4519->H113	affixed:𐤌+𐤀𐤃𐤅𐤍𐤉+𐤊 -> root:𐤌 𐤀𐤃𐤅𐤍 𐤉+𐤊	auto
+100:44:43	𐤀𐤌𐤅𐤕	H520->H4191	exact:𐤀𐤌𐤅𐤕 -> exact:𐤀𐤌𐤅𐤕	auto
+100:44:48	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:44:48	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:44:49	𐤅𐤕𐤉𐤉𐤐𐤄	H644->H3302	plene:𐤅𐤕𐤐𐤄𐤅 -> root:𐤅+𐤕 𐤉𐤉𐤐𐤄 	auto
+100:44:49	𐤁𐤔𐤓𐤄	H1309->H1320	exact:𐤁𐤔𐤓𐤄 -> exact:𐤁𐤔𐤓𐤄	auto
+100:44:49	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:44:49	𐤌𐤔𐤌	H8033->H7760	exact:𐤌𐤔𐤌 -> proclitic:𐤌+𐤔𐤌	auto
+100:44:50	𐤌𐤔𐤌	H8033->H7760	exact:𐤌𐤔𐤌 -> proclitic:𐤌+𐤔𐤌	auto
+100:44:54	𐤕𐤐𐤔𐤄	H6581->H8610	exact:𐤕𐤐𐤔𐤄 -> suffix:𐤕𐤐𐤔+𐤄	auto
+100:44:56	𐤅𐤕𐤍𐤇	H5117->H3240	exact:𐤅𐤕𐤍𐤇 -> exact:𐤅𐤕𐤍𐤇	auto
+100:44:56	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:44:56	𐤔𐤌	H8033->H7760	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:44:56	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:44:57	𐤏𐤁𐤓𐤉	H5674->H5680	exact:𐤏𐤁𐤓𐤉 -> exact:𐤏𐤁𐤓𐤉	auto
+100:44:61	𐤏𐤁𐤓𐤉	H5674->H5680	exact:𐤏𐤁𐤓𐤉 -> exact:𐤏𐤁𐤓𐤉	auto
+100:44:63	𐤀𐤌𐤅𐤕	H520->H4191	exact:𐤀𐤌𐤅𐤕 -> exact:𐤀𐤌𐤅𐤕	auto
+100:44:65	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:44:67	𐤅𐤉𐤃𐤅𐤌	H3027->H1826	suffix:𐤅𐤉𐤃𐤅+𐤌 -> root:𐤅+𐤉 𐤃𐤅𐤌 	auto
+100:44:75	𐤄𐤔𐤌𐤅𐤏𐤄	H8052->H8088	exact:𐤄𐤔𐤌𐤅𐤏𐤄 -> root:𐤄 𐤔𐤌𐤅𐤏 𐤄	auto
+100:44:77	𐤔𐤁𐤄	H3427->H7725	exact:𐤔𐤁𐤄 -> exact:𐤔𐤁𐤄	auto
+100:44:77	𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+100:44:78	𐤋𐤐𐤔𐤅𐤏	H6588->H6586	plene:𐤋𐤐𐤔𐤏 -> plene:𐤋𐤐𐤔𐤏	auto
+100:44:79	𐤏𐤅𐤅𐤓𐤉𐤌	H6174->H5787	plene:𐤏𐤓𐤅𐤌 -> root: 𐤏𐤅𐤅𐤓 𐤉𐤌	auto
+100:44:79	𐤄𐤂𐤓𐤉𐤌	H1481->H1616	exact:𐤄𐤂𐤓𐤉𐤌 -> exact:𐤄𐤂𐤓𐤉𐤌	auto
+100:45:2	𐤊𐤓𐤌𐤉	H3754->H3757	exact:𐤊𐤓𐤌𐤉 -> bhs:𐤊𐤓𐤌𐤉	auto
+100:45:3	𐤔𐤁𐤄	H3427->H7617	exact:𐤔𐤁𐤄 -> exact:𐤔𐤁𐤄	auto
+100:45:3	𐤅𐤕𐤔𐤓𐤕	H7891->H8334	suffix:𐤅𐤕𐤔𐤓+𐤕 -> root:𐤅+𐤕 𐤔𐤓𐤕 	auto
+100:45:10	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:45:13	𐤏𐤁𐤓	H5674->H5676	exact:𐤏𐤁𐤓 -> exact:𐤏𐤁𐤓	auto
+100:45:13	𐤏𐤁𐤓	H5674->H5676	exact:𐤏𐤁𐤓 -> exact:𐤏𐤁𐤓	auto
+100:45:14	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:45:14	𐤅𐤁𐤏𐤋𐤕	H5930->H1166	proclitic:𐤅+𐤁+𐤏𐤋𐤕 -> proclitic:𐤅+𐤁𐤏𐤋𐤕	auto
+100:45:15	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:45:15	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:45:16	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:45:17	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:45:17	𐤇𐤎𐤓𐤄	H2641->H2637	exact:𐤇𐤎𐤓𐤄 -> root: 𐤇𐤎𐤓 𐤄	auto
+100:45:21	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:45:27	𐤔𐤁𐤉	H7628->H3427	exact:𐤔𐤁𐤉 -> exact:𐤔𐤁𐤉	auto
+100:45:28	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:45:31	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:46:3	𐤔𐤌	H8033->H7760	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:46:9	𐤅𐤉𐤔𐤕	H8354->H7896	exact:𐤅𐤉𐤔𐤕 -> exact:𐤅𐤉𐤔𐤕	auto
+100:46:10	𐤂𐤅𐤍𐤁𐤕𐤉	H1592->H1589	plene:𐤂𐤍𐤁𐤕 -> plene:𐤂𐤍𐤁𐤕	auto
+100:46:11	𐤔𐤌𐤅	H8034->H7760	exact:𐤔𐤌𐤅 -> exact:𐤔𐤌𐤅	auto
+100:46:18	𐤔𐤓𐤉	H8269->H7892	exact:𐤔𐤓𐤉 -> bhs:𐤔𐤓𐤉	auto
+100:46:19	𐤆𐤊𐤓	H2145->H2142	exact:𐤆𐤊𐤓 -> exact:𐤆𐤊𐤓	auto
+100:46:19	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:46:19	𐤏𐤍𐤅𐤕	H6030->H6031	exact:𐤏𐤍𐤅𐤕 -> exact:𐤏𐤍𐤅𐤕	auto
+100:46:20	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:47:1	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:47:2	𐤔𐤌	H8033->H8085	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:47:6	𐤀𐤅𐤉𐤁𐤉𐤊𐤌	H1->H341	plene:𐤀𐤁𐤉𐤊𐤌 -> suffix:𐤀𐤅𐤉𐤁𐤉𐤊+𐤌	auto
+100:47:7	𐤃𐤁𐤓	H1697->H1696	exact:𐤃𐤁𐤓 -> exact:𐤃𐤁𐤓	auto
+100:47:12	𐤄𐤂𐤏𐤕𐤌	H1609->H5060	proclitic:𐤄+𐤂𐤏𐤕𐤌 -> suffix:𐤄𐤂𐤏𐤕+𐤌	auto
+100:47:13	𐤊𐤒𐤁𐤅𐤓	H6913->H6912	plene:𐤊𐤒𐤁𐤓 -> proclitic:𐤊+𐤒𐤁𐤅𐤓	auto
+100:47:15	𐤄𐤍𐤉𐤇	H5117->H3240	exact:𐤄𐤍𐤉𐤇 -> exact:𐤄𐤍𐤉𐤇	auto
+100:47:16	𐤄𐤍𐤉𐤇	H5117->H3240	exact:𐤄𐤍𐤉𐤇 -> exact:𐤄𐤍𐤉𐤇	auto
+100:47:16	𐤄𐤏𐤅𐤔𐤓	H6224->H6223	plene:𐤄𐤏𐤔𐤉𐤓𐤉 -> root:𐤄 𐤏𐤅𐤔𐤓 	auto
+100:47:16	𐤄𐤇𐤑𐤉	H2678->H2677	exact:𐤄𐤇𐤑𐤉 -> exact:𐤄𐤇𐤑𐤉	hand
+100:47:19	𐤄𐤏𐤅𐤔𐤓	H6224->H6223	plene:𐤄𐤏𐤔𐤉𐤓𐤉 -> root:𐤄 𐤏𐤅𐤔𐤓 	auto
+100:47:19	𐤄𐤏𐤅𐤔𐤓	H6224->H6223	plene:𐤄𐤏𐤔𐤉𐤓𐤉 -> root:𐤄 𐤏𐤅𐤔𐤓 	auto
+100:47:20	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
+100:47:22	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:47:23	𐤏𐤅𐤔𐤓	H6240->H6239	plene:𐤏𐤔𐤓 -> plene:𐤏𐤔𐤓	auto
+100:47:24	𐤄𐤏𐤅𐤔𐤓	H6224->H6223	plene:𐤄𐤏𐤔𐤉𐤓𐤉 -> root:𐤄 𐤏𐤅𐤔𐤓 	auto
+100:47:24	𐤄𐤌𐤒𐤍𐤄	H4736->H4735	exact:𐤄𐤌𐤒𐤍𐤄 -> exact:𐤄𐤌𐤒𐤍𐤄	auto
+100:47:24	𐤄𐤏𐤅𐤔𐤓	H6224->H6223	plene:𐤄𐤏𐤔𐤉𐤓𐤉 -> root:𐤄 𐤏𐤅𐤔𐤓 	auto
+100:47:25	𐤋𐤀𐤇𐤅𐤆𐤕	H272->H270	plene:𐤋𐤀𐤇𐤆𐤕 -> affixed:𐤋+𐤀𐤇𐤅𐤆+𐤕	auto
+100:47:27	𐤌𐤍𐤄𐤓	H2022->H5104	particle:𐤌𐤍+𐤄𐤓 -> exact:𐤌𐤍𐤄𐤓	hand
+100:47:28	𐤋𐤀𐤇𐤅𐤆𐤄	H272->H270	plene:𐤋𐤀𐤇𐤆𐤄 -> affixed:𐤋+𐤀𐤇𐤅𐤆+𐤄	auto
+100:47:30	𐤄𐤍𐤉𐤇	H5117->H3240	exact:𐤄𐤍𐤉𐤇 -> exact:𐤄𐤍𐤉𐤇	auto
+100:47:30	𐤄𐤏𐤅𐤔𐤓	H6224->H6223	plene:𐤄𐤏𐤔𐤉𐤓𐤉 -> root:𐤄 𐤏𐤅𐤔𐤓 	auto
+100:47:30	𐤄𐤍𐤉𐤇	H5117->H3240	exact:𐤄𐤍𐤉𐤇 -> exact:𐤄𐤍𐤉𐤇	auto
+100:48:3	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:48:4	𐤅𐤓𐤏𐤅𐤕	H7469->H7455	exact:𐤅𐤓𐤏𐤅𐤕 -> affixed:𐤅+𐤓𐤏+𐤅𐤕	auto
+100:48:5	𐤌𐤋𐤀𐤅𐤕	H226->H4390	proclitic:𐤌+𐤋+𐤀𐤅𐤕 -> plene:𐤌𐤋𐤀𐤕	hand
+100:48:5	𐤌𐤇𐤋𐤅𐤌𐤅	H4519->H2472	affixed:𐤌+𐤇𐤋𐤅𐤌+𐤅 -> affixed:𐤌+𐤇𐤋𐤅𐤌+𐤅	auto
+100:48:7	𐤎𐤐𐤓	H5612->H5608	exact:𐤎𐤐𐤓 -> exact:𐤎𐤐𐤓	auto
+100:48:10	𐤌𐤋𐤀𐤅𐤕	H226->H4390	proclitic:𐤌+𐤋+𐤀𐤅𐤕 -> plene:𐤌𐤋𐤀𐤕	hand
+100:48:11	𐤔𐤌	H8033->H7760	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:48:11	𐤊𐤆𐤁	H3577->H3576	exact:𐤊𐤆𐤁 -> exact:𐤊𐤆𐤁	hand
+100:48:12	𐤊𐤆𐤁	H3577->H3576	exact:𐤊𐤆𐤁 -> exact:𐤊𐤆𐤁	hand
+100:48:16	𐤋𐤇𐤋𐤒𐤉𐤌	H2506->H2505	proclitic:𐤋+𐤇𐤋𐤒𐤉𐤌 -> suffix:𐤋𐤇𐤋𐤒+𐤉𐤌	auto
+100:48:20	𐤄𐤔𐤁𐤏𐤄	H7650->H7651	exact:𐤄𐤔𐤁𐤏𐤄 -> exact:𐤄𐤔𐤁𐤏𐤄	auto
+100:48:21	𐤌𐤋𐤊𐤅𐤕	H4438->H4436	exact:𐤌𐤋𐤊𐤅𐤕 -> exact:𐤌𐤋𐤊𐤅𐤕	auto
+100:48:22	𐤄𐤔𐤁𐤏𐤄	H7650->H7651	exact:𐤄𐤔𐤁𐤏𐤄 -> exact:𐤄𐤔𐤁𐤏𐤄	auto
+100:48:22	𐤄𐤔𐤁𐤏𐤄	H7650->H7651	exact:𐤄𐤔𐤁𐤏𐤄 -> exact:𐤄𐤔𐤁𐤏𐤄	auto
+100:48:23	𐤁𐤔𐤍𐤉	H8147->H8145	exact:𐤁𐤔𐤍𐤉 -> exact:𐤁𐤔𐤍𐤉	auto
+100:48:23	𐤄𐤌𐤋𐤅𐤊𐤄	H4410->H4428	exact:𐤄𐤌𐤋𐤅𐤊𐤄 -> root:𐤄 𐤌𐤋𐤅𐤊 𐤄	auto
+100:48:25	𐤄𐤀𐤎𐤅𐤓𐤉𐤌	H615->H631	plene:𐤄𐤀𐤎𐤉𐤓𐤌 -> proclitic:𐤄+𐤀𐤎𐤅𐤓𐤉𐤌	auto
+100:48:27	𐤁𐤁𐤅𐤔𐤕	H3006->H1322	plene:𐤁𐤉𐤁𐤔𐤕 -> root:𐤁 𐤁𐤅𐤔𐤕 	auto
+100:48:30	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:48:33	𐤏𐤁𐤓𐤉	H5674->H5680	exact:𐤏𐤁𐤓𐤉 -> exact:𐤏𐤁𐤓𐤉	auto
+100:48:38	𐤉𐤅𐤃𐤉𐤏𐤊	H1846->H3046	plene:𐤉𐤃𐤏𐤊 -> root: 𐤉𐤅𐤃𐤉𐤏 𐤊	auto
+100:48:42	𐤅𐤄𐤀𐤅𐤃𐤌	H181->H124	affixed:𐤅+𐤄+𐤀𐤅𐤃+𐤌 -> root:𐤅+𐤄 𐤀𐤅𐤃𐤌 	auto
+100:48:42	𐤌𐤕𐤋𐤄𐤈𐤉𐤌	H4519->H3857	affixed:𐤌+𐤕𐤋𐤄𐤈+𐤉𐤌 -> affixed:𐤌+𐤕𐤋𐤄𐤈+𐤉𐤌	auto
+100:48:43	𐤌𐤑𐤅𐤐𐤄	H4708->H6823	plene:𐤌𐤑𐤐𐤄 -> plene:𐤌𐤑𐤐𐤄	auto
+100:48:44	𐤄𐤔𐤉𐤔𐤄	H3426->H8341	affixed:𐤄+𐤔+𐤉𐤔+𐤄 -> root:𐤄 𐤔𐤉𐤔𐤄 	auto
+100:48:45	𐤏𐤅𐤋𐤄	H5766->H5927	exact:𐤏𐤅𐤋𐤄 -> exact:𐤏𐤅𐤋𐤄	auto
+100:48:48	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:48:48	𐤁𐤌𐤏𐤋𐤄	H4608->H5954	exact:𐤁𐤌𐤏𐤋𐤄 -> affixed:𐤁+𐤌+𐤏𐤋+𐤄	auto
+100:48:48	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:48:48	𐤁𐤌𐤏𐤋𐤄	H4608->H5954	exact:𐤁𐤌𐤏𐤋𐤄 -> affixed:𐤁+𐤌+𐤏𐤋+𐤄	auto
+100:48:54	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:48:54	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:48:55	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:48:55	𐤔𐤍𐤉	H8147->H8141	exact:𐤔𐤍𐤉 -> exact:𐤔𐤍𐤉	auto
+100:48:56	𐤅𐤌𐤌𐤄𐤓	H2022->H4117	proclitic:𐤅+𐤌+𐤌𐤄𐤓 -> proclitic:𐤅+𐤌+𐤌𐤄𐤓	auto
+100:48:58	𐤐𐤒𐤉𐤃𐤉𐤊	H6490->H6496	plene:𐤐𐤒𐤃𐤉𐤊 -> root: 𐤐𐤒𐤉𐤃 𐤉+𐤊	auto
+100:48:59	𐤋𐤔𐤁𐤏	H7648->H7651	exact:𐤋𐤔𐤁𐤏 -> exact:𐤋𐤔𐤁𐤏	auto
+100:48:59	𐤔𐤍𐤉	H8147->H8141	exact:𐤔𐤍𐤉 -> exact:𐤔𐤍𐤉	auto
+100:48:63	𐤄𐤌𐤔𐤁𐤓	H7667->H4866	proclitic:𐤄+𐤌+𐤔𐤁𐤓 -> proclitic:𐤄+𐤌𐤔𐤁𐤓	auto
+100:48:65	𐤄𐤌𐤁𐤔𐤓	H1320->H1319	proclitic:𐤄+𐤌+𐤁𐤔𐤓 -> exact:𐤄𐤌𐤁𐤔𐤓	auto
+100:49:10	𐤏𐤁𐤓𐤉𐤕	H5678->H5680	plene:𐤏𐤁𐤓𐤕𐤉 -> suffix:𐤏𐤁𐤓𐤉+𐤕	hand
+100:49:12	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:49:13	𐤁𐤌𐤔𐤊𐤁	H7901->H4903	proclitic:𐤁+𐤌+𐤔𐤊𐤁 -> root:𐤁 𐤌𐤔𐤊𐤁 	auto
+100:49:15	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:49:15	𐤄𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤄𐤌𐤓𐤀𐤄 -> proclitic:𐤄+𐤌𐤓𐤀𐤄	auto
+100:49:16	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:49:17	𐤁𐤌𐤏𐤋𐤕	H5930->H4609	proclitic:𐤁+𐤌+𐤏𐤋𐤕 -> exact:𐤁𐤌𐤏𐤋𐤕	auto
+100:49:17	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:49:19	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:49:24	𐤌𐤎𐤅𐤎𐤉	H4519->H5483	affixed:𐤌+𐤎𐤅𐤎+𐤉 -> affixed:𐤌+𐤎𐤅𐤎+𐤉	auto
+100:49:25	𐤁𐤌𐤑𐤋𐤑𐤋𐤉𐤌	H4519->H6767	affixed:𐤁+𐤌+𐤑𐤋𐤑𐤋+𐤉𐤌 -> affixed:𐤁+𐤌+𐤑𐤋𐤑𐤋+𐤉𐤌	auto
+100:49:25	𐤆𐤌𐤓	H2174->H2170	plene:𐤆𐤌𐤓𐤉 -> bhs:𐤆𐤌𐤓	auto
+100:49:25	𐤌𐤇𐤅𐤋𐤅𐤕	H4258->H4234	plene:𐤌𐤇𐤋𐤕 -> root: 𐤌𐤇𐤅𐤋 𐤅𐤕	auto
+100:49:26	𐤅𐤔𐤇𐤒	H2706->H7832	proclitic:𐤅+𐤔+𐤇𐤒 -> exact:𐤅𐤔𐤇𐤒	auto
+100:49:26	𐤌𐤂𐤃𐤅𐤋𐤉	H4519->H1431	affixed:𐤌+𐤂𐤃𐤅𐤋+𐤉 -> root:𐤌 𐤂𐤃𐤅𐤋 𐤉	auto
+100:49:26	𐤌𐤑𐤅𐤐𐤄	H4708->H6823	plene:𐤌𐤑𐤐𐤄 -> plene:𐤌𐤑𐤐𐤄	auto
+100:49:28	𐤌𐤓𐤃	H4778->H4775	exact:𐤌𐤓𐤃 -> exact:𐤌𐤓𐤃	auto
+100:49:32	𐤀𐤇𐤅𐤆𐤄	H2372->H272	plene:𐤀𐤇𐤆𐤄 -> plene:𐤀𐤇𐤆𐤄	auto
+100:49:33	𐤌𐤍𐤇𐤅𐤕	H4496->H4503	exact:𐤌𐤍𐤇𐤅𐤕 -> plene:𐤌𐤍𐤇𐤕𐤅	auto
+100:49:34	𐤏𐤂𐤅𐤋𐤉𐤌	H5695->H5696	plene:𐤏𐤂𐤋𐤉𐤌 -> suffix:𐤏𐤂𐤅𐤋+𐤉𐤌	auto
+100:49:35	𐤌𐤂𐤃𐤋𐤉𐤌	H4026->H1431	exact:𐤌𐤂𐤃𐤋𐤉𐤌 -> exact:𐤌𐤂𐤃𐤋𐤉𐤌	auto
+100:49:37	𐤅𐤄𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤅𐤄𐤍𐤏𐤓𐤄 -> suffix:𐤅𐤄𐤍𐤏𐤓+𐤄	auto
+100:49:40	𐤋𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤋𐤌𐤓𐤀𐤄 -> proclitic:𐤋+𐤌𐤓𐤀𐤄	auto
+100:49:40	𐤋𐤌𐤅𐤔𐤁𐤅	H4519->H4186	affixed:𐤋+𐤌+𐤅𐤔𐤁+𐤅 -> proclitic:𐤋+𐤌𐤅𐤔𐤁𐤅	auto
+100:49:40	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:49:41	𐤅𐤌𐤔𐤒𐤄	H7262->H4945	proclitic:𐤅+𐤌+𐤔𐤒𐤄 -> exact:𐤅𐤌𐤔𐤒𐤄	auto
+100:49:41	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:49:42	𐤔𐤅𐤌𐤏𐤅	H8085->H8089	suffix:𐤔𐤅𐤌𐤏+𐤅 -> root: 𐤔𐤅𐤌𐤏 𐤅	auto
+100:50:3	𐤅𐤑𐤁𐤀	H6635->H6633	exact:𐤅𐤑𐤁𐤀 -> root:𐤅 𐤑𐤁𐤀 	auto
+100:50:5	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:50:7	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:50:7	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:50:7	𐤅𐤉𐤔𐤁𐤏𐤅	H7650->H7646	exact:𐤅𐤉𐤔𐤁𐤏𐤅 -> exact:𐤅𐤉𐤔𐤁𐤏𐤅	auto
+100:50:12	𐤔𐤍𐤉	H8147->H8141	exact:𐤔𐤍𐤉 -> exact:𐤔𐤍𐤉	auto
+100:50:12	𐤋𐤔𐤁𐤏	H7648->H7647	exact:𐤋𐤔𐤁𐤏 -> proclitic:𐤋+𐤔𐤁𐤏	auto
+100:50:12	𐤔𐤍𐤉	H8147->H8141	exact:𐤔𐤍𐤉 -> exact:𐤔𐤍𐤉	auto
+100:50:12	𐤋𐤌𐤇𐤉𐤉𐤕	H4229->H2421	plene:𐤋𐤌𐤇𐤅𐤕 -> affixed:𐤋+𐤌+𐤇𐤉𐤉+𐤕	auto
+100:50:14	𐤀𐤎𐤐	H623->H622	exact:𐤀𐤎𐤐 -> exact:𐤀𐤎𐤐	hand
+100:50:16	𐤋𐤌𐤃𐤌	H1818->H3928	proclitic:𐤋+𐤌+𐤃𐤌 -> plene:𐤋𐤌𐤅𐤃𐤉𐤌	auto
+100:50:18	𐤔𐤍𐤉	H8147->H8141	exact:𐤔𐤍𐤉 -> exact:𐤔𐤍𐤉	auto
+100:50:18	𐤔𐤍𐤉	H8147->H8141	exact:𐤔𐤍𐤉 -> exact:𐤔𐤍𐤉	auto
+100:50:22	𐤔𐤍𐤉	H8147->H8141	exact:𐤔𐤍𐤉 -> exact:𐤔𐤍𐤉	auto
+100:50:27	𐤅𐤉𐤔𐤁𐤅𐤓	H7665->H7666	plene:𐤅𐤉𐤔𐤁𐤓 -> plene:𐤅𐤉𐤔𐤁𐤓	auto
+100:50:29	𐤅𐤉𐤔𐤁𐤅𐤓	H7665->H7666	plene:𐤅𐤉𐤔𐤁𐤓 -> plene:𐤅𐤉𐤔𐤁𐤓	auto
+100:50:30	𐤅𐤏𐤁𐤓	H5674->H5675	exact:𐤅𐤏𐤁𐤓 -> proclitic:𐤅+𐤏𐤁𐤓	auto
+100:50:30	𐤔𐤁𐤓	H7667->H7666	exact:𐤔𐤁𐤓 -> bhs:𐤔𐤁𐤓	auto
+100:50:33	𐤉𐤔𐤁𐤅𐤓	H7665->H7666	exact:𐤉𐤔𐤁𐤅𐤓 -> root:𐤉 𐤔𐤁𐤅𐤓 	auto
+100:50:33	𐤌𐤇𐤉𐤉𐤕	H2416->H2421	suffix:𐤌𐤇𐤉𐤉+𐤕 -> affixed:𐤌+𐤇𐤉𐤉+𐤕	auto
+100:50:37	𐤄𐤔𐤁𐤓𐤉𐤌	H7671->H7666	exact:𐤄𐤔𐤁𐤓𐤉𐤌 -> proclitic:𐤄+𐤔𐤁𐤓𐤉𐤌	auto
+100:50:38	𐤅𐤌𐤏𐤓𐤁	H6153->H4628	proclitic:𐤅+𐤌𐤏𐤓𐤁 -> root:𐤅 𐤌𐤏𐤓𐤁 	auto
+100:50:38	𐤔𐤌	H8033->H8085	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:50:38	𐤒𐤑𐤅𐤅𐤕	H6973->H7099	plene:𐤒𐤑𐤕𐤉 -> root: 𐤒𐤑𐤅 𐤅𐤕	auto
+100:51:1	𐤔𐤁𐤓	H7667->H7666	exact:𐤔𐤁𐤓 -> bhs:𐤔𐤁𐤓	auto
+100:51:2	𐤔𐤁𐤓	H7667->H7666	exact:𐤔𐤁𐤓 -> bhs:𐤔𐤁𐤓	auto
+100:51:2	𐤅𐤔𐤁𐤓𐤅	H7665->H1250	proclitic:𐤅+𐤔𐤁𐤓𐤅 -> affixed:𐤅+𐤔+𐤁𐤓+𐤅	auto
+100:51:6	𐤋𐤔𐤌	H8034->H8033	exact:𐤋𐤔𐤌 -> proclitic:𐤋+𐤔𐤌	auto
+100:51:7	𐤋𐤃𐤁𐤓	H1696->H1697	exact:𐤋𐤃𐤁𐤓 -> exact:𐤋𐤃𐤁𐤓	auto
+100:51:8	𐤄𐤔𐤌𐤅𐤕	H4194->H8034	proclitic:𐤄+𐤔+𐤌𐤅𐤕 -> proclitic:𐤄+𐤔𐤌𐤅𐤕	auto
+100:51:8	𐤔𐤅𐤏𐤓𐤉	H8165->H8179	plene:𐤔𐤏𐤉𐤓 -> root: 𐤔𐤅𐤏𐤓 𐤉	auto
+100:51:8	𐤌𐤏𐤔𐤓	H4643->H6218	exact:𐤌𐤏𐤔𐤓 -> root:𐤌 𐤏𐤔𐤓 	auto
+100:51:11	𐤄𐤐𐤕𐤅𐤇	H6607->H6605	plene:𐤄𐤐𐤕𐤇 -> proclitic:𐤄+𐤐𐤕𐤅𐤇	auto
+100:51:11	𐤄𐤔𐤌𐤅𐤕	H4194->H8034	proclitic:𐤄+𐤔+𐤌𐤅𐤕 -> proclitic:𐤄+𐤔𐤌𐤅𐤕	auto
+100:51:13	𐤁𐤇𐤅𐤌𐤅𐤕	H2534->H2346	plene:𐤁𐤇𐤌𐤕 -> proclitic:𐤁+𐤇𐤅𐤌𐤅𐤕	auto
+100:51:13	𐤄𐤇𐤅𐤌𐤅𐤕	H2577->H2346	plene:𐤄𐤇𐤌𐤕𐤉 -> proclitic:𐤄+𐤇𐤅𐤌𐤅𐤕	auto
+100:51:13	𐤁𐤇𐤅𐤌𐤅𐤕	H2534->H2346	plene:𐤁𐤇𐤌𐤕 -> proclitic:𐤁+𐤇𐤅𐤌𐤅𐤕	auto
+100:51:14	𐤄𐤐𐤕𐤅𐤇	H6607->H6605	plene:𐤄𐤐𐤕𐤇 -> proclitic:𐤄+𐤐𐤕𐤅𐤇	auto
+100:51:14	𐤄𐤔𐤌𐤅𐤕	H4194->H8034	proclitic:𐤄+𐤔+𐤌𐤅𐤕 -> proclitic:𐤄+𐤔𐤌𐤅𐤕	auto
+100:51:21	𐤌𐤀𐤉𐤍	H369->H370	exact:𐤌𐤀𐤉𐤍 -> exact:𐤌𐤀𐤉𐤍	hand
+100:51:21	𐤔𐤁𐤓	H7667->H7666	exact:𐤔𐤁𐤓 -> bhs:𐤔𐤁𐤓	auto
+100:51:24	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:51:25	𐤉𐤔𐤁𐤅𐤓	H7665->H7666	exact:𐤉𐤔𐤁𐤅𐤓 -> root:𐤉 𐤔𐤁𐤅𐤓 	auto
+100:51:25	𐤁𐤇𐤅𐤌𐤅𐤕	H2534->H2346	plene:𐤁𐤇𐤌𐤕 -> proclitic:𐤁+𐤇𐤅𐤌𐤅𐤕	auto
+100:51:26	𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+100:51:26	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:51:29	𐤃𐤏𐤕	H1847->H3045	exact:𐤃𐤏𐤕 -> exact:𐤃𐤏𐤕	auto
+100:51:32	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:51:32	𐤊𐤃𐤁𐤓	H1697->H1696	exact:𐤊𐤃𐤁𐤓 -> exact:𐤊𐤃𐤁𐤓	auto
+100:51:33	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:51:36	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:51:37	𐤄𐤇𐤃𐤓𐤄	H2315->H2314	exact:𐤄𐤇𐤃𐤓𐤄 -> root:𐤄 𐤇𐤃𐤓 𐤄	auto
+100:51:42	𐤅𐤉𐤍𐤇	H3240->H5117	exact:𐤅𐤉𐤍𐤇 -> exact:𐤅𐤉𐤍𐤇	auto
+100:51:45	𐤁𐤔𐤒𐤅	H6957->H8242	proclitic:𐤁+𐤔+𐤒𐤅 -> exact:𐤁𐤔𐤒𐤅	auto
+100:51:46	𐤄𐤍𐤄	H2009->H2008	exact:𐤄𐤍𐤄 -> exact:𐤄𐤍𐤄	auto
+100:51:48	𐤇𐤌𐤅𐤓𐤅	H2563->H2543	plene:𐤇𐤌𐤓 -> plene:𐤇𐤌𐤓	auto
+100:51:48	𐤋𐤇𐤌𐤅𐤓𐤅	H2563->H2543	plene:𐤋𐤇𐤌𐤓 -> suffix:𐤋𐤇𐤌𐤅𐤓+𐤅	auto
+100:52:1	𐤁𐤔𐤒𐤅	H6957->H8242	proclitic:𐤁+𐤔+𐤒𐤅 -> exact:𐤁𐤔𐤒𐤅	auto
+100:52:3	𐤀𐤎𐤓	H632->H631	exact:𐤀𐤎𐤓 -> exact:𐤀𐤎𐤓	auto
+100:52:5	𐤔𐤁𐤅	H7725->H3427	exact:𐤔𐤁𐤅 -> exact:𐤔𐤁𐤅	auto
+100:52:6	𐤄𐤔𐤁𐤓	H7667->H1250	proclitic:𐤄+𐤔𐤁𐤓 -> proclitic:𐤄+𐤔+𐤁𐤓	auto
+100:52:7	𐤄𐤔𐤁𐤓	H7667->H1250	proclitic:𐤄+𐤔𐤁𐤓 -> proclitic:𐤄+𐤔+𐤁𐤓	auto
+100:52:8	𐤋𐤀𐤊𐤅𐤋	H398->H400	exact:𐤋𐤀𐤊𐤅𐤋 -> root:𐤋 𐤀𐤊𐤅𐤋 	auto
+100:52:8	𐤄𐤔𐤁𐤓	H7667->H1250	proclitic:𐤄+𐤔𐤁𐤓 -> proclitic:𐤄+𐤔+𐤁𐤓	auto
+100:52:10	𐤔𐤁𐤓𐤅	H7665->H7666	exact:𐤔𐤁𐤓𐤅 -> exact:𐤔𐤁𐤓𐤅	auto
+100:52:11	𐤅𐤀𐤉𐤕𐤍𐤅	H387->H386	suffix:𐤅𐤀𐤉𐤕𐤍+𐤅 -> affixed:𐤅+𐤀𐤉𐤕𐤍+𐤅	auto
+100:52:13	𐤁𐤔𐤁𐤕𐤅	H7676->H3427	exact:𐤁𐤔𐤁𐤕𐤅 -> exact:𐤁𐤔𐤁𐤕𐤅	hand
+100:52:14	𐤄𐤍𐤏𐤉𐤌	H5280->H5273	plene:𐤄𐤍𐤏𐤌𐤉 -> proclitic:𐤄+𐤍𐤏𐤉𐤌	auto
+100:52:15	𐤔𐤌𐤅𐤕𐤉𐤍𐤅	H7760->H8034	plene:𐤔𐤌𐤕𐤍𐤉 -> root: 𐤔𐤌𐤅𐤕 𐤉+𐤍𐤅	auto
+100:52:15	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:52:21	𐤀𐤌𐤅𐤕	H520->H4191	exact:𐤀𐤌𐤅𐤕 -> exact:𐤀𐤌𐤅𐤕	auto
+100:52:34	𐤀𐤇𐤋𐤄	H3176->H2470	plene:𐤀𐤇𐤉𐤋𐤄 -> root:𐤀 𐤇𐤋𐤄 	auto
+100:52:35	𐤁𐤌𐤕𐤉	H1116->H4962	exact:𐤁𐤌𐤕𐤉 -> exact:𐤁𐤌𐤕𐤉	hand
+100:53:7	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:53:8	𐤄𐤇𐤃𐤓𐤄	H2315->H2314	exact:𐤄𐤇𐤃𐤓𐤄 -> root:𐤄 𐤇𐤃𐤓 𐤄	auto
+100:53:10	𐤄𐤇𐤃𐤓𐤄	H2315->H2314	exact:𐤄𐤇𐤃𐤓𐤄 -> root:𐤄 𐤇𐤃𐤓 𐤄	auto
+100:53:11	𐤁𐤂𐤁𐤉𐤏	H1387->H1375	plene:𐤁𐤂𐤁𐤏 -> proclitic:𐤁+𐤂𐤁𐤉𐤏	auto
+100:53:12	𐤁𐤂𐤁𐤉𐤏	H1387->H1375	plene:𐤁𐤂𐤁𐤏 -> proclitic:𐤁+𐤂𐤁𐤉𐤏	auto
+100:53:12	𐤔𐤁𐤅	H7725->H3427	exact:𐤔𐤁𐤅 -> exact:𐤔𐤁𐤅	auto
+100:53:13	𐤊𐤕𐤅𐤋𐤃𐤅𐤕𐤌	H8435->H3205	plene:𐤊𐤕𐤅𐤋𐤃𐤕𐤌 -> root:𐤊 𐤕𐤅𐤋𐤃 𐤅𐤕+𐤌	auto
+100:53:14	𐤌𐤍𐤄	H4487->H4490	exact:𐤌𐤍𐤄 -> exact:𐤌𐤍𐤄	auto
+100:53:14	𐤌𐤍𐤄	H4487->H4490	exact:𐤌𐤍𐤄 -> exact:𐤌𐤍𐤄	auto
+100:53:15	𐤀𐤊𐤋𐤍𐤅	H398->H400	exact:𐤀𐤊𐤋𐤍𐤅 -> suffix:𐤀𐤊𐤋+𐤍𐤅	auto
+100:53:16	𐤅𐤉𐤔𐤊𐤓𐤅	H7936->H7937	exact:𐤅𐤉𐤔𐤊𐤓𐤅 -> exact:𐤅𐤉𐤔𐤊𐤓𐤅	auto
+100:53:19	𐤅𐤄𐤁𐤍	H1121->H995	exact:𐤅𐤄𐤁𐤍 -> exact:𐤅𐤄𐤁𐤍	auto
+100:53:20	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:53:23	𐤅𐤋𐤔𐤉𐤌	H8034->H7760	plene:𐤅𐤋𐤔𐤌 -> proclitic:𐤅+𐤋+𐤔𐤉𐤌	auto
+100:53:23	𐤁𐤔𐤒𐤅	H6957->H8242	proclitic:𐤁+𐤔+𐤒𐤅 -> exact:𐤁𐤔𐤒𐤅	auto
+100:53:26	𐤔𐤌𐤏𐤌	H8088->H8086	exact:𐤔𐤌𐤏𐤌 -> suffix:𐤔𐤌𐤏+𐤌	auto
+100:53:27	𐤇𐤌𐤅𐤓𐤅	H2563->H2543	plene:𐤇𐤌𐤓 -> plene:𐤇𐤌𐤓	auto
+100:53:30	𐤃𐤏𐤕	H1847->H3045	exact:𐤃𐤏𐤕 -> exact:𐤃𐤏𐤕	auto
+100:53:31	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:54:3	𐤌𐤕𐤏𐤅𐤋𐤋	H5953->H5954	proclitic:𐤌+𐤕𐤏𐤅𐤋𐤋 -> root:𐤌𐤕 𐤏𐤅𐤋𐤋 	auto
+100:54:6	𐤁𐤊𐤇𐤉	H2416->H3581	proclitic:𐤁+𐤊+𐤇𐤉 -> exact:𐤁𐤊𐤇𐤉	auto
+100:54:7	𐤁𐤍𐤅	H1121->H935	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+100:54:7	𐤌𐤀𐤁𐤉𐤅	H4124->H1	plene:𐤌𐤅𐤀𐤁 -> proclitic:𐤌+𐤀𐤁𐤉𐤅	auto
+100:54:10	𐤋𐤉𐤓𐤅𐤀	H3384->H3372	exact:𐤋𐤉𐤓𐤅𐤀 -> plene:𐤋𐤓𐤀	auto
+100:54:10	𐤔𐤋𐤐𐤕𐤉	H6612->H8025	proclitic:𐤔+𐤋+𐤐𐤕𐤉 -> root: 𐤔𐤋𐤐 𐤕+𐤉	auto
+100:54:10	𐤅𐤀𐤊𐤋𐤄	H398->H3615	exact:𐤅𐤀𐤊𐤋𐤄 -> exact:𐤅𐤀𐤊𐤋𐤄	auto
+100:54:11	𐤄𐤂𐤁𐤅𐤓𐤄	H1377->H1401	plene:𐤄𐤂𐤁𐤉𐤓𐤄 -> root:𐤄 𐤂𐤁𐤅𐤓 𐤄	auto
+100:54:14	𐤁𐤌𐤕𐤍	H4975->H4976	plene:𐤁𐤌𐤕𐤍𐤉𐤅 -> proclitic:𐤁+𐤌𐤕𐤍	auto
+100:54:14	𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+100:54:15	𐤋𐤂𐤍𐤅𐤁	H1590->H1589	plene:𐤋𐤂𐤍𐤁 -> proclitic:𐤋+𐤂𐤍𐤅𐤁	auto
+100:54:22	𐤄𐤃𐤋𐤉	H1800->H1805	affixed:𐤄+𐤃𐤋+𐤉 -> root:𐤄 𐤃𐤋𐤉 	auto
+100:54:24	𐤋𐤌𐤃𐤉𐤍𐤉𐤌	H4079->H4092	proclitic:𐤋+𐤌𐤃𐤉𐤍𐤉𐤌 -> root:𐤋 𐤌𐤃𐤉𐤍𐤉 𐤌	auto
+100:54:24	𐤈𐤓𐤅𐤐	H2964->H2963	plene:𐤈𐤓𐤐 -> plene:𐤈𐤓𐤐	hand
+100:54:24	𐤈𐤅𐤓𐤐	H2964->H2963	plene:𐤈𐤓𐤐 -> plene:𐤈𐤓𐤐	auto
+100:54:25	𐤄𐤓𐤂𐤄	H2028->H2026	exact:𐤄𐤓𐤂𐤄 -> suffix:𐤄𐤓𐤂+𐤄	auto
+100:54:26	𐤌𐤁𐤔𐤓𐤉	H8269->H1320	proclitic:𐤌+𐤁+𐤔𐤓𐤉 -> exact:𐤌𐤁𐤔𐤓𐤉	auto
+100:54:29	𐤁𐤇𐤌𐤕	H2574->H2534	exact:𐤁𐤇𐤌𐤕 -> exact:𐤁𐤇𐤌𐤕	hand
+100:54:30	𐤊𐤌𐤏𐤔𐤄	H4639->H6211	exact:𐤊𐤌𐤏𐤔𐤄 -> affixed:𐤊+𐤌+𐤏𐤔+𐤄	auto
+100:54:31	𐤄𐤂𐤁𐤅𐤓𐤄	H1377->H1401	plene:𐤄𐤂𐤁𐤉𐤓𐤄 -> root:𐤄 𐤂𐤁𐤅𐤓 𐤄	auto
+100:54:34	𐤏𐤁𐤓𐤉𐤕	H5678->H5680	plene:𐤏𐤁𐤓𐤕𐤉 -> suffix:𐤏𐤁𐤓𐤉+𐤕	hand
+100:54:35	𐤌𐤄𐤓	H2022->H4116	exact:𐤌𐤄𐤓 -> exact:𐤌𐤄𐤓	auto
+100:54:35	𐤆𐤌𐤓	H2174->H2170	plene:𐤆𐤌𐤓𐤉 -> bhs:𐤆𐤌𐤓	auto
+100:54:36	𐤄𐤒𐤋𐤉𐤌	H7031->H7043	proclitic:𐤄+𐤒𐤋𐤉𐤌 -> suffix:𐤄𐤒𐤋+𐤉𐤌	auto
+100:54:36	𐤔𐤉𐤁𐤅𐤋𐤉	H5034->H7641	affixed:𐤔+𐤉𐤁𐤅𐤋+𐤉 -> root: 𐤔𐤉𐤁𐤅𐤋 𐤉	auto
+100:54:38	𐤔𐤅𐤅𐤒𐤉𐤌	H8242->H7784	plene:𐤔𐤒𐤉𐤌 -> root: 𐤔𐤅𐤅𐤒 𐤉𐤌	auto
+100:54:38	𐤔𐤅𐤒	H7785->H7784	exact:𐤔𐤅𐤒 -> bhs:𐤔𐤅𐤒	auto
+100:54:38	𐤁𐤃𐤁𐤓	H1697->H1696	exact:𐤁𐤃𐤁𐤓 -> exact:𐤁𐤃𐤁𐤓	auto
+100:54:38	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:54:38	𐤆𐤌𐤓	H2174->H2170	plene:𐤆𐤌𐤓𐤉 -> bhs:𐤆𐤌𐤓	auto
+100:54:46	𐤊𐤍𐤅𐤎𐤌	H3664->H5127	suffix:𐤊𐤍𐤅𐤎+𐤌 -> root:𐤊 𐤍𐤅𐤎 𐤌	auto
+100:54:46	𐤅𐤉𐤍𐤄𐤅𐤌	H5091->H5098	suffix:𐤅𐤉𐤍𐤄𐤅+𐤌 -> root:𐤅+𐤉 𐤍𐤄𐤅𐤌 	auto
+100:54:47	𐤄𐤄𐤓𐤅𐤕	H2022->H2030	affixed:𐤄+𐤄𐤓+𐤅𐤕 -> proclitic:𐤄+𐤄𐤓𐤅𐤕	auto
+100:54:47	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:54:48	𐤎𐤅𐤐	H5488->H5490	exact:𐤎𐤅𐤐 -> exact:𐤎𐤅𐤐	auto
+100:54:48	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:54:49	𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤉𐤓𐤀𐤄 -> exact:𐤉𐤓𐤀𐤄	auto
+100:54:49	𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤉𐤓𐤀𐤄 -> exact:𐤉𐤓𐤀𐤄	auto
+100:54:51	𐤅𐤁𐤇𐤓𐤅𐤍	H2740->H2787	proclitic:𐤅+𐤁+𐤇𐤓𐤅𐤍 -> affixed:𐤅+𐤁+𐤇𐤓𐤅+𐤍	auto
+100:54:53	𐤅𐤇𐤌𐤕	H2573->H2534	exact:𐤅𐤇𐤌𐤕 -> exact:𐤅𐤇𐤌𐤕	auto
+100:54:55	𐤇𐤌𐤕	H2574->H2534	exact:𐤇𐤌𐤕 -> exact:𐤇𐤌𐤕	hand
+100:54:59	𐤌𐤓𐤃	H4778->H4775	exact:𐤌𐤓𐤃 -> exact:𐤌𐤓𐤃	auto
+100:54:59	𐤅𐤓𐤂𐤋𐤉	H7272->H7273	exact:𐤅𐤓𐤂𐤋𐤉 -> proclitic:𐤅+𐤓𐤂𐤋𐤉	auto
+100:54:63	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:54:64	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:54:67	𐤅𐤔𐤁	H7725->H3427	exact:𐤅𐤔𐤁 -> exact:𐤅𐤔𐤁	auto
+100:54:68	𐤊𐤃𐤁𐤓	H1697->H1696	exact:𐤊𐤃𐤁𐤓 -> exact:𐤊𐤃𐤁𐤓	auto
+100:54:68	𐤄𐤃𐤁𐤓	H1697->H1696	exact:𐤄𐤃𐤁𐤓 -> exact:𐤄𐤃𐤁𐤓	auto
+100:54:68	𐤌𐤀𐤉𐤍	H369->H370	exact:𐤌𐤀𐤉𐤍 -> exact:𐤌𐤀𐤉𐤍	hand
+100:54:69	𐤋𐤌𐤇𐤉𐤄	H2416->H2421	proclitic:𐤋+𐤌+𐤇𐤉𐤄 -> proclitic:𐤋+𐤌𐤇𐤉𐤄	auto
+100:54:74	𐤁𐤀𐤇𐤉	H260->H251	plene:𐤁𐤀𐤇𐤅 -> proclitic:𐤁+𐤀𐤇𐤉	auto
+100:54:84	𐤅𐤀𐤄𐤋𐤉𐤌	H168->H174	exact:𐤅𐤀𐤄𐤋𐤉𐤌 -> proclitic:𐤅+𐤀𐤄𐤋𐤉𐤌	auto
+100:54:88	𐤇𐤉𐤅𐤕	H2423->H2421	exact:𐤇𐤉𐤅𐤕 -> suffix:𐤇𐤉+𐤅𐤕	auto
+100:54:88	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:54:91	𐤌𐤃𐤁𐤓𐤉𐤍𐤅	H4519->H1697	affixed:𐤌+𐤃𐤁𐤓𐤉+𐤍𐤅 -> suffix:𐤌𐤃𐤁𐤓𐤉+𐤍𐤅	auto
+100:54:94	𐤅𐤕𐤔𐤁	H7725->H3427	exact:𐤅𐤕𐤔𐤁 -> exact:𐤅𐤕𐤔𐤁	auto
+100:54:95	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:54:100	𐤌𐤃𐤁𐤓	H4057->H1696	exact:𐤌𐤃𐤁𐤓 -> exact:𐤌𐤃𐤁𐤓	auto
+100:54:102	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:54:105	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:54:105	𐤀𐤋𐤊𐤄	H3541->H3212	particle:𐤀𐤋+𐤊𐤄 -> exact:𐤀𐤋𐤊𐤄	hand
+100:54:105	𐤀𐤌𐤅𐤕	H520->H4191	exact:𐤀𐤌𐤅𐤕 -> exact:𐤀𐤌𐤅𐤕	auto
+100:54:107	𐤔𐤉𐤏𐤓𐤅	H8165->H8177	plene:𐤔𐤏𐤉𐤓 -> root: 𐤔𐤉𐤏𐤓 𐤅	auto
+100:54:108	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:54:109	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:55:2	𐤅𐤔𐤁	H7725->H3427	exact:𐤅𐤔𐤁 -> exact:𐤅𐤔𐤁	auto
+100:55:3	𐤀𐤋𐤊𐤄	H3541->H3212	particle:𐤀𐤋+𐤊𐤄 -> exact:𐤀𐤋𐤊𐤄	hand
+100:55:8	𐤌𐤋𐤅𐤁𐤔𐤉𐤌	H3847->H3831	plene:𐤌𐤋𐤁𐤔𐤉𐤌 -> root:𐤌 𐤋𐤅𐤁𐤔 𐤉𐤌	auto
+100:55:9	𐤆𐤌𐤓	H2174->H2170	plene:𐤆𐤌𐤓𐤉 -> bhs:𐤆𐤌𐤓	auto
+100:55:9	𐤅𐤀𐤄𐤋𐤉𐤌	H168->H174	exact:𐤅𐤀𐤄𐤋𐤉𐤌 -> proclitic:𐤅+𐤀𐤄𐤋𐤉𐤌	auto
+100:55:10	𐤄𐤇𐤅𐤌𐤅𐤕	H2577->H2346	plene:𐤄𐤇𐤌𐤕𐤉 -> proclitic:𐤄+𐤇𐤅𐤌𐤅𐤕	auto
+100:55:11	𐤊𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤊+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤊 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:55:13	𐤁𐤓𐤀𐤅𐤕𐤅	H1254->H7200	plene:𐤁𐤓𐤀𐤕𐤉 -> plene:𐤁𐤓𐤀𐤕𐤉	auto
+100:55:16	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:55:22	𐤇𐤋𐤁	H2461->H2459	exact:𐤇𐤋𐤁 -> exact:𐤇𐤋𐤁	auto
+100:55:23	𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤉𐤔𐤁𐤅 -> bhs:𐤉𐤔𐤁𐤅	auto
+100:55:28	𐤁𐤔𐤅𐤋𐤇𐤍𐤅	H7971->H7979	affixed:𐤁+𐤔𐤅𐤋𐤇+𐤍𐤅 -> root:𐤁 𐤔𐤅𐤋𐤇𐤍 𐤅	auto
+100:55:28	𐤌𐤔𐤅𐤋𐤇𐤍	H2581->H7979	proclitic:𐤌+𐤔+𐤅𐤋𐤇𐤍 -> root:𐤌 𐤔𐤅𐤋𐤇𐤍 	auto
+100:55:33	𐤅𐤉𐤒𐤑𐤓𐤅	H7105->H7114	plene:𐤅𐤒𐤑𐤉𐤓 -> proclitic:𐤅+𐤉𐤒𐤑𐤓𐤅	auto
+100:56:1	𐤔𐤍𐤉	H8147->H8141	exact:𐤔𐤍𐤉 -> exact:𐤔𐤍𐤉	auto
+100:56:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:56:3	𐤐𐤒𐤅𐤃	H6489->H6485	exact:𐤐𐤒𐤅𐤃 -> plene:𐤐𐤒𐤃	auto
+100:56:3	𐤁𐤌𐤅𐤕𐤉	H1116->H4194	exact:𐤁𐤌𐤅𐤕𐤉 -> plene:𐤁𐤌𐤅𐤕	auto
+100:56:6	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:56:7	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:56:17	𐤋𐤐𐤔𐤏	H6588->H6586	exact:𐤋𐤐𐤔𐤏 -> exact:𐤋𐤐𐤔𐤏	auto
+100:56:20	𐤅𐤓𐤏𐤅𐤕	H7469->H7451	exact:𐤅𐤓𐤏𐤅𐤕 -> exact:𐤅𐤓𐤏𐤅𐤕	auto
+100:56:22	𐤄𐤌𐤉𐤈𐤄	H5186->H4296	proclitic:𐤄+𐤌+𐤉𐤈𐤄 -> root:𐤄 𐤌𐤉𐤈𐤄 	auto
+100:56:29	𐤁𐤌𐤅𐤓	H4751->H4753	plene:𐤁𐤌𐤓 -> proclitic:𐤁+𐤌𐤅𐤓	auto
+100:56:33	𐤏𐤅𐤋𐤄	H5766->H5927	exact:𐤏𐤅𐤋𐤄 -> exact:𐤏𐤅𐤋𐤄	auto
+100:56:36	𐤅𐤄𐤌𐤉𐤈𐤄	H4294->H4132	plene:𐤅𐤄𐤌𐤈𐤄 -> root:𐤅+𐤄 𐤌𐤉𐤈 𐤄	auto
+100:56:38	𐤊𐤌𐤏𐤓𐤊𐤕	H4634->H6186	proclitic:𐤊+𐤌𐤏𐤓𐤊𐤕 -> affixed:𐤊+𐤌+𐤏𐤓𐤊+𐤕	auto
+100:56:41	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:56:42	𐤄𐤂𐤏𐤕𐤌	H1609->H5060	proclitic:𐤄+𐤂𐤏𐤕𐤌 -> suffix:𐤄𐤂𐤏𐤕+𐤌	auto
+100:56:42	𐤅𐤏𐤁𐤃	H5665->H5650	exact:𐤅𐤏𐤁𐤃 -> exact:𐤅𐤏𐤁𐤃	hand
+100:56:46	𐤅𐤄𐤔𐤌𐤅𐤏𐤄	H8052->H8088	proclitic:𐤅+𐤄𐤔𐤌𐤅𐤏𐤄 -> root:𐤅+𐤄 𐤔𐤌𐤅𐤏 𐤄	auto
+100:56:51	𐤁𐤏𐤅𐤔𐤓	H6224->H6239	plene:𐤁𐤏𐤔𐤉𐤓𐤉 -> root:𐤁 𐤏𐤅𐤔𐤓 	auto
+100:56:52	𐤋𐤀𐤇𐤅𐤆𐤄	H272->H270	plene:𐤋𐤀𐤇𐤆𐤄 -> affixed:𐤋+𐤀𐤇𐤅𐤆+𐤄	auto
+100:56:53	𐤌𐤊𐤓𐤕𐤉	H3772->H4376	proclitic:𐤌+𐤊𐤓𐤕𐤉 -> exact:𐤌𐤊𐤓𐤕𐤉	hand
+100:56:54	𐤁𐤌𐤊𐤅𐤓	H3564->H4376	proclitic:𐤁+𐤌𐤊𐤅𐤓 -> root:𐤁 𐤌𐤊𐤅𐤓 	auto
+100:56:59	𐤒𐤋	H7031->H7032	exact:𐤒𐤋 -> exact:𐤒𐤋	auto
+100:56:63	𐤅𐤇𐤓𐤔	H2796->H2795	exact:𐤅𐤇𐤓𐤔 -> exact:𐤅𐤇𐤓𐤔	hand
+100:56:63	𐤄𐤅𐤌𐤄	H4100->H1993	proclitic:𐤄+𐤅+𐤌𐤄 -> exact:𐤄𐤅𐤌𐤄	auto
+100:56:64	𐤒𐤁𐤓𐤕𐤌	H6900->H6912	suffix:𐤒𐤁𐤓𐤕+𐤌 -> bhs:𐤒𐤁𐤓𐤕𐤌	auto
+100:56:66	𐤋𐤀𐤇𐤅𐤆𐤕	H272->H270	plene:𐤋𐤀𐤇𐤆𐤕 -> affixed:𐤋+𐤀𐤇𐤅𐤆+𐤕	auto
+100:56:67	𐤒𐤁𐤓	H6913->H6912	exact:𐤒𐤁𐤓 -> exact:𐤒𐤁𐤓	auto
+100:56:67	𐤊𐤒𐤁𐤅𐤓	H6913->H6912	plene:𐤊𐤒𐤁𐤓 -> proclitic:𐤊+𐤒𐤁𐤅𐤓	auto
+100:57:5	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:57:5	𐤅𐤌𐤇𐤓𐤕𐤅	H4519->H4283	affixed:𐤅+𐤌+𐤇𐤓𐤕+𐤅 -> root:𐤅 𐤌𐤇𐤓𐤕 𐤅	auto
+100:57:21	𐤁𐤅𐤀𐤅	H176->H935	proclitic:𐤁+𐤅+𐤀𐤅 -> exact:𐤁𐤅𐤀𐤅	hand
+100:57:24	𐤅𐤉𐤑𐤓	H6696->H6887	exact:𐤅𐤉𐤑𐤓 -> exact:𐤅𐤉𐤑𐤓	auto
+100:57:32	𐤁𐤏𐤉𐤓𐤌	H1165->H5894	exact:𐤁𐤏𐤉𐤓𐤌 -> affixed:𐤁+𐤏𐤉𐤓+𐤌	auto
+100:57:33	𐤄𐤂𐤏𐤕𐤌	H1609->H5060	proclitic:𐤄+𐤂𐤏𐤕𐤌 -> suffix:𐤄𐤂𐤏𐤕+𐤌	auto
+100:57:34	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:57:35	𐤊𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤊+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤊 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:57:35	𐤄𐤌𐤉𐤕𐤅𐤌	H3490->H4191	proclitic:𐤄+𐤌+𐤉𐤕𐤅𐤌 -> plene:𐤄𐤌𐤕𐤌	auto
+100:57:36	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:57:37	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:57:37	𐤋𐤌𐤇𐤋𐤒𐤅𐤕	H4256->H2506	exact:𐤋𐤌𐤇𐤋𐤒𐤅𐤕 -> affixed:𐤋+𐤌+𐤇𐤋𐤒+𐤅𐤕	auto
+100:57:43	𐤌𐤋𐤊𐤅𐤕	H4438->H4427	exact:𐤌𐤋𐤊𐤅𐤕 -> suffix:𐤌𐤋𐤊+𐤅𐤕	auto
+100:57:43	𐤌𐤋𐤊𐤅𐤕	H4438->H4427	exact:𐤌𐤋𐤊𐤅𐤕 -> suffix:𐤌𐤋𐤊+𐤅𐤕	auto
+100:57:44	𐤔𐤊𐤓	H7941->H7939	exact:𐤔𐤊𐤓 -> exact:𐤔𐤊𐤓	hand
+100:57:44	𐤌𐤋𐤇𐤌𐤕𐤌	H4421->H3898	exact:𐤌𐤋𐤇𐤌𐤕𐤌 -> root:𐤌 𐤋𐤇𐤌 𐤕+𐤌	auto
+100:58:1	𐤁𐤔𐤌𐤄	H8033->H7760	proclitic:𐤁+𐤔𐤌𐤄 -> proclitic:𐤁+𐤔𐤌𐤄	auto
+100:58:5	𐤊𐤌𐤋𐤅𐤊	H4519->H4428	affixed:𐤊+𐤌+𐤋𐤅+𐤊 -> root:𐤊 𐤌𐤋𐤅𐤊 	auto
+100:58:11	𐤅𐤄𐤅𐤃	H1936->H1935	exact:𐤅𐤄𐤅𐤃 -> exact:𐤅𐤄𐤅𐤃	auto
+100:58:12	𐤅𐤏𐤁𐤓	H5674->H5675	exact:𐤅𐤏𐤁𐤓 -> proclitic:𐤅+𐤏𐤁𐤓	auto
+100:58:12	𐤌𐤍𐤇𐤅𐤕	H4496->H4503	exact:𐤌𐤍𐤇𐤅𐤕 -> plene:𐤌𐤍𐤇𐤕𐤅	auto
+100:58:12	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:58:14	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+100:58:21	𐤌𐤊𐤉𐤌	H3220->H5221	proclitic:𐤌+𐤊+𐤉𐤌 -> exact:𐤌𐤊𐤉𐤌	auto
+100:58:25	𐤁𐤁𐤅𐤔𐤄	H3004->H955	plene:𐤁𐤉𐤁𐤔𐤄 -> proclitic:𐤁+𐤁𐤅𐤔𐤄	auto
+100:58:27	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:58:27	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:58:29	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:58:30	𐤅𐤕𐤔𐤁𐤅𐤕	H7725->H7673	suffix:𐤅𐤕𐤔𐤁+𐤅𐤕 -> root:𐤅+𐤕 𐤔𐤁𐤅𐤕 	auto
+100:59:22	𐤐𐤒𐤅𐤃	H6489->H6485	exact:𐤐𐤒𐤅𐤃 -> plene:𐤐𐤒𐤃	auto
+100:59:24	𐤐𐤒𐤅𐤃	H6489->H6485	exact:𐤐𐤒𐤅𐤃 -> plene:𐤐𐤒𐤃	auto
+100:59:26	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:59:27	𐤁𐤔𐤌𐤉𐤌	H8064->H1314	exact:𐤁𐤔𐤌𐤉𐤌 -> exact:𐤁𐤔𐤌𐤉𐤌	auto
+100:59:27	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:60:2	𐤁𐤊𐤁𐤅𐤃	H3519->H3515	exact:𐤁𐤊𐤁𐤅𐤃 -> root:𐤁 𐤊𐤁𐤅𐤃 	auto
+100:60:8	𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤌𐤓𐤀𐤄 -> exact:𐤌𐤓𐤀𐤄	auto
+100:60:8	𐤊𐤉𐤅𐤐𐤉𐤄	H3709->H3308	plene:𐤊𐤐𐤉𐤄 -> root:𐤊 𐤉𐤅𐤐𐤉 𐤄	auto
+100:60:12	𐤄𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤄𐤍𐤏𐤓𐤄 -> proclitic:𐤄+𐤍𐤏𐤓𐤄	auto
+100:60:17	𐤃𐤅𐤃𐤅	H1734->H1730	exact:𐤃𐤅𐤃𐤅 -> exact:𐤃𐤅𐤃𐤅	hand
+100:60:22	𐤃𐤅𐤃𐤅	H1734->H1730	exact:𐤃𐤅𐤃𐤅 -> exact:𐤃𐤅𐤃𐤅	hand
+100:60:23	𐤁𐤌𐤅𐤕	H1116->H4191	exact:𐤁𐤌𐤅𐤕 -> exact:𐤁𐤌𐤅𐤕	hand
+100:60:23	𐤌𐤇𐤉𐤋𐤅	H4249->H2426	plene:𐤌𐤇𐤋𐤉 -> proclitic:𐤌+𐤇𐤉𐤋𐤅	auto
+100:60:28	𐤁𐤒𐤁𐤅𐤓	H6913->H6912	plene:𐤁𐤒𐤁𐤓𐤉 -> proclitic:𐤁+𐤒𐤁𐤅𐤓	auto
+100:60:29	𐤏𐤉𐤓𐤌	H5903->H5892	exact:𐤏𐤉𐤓𐤌 -> exact:𐤏𐤉𐤓𐤌	hand
+100:60:30	𐤅𐤋𐤁𐤅𐤆	H937->H962	proclitic:𐤅+𐤋𐤁𐤅𐤆 -> proclitic:𐤅+𐤋𐤁𐤅𐤆	auto
+100:61:5	𐤎𐤉𐤐𐤓𐤅	H5612->H5608	plene:𐤎𐤐𐤓 -> plene:𐤎𐤐𐤓	auto
+100:61:11	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:61:13	𐤁𐤊𐤁𐤅𐤃	H3519->H3515	exact:𐤁𐤊𐤁𐤅𐤃 -> root:𐤁 𐤊𐤁𐤅𐤃 	auto
+100:61:15	𐤔𐤅𐤌𐤄	H4100->H7760	proclitic:𐤔+𐤅+𐤌𐤄 -> exact:𐤔𐤅𐤌𐤄	hand
+100:61:15	𐤌𐤇𐤑𐤉𐤄	H4519->H4272	affixed:𐤌+𐤇𐤑𐤉+𐤄 -> root: 𐤌𐤇𐤑 𐤉+𐤄	auto
+100:61:15	𐤅𐤌𐤇𐤑𐤉𐤄	H4519->H4272	affixed:𐤅+𐤌+𐤇𐤑𐤉+𐤄 -> plene:𐤅𐤌𐤇𐤑𐤄	auto
+100:61:15	𐤅𐤌𐤈𐤄	H4294->H4295	exact:𐤅𐤌𐤈𐤄 -> proclitic:𐤅+𐤌𐤈𐤄	auto
+100:61:17	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:61:17	𐤌𐤍𐤇𐤅𐤕	H4496->H4503	exact:𐤌𐤍𐤇𐤅𐤕 -> plene:𐤌𐤍𐤇𐤕𐤅	auto
+100:61:18	𐤌𐤉𐤌𐤉𐤍𐤅	H3225->H4325	exact:𐤌𐤉𐤌𐤉𐤍𐤅 -> exact:𐤌𐤉𐤌𐤉𐤍𐤅	auto
+100:61:20	𐤋𐤊𐤉𐤕𐤉𐤌	H3212->H3794	plene:𐤋𐤊𐤕𐤌 -> root:𐤋 𐤊𐤉𐤕𐤉 𐤌	auto
+100:61:20	𐤌𐤉𐤌𐤉	H3117->H4325	exact:𐤌𐤉𐤌𐤉 -> exact:𐤌𐤉𐤌𐤉	auto
+100:61:20	𐤌𐤉𐤌𐤉	H3117->H4325	exact:𐤌𐤉𐤌𐤉 -> exact:𐤌𐤉𐤌𐤉	auto
+100:62:2	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:62:5	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:62:5	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:62:6	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:62:10	𐤅𐤉𐤉𐤓𐤀𐤅	H3372->H7200	exact:𐤅𐤉𐤉𐤓𐤀𐤅 -> root:𐤅+𐤉 𐤉𐤓𐤀𐤅 	auto
+100:62:16	𐤅𐤉𐤓𐤀𐤅	H7200->H3372	exact:𐤅𐤉𐤓𐤀𐤅 -> exact:𐤅𐤉𐤓𐤀𐤅	auto
+100:62:23	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:62:23	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:62:23	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:62:25	𐤏𐤔𐤓𐤄	H6240->H6237	exact:𐤏𐤔𐤓𐤄 -> suffix:𐤏𐤔𐤓+𐤄	auto
+100:62:25	𐤏𐤔𐤓𐤄	H6240->H6237	exact:𐤏𐤔𐤓𐤄 -> suffix:𐤏𐤔𐤓+𐤄	auto
+100:63:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:63:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:63:2	𐤋𐤏𐤍𐤅𐤕	H6030->H6031	exact:𐤋𐤏𐤍𐤅𐤕 -> exact:𐤋𐤏𐤍𐤅𐤕	auto
+100:63:2	𐤇𐤋𐤁	H2461->H2459	exact:𐤇𐤋𐤁 -> exact:𐤇𐤋𐤁	auto
+100:63:3	𐤅𐤉𐤓𐤏𐤅	H7321->H3415	exact:𐤅𐤉𐤓𐤏𐤅 -> affixed:𐤅+𐤉𐤓𐤏+𐤅	auto
+100:63:6	𐤅𐤋𐤏𐤍𐤅𐤕𐤌	H6030->H6039	affixed:𐤅+𐤋𐤏𐤍𐤅𐤕+𐤌 -> affixed:𐤅+𐤋+𐤏𐤍𐤅𐤕+𐤌	auto
+100:63:7	𐤃𐤏𐤕	H1847->H3045	exact:𐤃𐤏𐤕 -> exact:𐤃𐤏𐤕	auto
+100:63:8	𐤃𐤏𐤕	H1847->H3045	exact:𐤃𐤏𐤕 -> exact:𐤃𐤏𐤕	auto
+100:63:9	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:63:9	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:63:17	𐤁𐤍𐤅	H1121->H935	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+100:63:25	𐤎𐤉𐤐𐤓𐤅	H5612->H5608	plene:𐤎𐤐𐤓 -> plene:𐤎𐤐𐤓	auto
+100:63:29	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:63:30	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:64:1	𐤁𐤓𐤀𐤅𐤕𐤅	H1254->H7200	plene:𐤁𐤓𐤀𐤕𐤉 -> plene:𐤁𐤓𐤀𐤕𐤉	auto
+100:64:1	𐤂𐤁𐤓	H1397->H1396	exact:𐤂𐤁𐤓 -> exact:𐤂𐤁𐤓	auto
+100:64:2	𐤁𐤊𐤁𐤅𐤃	H3519->H3515	exact:𐤁𐤊𐤁𐤅𐤃 -> root:𐤁 𐤊𐤁𐤅𐤃 	auto
+100:64:2	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:64:5	𐤆𐤊𐤓	H2145->H2142	exact:𐤆𐤊𐤓 -> exact:𐤆𐤊𐤓	auto
+100:64:5	𐤄𐤓𐤏𐤉𐤌	H7462->H7451	exact:𐤄𐤓𐤏𐤉𐤌 -> exact:𐤄𐤓𐤏𐤉𐤌	auto
+100:64:17	𐤊𐤌𐤄𐤋𐤊	H1980->H4109	proclitic:𐤊+𐤌+𐤄𐤋𐤊 -> proclitic:𐤊+𐤌𐤄𐤋𐤊	auto
+100:64:21	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:64:22	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:64:24	𐤁𐤌𐤏𐤌𐤃𐤊𐤌	H4519->H5975	affixed:𐤁+𐤌+𐤏𐤌𐤃𐤊+𐤌 -> affixed:𐤁+𐤌+𐤏𐤌𐤃𐤊+𐤌	auto
+100:64:26	𐤅𐤔𐤌	H8034->H8033	exact:𐤅𐤔𐤌 -> exact:𐤅𐤔𐤌	auto
+100:64:28	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:64:30	𐤌𐤏𐤓𐤊𐤕𐤌	H4634->H6186	suffix:𐤌𐤏𐤓𐤊𐤕+𐤌 -> root:𐤌 𐤏𐤓𐤊 𐤕+𐤌	auto
+100:64:34	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:64:41	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:64:45	𐤁𐤌𐤕𐤉	H1116->H4962	exact:𐤁𐤌𐤕𐤉 -> exact:𐤁𐤌𐤕𐤉	hand
+100:65:12	𐤔𐤊𐤓𐤌	H7941->H7939	suffix:𐤔𐤊𐤓+𐤌 -> suffix:𐤔𐤊𐤓+𐤌	auto
+100:65:13	𐤁𐤔𐤊𐤓𐤌	H3754->H7939	proclitic:𐤁+𐤔+𐤊𐤓𐤌 -> affixed:𐤁+𐤔𐤊𐤓+𐤌	auto
+100:65:13	𐤔𐤊𐤓	H7941->H7939	exact:𐤔𐤊𐤓 -> exact:𐤔𐤊𐤓	hand
+100:65:14	𐤄𐤁𐤍𐤉𐤉𐤍	H995->H1146	plene:𐤄𐤁𐤉𐤍𐤍𐤉 -> root:𐤄 𐤁𐤍𐤉𐤉𐤍 	auto
+100:65:21	𐤔𐤊𐤓𐤌	H7941->H7939	suffix:𐤔𐤊𐤓+𐤌 -> suffix:𐤔𐤊𐤓+𐤌	auto
+100:65:24	𐤔𐤊𐤓𐤌	H7941->H7939	suffix:𐤔𐤊𐤓+𐤌 -> suffix:𐤔𐤊𐤓+𐤌	auto
+100:65:24	𐤌𐤄𐤌𐤑𐤓𐤉𐤉𐤌	H4519->H4713	affixed:𐤌+𐤄𐤌𐤑𐤓𐤉+𐤉𐤌 -> affixed:𐤌+𐤄𐤌𐤑𐤓𐤉+𐤉𐤌	auto
+100:65:24	𐤔𐤊𐤓𐤌	H7941->H7939	suffix:𐤔𐤊𐤓+𐤌 -> suffix:𐤔𐤊𐤓+𐤌	auto
+100:65:24	𐤔𐤊𐤓	H7941->H7939	exact:𐤔𐤊𐤓 -> exact:𐤔𐤊𐤓	hand
+100:65:26	𐤁𐤔𐤊𐤓	H7941->H7939	proclitic:𐤁+𐤔𐤊𐤓 -> plene:𐤁𐤔𐤊𐤓𐤅	auto
+100:65:27	𐤏𐤍𐤅𐤕	H6030->H6031	exact:𐤏𐤍𐤅𐤕 -> exact:𐤏𐤍𐤅𐤕	auto
+100:65:28	𐤁𐤏𐤁𐤅𐤃𐤄	H5656->H5673	plene:𐤁𐤏𐤁𐤃𐤄 -> root:𐤁 𐤏𐤁𐤅𐤃𐤄 	auto
+100:65:28	𐤔𐤊𐤓	H7941->H7939	exact:𐤔𐤊𐤓 -> exact:𐤔𐤊𐤓	hand
+100:65:30	𐤔𐤊𐤓	H7941->H7939	exact:𐤔𐤊𐤓 -> exact:𐤔𐤊𐤓	hand
+100:65:31	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:65:32	𐤁𐤏𐤁𐤅𐤃𐤄	H5656->H5673	plene:𐤁𐤏𐤁𐤃𐤄 -> root:𐤁 𐤏𐤁𐤅𐤃𐤄 	auto
+100:65:33	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:65:34	𐤔𐤌𐤅	H8034->H7760	exact:𐤔𐤌𐤅 -> exact:𐤔𐤌𐤅	auto
+100:65:35	𐤁𐤏𐤁𐤅𐤃𐤄	H5656->H5673	plene:𐤁𐤏𐤁𐤃𐤄 -> root:𐤁 𐤏𐤁𐤅𐤃𐤄 	auto
+100:65:36	𐤁𐤏𐤁𐤅𐤃𐤄	H5656->H5673	plene:𐤁𐤏𐤁𐤃𐤄 -> root:𐤁 𐤏𐤁𐤅𐤃𐤄 	auto
+100:65:38	𐤏𐤍𐤅𐤕	H6030->H6031	exact:𐤏𐤍𐤅𐤕 -> exact:𐤏𐤍𐤅𐤕	auto
+100:65:38	𐤉𐤏𐤍𐤅	H6030->H6031	exact:𐤉𐤏𐤍𐤅 -> exact:𐤉𐤏𐤍𐤅	auto
+100:66:5	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:66:6	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:66:9	𐤁𐤏𐤁𐤅𐤃𐤄	H5656->H5673	plene:𐤁𐤏𐤁𐤃𐤄 -> root:𐤁 𐤏𐤁𐤅𐤃𐤄 	auto
+100:66:13	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:66:15	𐤌𐤉𐤅𐤏𐤑𐤉	H4519->H3289	affixed:𐤌+𐤉𐤅𐤏𐤑+𐤉 -> affixed:𐤌+𐤉𐤅𐤏𐤑+𐤉	auto
+100:66:16	𐤃𐤁𐤓	H1697->H1696	exact:𐤃𐤁𐤓 -> exact:𐤃𐤁𐤓	auto
+100:66:20	𐤁𐤐𐤓𐤅𐤕	H6499->H6509	affixed:𐤁+𐤐𐤓+𐤅𐤕 -> affixed:𐤁+𐤐𐤓𐤅+𐤕	auto
+100:66:23	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:66:27	𐤑𐤓𐤊𐤉	H6862->H6878	plene:𐤑𐤓𐤉𐤊 -> root: 𐤑𐤓𐤊 𐤉	hand
+100:66:27	𐤅𐤄𐤇𐤉𐤄	H2416->H2421	proclitic:𐤅+𐤄𐤇𐤉𐤄 -> exact:𐤅𐤄𐤇𐤉𐤄	auto
+100:66:30	𐤇𐤉𐤅𐤕	H2423->H2421	exact:𐤇𐤉𐤅𐤕 -> suffix:𐤇𐤉+𐤅𐤕	auto
+100:66:30	𐤏𐤁𐤓𐤉𐤕	H5678->H5680	plene:𐤏𐤁𐤓𐤕𐤉 -> suffix:𐤏𐤁𐤓𐤉+𐤕	hand
+100:66:30	𐤇𐤉𐤅𐤕	H2423->H2421	exact:𐤇𐤉𐤅𐤕 -> suffix:𐤇𐤉+𐤅𐤕	auto
+100:66:31	𐤅𐤉𐤓𐤁	H7378->H7235	exact:𐤅𐤉𐤓𐤁 -> exact:𐤅𐤉𐤓𐤁	auto
+100:67:2	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:67:3	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:67:9	𐤁𐤊𐤁𐤅𐤃	H3519->H3515	exact:𐤁𐤊𐤁𐤅𐤃 -> root:𐤁 𐤊𐤁𐤅𐤃 	auto
+100:67:9	𐤋𐤉𐤅𐤏𐤑	H6086->H3289	plene:𐤋𐤏𐤑 -> proclitic:𐤋+𐤉𐤅𐤏𐤑	auto
+100:67:14	𐤄𐤈𐤋𐤄	H2919->H2924	affixed:𐤄+𐤈𐤋+𐤄 -> proclitic:𐤄+𐤈𐤋𐤄	auto
+100:67:15	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:67:15	𐤄𐤈𐤋𐤄	H2919->H2924	affixed:𐤄+𐤈𐤋+𐤄 -> proclitic:𐤄+𐤈𐤋𐤄	auto
+100:67:16	𐤉𐤓𐤀𐤄	H7200->H3373	exact:𐤉𐤓𐤀𐤄 -> exact:𐤉𐤓𐤀𐤄	auto
+100:67:20	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:67:23	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:67:33	𐤅𐤉𐤓𐤀	H7200->H3373	exact:𐤅𐤉𐤓𐤀 -> exact:𐤅𐤉𐤓𐤀	auto
+100:67:34	𐤁𐤂𐤓𐤔𐤌	H1647->H1644	proclitic:𐤁+𐤂𐤓𐤔𐤌 -> affixed:𐤁+𐤂𐤓𐤔+𐤌	auto
+100:67:34	𐤌𐤉𐤌𐤉	H3117->H4325	exact:𐤌𐤉𐤌𐤉 -> exact:𐤌𐤉𐤌𐤉	auto
+100:67:37	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:67:38	𐤁𐤓𐤀𐤅𐤕𐤅	H1254->H7200	plene:𐤁𐤓𐤀𐤕𐤉 -> plene:𐤁𐤓𐤀𐤕𐤉	auto
+100:67:55	𐤔𐤏𐤓𐤅𐤕	H8163->H8185	plene:𐤔𐤏𐤓𐤕 -> plene:𐤔𐤏𐤓𐤕	hand
+100:67:58	𐤄𐤆𐤓𐤏	H2233->H2221	exact:𐤄𐤆𐤓𐤏 -> root:𐤄 𐤆𐤓𐤏 	auto
+100:67:59	𐤅𐤉𐤓𐤁	H7378->H7235	exact:𐤅𐤉𐤓𐤁 -> exact:𐤅𐤉𐤓𐤁	auto
+100:67:61	𐤀𐤌𐤄	H520->H517	exact:𐤀𐤌𐤄 -> exact:𐤀𐤌𐤄	auto
+100:68:1	𐤌𐤀𐤁𐤉	H4124->H1	plene:𐤌𐤅𐤀𐤁 -> proclitic:𐤌+𐤀𐤁𐤉	auto
+100:68:5	𐤋𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤋𐤌𐤓𐤀𐤄 -> proclitic:𐤋+𐤌𐤓𐤀𐤄	auto
+100:68:6	𐤄𐤏𐤓𐤉𐤌𐤅	H5892->H6175	plene:𐤄𐤏𐤓𐤉𐤌 -> root:𐤄 𐤏𐤓𐤉𐤌 𐤅	auto
+100:68:6	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:68:8	𐤁𐤋𐤃𐤕𐤍	H1885->H3205	proclitic:𐤁+𐤋𐤃𐤕𐤍 -> suffix:𐤁𐤋𐤃𐤕+𐤍	auto
+100:68:8	𐤃𐤏𐤕	H1847->H3045	exact:𐤃𐤏𐤕 -> exact:𐤃𐤏𐤕	auto
+100:68:9	𐤅𐤉𐤋𐤃𐤄	H3205->H2056	exact:𐤅𐤉𐤋𐤃𐤄 -> root: 𐤅𐤉𐤋𐤃 𐤄	auto
+100:68:11	𐤋𐤏𐤁𐤓𐤉𐤅𐤕	H5674->H5680	affixed:𐤋+𐤏𐤁𐤓𐤉+𐤅𐤕 -> affixed:𐤋+𐤏𐤁𐤓𐤉+𐤅𐤕	auto
+100:68:13	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:68:15	𐤅𐤉𐤑𐤓	H6696->H6887	exact:𐤅𐤉𐤑𐤓 -> exact:𐤅𐤉𐤑𐤓	auto
+100:68:16	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:68:16	𐤄𐤔𐤓𐤁	H7227->H8273	proclitic:𐤄+𐤔+𐤓𐤁 -> exact:𐤄𐤔𐤓𐤁	auto
+100:68:17	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:68:17	𐤄𐤔𐤓𐤁	H7227->H8273	proclitic:𐤄+𐤔+𐤓𐤁 -> exact:𐤄𐤔𐤓𐤁	auto
+100:68:17	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:68:18	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:68:20	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:68:20	𐤋𐤉𐤍𐤒	H5355->H3243	plene:𐤋𐤍𐤒𐤉 -> root:𐤋 𐤉𐤍𐤒 	auto
+100:68:20	𐤔𐤃𐤉	H7706->H7699	exact:𐤔𐤃𐤉 -> exact:𐤔𐤃𐤉	auto
+100:68:21	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:68:24	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:68:27	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:69:2	𐤁𐤇𐤅𐤓	H977->H970	exact:𐤁𐤇𐤅𐤓 -> exact:𐤁𐤇𐤅𐤓	auto
+100:69:4	𐤁𐤓𐤀𐤅𐤕𐤅	H1254->H7200	plene:𐤁𐤓𐤀𐤕𐤉 -> plene:𐤁𐤓𐤀𐤕𐤉	auto
+100:69:5	𐤌𐤏𐤁𐤅𐤃𐤕𐤅	H5656->H4566	plene:𐤌𐤏𐤁𐤃𐤕 -> root: 𐤌𐤏𐤁𐤅𐤃 𐤕+𐤅	auto
+100:69:6	𐤌𐤏𐤁𐤅𐤃𐤕𐤅	H5656->H4566	plene:𐤌𐤏𐤁𐤃𐤕 -> root: 𐤌𐤏𐤁𐤅𐤃 𐤕+𐤅	auto
+100:69:7	𐤌𐤏𐤁𐤅𐤃𐤕𐤅	H5656->H4566	plene:𐤌𐤏𐤁𐤃𐤕 -> root: 𐤌𐤏𐤁𐤅𐤃 𐤕+𐤅	auto
+100:69:7	𐤅𐤔𐤌𐤅	H8034->H7760	exact:𐤅𐤔𐤌𐤅 -> exact:𐤅𐤔𐤌𐤅	auto
+100:69:7	𐤄𐤋𐤁𐤍𐤄	H3842->H3843	exact:𐤄𐤋𐤁𐤍𐤄 -> exact:𐤄𐤋𐤁𐤍𐤄	auto
+100:69:7	𐤇𐤎𐤓𐤄	H2641->H2637	exact:𐤇𐤎𐤓𐤄 -> root: 𐤇𐤎𐤓 𐤄	auto
+100:69:9	𐤏𐤓𐤌𐤕	H6194->H6175	exact:𐤏𐤓𐤌𐤕 -> root: 𐤏𐤓𐤌 𐤕	auto
+100:69:9	𐤄𐤏𐤓𐤉𐤌𐤅	H5892->H6175	plene:𐤄𐤏𐤓𐤉𐤌 -> root:𐤄 𐤏𐤓𐤉𐤌 𐤅	auto
+100:70:4	𐤁𐤃𐤁𐤓	H1697->H1696	exact:𐤁𐤃𐤁𐤓 -> exact:𐤁𐤃𐤁𐤓	auto
+100:70:7	𐤏𐤁𐤓𐤉	H5674->H5680	exact:𐤏𐤁𐤓𐤉 -> exact:𐤏𐤁𐤓𐤉	auto
+100:70:14	𐤅𐤉𐤔𐤁	H7725->H7617	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:70:19	𐤀𐤓𐤑𐤄	H776->H7521	exact:𐤀𐤓𐤑𐤄 -> exact:𐤀𐤓𐤑𐤄	auto
+100:70:24	𐤍𐤃𐤌𐤄	H1820->H1819	exact:𐤍𐤃𐤌𐤄 -> bhs:𐤍𐤃𐤌𐤄	auto
+100:70:33	𐤋𐤁𐤍	H3837->H1121	exact:𐤋𐤁𐤍 -> exact:𐤋𐤁𐤍	hand
+100:70:34	𐤅𐤁𐤏𐤁𐤅𐤃𐤄	H5656->H5673	proclitic:𐤅+𐤁+𐤏𐤁𐤅𐤃𐤄 -> root:𐤅+𐤁 𐤏𐤁𐤅𐤃𐤄 	auto
+100:70:35	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:70:36	𐤔𐤌	H8033->H7760	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:70:43	𐤔𐤀𐤋𐤄	H7585->H7596	exact:𐤔𐤀𐤋𐤄 -> exact:𐤔𐤀𐤋𐤄	auto
+100:70:43	𐤃𐤁𐤓	H1697->H1696	exact:𐤃𐤁𐤓 -> exact:𐤃𐤁𐤓	auto
+100:70:45	𐤋𐤃𐤁𐤓	H1696->H1697	exact:𐤋𐤃𐤁𐤓 -> exact:𐤋𐤃𐤁𐤓	auto
+100:71:1	𐤁𐤏𐤁𐤅𐤃𐤄	H5656->H5673	plene:𐤁𐤏𐤁𐤃𐤄 -> root:𐤁 𐤏𐤁𐤅𐤃𐤄 	auto
+100:71:1	𐤏𐤁𐤓𐤉	H5674->H5680	exact:𐤏𐤁𐤓𐤉 -> exact:𐤏𐤁𐤓𐤉	auto
+100:71:4	𐤔𐤁	H7725->H3427	exact:𐤔𐤁 -> exact:𐤔𐤁	auto
+100:71:4	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:71:8	𐤔𐤌𐤊	H8034->H7760	exact:𐤔𐤌𐤊 -> exact:𐤔𐤌𐤊	auto
+100:71:15	𐤆𐤊𐤓	H2145->H2142	exact:𐤆𐤊𐤓 -> exact:𐤆𐤊𐤓	auto
+100:71:16	𐤃𐤁𐤓𐤅	H1696->H1697	exact:𐤃𐤁𐤓𐤅 -> exact:𐤃𐤁𐤓𐤅	auto
+100:72:5	𐤅𐤉𐤔𐤁	H7725->H7617	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:72:8	𐤁𐤍𐤉𐤉𐤍	H996->H1129	plene:𐤁𐤉𐤍𐤉𐤍𐤅 -> root: 𐤁𐤍𐤉 𐤉+𐤍	auto
+100:72:10	𐤍𐤇𐤔𐤉𐤌	H5173->H5175	exact:𐤍𐤇𐤔𐤉𐤌 -> exact:𐤍𐤇𐤔𐤉𐤌	hand
+100:72:14	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:72:14	𐤄𐤔𐤅𐤏𐤓𐤉𐤌	H7778->H5892	exact:𐤄𐤔𐤅𐤏𐤓𐤉𐤌 -> proclitic:𐤄+𐤔+𐤅𐤏𐤓𐤉𐤌	auto
+100:72:15	𐤄𐤔𐤅𐤏𐤓𐤉𐤌	H7778->H5892	exact:𐤄𐤔𐤅𐤏𐤓𐤉𐤌 -> proclitic:𐤄+𐤔+𐤅𐤏𐤓𐤉𐤌	auto
+100:72:15	𐤋𐤐𐤕𐤅𐤇	H6607->H6605	plene:𐤋𐤐𐤕𐤇 -> plene:𐤋𐤐𐤕𐤇	auto
+100:72:20	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:72:23	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:72:23	𐤑𐤓𐤉𐤌	H6697->H6696	exact:𐤑𐤓𐤉𐤌 -> exact:𐤑𐤓𐤉𐤌	auto
+100:72:24	𐤅𐤉𐤒𐤓	H7136->H3365	exact:𐤅𐤉𐤒𐤓 -> exact:𐤅𐤉𐤒𐤓	auto
+100:72:25	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:72:25	𐤅𐤉𐤇𐤋𐤄	H2341->H2470	plene:𐤅𐤇𐤅𐤉𐤋𐤄 -> suffix:𐤅𐤉𐤇𐤋+𐤄	auto
+100:72:27	𐤁𐤍𐤉𐤉𐤍	H996->H1129	plene:𐤁𐤉𐤍𐤉𐤍𐤅 -> root: 𐤁𐤍𐤉 𐤉+𐤍	auto
+100:72:30	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:72:35	𐤁𐤌𐤄	H4100->H1116	exact:𐤁𐤌𐤄 -> exact:𐤁𐤌𐤄	auto
+100:73:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:73:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:73:2	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:73:6	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:73:24	𐤍𐤔𐤁𐤕𐤅	H3427->H7673	plene:𐤍𐤅𐤔𐤁𐤕 -> bhs:𐤍𐤔𐤁𐤕𐤅	auto
+100:73:26	𐤄𐤌𐤑𐤅𐤓	H6697->H4692	proclitic:𐤄+𐤌+𐤑𐤅𐤓 -> exact:𐤄𐤌𐤑𐤅𐤓	hand
+100:73:28	𐤁𐤓𐤀𐤅𐤕𐤅	H1254->H7200	plene:𐤁𐤓𐤀𐤕𐤉 -> plene:𐤁𐤓𐤀𐤕𐤉	auto
+100:73:33	𐤆𐤊𐤓	H2145->H2142	exact:𐤆𐤊𐤓 -> exact:𐤆𐤊𐤓	auto
+100:73:36	𐤄𐤐𐤍𐤄	H6438->H6437	exact:𐤄𐤐𐤍𐤄 -> exact:𐤄𐤐𐤍𐤄	auto
+100:73:36	𐤌𐤋𐤊𐤅	H4428->H4437	exact:𐤌𐤋𐤊𐤅 -> exact:𐤌𐤋𐤊𐤅	auto
+100:74:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:74:1	𐤁𐤏𐤋	H1167->H4807	exact:𐤁𐤏𐤋 -> exact:𐤁𐤏𐤋	auto
+100:74:4	𐤊𐤌𐤋𐤅𐤊	H4519->H4427	affixed:𐤊+𐤌+𐤋𐤅+𐤊 -> plene:𐤊𐤌𐤋𐤊𐤅	auto
+100:74:4	𐤁𐤏𐤋	H1167->H4807	exact:𐤁𐤏𐤋 -> exact:𐤁𐤏𐤋	auto
+100:74:7	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:74:8	𐤋𐤌𐤅𐤔𐤁𐤅	H4519->H4186	affixed:𐤋+𐤌+𐤅𐤔𐤁+𐤅 -> proclitic:𐤋+𐤌𐤅𐤔𐤁𐤅	auto
+100:74:12	𐤁𐤌𐤅𐤕	H1116->H4191	exact:𐤁𐤌𐤅𐤕 -> exact:𐤁𐤌𐤅𐤕	hand
+100:74:18	𐤁𐤌𐤅𐤋𐤊𐤅	H4428->H3212	plene:𐤁𐤌𐤋𐤊 -> proclitic:𐤁+𐤌+𐤅𐤋𐤊𐤅	auto
+100:74:21	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:74:23	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+100:75:2	𐤔𐤌	H8033->H7760	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:75:3	𐤁𐤊𐤅𐤇𐤌	H2526->H3581	proclitic:𐤁+𐤊+𐤅𐤇𐤌 -> affixed:𐤁+𐤊𐤅𐤇+𐤌	auto
+100:75:5	𐤁𐤊𐤅𐤇𐤌	H2526->H3581	proclitic:𐤁+𐤊+𐤅𐤇𐤌 -> affixed:𐤁+𐤊𐤅𐤇+𐤌	auto
+100:75:6	𐤓𐤅𐤏𐤉𐤌	H7451->H7462	plene:𐤓𐤏𐤉𐤌 -> plene:𐤓𐤏𐤉𐤌	hand
+100:75:14	𐤁𐤓𐤏𐤁	H7458->H7456	exact:𐤁𐤓𐤏𐤁 -> proclitic:𐤁+𐤓𐤏𐤁	auto
+100:75:19	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+100:75:19	𐤋𐤒𐤁𐤅𐤓𐤄	H6912->H6900	plene:𐤋𐤒𐤁𐤓𐤄 -> proclitic:𐤋+𐤒𐤁𐤅𐤓𐤄	auto
+100:76:2	𐤌𐤋𐤊𐤅	H4428->H4437	exact:𐤌𐤋𐤊𐤅 -> exact:𐤌𐤋𐤊𐤅	auto
+100:76:2	𐤉𐤓𐤀𐤄	H7200->H3374	exact:𐤉𐤓𐤀𐤄 -> exact:𐤉𐤓𐤀𐤄	auto
+100:76:4	𐤀𐤃𐤍𐤉𐤄	H138->H113	exact:𐤀𐤃𐤍𐤉𐤄 -> exact:𐤀𐤃𐤍𐤉𐤄	hand
+100:76:8	𐤃𐤉𐤁𐤓𐤄	H1683->H1697	plene:𐤃𐤁𐤓𐤄 -> root: 𐤃𐤉𐤁𐤓 𐤄	auto
+100:76:12	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:76:12	𐤌𐤏𐤅𐤍𐤉	H5771->H6040	exact:𐤌𐤏𐤅𐤍𐤉 -> exact:𐤌𐤏𐤅𐤍𐤉	auto
+100:76:16	𐤅𐤉𐤔𐤒𐤄	H5401->H8248	suffix:𐤅𐤉𐤔𐤒+𐤄 -> proclitic:𐤅+𐤉𐤔𐤒𐤄	auto
+100:76:18	𐤅𐤉𐤔𐤒𐤄	H5401->H8248	suffix:𐤅𐤉𐤔𐤒+𐤄 -> proclitic:𐤅+𐤉𐤔𐤒𐤄	auto
+100:76:22	𐤅𐤀𐤓𐤑𐤄	H776->H7521	exact:𐤅𐤀𐤓𐤑𐤄 -> exact:𐤅𐤀𐤓𐤑𐤄	auto
+100:76:23	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:76:27	𐤅𐤉𐤌𐤓𐤓	H4847->H4843	plene:𐤅𐤌𐤓𐤓𐤉 -> root:𐤅+𐤉 𐤌𐤓𐤓 	auto
+100:76:28	𐤋𐤓𐤐𐤀𐤅𐤕𐤅	H7499->H7495	affixed:𐤋+𐤓𐤐𐤀𐤅𐤕+𐤅 -> root:𐤋 𐤓𐤐𐤀 𐤅𐤕+𐤅	auto
+100:76:31	𐤀𐤌𐤅𐤕𐤌	H520->H517	plene:𐤀𐤌𐤕𐤉𐤌 -> root: 𐤀𐤌𐤅 𐤕+𐤌	auto
+100:76:31	𐤉𐤋𐤃	H3205->H3206	exact:𐤉𐤋𐤃 -> exact:𐤉𐤋𐤃	auto
+100:76:31	𐤉𐤋𐤃	H3205->H3206	exact:𐤉𐤋𐤃 -> exact:𐤉𐤋𐤃	auto
+100:76:34	𐤁𐤇𐤅𐤋𐤉	H2344->H2483	plene:𐤁𐤇𐤅𐤋 -> root:𐤁 𐤇𐤅𐤋𐤉 	auto
+100:76:34	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:76:35	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:76:39	𐤅𐤀𐤎𐤓𐤅	H631->H5493	proclitic:𐤅+𐤀𐤎𐤓𐤅 -> root:𐤅+𐤀 𐤎𐤓𐤅 	auto
+100:76:39	𐤋𐤏𐤂	H3933->H3932	exact:𐤋𐤏𐤂 -> exact:𐤋𐤏𐤂	auto
+100:76:44	𐤄𐤏𐤅𐤌𐤒	H6010->H6011	plene:𐤄𐤏𐤌𐤒 -> root:𐤄 𐤏𐤅𐤌𐤒 	auto
+100:76:51	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:76:53	𐤅𐤏𐤁	H5646->H5645	exact:𐤅𐤏𐤁 -> proclitic:𐤅+𐤏𐤁	auto
+100:76:53	𐤅𐤒𐤑𐤓	H7116->H7114	exact:𐤅𐤒𐤑𐤓 -> proclitic:𐤅+𐤒𐤑𐤓	auto
+100:76:55	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:76:57	𐤄𐤇𐤅𐤋𐤉	H2490->H2483	plene:𐤄𐤅𐤇𐤋 -> root:𐤄 𐤇𐤅𐤋𐤉 	auto
+100:76:57	𐤄𐤌𐤅𐤔𐤋𐤊	H4910->H4911	affixed:𐤄+𐤌𐤅𐤔𐤋+𐤊 -> root:𐤄 𐤌𐤅𐤔𐤋 𐤊	auto
+100:76:57	𐤄𐤒𐤉𐤑	H6974->H6972	exact:𐤄𐤒𐤉𐤑 -> root:𐤄 𐤒𐤉𐤑 	auto
+100:76:57	𐤋𐤇𐤅𐤌	H3899->H3894	plene:𐤋𐤇𐤌 -> bhs:𐤋𐤇𐤅𐤌	auto
+100:76:59	𐤁𐤁𐤅𐤔𐤕	H3006->H1322	plene:𐤁𐤉𐤁𐤔𐤕 -> root:𐤁 𐤁𐤅𐤔𐤕 	auto
+100:77:3	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:77:3	𐤄𐤓𐤔𐤉𐤏	H7561->H7562	exact:𐤄𐤓𐤔𐤉𐤏 -> root:𐤄 𐤓𐤔𐤉𐤏 	auto
+100:77:4	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:77:5	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:77:5	𐤒𐤑𐤓	H7116->H7114	exact:𐤒𐤑𐤓 -> exact:𐤒𐤑𐤓	auto
+100:77:6	𐤆𐤒𐤍	H2205->H2206	exact:𐤆𐤒𐤍 -> exact:𐤆𐤒𐤍	auto
+100:77:7	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:77:8	𐤌𐤀𐤁𐤉𐤅	H4124->H1	plene:𐤌𐤅𐤀𐤁 -> proclitic:𐤌+𐤀𐤁𐤉𐤅	auto
+100:77:9	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:77:9	𐤌𐤏𐤁𐤅𐤃𐤕𐤍𐤅	H4519->H4566	affixed:𐤌+𐤏𐤁𐤅𐤃𐤕+𐤍𐤅 -> root: 𐤌𐤏𐤁𐤅𐤃 𐤕+𐤍𐤅	auto
+100:77:10	𐤔𐤅𐤈𐤓𐤉𐤌	H2905->H7860	proclitic:𐤔+𐤅+𐤈𐤓𐤉𐤌 -> root: 𐤔𐤅𐤈𐤓 𐤉𐤌	auto
+100:77:10	𐤔𐤌	H8033->H7760	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:77:16	𐤀𐤌𐤅𐤕𐤌	H520->H517	plene:𐤀𐤌𐤕𐤉𐤌 -> root: 𐤀𐤌𐤅 𐤕+𐤌	auto
+100:77:17	𐤅𐤀𐤌𐤅𐤕𐤌	H520->H517	affixed:𐤅+𐤀𐤌𐤅𐤕+𐤌 -> root: 𐤅𐤀𐤌𐤅 𐤕+𐤌	auto
+100:77:17	𐤄𐤁𐤍𐤉𐤉𐤍	H995->H1146	plene:𐤄𐤁𐤉𐤍𐤍𐤉 -> root:𐤄 𐤁𐤍𐤉𐤉𐤍 	auto
+100:77:19	𐤌𐤓𐤇𐤌	H7358->H7355	exact:𐤌𐤓𐤇𐤌 -> exact:𐤌𐤓𐤇𐤌	auto
+100:77:21	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:77:21	𐤌𐤏𐤁𐤅𐤃𐤄	H5656->H4566	proclitic:𐤌+𐤏𐤁𐤅𐤃𐤄 -> root: 𐤌𐤏𐤁𐤅𐤃 𐤄	auto
+100:77:22	𐤅𐤄𐤒𐤋	H6963->H7043	exact:𐤅𐤄𐤒𐤋 -> exact:𐤅𐤄𐤒𐤋	auto
+100:77:22	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:77:23	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:77:23	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:77:27	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:77:28	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:77:29	𐤀𐤎𐤓𐤕	H632->H631	suffix:𐤀𐤎𐤓+𐤕 -> plene:𐤀𐤎𐤓𐤅𐤕	auto
+100:77:29	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:77:30	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:77:31	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:77:33	𐤁𐤌𐤏𐤁𐤓	H5676->H4569	proclitic:𐤁+𐤌𐤏𐤁𐤓 -> proclitic:𐤁+𐤌𐤏𐤁𐤓	auto
+100:77:36	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:77:39	𐤄𐤂𐤉𐤍𐤄	H1903->H1593	exact:𐤄𐤂𐤉𐤍𐤄 -> root:𐤄 𐤂𐤉𐤍𐤄 	auto
+100:77:40	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:77:42	𐤉𐤌𐤉𐤌	H3117->H3220	exact:𐤉𐤌𐤉𐤌 -> exact:𐤉𐤌𐤉𐤌	auto
+100:77:43	𐤌𐤂𐤍	H4043->H1588	exact:𐤌𐤂𐤍 -> exact:𐤌𐤂𐤍	auto
+100:77:49	𐤒𐤉𐤍𐤉𐤌	H7070->H7017	plene:𐤒𐤍𐤉𐤌 -> suffix:𐤒𐤉𐤍𐤉+𐤌	auto
+100:77:51	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:78:1	𐤁𐤏𐤋	H1167->H4807	exact:𐤁𐤏𐤋 -> exact:𐤁𐤏𐤋	auto
+100:78:2	𐤁𐤏𐤋	H1167->H4807	exact:𐤁𐤏𐤋 -> exact:𐤁𐤏𐤋	auto
+100:78:4	𐤄𐤃𐤁𐤓	H1697->H1907	exact:𐤄𐤃𐤁𐤓 -> bhs:𐤄𐤃𐤁𐤓	auto
+100:78:8	𐤇𐤎𐤓𐤄	H2641->H2637	exact:𐤇𐤎𐤓𐤄 -> root: 𐤇𐤎𐤓 𐤄	auto
+100:78:11	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:78:12	𐤋𐤋𐤁𐤅𐤍	H3837->H3835	plene:𐤋𐤋𐤁𐤍 -> plene:𐤋𐤋𐤁𐤍	auto
+100:78:16	𐤌𐤏𐤅𐤍𐤉	H5771->H6040	exact:𐤌𐤏𐤅𐤍𐤉 -> exact:𐤌𐤏𐤅𐤍𐤉	auto
+100:79:1	𐤓𐤅𐤏𐤄	H7451->H7462	plene:𐤓𐤏𐤄 -> plene:𐤓𐤏𐤄	hand
+100:79:4	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:79:11	𐤕𐤅𐤀𐤍𐤄	H8384->H579	plene:𐤕𐤀𐤍𐤄 -> plene:𐤕𐤀𐤍𐤄	auto
+100:79:11	𐤋𐤉𐤋𐤃	H3205->H3206	proclitic:𐤋+𐤉𐤋𐤃 -> exact:𐤋𐤉𐤋𐤃	hand
+100:79:13	𐤄𐤉𐤀𐤅𐤓	H216->H2975	plene:𐤄𐤀𐤅𐤓 -> proclitic:𐤄+𐤉𐤀𐤅𐤓	auto
+100:79:18	𐤅𐤁𐤍𐤉𐤄	H1141->H1121	exact:𐤅𐤁𐤍𐤉𐤄 -> exact:𐤅𐤁𐤍𐤉𐤄	hand
+100:79:18	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:79:21	𐤊𐤐𐤉𐤓𐤉	H3724->H3715	plene:𐤊𐤐𐤓 -> suffix:𐤊𐤐𐤉𐤓+𐤉	auto
+100:79:21	𐤄𐤌𐤋𐤇𐤔𐤉𐤌	H3907->H3908	proclitic:𐤄+𐤌𐤋𐤇𐤔𐤉𐤌 -> affixed:𐤄+𐤌+𐤋𐤇𐤔+𐤉𐤌	auto
+100:79:24	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+100:79:24	𐤄𐤔𐤌𐤅𐤏𐤄	H8052->H8088	exact:𐤄𐤔𐤌𐤅𐤏𐤄 -> root:𐤄 𐤔𐤌𐤅𐤏 𐤄	auto
+100:79:28	𐤄𐤀𐤎𐤅𐤓𐤉𐤌	H615->H631	plene:𐤄𐤀𐤎𐤉𐤓𐤌 -> proclitic:𐤄+𐤀𐤎𐤅𐤓𐤉𐤌	auto
+100:79:38	𐤋𐤁𐤋𐤅𐤏	H1106->H3886	plene:𐤋𐤁𐤋𐤏 -> root:𐤋+𐤁 𐤋𐤅𐤏 	auto
+100:79:40	𐤇𐤓𐤔	H2789->H2791	exact:𐤇𐤓𐤔 -> exact:𐤇𐤓𐤔	auto
+100:79:43	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:79:44	𐤔𐤌	H8033->H8034	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:79:48	𐤏𐤅𐤋𐤄	H5766->H5930	exact:𐤏𐤅𐤋𐤄 -> exact:𐤏𐤅𐤋𐤄	auto
+100:79:49	𐤁𐤓𐤀𐤕	H7200->H1254	exact:𐤁𐤓𐤀𐤕 -> exact:𐤁𐤓𐤀𐤕	auto
+100:79:49	𐤉𐤌𐤉𐤌	H3117->H3220	exact:𐤉𐤌𐤉𐤌 -> exact:𐤉𐤌𐤉𐤌	auto
+100:79:50	𐤌𐤔𐤌	H8033->H7760	exact:𐤌𐤔𐤌 -> proclitic:𐤌+𐤔𐤌	auto
+100:79:53	𐤄𐤏𐤁𐤅𐤃𐤄	H5656->H5673	exact:𐤄𐤏𐤁𐤅𐤃𐤄 -> root:𐤄 𐤏𐤁𐤅𐤃𐤄 	auto
+100:79:57	𐤌𐤓𐤓𐤅	H4519->H4844	affixed:𐤌+𐤓𐤓+𐤅 -> root: 𐤌𐤓𐤓 𐤅	auto
+100:79:57	𐤁𐤏𐤁𐤅𐤃𐤄	H5656->H5673	plene:𐤁𐤏𐤁𐤃𐤄 -> root:𐤁 𐤏𐤁𐤅𐤃𐤄 	auto
+100:80:3	𐤌𐤉𐤌𐤉	H3117->H4325	exact:𐤌𐤉𐤌𐤉 -> exact:𐤌𐤉𐤌𐤉	auto
+100:80:5	𐤁𐤋𐤅𐤔	H3889->H3888	proclitic:𐤁+𐤋𐤅𐤔 -> root:𐤁 𐤋𐤅𐤔 	auto
+100:80:5	𐤋𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤋𐤌𐤓𐤀𐤄 -> proclitic:𐤋+𐤌𐤓𐤀𐤄	auto
+100:80:7	𐤁𐤌𐤏𐤉𐤄𐤌	H4519->H4577	affixed:𐤁+𐤌+𐤏𐤉𐤄+𐤌 -> root:𐤁 𐤌𐤏𐤉𐤄 𐤌	auto
+100:80:8	𐤌𐤔𐤕𐤉𐤄𐤌	H4960->H8360	exact:𐤌𐤔𐤕𐤉𐤄𐤌 -> root:𐤌 𐤔𐤕𐤉𐤄 𐤌	auto
+100:80:11	𐤅𐤉𐤑𐤓	H6696->H6887	exact:𐤅𐤉𐤑𐤓 -> exact:𐤅𐤉𐤑𐤓	auto
+100:80:15	𐤅𐤑𐤉𐤓𐤏𐤄	H6881->H6880	plene:𐤅𐤑𐤓𐤏𐤄 -> root:𐤅 𐤑𐤉𐤓𐤏𐤄 	auto
+100:80:15	𐤐𐤓𐤏𐤅𐤔	H6551->H6550	plene:𐤐𐤓𐤏𐤔 -> plene:𐤐𐤓𐤏𐤔	auto
+100:80:16	𐤅𐤉𐤓𐤏𐤅	H7321->H3415	exact:𐤅𐤉𐤓𐤏𐤅 -> affixed:𐤅+𐤉𐤓𐤏+𐤅	auto
+100:80:20	𐤀𐤓𐤅𐤊𐤅𐤕	H724->H748	plene:𐤀𐤓𐤊𐤕 -> root: 𐤀𐤓𐤅𐤊 𐤅𐤕	auto
+100:80:20	𐤁𐤀𐤅𐤓𐤊	H216->H753	exact:𐤁𐤀𐤅𐤓𐤊 -> plene:𐤁𐤀𐤓𐤊	auto
+100:80:20	𐤁𐤀𐤌𐤕	H571->H520	exact:𐤁𐤀𐤌𐤕 -> exact:𐤁𐤀𐤌𐤕	auto
+100:80:21	𐤄𐤕𐤉𐤒𐤓𐤄	H3365->H7136	affixed:𐤄+𐤕𐤉𐤒𐤓+𐤄 -> root:𐤄𐤕 𐤉𐤒𐤓𐤄 	auto
+100:80:26	𐤌𐤌𐤒𐤍𐤄	H7069->H4735	proclitic:𐤌+𐤌+𐤒𐤍𐤄 -> exact:𐤌𐤌𐤒𐤍𐤄	auto
+100:80:26	𐤌𐤏𐤔𐤓	H4643->H6218	exact:𐤌𐤏𐤔𐤓 -> root:𐤌 𐤏𐤔𐤓 	auto
+100:80:30	𐤐𐤓𐤉𐤌	H6499->H6529	exact:𐤐𐤓𐤉𐤌 -> exact:𐤐𐤓𐤉𐤌	auto
+100:80:32	𐤌𐤋𐤄𐤁𐤉	H3051->H3851	proclitic:𐤌+𐤋+𐤄𐤁𐤉 -> affixed:𐤌+𐤋𐤄𐤁+𐤉	auto
+100:80:33	𐤀𐤓𐤁𐤄	H7235->H697	exact:𐤀𐤓𐤁𐤄 -> exact:𐤀𐤓𐤁𐤄	auto
+100:80:34	𐤀𐤊𐤋	H398->H400	exact:𐤀𐤊𐤋 -> exact:𐤀𐤊𐤋	auto
+100:80:35	𐤌𐤋𐤅𐤇𐤉𐤌	H3899->H4416	plene:𐤌𐤋𐤇𐤌 -> root: 𐤌𐤋𐤅𐤇 𐤉𐤌	auto
+100:80:35	𐤀𐤓𐤁𐤄	H7235->H697	exact:𐤀𐤓𐤁𐤄 -> exact:𐤀𐤓𐤁𐤄	auto
+100:80:36	𐤁𐤔𐤅𐤌𐤄	H4100->H7760	proclitic:𐤁+𐤔+𐤅𐤌𐤄 -> proclitic:𐤁+𐤔𐤅𐤌𐤄	auto
+100:80:38	𐤁𐤓𐤏𐤁	H7458->H7456	exact:𐤁𐤓𐤏𐤁 -> proclitic:𐤁+𐤓𐤏𐤁	auto
+100:80:38	𐤔𐤌𐤌	H8034->H8076	exact:𐤔𐤌𐤌 -> exact:𐤔𐤌𐤌	auto
+100:80:39	𐤃𐤏𐤕	H1847->H3045	exact:𐤃𐤏𐤕 -> exact:𐤃𐤏𐤕	auto
+100:80:59	𐤁𐤏𐤅𐤔𐤓	H6224->H6239	plene:𐤁𐤏𐤔𐤉𐤓𐤉 -> root:𐤁 𐤏𐤅𐤔𐤓 	auto
+100:81:2	𐤏𐤓𐤁	H6153->H6148	exact:𐤏𐤓𐤁 -> exact:𐤏𐤓𐤁	auto
+100:81:3	𐤁𐤏𐤁𐤅𐤃𐤄	H5656->H5673	plene:𐤁𐤏𐤁𐤃𐤄 -> root:𐤁 𐤏𐤁𐤅𐤃𐤄 	auto
+100:81:15	𐤁𐤍𐤅	H1121->H935	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+100:81:26	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:81:27	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:81:32	𐤁𐤌𐤏𐤌𐤃𐤊𐤌	H4519->H5975	affixed:𐤁+𐤌+𐤏𐤌𐤃𐤊+𐤌 -> affixed:𐤁+𐤌+𐤏𐤌𐤃𐤊+𐤌	auto
+100:81:33	𐤌𐤏𐤌𐤃𐤊𐤌	H4519->H5975	affixed:𐤌+𐤏𐤌𐤃𐤊+𐤌 -> affixed:𐤌+𐤏𐤌𐤃𐤊+𐤌	auto
+100:81:36	𐤃𐤁𐤓	H1697->H1696	exact:𐤃𐤁𐤓 -> exact:𐤃𐤁𐤓	auto
+100:81:38	𐤒𐤓𐤏𐤉𐤌	H7168->H7167	exact:𐤒𐤓𐤏𐤉𐤌 -> exact:𐤒𐤓𐤏𐤉𐤌	hand
+100:81:44	𐤁𐤔𐤉𐤓𐤄	H1309->H7891	plene:𐤁𐤔𐤓𐤄 -> root:𐤁 𐤔𐤉𐤓 𐤄	auto
+100:81:45	𐤁𐤌𐤓𐤄	H4751->H4784	proclitic:𐤁+𐤌𐤓𐤄 -> proclitic:𐤁+𐤌𐤓𐤄	auto
+100:81:45	𐤁𐤌𐤓𐤄	H4751->H4784	proclitic:𐤁+𐤌𐤓𐤄 -> proclitic:𐤁+𐤌𐤓𐤄	auto
+100:81:56	𐤆𐤊𐤓	H2145->H2143	exact:𐤆𐤊𐤓 -> exact:𐤆𐤊𐤓	auto
+100:81:59	𐤅𐤉𐤂𐤏	H5060->H3023	exact:𐤅𐤉𐤂𐤏 -> exact:𐤅𐤉𐤂𐤏	auto
+100:81:60	𐤆𐤊𐤓	H2145->H2143	exact:𐤆𐤊𐤓 -> exact:𐤆𐤊𐤓	auto
+100:82:5	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:82:10	𐤋𐤅𐤇𐤅𐤕	H2421->H3871	plene:𐤋𐤇𐤉𐤅𐤕 -> suffix:𐤋𐤅𐤇+𐤅𐤕	auto
+100:82:11	𐤋𐤅𐤇𐤅𐤕	H2421->H3871	plene:𐤋𐤇𐤉𐤅𐤕 -> suffix:𐤋𐤅𐤇+𐤅𐤕	auto
+100:82:16	𐤅𐤀𐤊𐤋𐤌	H398->H3615	exact:𐤅𐤀𐤊𐤋𐤌 -> exact:𐤅𐤀𐤊𐤋𐤌	auto
+100:82:17	𐤅𐤉𐤇𐤋	H2490->H2470	exact:𐤅𐤉𐤇𐤋 -> exact:𐤅𐤉𐤇𐤋	auto
+100:82:17	𐤋𐤅𐤇𐤅𐤕	H2421->H3871	plene:𐤋𐤇𐤉𐤅𐤕 -> suffix:𐤋𐤅𐤇+𐤅𐤕	auto
+100:82:19	𐤅𐤉𐤔𐤒	H5401->H8248	exact:𐤅𐤉𐤔𐤒 -> exact:𐤅𐤉𐤔𐤒	auto
+100:82:24	𐤋𐤐𐤎𐤅𐤋	H6459->H6458	plene:𐤋𐤐𐤎𐤋𐤅 -> root:𐤋 𐤐𐤎𐤅𐤋 	auto
+100:82:24	𐤋𐤅𐤇𐤅𐤕	H2421->H3871	plene:𐤋𐤇𐤉𐤅𐤕 -> suffix:𐤋𐤅𐤇+𐤅𐤕	auto
+100:82:25	𐤋𐤅𐤇𐤅𐤕	H2421->H3871	plene:𐤋𐤇𐤉𐤅𐤕 -> suffix:𐤋𐤅𐤇+𐤅𐤕	auto
+100:82:26	𐤅𐤉𐤔𐤁	H7725->H3427	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:82:28	𐤋𐤅𐤇𐤅𐤕	H2421->H3871	plene:𐤋𐤇𐤉𐤅𐤕 -> suffix:𐤋𐤅𐤇+𐤅𐤕	auto
+100:83:2	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:83:3	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:83:20	𐤅𐤇𐤌𐤉𐤔𐤉𐤌	H2549->H2572	affixed:𐤅+𐤇𐤌𐤉𐤔𐤉+𐤌 -> root:𐤅 𐤇𐤌𐤉𐤔𐤉𐤌 	auto
+100:83:29	𐤒𐤁𐤓𐤅𐤕	H6913->H6912	exact:𐤒𐤁𐤓𐤅𐤕 -> suffix:𐤒𐤁𐤓+𐤅𐤕	auto
+100:83:29	𐤄𐤕𐤀𐤅𐤄	H6914->H183	exact:𐤄𐤕𐤀𐤅𐤄 -> exact:𐤄𐤕𐤀𐤅𐤄	hand
+100:83:35	𐤅𐤉𐤕𐤅𐤓𐤅	H3491->H8446	affixed:𐤅+𐤉𐤕𐤅𐤓+𐤅 -> root:𐤅+𐤉 𐤕𐤅𐤓 𐤅	auto
+100:83:38	𐤁𐤍𐤅	H1121->H935	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+100:84:5	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:84:6	𐤕𐤔𐤁𐤓𐤅	H7665->H7666	exact:𐤕𐤔𐤁𐤓𐤅 -> exact:𐤕𐤔𐤁𐤓𐤅	auto
+100:84:13	𐤅𐤋𐤇𐤅𐤌	H2345->H3898	proclitic:𐤅+𐤋+𐤇𐤅𐤌 -> root:𐤅 𐤋𐤇𐤅𐤌 	auto
+100:84:13	𐤄𐤋𐤇𐤌𐤅	H3899->H3898	proclitic:𐤄+𐤋𐤇𐤌𐤅 -> exact:𐤄𐤋𐤇𐤌𐤅	hand
+100:84:19	𐤁𐤅𐤀𐤅	H176->H935	proclitic:𐤁+𐤅+𐤀𐤅 -> exact:𐤁𐤅𐤀𐤅	hand
+100:84:20	𐤀𐤁𐤃𐤕	H6->H9	exact:𐤀𐤁𐤃𐤕 -> exact:𐤀𐤁𐤃𐤕	auto
+100:84:32	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:85:3	𐤊𐤌𐤄𐤋𐤊	H1980->H4109	proclitic:𐤊+𐤌+𐤄𐤋𐤊 -> proclitic:𐤊+𐤌𐤄𐤋𐤊	auto
+100:85:3	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:85:4	𐤅𐤉𐤔𐤁𐤅	H3427->H7725	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:85:8	𐤔𐤌	H8033->H8085	exact:𐤔𐤌 -> exact:𐤔𐤌	auto
+100:85:10	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:85:18	𐤅𐤉𐤔𐤁	H7725->H7617	exact:𐤅𐤉𐤔𐤁 -> exact:𐤅𐤉𐤔𐤁	auto
+100:85:23	𐤌𐤄𐤋𐤊	H4109->H1981	exact:𐤌𐤄𐤋𐤊 -> exact:𐤌𐤄𐤋𐤊	auto
+100:85:23	𐤀𐤌𐤉𐤕𐤌	H520->H4191	plene:𐤀𐤌𐤕𐤉𐤌 -> suffix:𐤀𐤌𐤉𐤕+𐤌	auto
+100:85:24	𐤄𐤓𐤄	H2030->H2022	exact:𐤄𐤓𐤄 -> exact:𐤄𐤓𐤄	auto
+100:85:37	𐤌𐤀𐤍𐤔𐤉𐤄𐤌	H4519->H376	affixed:𐤌+𐤀𐤍𐤔𐤉𐤄+𐤌 -> affixed:𐤌+𐤀𐤍𐤔𐤉𐤄+𐤌	auto
+100:85:38	𐤅𐤔𐤍𐤀𐤄	H8130->H8135	exact:𐤅𐤔𐤍𐤀𐤄 -> exact:𐤅𐤔𐤍𐤀𐤄	auto
+100:85:46	𐤌𐤁𐤅𐤓𐤊	H953->H1289	exact:𐤌𐤁𐤅𐤓𐤊 -> plene:𐤌𐤁𐤓𐤊	auto
+100:85:50	𐤃𐤁𐤓𐤅	H1696->H1697	exact:𐤃𐤁𐤓𐤅 -> exact:𐤃𐤁𐤓𐤅	auto
+100:85:51	𐤌𐤏𐤓𐤁𐤅𐤕	H4519->H6160	affixed:𐤌+𐤏𐤓𐤁+𐤅𐤕 -> plene:𐤌𐤏𐤓𐤁𐤕	auto
+100:85:54	𐤄𐤌𐤓𐤀𐤄	H4758->H7200	exact:𐤄𐤌𐤓𐤀𐤄 -> proclitic:𐤄+𐤌𐤓𐤀𐤄	auto
+100:85:55	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:85:56	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:85:57	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:85:57	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:85:60	𐤍𐤏𐤓𐤄	H5291->H5288	exact:𐤍𐤏𐤓𐤄 -> exact:𐤍𐤏𐤓𐤄	hand
+100:85:62	𐤑𐤅𐤓	H6697->H6696	exact:𐤑𐤅𐤓 -> bhs:𐤑𐤅𐤓	auto
+100:86:9	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:87:2	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:87:9	𐤄𐤏𐤁𐤓𐤉𐤌	H5680->H5674	exact:𐤄𐤏𐤁𐤓𐤉𐤌 -> exact:𐤄𐤏𐤁𐤓𐤉𐤌	auto
+100:88:2	𐤅𐤄𐤍𐤇𐤋𐤕	H5158->H5159	affixed:𐤅+𐤄+𐤍𐤇𐤋+𐤕 -> proclitic:𐤅+𐤄𐤍𐤇𐤋𐤕	auto
+100:88:12	𐤌𐤌𐤇𐤓𐤕	H4283->H4279	exact:𐤌𐤌𐤇𐤓𐤕 -> affixed:𐤌+𐤌𐤇𐤓+𐤕	auto
+100:88:24	𐤊𐤓𐤌𐤉	H3754->H3757	exact:𐤊𐤓𐤌𐤉 -> bhs:𐤊𐤓𐤌𐤉	auto
+100:88:33	𐤊𐤓𐤌𐤉	H3754->H3757	exact:𐤊𐤓𐤌𐤉 -> bhs:𐤊𐤓𐤌𐤉	auto
+100:88:36	𐤄𐤊𐤋𐤉𐤌	H3627->H3637	exact:𐤄𐤊𐤋𐤉𐤌 -> exact:𐤄𐤊𐤋𐤉𐤌	auto
+100:88:46	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:88:50	𐤉𐤓𐤀𐤅	H7200->H3373	exact:𐤉𐤓𐤀𐤅 -> suffix:𐤉𐤓𐤀+𐤅	auto
+100:88:52	𐤄𐤌𐤉𐤕𐤅𐤌	H3490->H4191	proclitic:𐤄+𐤌+𐤉𐤕𐤅𐤌 -> plene:𐤄𐤌𐤕𐤌	auto
+100:88:52	𐤅𐤔𐤅𐤀𐤁𐤉	H1->H7579	proclitic:𐤅+𐤔+𐤅𐤀𐤁𐤉 -> root:𐤅 𐤔𐤅𐤀𐤁 𐤉	auto
+100:88:58	𐤁𐤍𐤅	H1121->H935	exact:𐤁𐤍𐤅 -> exact:𐤁𐤍𐤅	auto
+100:88:60	𐤁𐤉𐤕	H1004->H1030	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:88:64	𐤅𐤉𐤃𐤅𐤌	H3027->H1826	suffix:𐤅𐤉𐤃𐤅+𐤌 -> root:𐤅+𐤉 𐤃𐤅𐤌 	auto
+100:89:3	𐤇𐤃𐤔	H2320->H2319	exact:𐤇𐤃𐤔 -> exact:𐤇𐤃𐤔	auto
+100:89:4	𐤓𐤅𐤆𐤍𐤉	H7332->H7336	plene:𐤓𐤆𐤅𐤍 -> root: 𐤓𐤅𐤆𐤍 𐤉	auto
+100:89:6	𐤁𐤅𐤔𐤍𐤅	H8127->H954	proclitic:𐤁+𐤅+𐤔𐤍𐤅 -> suffix:𐤁𐤅𐤔+𐤍𐤅	auto
+100:89:7	𐤂𐤀𐤋𐤕	H1350->H1353	exact:𐤂𐤀𐤋𐤕 -> exact:𐤂𐤀𐤋𐤕	hand
+100:89:7	𐤌𐤔𐤌𐤉	H4310->H8064	proclitic:𐤌+𐤔+𐤌𐤉 -> exact:𐤌𐤔𐤌𐤉	hand
+100:89:9	𐤓𐤅𐤆𐤍𐤉	H7332->H7336	plene:𐤓𐤆𐤅𐤍 -> root: 𐤓𐤅𐤆𐤍 𐤉	auto
+100:89:10	𐤒𐤌𐤕	H7054->H6965	exact:𐤒𐤌𐤕 -> exact:𐤒𐤌𐤕	auto
+100:89:11	𐤌𐤇𐤑𐤕	H4275->H4272	exact:𐤌𐤇𐤑𐤕 -> exact:𐤌𐤇𐤑𐤕	auto
+100:89:12	𐤇𐤓𐤅𐤍	H2740->H2787	exact:𐤇𐤓𐤅𐤍 -> suffix:𐤇𐤓𐤅+𐤍	auto
+100:89:12	𐤄𐤔𐤁𐤕	H7676->H7725	exact:𐤄𐤔𐤁𐤕 -> proclitic:𐤄+𐤔𐤁𐤕	auto
+100:89:12	𐤀𐤅𐤍𐤌	H208->H202	exact:𐤀𐤅𐤍𐤌 -> exact:𐤀𐤅𐤍𐤌	hand
+100:89:13	𐤐𐤓𐤔𐤅	H6569->H6566	exact:𐤐𐤓𐤔𐤅 -> exact:𐤐𐤓𐤔𐤅	auto
+100:89:15	𐤅𐤇𐤉𐤉𐤕𐤌	H2421->H2416	exact:𐤅𐤇𐤉𐤉𐤕𐤌 -> root: 𐤅𐤇𐤉𐤉 𐤕+𐤌	auto
+100:89:18	𐤎𐤐𐤅	H5595->H5486	exact:𐤎𐤐𐤅 -> exact:𐤎𐤐𐤅	auto
+100:89:27	𐤀𐤅𐤉𐤁𐤉𐤊𐤌	H1->H341	plene:𐤀𐤁𐤉𐤊𐤌 -> suffix:𐤀𐤅𐤉𐤁𐤉𐤊+𐤌	auto
+100:89:30	𐤋𐤌𐤋𐤊𐤄	H3212->H4428	proclitic:𐤋+𐤌+𐤋𐤊𐤄 -> exact:𐤋𐤌𐤋𐤊𐤄	hand
+100:89:40	𐤁𐤅𐤀𐤅	H176->H935	proclitic:𐤁+𐤅+𐤀𐤅 -> exact:𐤁𐤅𐤀𐤅	hand
+100:89:54	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:90:1	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:90:5	𐤇𐤉	H2416->H2421	exact:𐤇𐤉 -> exact:𐤇𐤉	auto
+100:90:8	𐤋𐤌𐤌𐤋𐤊𐤄	H4428->H4467	proclitic:𐤋+𐤌+𐤌𐤋𐤊𐤄 -> exact:𐤋𐤌𐤌𐤋𐤊𐤄	auto
+100:90:9	𐤌𐤌𐤋𐤊𐤕𐤌	H4519->H4467	affixed:𐤌+𐤌𐤋𐤊𐤕+𐤌 -> suffix:𐤌𐤌𐤋𐤊𐤕+𐤌	auto
+100:90:14	𐤇𐤋𐤒	H2506->H2505	exact:𐤇𐤋𐤒 -> exact:𐤇𐤋𐤒	auto
+100:90:21	𐤋𐤍𐤇𐤅𐤋	H5158->H5157	plene:𐤋𐤍𐤇𐤋 -> plene:𐤋𐤍𐤇𐤋	auto
+100:90:23	𐤄𐤍𐤇𐤋𐤅𐤕	H2470->H5159	exact:𐤄𐤍𐤇𐤋𐤅𐤕 -> plene:𐤄𐤍𐤇𐤋𐤕	auto
+100:90:23	𐤐𐤕𐤇	H6607->H6605	exact:𐤐𐤕𐤇 -> exact:𐤐𐤕𐤇	auto
+100:90:25	𐤅𐤉𐤍𐤇	H3240->H5117	exact:𐤅𐤉𐤍𐤇 -> exact:𐤅𐤉𐤍𐤇	auto
+100:90:25	𐤃𐤁𐤓	H1697->H1696	exact:𐤃𐤁𐤓 -> exact:𐤃𐤁𐤓	auto
+100:90:30	𐤐𐤔𐤏	H6588->H6586	exact:𐤐𐤔𐤏 -> exact:𐤐𐤔𐤏	auto
+100:90:30	𐤋𐤌𐤌𐤋𐤊𐤄	H4428->H4467	proclitic:𐤋+𐤌+𐤌𐤋𐤊𐤄 -> exact:𐤋𐤌𐤌𐤋𐤊𐤄	auto
+100:90:31	𐤌𐤌𐤋𐤊𐤕𐤌	H4519->H4467	affixed:𐤌+𐤌𐤋𐤊𐤕+𐤌 -> suffix:𐤌𐤌𐤋𐤊𐤕+𐤌	auto
+100:90:32	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+100:90:36	𐤉𐤌𐤉𐤍𐤅	H3225->H3117	exact:𐤉𐤌𐤉𐤍𐤅 -> exact:𐤉𐤌𐤉𐤍𐤅	auto
+100:90:36	𐤅𐤁𐤍𐤉𐤍𐤅	H1129->H1121	exact:𐤅𐤁𐤍𐤉𐤍𐤅 -> exact:𐤅𐤁𐤍𐤉𐤍𐤅	hand
+100:90:38	𐤁𐤀𐤇𐤅𐤆𐤕	H272->H270	plene:𐤁𐤀𐤇𐤆𐤕𐤅 -> affixed:𐤁+𐤀𐤇𐤅𐤆+𐤕	auto
+100:90:42	𐤁𐤉𐤕	H1004->H1022	exact:𐤁𐤉𐤕 -> exact:𐤁𐤉𐤕	auto
+100:90:48	𐤑𐤅𐤌	H6685->H6680	exact:𐤑𐤅𐤌 -> exact:𐤑𐤅𐤌	auto
+100:91:6	𐤔𐤅𐤋𐤇𐤍𐤉	H2581->H7979	affixed:𐤔+𐤅𐤋𐤇𐤍+𐤉 -> root: 𐤔𐤅𐤋𐤇𐤍 𐤉	auto
+100:91:10	𐤌𐤁𐤅𐤀	H3996->H935	exact:𐤌𐤁𐤅𐤀 -> exact:𐤌𐤁𐤅𐤀	auto
+100:91:11	𐤔𐤌𐤄	H8033->H8034	exact:𐤔𐤌𐤄 -> exact:𐤔𐤌𐤄	auto
+100:91:11	𐤅𐤉𐤔𐤁𐤅	H3427->H7617	exact:𐤅𐤉𐤔𐤁𐤅 -> exact:𐤅𐤉𐤔𐤁𐤅	auto
+100:91:15	𐤅𐤉𐤍𐤇	H3240->H5117	exact:𐤅𐤉𐤍𐤇 -> exact:𐤅𐤉𐤍𐤇	auto
 119:2:21	𐤔𐤏𐤄	H8159->H8160	exact:𐤔𐤏𐤄 -> bhs:𐤔𐤏𐤄	hand
 119:5:5	𐤔𐤏𐤅𐤕	H8159->H8160	suffix:𐤔𐤏𐤅+𐤕 -> (no reading offered)	hand miss
 119:7:16	𐤔𐤏𐤅𐤕	H8159->H8160	suffix:𐤔𐤏𐤅+𐤕 -> (no reading offered)	hand miss
@@ -267,3 +2076,39 @@ ref	word	from->to	before -> after	who (hand = his entry, auto = the verse Englis
 220:19:178	𐤄𐤔𐤏𐤄	H8159->H8160	proclitic:𐤄+𐤔𐤏𐤄 -> root:𐤄 𐤔𐤏𐤄 	hand
 220:19:236	𐤔𐤏𐤄	H8159->H8160	exact:𐤔𐤏𐤄 -> bhs:𐤔𐤏𐤄	hand
 220:20:220	𐤔𐤏𐤄	H8159->H8160	exact:𐤔𐤏𐤄 -> bhs:𐤔𐤏𐤄	hand
+221:1:2	𐤅𐤋𐤁𐤅𐤆	H937->H962	proclitic:𐤅+𐤋𐤁𐤅𐤆 -> proclitic:𐤅+𐤋𐤁𐤅𐤆	auto
+221:1:3	𐤄𐤁𐤆𐤄	H2088->H961	proclitic:𐤄+𐤁+𐤆𐤄 -> exact:𐤄𐤁𐤆𐤄	hand
+221:1:5	𐤄𐤁𐤍𐤉𐤉𐤍	H995->H1146	plene:𐤄𐤁𐤉𐤍𐤍𐤉 -> root:𐤄 𐤁𐤍𐤉𐤉𐤍 	auto
+221:1:6	𐤎𐤐𐤓𐤉	H5608->H5609	exact:𐤎𐤐𐤓𐤉 -> plene:𐤎𐤐𐤓	hand
+221:1:7	𐤅𐤉𐤕𐤌𐤄	H3495->H8539	exact:𐤅𐤉𐤕𐤌𐤄 -> plene:𐤅𐤉𐤕𐤌𐤄𐤅	auto
+221:1:8	𐤍𐤉𐤑𐤁	H5333->H3320	plene:𐤍𐤑𐤉𐤁 -> root:𐤍 𐤉𐤑𐤁 	auto
+221:1:9	𐤅𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤅𐤔𐤍𐤉𐤌 -> exact:𐤅𐤔𐤍𐤉𐤌	auto
+221:1:9	𐤔𐤍𐤉𐤌	H8147->H8141	exact:𐤔𐤍𐤉𐤌 -> exact:𐤔𐤍𐤉𐤌	auto
+221:1:18	𐤔𐤌𐤍𐤅	H8034->H7760	exact:𐤔𐤌𐤍𐤅 -> exact:𐤔𐤌𐤍𐤅	auto
+221:1:19	𐤌𐤊𐤋𐤌	H3637->H3605	exact:𐤌𐤊𐤋𐤌 -> exact:𐤌𐤊𐤋𐤌	hand
+221:1:21	𐤔𐤌𐤍𐤅	H8034->H7760	exact:𐤔𐤌𐤍𐤅 -> exact:𐤔𐤌𐤍𐤅	auto
+221:1:22	𐤁𐤄𐤒𐤃𐤌𐤄	H6924->H6923	proclitic:𐤁+𐤄+𐤒𐤃𐤌𐤄 -> proclitic:𐤁+𐤄+𐤒𐤃𐤌𐤄	auto
+221:1:25	𐤀𐤁𐤋	H60->H61	exact:𐤀𐤁𐤋 -> exact:𐤀𐤁𐤋	hand
+221:1:29	𐤔𐤁𐤀𐤅	H7614->H935	plene:𐤔𐤁𐤀 -> plene:𐤔𐤁𐤀	auto
+221:1:29	𐤎𐤐𐤓𐤉	H5608->H5609	exact:𐤎𐤐𐤓𐤉 -> plene:𐤎𐤐𐤓	hand
+221:1:29	𐤎𐤐𐤓𐤉	H5608->H5609	exact:𐤎𐤐𐤓𐤉 -> plene:𐤎𐤐𐤓	hand
+221:1:30	𐤑𐤓𐤊𐤉	H6862->H6878	plene:𐤑𐤓𐤉𐤊 -> root: 𐤑𐤓𐤊 𐤉	hand
+221:1:35	𐤅𐤁𐤔𐤁𐤀	H7614->H935	proclitic:𐤅+𐤁+𐤔𐤁𐤀 -> proclitic:𐤅+𐤁+𐤔𐤁𐤀	auto
+221:1:37	𐤋𐤏𐤂𐤅	H3933->H3932	suffix:𐤋𐤏𐤂+𐤅 -> suffix:𐤋𐤏𐤂+𐤅	auto
+221:1:38	𐤀𐤁𐤋	H60->H61	exact:𐤀𐤁𐤋 -> exact:𐤀𐤁𐤋	hand
+221:1:38	𐤉𐤅𐤕𐤓	H3498->H3148	exact:𐤉𐤅𐤕𐤓 -> exact:𐤉𐤅𐤕𐤓	auto
+221:1:38	𐤅𐤉𐤅𐤕𐤓	H3498->H3148	exact:𐤅𐤉𐤅𐤕𐤓 -> proclitic:𐤅+𐤉𐤅𐤕𐤓	auto
+221:1:42	𐤌𐤍𐤇𐤅𐤕	H4496->H4503	exact:𐤌𐤍𐤇𐤅𐤕 -> plene:𐤌𐤍𐤇𐤕𐤅	auto
+221:1:44	𐤁𐤂𐤋𐤅𐤕𐤉𐤍𐤅	H1556->H1546	affixed:𐤁+𐤂𐤋𐤅𐤕𐤉+𐤍𐤅 -> root:𐤁 𐤂𐤋𐤅𐤕 𐤉+𐤍𐤅	auto
+221:1:50	𐤅𐤄𐤍𐤅𐤓𐤀𐤅𐤕	H3372->H7200	proclitic:𐤅+𐤄+𐤍𐤅𐤓𐤀𐤅𐤕 -> root:𐤅+𐤄+𐤍 𐤅𐤓𐤀𐤅 𐤕	auto
+221:1:52	𐤁𐤍𐤅	H1121->H1124	exact:𐤁𐤍𐤅 -> bhs:𐤁𐤍𐤅	auto
+221:1:52	𐤁𐤅𐤓𐤀𐤍𐤅	H7200->H1254	proclitic:𐤁+𐤅+𐤓𐤀𐤍𐤅 -> suffix:𐤁𐤅𐤓𐤀+𐤍𐤅	auto
+221:1:53	𐤌𐤒𐤓𐤉𐤄𐤌	H4519->H4745	affixed:𐤌+𐤒𐤓𐤉𐤄+𐤌 -> root: 𐤌𐤒𐤓𐤉𐤄 𐤌	auto
+221:1:61	𐤁𐤋𐤉𐤋𐤉	H1101->H3915	plene:𐤁𐤋𐤋 -> suffix:𐤁𐤋𐤉𐤋+𐤉	auto
+221:1:61	𐤔𐤊𐤓	H7941->H7939	exact:𐤔𐤊𐤓 -> exact:𐤔𐤊𐤓	hand
+221:1:62	𐤄𐤄𐤂𐤃𐤄	H1410->H5046	affixed:𐤄+𐤄+𐤂𐤃+𐤄 -> affixed:𐤄+𐤄𐤂𐤃+𐤄	auto
+221:1:62	𐤔𐤊𐤓	H7941->H7939	exact:𐤔𐤊𐤓 -> exact:𐤔𐤊𐤓	hand
+221:1:66	𐤄𐤔𐤅𐤌𐤏𐤉𐤌	H8085->H4578	plene:𐤄𐤔𐤌𐤏𐤉𐤌 -> affixed:𐤄+𐤔+𐤅𐤌𐤏𐤉+𐤌	auto
+221:1:67	𐤔𐤊𐤓𐤌	H7941->H7938	suffix:𐤔𐤊𐤓+𐤌 -> suffix:𐤔𐤊𐤓+𐤌	auto
+221:1:67	𐤔𐤊𐤓	H7941->H7939	exact:𐤔𐤊𐤓 -> exact:𐤔𐤊𐤓	hand
+221:1:72	𐤌𐤔𐤂𐤉𐤀𐤅𐤕	H4519->H7691	affixed:𐤌+𐤔+𐤂𐤉𐤀+𐤅𐤕 -> proclitic:𐤌+𐤔𐤂𐤉𐤀𐤅𐤕	auto

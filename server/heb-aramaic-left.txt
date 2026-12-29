@@ -1,13 +1,11 @@
 # HEB words still on an Aramaic number: no Hebrew counterpart known — add one to lexicon/heb-not-aramaic.json (count, word, SN, sense, refs)
-75	𐤌𐤑𐤋𐤀	H6739	pray	67:40:6 67:83:2 70:18:23 70:34:24 72:3:11
 46	𐤃𐤍𐤄	H1836	this	15:4:11 15:4:14 15:4:15 15:4:22 15:5:3
 40	𐤕𐤒𐤋𐤄	H8625	to balance	70:31:7 206:1:5 206:1:6 206:1:6 206:1:7
 32	𐤔𐤌𐤉𐤀	H8065	{the sky (as aloft; the dual perhaps alluding to t	15:5:11 15:5:12 15:6:9 15:6:10 15:7:12
 29	𐤁𐤀𐤃𐤉𐤍	H116	then (of time)	15:4:24 15:5:2 15:6:1 27:2:14 27:2:35
 28	𐤀𐤃𐤉𐤍	H116	then (of time)	15:4:9 15:4:23 15:5:4 15:5:9 15:5:16
-21	𐤊𐤃𐤁𐤄	H3538	false	27:2:9 67:49:4 67:62:3 67:76:9 67:95:6
-21	𐤌𐤍𐤀	H4484	numbered	27:5:25 27:5:25 27:5:26 67:5:2 67:41:1
 19	𐤄𐤌𐤀𐤅𐤓𐤏𐤅𐤕	H772	the earth; by implication (figuratively) low	217:1:27 217:1:43 217:1:357 219:1:14 220:1:3
+17	𐤌𐤍𐤀	H4484	numbered	27:5:25 27:5:25 27:5:26 67:5:2 67:41:1
 16	𐤂𐤆𐤓𐤕	H1510	a decree	202:39:4 202:39:4 202:41:4 202:41:4 220:13:261
 15	𐤌𐤉𐤔𐤊	H4336	Meshak, the Babylonian	27:2:49 27:3:12 27:3:13 27:3:14 27:3:16
 14	𐤃𐤊	H1791	this	15:4:13 15:4:15 15:4:15 15:4:16 15:4:19
@@ -15,39 +13,38 @@
 14	𐤀𐤓𐤏𐤀	H772	the earth; by implication (figuratively) low	27:2:35 27:2:39 27:3:31 27:4:7 27:4:8
 14	𐤅𐤏𐤁𐤃	H5665	Abed-Nego, the name of Azariah	27:2:49 27:3:12 27:3:13 27:3:14 27:3:16
 14	𐤍𐤂𐤅	H5665	Abed-Nego, the name of Azariah	27:2:49 27:3:12 27:3:13 27:3:14 27:3:16
-14	𐤅𐤌𐤑𐤋𐤀	H6739	pray	27:6:11 67:14:7 67:39:5 67:47:2 67:83:10
-14	𐤅𐤄𐤌𐤍𐤀𐤉	H4484	numbered	100:34:1 100:34:35 100:34:36 100:38:30 100:40:31
 13	𐤃𐤄𐤁𐤀	H1722	gold	27:2:38 27:3:5 27:3:7 27:3:10 27:3:12
 13	𐤀𐤕𐤅𐤍	H861	probably a fire-place, i.e. furnace	27:3:6 27:3:11 27:3:15 27:3:17 27:3:21
 13	𐤁𐤎𐤁𐤓	H5452	to bear in mind, i.e. hope	45:12:8 218:2:210 220:1:246 220:4:105 220:4:131
-11	𐤀𐤎𐤐𐤓𐤍𐤀	H629	diligently	15:5:8 15:6:8 15:6:12 15:6:13 15:7:17
 10	𐤊𐤏𐤍	H3705	now	15:4:13 15:4:14 15:4:21 15:5:16 15:6:6
 10	𐤀𐤍𐤕𐤄	H607	thou	27:2:29 27:2:31 27:2:37 27:2:38 27:3:10
 10	𐤐𐤓𐤆𐤋𐤀	H6523	iron	27:2:34 27:2:35 27:2:40 27:2:41 27:2:41
-10	𐤁𐤂𐤆𐤓𐤕	H1510	a decree	27:4:14 100:14:42 219:1:275 219:2:457 219:2:628
-10	𐤁𐤓𐤅𐤌	H1297	properly, highly, i.e. surely; but used adversativ	76:5:22 76:15:7 100:14:46 106:4:10 114:1:35
+10	𐤁𐤂𐤆𐤓𐤕	H1510	a decree	27:4:14 100:78:9 219:1:275 219:2:457 219:2:628
+10	𐤁𐤓𐤅𐤌	H1297	properly, highly, i.e. surely; but used adversativ	76:5:22 76:15:7 100:80:10 106:4:10 114:1:35
 9	𐤅𐤔𐤌𐤔𐤉	H8124	Shimshai, a Samaritan	15:4:8 15:4:9 15:4:17 15:4:23 81:2:14
 9	𐤉𐤄𐤅𐤃𐤉𐤀	H3062	a Jehudaite (or Judaite), i.e. Jew	15:4:12 15:4:23 15:5:1 15:5:5 15:6:7
 8	𐤃𐤍𐤄	H1836	this	15:4:16 15:7:17 27:2:12 27:2:24 27:3:7
+8	𐤀𐤎𐤐𐤓𐤍𐤀	H629	diligently	15:5:8 15:6:8 15:6:12 15:6:13 15:7:17
+8	𐤊𐤃𐤁𐤄	H3538	false	27:2:9 67:49:4 67:62:3 67:76:9 67:95:6
 8	𐤐𐤓𐤆𐤋	H6523	iron	27:2:33 27:2:33 27:2:41 27:2:42 27:4:12
 8	𐤕𐤒𐤋	H8625	to balance	27:5:25 27:5:27 54:4:14 117:6:7 126:12:3
-8	𐤑𐤁𐤅	H6640	properly, will; concretely, an affair (as a matter	27:6:18 67:22:3 67:69:10 77:3:11 77:5:8
 8	𐤔𐤉𐤕𐤍	H8361	sixty	72:4:6 220:1:186 220:1:300 220:2:28 220:5:276
 8	𐤌𐤀𐤅𐤓𐤏𐤅𐤕	H772	the earth; by implication (figuratively) low	219:1:14 219:1:18 220:1:93 220:1:94 220:2:8
-7	𐤌𐤀𐤍𐤉	H3984	a utensil	15:6:5 27:5:3 67:89:61 67:90:22 78:9:30
+7	𐤅𐤌𐤑𐤋𐤀	H6739	pray	27:6:11 67:14:7 67:39:5 67:47:2 67:83:10
+7	𐤑𐤁𐤅	H6640	properly, will; concretely, an affair (as a matter	27:6:18 67:22:3 67:69:10 77:3:11 77:5:8
 7	𐤁𐤓𐤅𐤌𐤉	H1297	properly, highly, i.e. surely; but used adversativ	44:23:11 45:1:7 45:1:15 55:1:17 151:1:1
-7	𐤄𐤌𐤍𐤀𐤉	H4484	numbered	67:5:9 67:21:6 67:47:4 67:93:14 70:18:9
-7	𐤁𐤍𐤅𐤎𐤅	H1149	to be enraged	70:33:1 71:10:6 100:3:26 219:4:60 220:7:15
+7	𐤁𐤍𐤅𐤎𐤅	H1149	to be enraged	70:33:1 71:10:6 100:12:46 219:4:60 220:7:15
 6	𐤈𐤉𐤍𐤀	H2917	clay	27:2:41 27:2:43 132:1:60 132:1:61 132:1:61
 6	𐤅𐤋𐤌𐤍	H4479	who or what (properly, interrogatively, hence, als	27:4:14 27:5:21 81:6:18 136:40:1 136:72:35
 6	𐤅𐤀𐤓𐤅	H718	lo!	27:7:2 27:7:5 27:7:6 27:7:7 27:7:13
 6	𐤇𐤁𐤓𐤕𐤄	H2273	an associate	27:7:20 115:7:4 201:1:80 220:5:322 220:8:33
-6	𐤁𐤌𐤍𐤀𐤉	H4484	numbered	67:89:63 100:35:20 100:40:34 100:40:35 100:40:36
+6	𐤌𐤑𐤋𐤀	H6739	pray	67:40:6 67:83:2 70:18:23 70:34:24 72:3:11
 5	𐤁𐤓𐤌	H1297	properly, highly, i.e. surely; but used adversativ	15:5:13 27:2:28 27:4:12 27:4:20 138:56:6
+5	𐤌𐤀𐤍𐤉	H3984	a utensil	15:6:5 27:5:3 67:89:61 67:90:22 78:9:30
 5	𐤅𐤇𐤆𐤅𐤉	H2376	a sight	27:2:28 27:4:2 27:4:7 27:7:1 27:7:15
 5	𐤀𐤇𐤓𐤉	H317	other	27:2:39 27:2:39 27:7:5 27:7:6 27:7:8
 5	𐤓𐤁𐤓𐤁𐤍	H7260	huge (in size); domineering (in character)	27:2:48 27:7:3 27:7:7 27:7:8 27:7:20
-5	𐤋𐤀𐤕𐤓𐤉𐤌	H870	a place; (adverb) after	100:51:22 100:51:24 100:85:29 100:88:7 100:88:25
+5	𐤄𐤌𐤍𐤀𐤉	H4484	numbered	67:5:9 67:21:6 67:47:4 67:93:14 70:18:9
 5	𐤁𐤕𐤓𐤅𐤏𐤅𐤕	H8651	a door; by implication, a palace	217:1:59 217:1:251 220:5:300 220:7:357 220:16:14
 5	𐤅𐤄𐤊𐤓𐤉𐤆	H3745	to proclaim	219:1:117 220:4:274 220:7:279 220:8:221 220:10:117
 4	𐤊𐤍𐤌𐤀	H3660	so or thus	15:4:8 15:5:4 15:5:9 15:6:13
@@ -65,13 +62,9 @@
 4	𐤅𐤓𐤁𐤓𐤁𐤍𐤅𐤄𐤉	H7261	a magnate	27:5:2 27:5:3 27:5:9 27:5:10
 4	𐤑𐤁𐤀	H6634	to please	27:5:19 27:5:19 27:5:19 27:5:19
 4	𐤊𐤓𐤅𐤆	H3744	a herald	55:1:11 78:6:4 220:12:145 220:19:160
-4	𐤋𐤄𐤌𐤍𐤀𐤉	H4484	numbered	67:43:2 67:74:11 100:49:43 100:77:16
 4	𐤅𐤉𐤑𐤁𐤀	H6634	to please	69:5:5 69:6:3 69:15:11 76:12:32
 4	𐤑𐤁𐤅𐤅	H6640	properly, will; concretely, an affair (as a matter	77:1:22 77:2:26 77:2:27 77:5:28
-4	𐤄𐤌𐤀𐤍	H3984	a utensil	78:7:1 100:72:41 100:82:34 100:88:22
-4	𐤅𐤀𐤋𐤉𐤍	H459	these	100:5:6 115:9:3 130:18:3 153:9:102
-4	𐤅𐤌𐤍𐤀𐤉	H4484	numbered	100:40:11 100:43:26 100:54:33 100:54:37
-4	𐤊𐤀𐤕𐤓𐤉𐤌	H870	a place; (adverb) after	100:40:34 100:52:17 100:52:32 100:54:3
+4	𐤅𐤀𐤋𐤉𐤍	H459	these	100:19:38 115:9:3 130:18:3 153:9:102
 4	𐤄𐤕𐤁𐤅𐤕	H956	to lodge over night	133:6:12 218:1:82 220:14:424 220:14:425
 4	𐤌𐤉𐤍𐤀𐤉	H4484	numbered	219:1:103 219:1:115 219:1:185 219:1:248
 4	𐤄𐤊𐤓𐤉𐤆	H3745	to proclaim	220:6:84 220:7:351 220:8:204 220:14:403
@@ -85,7 +78,6 @@
 3	𐤕𐤅𐤓𐤉𐤍	H8450	a bull	15:6:9 15:6:17 15:7:17
 3	𐤕𐤋𐤕𐤄	H8532	three or third	15:6:15 27:6:11 27:6:14
 3	𐤊𐤃𐤍𐤄	H1836	this	24:10:11 27:2:10 27:3:29
-3	𐤉𐤑𐤉𐤁	H3330	fixed, sure; concretely, certainty	27:2:8 78:17:16 100:12:69
 3	𐤃𐤊𐤍	H1797	this	27:2:31 27:7:20 27:7:21
 3	𐤇𐤎𐤐	H2635	a clod	27:2:33 27:2:41 27:2:42
 3	𐤇𐤎𐤐𐤀	H2635	a clod	27:2:35 27:2:43 27:2:45
@@ -104,11 +96,10 @@
 3	𐤈𐤅𐤕	H2908	hunger (as twisting)	27:6:19 40:6:29 42:12:27
 3	𐤉𐤕𐤁	H3488	to sit or dwell	27:7:9 27:7:10 82:14:20
 3	𐤓𐤆𐤉	H7328	to attenuate, i.e. (figuratively) hide; a mystery	46:4:1 136:24:5 139:14:6
+3	𐤌𐤋𐤅𐤇𐤉𐤌	H4416	salt	59:3:12 100:80:35 139:5:9
 3	𐤅𐤀𐤎𐤐𐤓𐤍𐤀	H629	diligently	67:81:3 67:89:20 67:89:72
-3	𐤅𐤎𐤁𐤓	H5452	to bear in mind, i.e. hope	67:93:12 100:35:13 100:41:9
 3	𐤄𐤔𐤒𐤉𐤈𐤅	H7007	harvest	76:13:33 216:30:16 219:1:180
 3	𐤄𐤑𐤁𐤅	H6640	properly, will; concretely, an affair (as a matter	77:5:5 77:6:36 78:17:1
-3	𐤅𐤀𐤕𐤓𐤉𐤌	H870	a place; (adverb) after	100:40:34 100:88:7 100:88:26
 3	𐤄𐤔𐤒𐤉𐤈	H7007	harvest	102:4:8 219:5:13 220:20:204
 3	𐤑𐤁𐤅𐤉𐤌	H6640	properly, will; concretely, an affair (as a matter	132:1:97 132:1:99 216:21:6
 3	𐤄𐤁𐤄𐤉𐤋𐤅	H924	a hurry; only adverb, hastily	143:1:15 216:21:6 220:3:308
@@ -139,6 +130,7 @@
 2	𐤄𐤃𐤌𐤉𐤍	H1917	something stamped to pieces, i.e. a bit	27:2:5 27:3:29
 2	𐤍𐤅𐤋𐤉	H5122	a sink	27:2:5 27:3:29
 2	𐤋𐤏𐤁𐤃𐤅𐤄𐤉	H5649	a servant	27:2:7 27:3:28
+2	𐤉𐤑𐤉𐤁	H3330	fixed, sure; concretely, certainty	27:2:8 78:17:16
 2	𐤏𐤃𐤍𐤀	H5732	a set time; technically, a year	27:2:8 27:2:9
 2	𐤊𐤄𐤋	H3546	to be able	27:2:26 27:4:15
 2	𐤁𐤔𐤌𐤉𐤀	H8065	{the sky (as aloft; the dual perhaps alluding to t	27:2:28 27:6:28
@@ -178,14 +170,12 @@
 2	𐤅𐤉𐤊𐤓𐤆	H3745	to proclaim	44:8:5 220:7:9
 2	𐤉𐤔𐤌𐤔𐤅	H8120	to serve	54:3:10 220:6:185
 2	𐤀𐤍𐤕𐤍	H608	ye	57:1:22 153:7:4
-2	𐤌𐤋𐤅𐤇𐤉𐤌	H4416	salt	59:3:12 139:5:9
+2	𐤋𐤄𐤌𐤍𐤀𐤉	H4484	numbered	67:43:2 67:74:11
 2	𐤅𐤌𐤍𐤀	H4484	numbered	70:28:25 78:8:18
 2	𐤔𐤉𐤕𐤍𐤅	H8361	sixty	71:14:5 220:7:376
 2	𐤅𐤊𐤏𐤅𐤍𐤅𐤕	H3706	thus (only in the formula 'and so forth')	72:3:1 72:3:1
-2	𐤋𐤄𐤔𐤈𐤉𐤍	H2917	clay	100:5:15 100:13:5
-2	𐤁𐤍𐤅𐤎	H1149	to be enraged	100:9:31 217:1:11
-2	𐤄𐤍𐤐𐤒𐤀	H5313	an outgo, i.e. expense	100:16:16 100:18:36
-2	𐤄𐤊𐤓𐤅𐤆	H3744	a herald	100:49:29 100:49:29
+2	𐤄𐤂𐤁𐤅𐤓𐤄	H1401	valiant, or warrior	100:54:11 100:54:31
+2	𐤅𐤕𐤅𐤄𐤅	H8429	to amaze, i.e. (reflex. by implication) take alarm	100:63:24 220:2:333
 2	𐤅𐤂𐤆𐤓𐤕𐤉	H1510	a decree	120:1:53 120:1:53
 2	𐤀𐤋𐤌𐤃𐤊	H1791	this	139:7:50 139:7:51
 2	𐤅𐤁𐤏𐤒𐤓	H6136	a stock	153:5:12 216:9:24
@@ -465,6 +455,8 @@
 1	𐤄𐤊𐤓𐤆	H3744	a herald	55:4:2
 1	𐤅𐤋𐤕𐤅𐤄	H8429	to amaze, i.e. (reflex. by implication) take alarm	67:58:6
 1	𐤄𐤇𐤆𐤅	H2376	a sight	67:60:4
+1	𐤁𐤌𐤍𐤀𐤉	H4484	numbered	67:89:63
+1	𐤅𐤎𐤁𐤓	H5452	to bear in mind, i.e. hope	67:93:12
 1	𐤅𐤄𐤃𐤓𐤄𐤌	H1923	magnificence	67:98:3
 1	𐤁𐤊𐤃𐤁𐤄	H3538	false	67:99:1
 1	𐤊𐤃𐤁𐤄𐤊	H3538	false	67:104:9
@@ -485,6 +477,7 @@
 1	𐤊𐤌𐤀𐤍	H3984	a utensil	75:1:17
 1	𐤁𐤊𐤋𐤅𐤋𐤅𐤕	H3890	properly, adhesion, i.e. (as preposition) with	76:6:7
 1	𐤋𐤉𐤕𐤁	H3488	to sit or dwell	77:5:16
+1	𐤄𐤌𐤀𐤍	H3984	a utensil	78:7:1
 1	𐤋𐤌𐤀𐤍	H3984	a utensil	78:13:6
 1	𐤄𐤌𐤍𐤀	H4484	numbered	78:14:8
 1	𐤎𐤓𐤊	H5632	an emir	78:17:12
@@ -492,26 +485,11 @@
 1	𐤅𐤊𐤃𐤁𐤄	H3538	false	81:8:91
 1	𐤋𐤌𐤃𐤊	H1791	this	87:6:22
 1	𐤌𐤄𐤃𐤓𐤌	H1923	magnificence	87:19:10
-1	𐤅𐤄𐤏𐤒𐤓𐤅𐤕	H6136	a stock	100:2:9
-1	𐤅𐤄𐤕𐤉𐤁𐤄	H8421	specifically (transitive and ellip.) to reply	100:3:5
-1	𐤊𐤅𐤓𐤎𐤍	H3764	a throne	100:3:15
-1	𐤄𐤏𐤒𐤓𐤅𐤕	H6136	a stock	100:7:1
-1	𐤀𐤓𐤏𐤄	H772	the earth; by implication (figuratively) low	100:8:4
-1	𐤅𐤓𐤆𐤄	H7328	to attenuate, i.e. (figuratively) hide; a mystery	100:10:15
-1	𐤅𐤄𐤐𐤎	H6447	the palm (of the hand, as being spread out)	100:11:4
-1	𐤀𐤁𐤉𐤕	H956	to lodge over night	100:12:6
-1	𐤊𐤕𐤓𐤉𐤄𐤌	H8648	two	100:13:4
-1	𐤁𐤊𐤕𐤓𐤉𐤄𐤌	H8648	two	100:13:4
-1	𐤅𐤁𐤏𐤁𐤅𐤃𐤄	H5649	a servant	100:14:27
-1	𐤅𐤁𐤏𐤁𐤅𐤃𐤕𐤌	H5649	a servant	100:14:27
-1	𐤅𐤄𐤌𐤏𐤉𐤋	H4606	(only in plural as singular) the setting (of the s	100:18:18
-1	𐤄𐤌𐤏𐤃𐤍𐤄	H5732	a set time; technically, a year	100:31:43
-1	𐤑𐤁𐤅𐤉	H6640	properly, will; concretely, an affair (as a matter	100:32:62
-1	𐤅𐤇𐤑𐤐	H2685	properly, to shear or cut close; figuratively, to 	100:42:18
-1	𐤌𐤄𐤍𐤅𐤋𐤅	H5122	a sink	100:49:30
-1	𐤁𐤌𐤀𐤍	H3984	a utensil	100:61:20
-1	𐤋𐤌𐤍𐤀𐤉	H4484	numbered	100:64:3
-1	𐤅𐤌𐤀𐤍	H3984	a utensil	100:80:61
+1	𐤊𐤅𐤓𐤎𐤍	H3764	a throne	100:10:13
+1	𐤕𐤉𐤁𐤕	H8421	specifically (transitive and ellip.) to reply	100:15:11
+1	𐤅𐤓𐤆𐤄	H7328	to attenuate, i.e. (figuratively) hide; a mystery	100:44:27
+1	𐤅𐤄𐤐𐤎	H6447	the palm (of the hand, as being spread out)	100:48:42
+1	𐤌𐤍𐤅𐤕𐤉𐤄𐤌	H8429	to amaze, i.e. (reflex. by implication) take alarm	100:53:14
 1	𐤋𐤄𐤔𐤕𐤉𐤍	H8361	sixty	116:4:5
 1	𐤁𐤍𐤅𐤓𐤀	H5135	fire	116:17:12
 1	𐤁𐤍𐤂𐤅𐤍	H5665	Abed-Nego, the name of Azariah	119:8:4
@@ -533,6 +511,7 @@
 1	𐤁𐤕𐤒𐤋𐤄	H8625	to balance	206:1:15
 1	𐤀𐤅𐤍𐤕𐤍	H608	ye	208:1:150
 1	𐤊𐤌𐤏𐤉𐤋	H4606	(only in plural as singular) the setting (of the s	216:20:7
+1	𐤁𐤍𐤅𐤎	H1149	to be enraged	217:1:11
 1	𐤀𐤍𐤉𐤕𐤍𐤅	H608	ye	217:1:15
 1	𐤄𐤕𐤉𐤁𐤅𐤕	H8421	specifically (transitive and ellip.) to reply	218:2:27
 1	𐤊𐤓𐤎𐤍𐤅	H3764	a throne	218:2:195
@@ -553,7 +532,6 @@
 1	𐤋𐤉𐤈𐤅𐤓	H2906	a rock or hill	220:1:323
 1	𐤎𐤁𐤓𐤅	H5452	to bear in mind, i.e. hope	220:2:111
 1	𐤌𐤎𐤁𐤉𐤓𐤉𐤌	H5452	to bear in mind, i.e. hope	220:2:292
-1	𐤅𐤕𐤅𐤄𐤅	H8429	to amaze, i.e. (reflex. by implication) take alarm	220:2:333
 1	𐤅𐤇𐤃𐤅𐤕𐤌	H2323	new	220:3:20
 1	𐤏𐤁𐤃𐤅𐤕𐤌	H5649	a servant	220:4:44
 1	𐤅𐤄𐤋𐤉𐤊𐤅𐤕	H1983	properly, a journey, i.e. (by implication) toll on	220:4:137

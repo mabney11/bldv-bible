@@ -64,6 +64,9 @@ const OT_STEPS = [
   // re-runnable and must precede fix-apocrypha-ords (whose scope is canon_id > 66).
   ['python', ['assign-canon-ids.py'],                        'promote the curated writings to their canon_ids (Jasher, Azariah, Testaments…)'],
   ['node', ['fix-apocrypha-ords.mjs'],                       'backfill ord_c/ord_v on the re-inserted apocrypha rows'],
+  // 2026-12-27 (fieldy): Jasher translated from its own Hebrew — its verses, readings and English replace the old English the
+  // reload above brings back. Before fill-from-transliteration, which would make Hebrew out of that English again.
+  ['python', ['import-jasher.py'],                           'Jasher + its preface: the Hebrew in the usual verses and its own translation (server/jasher/app)'],
   // Words of Azariah: the two KJV errata in the backup text ("0 you dews", "mountains"
   // for the Greek's fountains) + its canon/ordinal promotion; the Hebrew half of the
   // script is skipped once it exists, so this is idempotent on every run.

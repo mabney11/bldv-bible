@@ -21,6 +21,7 @@ import sqlite3, argparse
 # canon_id : (display name, [ (corpus, code) members that are the SAME writing ])
 REGISTRY = {
  100: ("Jasher",                 [("HEB","YASHAR"), ("ENG","BOOK_OF_JASHER")]),
+ 221: ("Preface to Jasher",      [("HEB","YASHAR_PREFACE"), ("ENG","JASHER_PREFACE")]),   # the printer's preface, import-jasher.py
  101: ("1 Adam and Eve",         [("ENG","1_ADAM_AND_EVE")]),
  102: ("2 Adam and Eve",         [("ENG","2_ADAM_AND_EVE")]),
  103: ("Testament of Reuben",    [("ENG","TESTAMENT_OF_REUBEN")]),

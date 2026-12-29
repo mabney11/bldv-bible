@@ -3,33 +3,27 @@ corpus: C:\Users\fieldy\dev\projects\the-scriptures-app\paleo-studio\server\corp
 index:  C:\Users\fieldy\dev\projects\the-scriptures-app\paleo-studio\server\surface-index.db
 
   index BHS: 490,052 occurrences / 39 books
-  index HEB: 1,564,460 occurrences / 165 books
+  index HEB: 1,483,765 occurrences / 166 books
 
-  tokens_nt: 1,496,408 rows
+  tokens_nt: 1,368,549 rows
   columns:   book_id, chapter, verse, token_ordinal, word_raw, pos, morph, strongs, source_id
 
 ── WHAT CHANGES ─────────────────────────────────────────────────────────
-  rows:   tokens_nt 1,496,408  ->  projection 1,496,425
-  verses: in both 71,794, only in tokens_nt 0, only in the index 1
-  of the shared verses, 71,794 (100.0%) tokenize identically
-  where they do, Strong's agree on 1,457,759 and DISAGREE on 100 (0.0%)
+  rows:   tokens_nt 1,368,549  ->  projection 1,415,730
+  verses: in both 69,825, only in tokens_nt 0, only in the index 2,022
+  of the shared verses, 69,825 (100.0%) tokenize identically
+  where they do, Strong's agree on 1,335,064 and DISAGREE on 6 (0.0%)
 
   Disagreements (the index value is the one the reader already shows):
-    70:33:24.2 𐤅𐤌𐤔𐤀  tokens_nt=H4853  index=H4854
-    77:3:6.4 𐤀𐤃𐤌  tokens_nt=H1826  index=H120
-    82:14:20.17 𐤁𐤄𐤉𐤌𐤉𐤍  tokens_nt=H3225  index=H3231
-    100:8:13.20 𐤅𐤓𐤏𐤅  tokens_nt=H7451  index=H7489
-    100:32:70.17 𐤅𐤌𐤔𐤀  tokens_nt=H4853  index=H4854
-    100:60:30.9 𐤋𐤇𐤋𐤋  tokens_nt=H2490  index=H2491
-    100:79:21.15 𐤀𐤃𐤌  tokens_nt=H1826  index=H120
-    101:31:2.15 𐤋𐤌𐤋𐤊𐤅𐤕𐤉  tokens_nt=H4437  index=H4428
-    101:33:6.4 𐤕𐤔𐤅𐤁𐤕𐤅  tokens_nt=H7725  index=H7673
-    101:63:7.9 𐤅𐤆𐤓𐤏𐤕  tokens_nt=H2221  index=H2232
-    101:70:3.6 𐤌𐤓𐤀𐤉𐤄𐤌  tokens_nt=H7200  index=H4758
-    102:17:6.15 𐤌𐤓𐤀𐤉𐤄𐤌  tokens_nt=H7200  index=H4758
+    41:13:11.5 𐤀𐤋  tokens_nt=H413  index=H408
+    42:8:49.11 𐤀𐤋  tokens_nt=H413  index=H408
+    42:12:11.10 𐤀𐤋  tokens_nt=H413  index=H408
+    42:12:22.8 𐤀𐤋  tokens_nt=H413  index=H408
+    50:4:6.1 𐤀𐤋  tokens_nt=H413  index=H408
+    200:1:36.3 𐤀𐤋  tokens_nt=H413  index=H408
 
 ── TRANSLATION LINKS ────────────────────────────────────────────────────
-  35,515 links total, 331 bound to HEB.
+  35,546 links total, 331 bound to HEB.
   already correct: 250   remappable: 0   NEEDS ATTENTION: 81
     link 124921 @ 1:1:7: ordinal 4 not in tokens_nt
     link 124925 @ 1:1:7: "𐤄𐤌𐤉𐤌" occurs 2x in the new cut — ambiguous
@@ -47,8 +41,8 @@ index:  C:\Users\fieldy\dev\projects\the-scriptures-app\paleo-studio\server\surf
   Those are left EXACTLY as they are — relink them by hand in the Studio.
 
 ── APPLYING ─────────────────────────────────────────────────────────────
-  tokens_nt rebuilt: 1,496,425 rows projected from the index.
-  previous table kept as tokens_nt_pre_sync_20261211_4 — delete it yourself once satisfied.
+  tokens_nt rebuilt: 1,415,730 rows projected from the index.
+  previous table kept as tokens_nt_pre_sync_20261229 — delete it yourself once satisfied.
   81 link(s) left untouched — see the list above.
 
 ── NEXT ─────────────────────────────────────────────────────────────────

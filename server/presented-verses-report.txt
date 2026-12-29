@@ -1,4 +1,4 @@
-PRESENTED gate — 126 non-Masoretic books in the reader (Masoretic books: verify-site-verses)
+PRESENTED gate — 127 non-Masoretic books in the reader (Masoretic books: verify-site-verses)
   Hebrew baked but not in tokens_nt (FATAL, fix: node sync-heb-tokens.mjs --apply): 0 verses
   English without Hebrew: 27 verses · Hebrew without English: 0 verses · books with neither: 0
   baseline: presented-verses-baseline.json (counts may only go down)

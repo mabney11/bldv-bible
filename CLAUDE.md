@@ -61,6 +61,38 @@ Rebake gate failed again.
 rendered square `strongs_def`; ENG 147:2:12 held a stray dagesh; holyLand.js held 878 square characters and
 CheatsheetLong.js 26. All baked (corpus rows by the pipeline's first `--fix` run).
 
+## JASHER FROM ITS OWN HEBREW, IN THE APP LIKE EVERY BOOK — import-jasher.py (2026-12-28)
+fieldy: "Jasher doesnt need its own html. I want the text available in my BLD reader and AIT" / "there shouldnt be any empty verses" /
+"wrong roots should be fixed, but remember this is a part of my BLD bible reading experience, not something new".
+- canon 100 = the usual 91 chapters (3,910 verses), Hebrew = the printed Hebrew cut into them (was 308 passages + Hebrew made from the old English);
+  canon 221 "Preface to Jasher" (73 verses), placed before it. `bash scripts/install-jasher.sh` = import, index, sync-heb-tokens, render, mirror.
+- lexicon/heb-ai-readings/<canon>.json with "baseline": true = a book translated word by word from its own Hebrew: its untouched BLD verses are written
+  with each word's `en` (modform-lib withOwnEnglish; only when the words are the words read), not the lexicon gloss; the 92% Greek check skips it.
+- Every word (89,125) has a reading: Strong's kept where it fits the word's English in its verse, else the number of that spelling / root that does.
+- AIT = mirror source 'ai-heb' (corpus.db ENG text_src, src paleo-studio:jasher-from-hebrew).
+- 41 verses the print lacks have Hebrew made from the English (src paleo-studio:from-english). server/jasher/README.md.
+Tested with the real build, merge-modforms and gates on a cut-down corpus (OT + Matthew + Jasher); not run on the full databases or seen in a browser.
+
+## ONE GLOSS PER WORD, EVERYWHERE — word-gloss.cjs; "↺ HEBREW BASELINE" IN THE STUDIO (2026-12-27)
+fieldy (Numbers 24:20 𐤏𐤃𐤉 H5703 "Forever" in the reader, "ornament / adornment" on the Roots page): "things should be consistent everywhere".
+- Cause: the Roots / Surfaces / Gloss Studio verse cards live-parsed every OT verse with their own gloss lookup (whole spelling 𐤏𐤃𐤉 = H5716), the
+  reader's chips had a second lookup, the reading text a third. 27,446 OT words read differently on the Roots page than in the reader.
+- `server/word-gloss.cjs` `wordGloss()` = THE order (never write a second copy): <letters>_H### -> <letters>_<particle pos> -> bare H### (not H9xxx; held
+  back when it only repeats the transliteration) -> lexicon / hebrew-extra by the STRONG'S root, then the written letters unless they are another
+  number's root (𐤉𐤅𐤎𐤐 H3254 is not Joseph) -> <letters>_noun / _verb / _qal … by the word's tags. Used by server.js `glossChip` (groupSurfaceTokens AND
+  parseHebrewData) and merge-modforms `mechHead`. A gloss baked from another spelling no longer stays: the word shows its placeholder.
+- `bhsVerseWords` serves the reader's baked rows through groupSurfaceTokens; live parse only when the index does not hold the verse word for word.
+- Measured (377,426 non-name words, OT + NT): chip = sentence for all but 22. Reading text also fixed: "Ilayak (my _ over yours [you])" -> "(over [you])",
+  "Bak (within him [you f])" -> "(in [you f])". Names are not in this: a chip shows the placeholder where the sentence has the verse's English name.
+- Bare H### entries (13 differ from the lexicon: H7200 see/look vs saw, H6440, H2896 …) win over the lexicon, as on the Root page's Definition. A number's
+  own `<letters>_H###` beats both.
+fieldy (2 Esdras 15:4, an old English verse he had saved with one word changed): "my baseline is to have the hebrew text with placeholder glosses for me to fill in".
+- Only saved verse still in English form. Studio: "↺ Hebrew baseline" beside History (owner) -> POST /api/translate/revert: saved version to History, then the
+  verse = corpus.db's baseline, untouched again (was: original_text, the old English). studio-sync takes the same baseline for a verse handed back on the
+  other side. No pipeline step rewrites a saved verse (2026-10-31 rule stands).
+- Still English on purpose (Hebrew numbered differently): ~250 verses, nearly all Jasher, a few Tobit.
+Tested with the real server code on his DBs read-only + a copy of translation.db; not seen in a browser.
+
 ## THE HEB EDITION SWEPT AND HARDENED — GENERATED "AI READINGS" REMOVED, HEBREW NEVER ARAMAIC, QUOTES IN THE BASELINE (2026-12-25)
 fieldy (Luke 11:2 "ABan ([I] Son) ShaBaShaYawamam (who in who day)" for Our Father / which art in heaven): "this is a staple passage and
 tokens should not disagree with the known translation. The prayer is not in quotes" / "The hebrew needs to be treated like my OT hebrew and

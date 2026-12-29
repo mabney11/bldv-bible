@@ -30,7 +30,7 @@ export const MIRROR_NOTICE_SHORT = `Common English cross-reference — not the B
 
 // The mirror button names the English it shows (fieldy, 2026-12-16: "BLD | KJV ... ASV if ASV, AIT").
 // A chapter can mix sources (KJV with an AI-filled gap); the button names the one most of its verses use.
-export const MIRROR_SHORT = { kjv: 'KJV', asv: 'ASV', web: 'WEB', whiston: 'Whiston', 'ai-geez': 'AIT', claude: 'AIT', pd: 'PD' };
+export const MIRROR_SHORT = { kjv: 'KJV', asv: 'ASV', web: 'WEB', whiston: 'Whiston', 'ai-geez': 'AIT', 'ai-heb': 'AIT', claude: 'AIT', pd: 'PD' };
 export function mirrorLabel(verses, sources) {
   const n = new Map();
   for (const v of verses || []) if (v && v.source && (v.text || '').trim()) n.set(v.source, (n.get(v.source) || 0) + 1);
