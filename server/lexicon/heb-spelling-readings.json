@@ -55867,6 +55867,38 @@
 "My"
 ]
 ]
+],
+"52|4|17|6": [
+"H3947",
+"verb",
+[
+[
+"𐤍",
+"We · passive"
+],
+[
+"𐤋𐤒𐤇",
+"ROOT"
+]
+]
+],
+"58|11|5|7": [
+"H369",
+"nega",
+[
+[
+"𐤅",
+"And"
+],
+[
+"𐤀𐤉𐤍",
+"WORD"
+],
+[
+"𐤍𐤅",
+"Him"
+]
+]
 ]
 },
 "_note": "HEB edition, by SPELLING (2026-12-25 sweep, fieldy: \"my entire corpus needs to be swept and hardened\"). \"word as written|the number it had been read with\" -> [Strong's ('' = a name Strong's never numbered), part of speech, chips [letters, label]] (labels: heb-ai/labels.json). Every occurrence with that wrong number takes the corrected reading; an occurrence set by hand (heb-occurrence-overrides.json) or read word by word (heb-ai-readings) still wins; a 4th field lists books (canon ids) it does not hold for. al_imperfect: 𐤀𐤋 before a verb with a subject prefix is \"not\" (H408), never \"to\" (H413). Applied by build-surface-index.js on every build, etched readings too.",
