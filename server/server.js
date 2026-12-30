@@ -4990,6 +4990,8 @@ function applyLocOverridesToRawRows(rows, locationOverrides, book_id, chapter, v
     if (snRenumber && Object.keys(snRenumber).length) {
         for (const r of rows) if (r.strongs) r.strongs = applySnRenumber(r.strongs, snRenumber);
     }
+    // a place whose pronoun differs from the rest of its spelling (Jeremiah 44:16 "we"): the same tag the index bakes
+    for (const r of rows) if (r.morph !== undefined) r.morph = GL_LABELS.placeMorph(r.morph, book_id != null ? book_id : r.book_id, chapter != null ? chapter : r.chapter, verse != null ? verse : r.verse, r.token_ordinal, r.word_raw);
     if (!locationOverrides || !Object.keys(locationOverrides).length) return rows;
     for (const r of rows) {
         const bk = book_id != null ? book_id : r.book_id;

@@ -316,7 +316,10 @@ export function verseWordsLoader(sdb) {
         continue;
       }
       let comps; try { comps = JSON.parse(r.components || '[]'); } catch { comps = []; }
-      comps = comps.filter(x => x && x.paleo);
+      // a stem chip with no letters ("[passive]", "[causing]") is a modification like any other: the reading text says it too
+      // (fieldy 2026-12-30: "Nothing should be dropped")
+      comps = comps.filter(x => x && (x.paleo || (/^vbs-/.test(x.css || '') && x.translation)));
+      if (!comps.some(x => x.paleo)) comps = [];
       { const ov = LOC[`${b}:${c}:${v}:${r.ord}`];
         if (ov && typeof ov.strongs === 'string' && /^H\d+[a-z]?$/i.test(ov.strongs)
             && (!ov.word_raw || locLetters(ov.word_raw) === locLetters(r.word_raw))) {
@@ -684,7 +687,7 @@ export function baseGloss(word, gloss, verseEng = '') {
   const keepCap = t => NAME_ENG.has(low(t)) || REVERENT.has(t.replace(/[’']s$/, '')) || isNameTr(t) || /^[A-Z][a-z]*(?:a[a-z]){2,}$/.test(t);   // Alahayam, Yasharaal
   const cased = body.map(t => (/^[A-Z][a-z]/.test(t) && !keepCap(t)) ? lowerFirst(t) : t);
   // the stem's own chip: 𐤕 [Reflexive] (vbs-hit), [Causing] (vbs-hif) — modifications that exist
-  const refl = word.comps.some(c => c.css === 'vbs-hit') ? '[reflexive]' : word.comps.some(c => c.css === 'vbs-hif') ? '[causing]' : '';
+  const refl = word.comps.some(c => c.css === 'vbs-hit') ? '[reflexive]' : [word.comps.some(c => c.css === 'vbs-hif') && '[causing]', word.comps.some(c => c.css === 'vbs-nif') && '[passive]'].filter(Boolean).join(' ');
   // the stem sits on the verb itself: "to [causing] wise", "you [reflexive] bow down"
   const at = cased.findIndex(t => isContent(t));
   if (refl) cased.splice(at < 0 ? 0 : at, 0, refl);

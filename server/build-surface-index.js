@@ -1682,7 +1682,9 @@ function parseToken(wordRaw, pos, morph, strongs) {
     }
 
     applyFlatLabels(components);
-    GL.grammarLabels(components, () => ({ pos, ...attributes, sn: strongs }));   // labels from the tags (2026-12-12)
+    // heb: true for a Hebrew word — its stem chip and its "no pronoun" letters are settled in LABELS FROM THE TAGS below, not
+    // here, because the HEB edition is composed from these parses and may borrow the wrong stem of an unpointed spelling
+    GL.grammarLabels(components, () => ({ pos, ...attributes, sn: strongs }), { heb: !(attributes['st'] === 'd' || isAramaicSN(strongs)) });   // labels from the tags (2026-12-12)
     aramaicLabels(components, () => ({ pos, ...attributes, sn: strongs }));   // tags say what an Aramaic letter is (2026-12-12)
     transliterateBlock(components);
     const SUFFIX_CSS = ['nme-','prs-','vbe-','uvf-','mod-suff-unk'];
@@ -1725,6 +1727,20 @@ const src = new Database(BIBLE_DB); // NOTE: readonly:true blocks locking_mode=E
 // the local server has it open (widget Rebake, 2026-09-24) -- plain shared
 // reads are fine there.
 if (process.platform !== 'win32') src.pragma('locking_mode = EXCLUSIVE'); // device-bridge WAL/mmap workaround, see project memory
+// CORRECTED PRONOUN TAGS (fieldy 2026-12-30): this build reads a temporary copy of tokens_bhs, under the same name, with the
+// places of lexicon/bhs-pronoun-fixes.json (and Jeremiah 44:16) put right — so the word parse, the occurrences and the HEB
+// alignment all see one text. corpus.db itself is not written.
+{
+    src.exec('CREATE TEMP TABLE tokens_bhs AS SELECT * FROM main.tokens_bhs ORDER BY rowid; CREATE INDEX temp.ix_bhs_ref_fixed ON tokens_bhs(book_id, chapter, verse, token_ordinal)');
+    const get = src.prepare('SELECT word_raw, morph FROM tokens_bhs WHERE book_id=? AND chapter=? AND verse=? AND token_ordinal=?');
+    const put = src.prepare('UPDATE temp.tokens_bhs SET morph=? WHERE book_id=? AND chapter=? AND verse=? AND token_ordinal=?');
+    let n = 0, stale = 0;
+    for (const k of [...Object.keys(GL.WHERE), ...Object.keys(GL.pronounFixes())]) {
+        const at = k.split('|').map(Number), r = get.get(...at), m = r && GL.placeMorph(r.morph, ...at, r.word_raw);
+        if (r && m !== r.morph) { put.run(m, ...at); n++; } else stale++;
+    }
+    console.log(`  pronoun tags corrected: ${n} places (lexicon/bhs-pronoun-fixes.json)${stale ? `; ${stale} lines no longer match their word` : ''}`);
+}
 
 // Count total tokens for progress (punctuation tokens are not surfaces — skip)
 const { total_tokens } = src.prepare(`SELECT COUNT(*) AS total_tokens FROM tokens_bhs WHERE pos != 'punct'`).get();
@@ -2810,6 +2826,7 @@ if (hebResult) {
     console.log(`  Hebrew, not Aramaic: ${st.words.toLocaleString()} HEB words (${st.surfaces.toLocaleString()} surfaces) moved from an Aramaic number to the Hebrew one` +
                 (st.ex.length ? ` (${st.ex.join(', ')})` : '') + `; ${st.left.toLocaleString()} words with no Hebrew counterpart — server/heb-aramaic-left.txt`);
 }
+let afterReadings = () => {};
 // LABELS FROM THE TAGS (fieldy 2026-12-12: "I need all modifications to be correct" / "yes lets fix the labels") —
 // grammar-labels.cjs on every surface (BHS + HEB, etched records too): a chip says what the word's own Masoretic tags
 // (its morph; an HEB word carries the tags of the BHS word it was read as) say the letter does. Aramaic words keep
@@ -2822,12 +2839,145 @@ if (hebResult) {
         const t = GL.parseTags(v.pos, v.morph, v.strongs);
         if (!heb && (t.st === 'd' || isAramaicSN(v.strongs))) return;   // the HEB edition is Hebrew (2026-12-25)
         let comps; try { comps = JSON.parse(v.components_json || '[]'); } catch { return; }
-        const n = heb ? GL.grammarLabelsChecked(comps, t) : GL.grammarLabels(comps, () => t);
+        t.word = letters(v.word_raw);
+        // an HEB word's pronoun is the one its letters write, whatever the borrowed tag says (𐤊𐤌 is "you all" though 𐤊 was borrowed);
+        // 𐤍𐤅 alone can be "us" or "him", so there the tag decides
+        if (heb) {
+            const c = comps.find(x => x && x.joinedEnding), code = c && (c.css || '').slice(4);
+            if (c && c.paleo !== '𐤍𐤅' ? (GL.OBJ[code] && code !== t.prs) : (c && t.prs !== '3ms' && t.prs !== '1cp')) { t.prs = code; delete t.suf; }
+            if (c && comps.some(x => x && x.css === 'nme-j' && x.translation === '[Plural]')) t.nu = 'pl';
+        }
+        const own = heb && (t.prs === 'absent' || t.pos === 'nmpr') && comps.some(c => c && /^prs-/.test(c.css || '') && (c.paleo === '𐤅' || c.paleo === '𐤍')) ? bareTags(v, comps, t) : null;
+        if (own) Object.assign(t, own);
+        const n = heb ? GL.grammarLabelsChecked(comps, t, { bare: !!own }) : GL.grammarLabels(comps, () => t);
         if (n < 0) { glStat.kept = (glStat.kept || 0) + 1; kept.push(`${v.word_raw}\t${v.strongs}\t${v.morph}\t${comps.map(c => `${c.paleo || ''} ${c.translation || ''}`).join(' + ')}`); return; }
         if (n) { v.components_json = JSON.stringify(comps); glStat.surfaces++; glStat.chips += n; }
     };
+    // NOTHING IS DROPPED (fieldy 2026-12-30), HEB edition. An HEB word holds the tags of a BHS word of its spelling, and an
+    // unpointed spelling can be two stems (𐤉𐤋𐤒𐤇 "he took" / "he was taken"). So a stem no letter writes, and "this 𐤅 is no
+    // pronoun", are said of an HEB word only when the Masoretic words of the same letters and root agree (all, or 95 in 100); the rest are
+    // listed in server/heb-stem-review.txt, never guessed.
+    // The letters compared are the WRITTEN ones (word_raw), not the chips: a chip shows the root with its dropped letters back.
+    const kindOf = t => (/^(ptc|inf)/.exec(t.vt || '') || [t.vt ? 'fin' : ''])[0];
+    const letters = x => [...String(x || '')].filter(ch => ch >= '\u{10900}' && ch <= '\u{10915}').join('');
+    const verbOf = (v, comps, whole) => {   // the word without its "and / the / in" (and without its pronoun unless whole) + its root's number
+        const r = GL.headAt(comps, comps.map((_, i) => i)); if (r === undefined) return null;
+        let w = letters(v.word_raw), end = '';
+        for (const c of comps.slice(0, r)) { if (!/^mod-(conj|art|prep)$/.test((c && c.css) || '')) break; if (!w.startsWith(c.paleo || '')) return null; w = w.slice((c.paleo || '').length); }
+        if (!whole) { for (const c of comps.slice(r + 1)) if (c && /^prs-/.test(c.css || '')) end += c.paleo || ''; if (end && w.endsWith(end)) w = w.slice(0, -end.length); }
+        return { r, key: w + '|' + String((comps[r].sn || v.strongs || '')).replace(/^H*(\d+).*$/, 'H$1') };
+    };
+    const rowKey = (w, sn, pos, morph) => `${w}\u0000${sn ? 'H' + String(sn).replace(/^H+/, '') : ''}\u0000${pos || ''}\u0000${morph || ''}`;
+    const seen = new Map(); for (const o of allOccurrences) { const k = rowKey(o.word_raw, o.strongs, o.pos, o.morph); seen.set(k, (seen.get(k) || 0) + 1); }
+    const stems = new Map(), bare = new Map(), suffixed = new Set();   // letters|SN -> { stem: count } / the tags of the words with no pronoun / words with one
+    for (const v of surfaceMap.values()) {
+        const t = GL.parseTags(v.pos, v.morph, v.strongs); if (t.pos !== 'verb' && t.pos !== 'nmpr') continue;
+        const w = letters(v.word_raw), sn = '|' + String(v.strongs || '').replace(/^H*(\d+).*$/, 'H$1'), n = seen.get(rowKey(v.word_raw, v.strongs, v.pos, v.morph)) || 1;
+        if (t.pos === 'verb') { const m = stems.get(w + sn) || stems.set(w + sn, {}).get(w + sn); m[t.vs || '?'] = (m[t.vs || '?'] || 0) + n; }
+        if (t.prs && t.prs !== 'absent') {   // tokens_bhs writes no pronoun letters: they are only in the chips
+            let comps; try { comps = JSON.parse(v.components_json || '[]'); } catch { continue; }
+            const end = comps.filter(c => c && /^prs-/.test(c.css || '')).map(c => c.paleo || '').join('');
+            suffixed.add((end && w.endsWith(end) ? w : w + end) + sn);
+        } else (bare.get(w + sn) || bare.set(w + sn, new Set()).get(w + sn)).add(`${t.ps || ''}|${t.gn || ''}|${t.nu || ''}|${kindOf(t)}`);
+    }
+    /** The person / gender / number of the Masoretic words spelled exactly so, when none of them has a pronoun and all agree; else null. */
+    const bareTags = (v, comps, t) => {
+        const w = verbOf(v, comps, true); if (!w || suffixed.has(w.key)) return null;
+        const s = bare.get(w.key); if (!s || s.size !== 1) return null;
+        const [ps, gn, nu, kind] = [...s][0].split('|'); if (kind !== kindOf(t)) return null;
+        if (ps !== 'p1' && comps.some(c => c && c.css === 'pfm-1cp')) return null;   // its own 𐤍 says "we"
+        return { ...(ps && { ps }), ...(gn && { gn }), ...(nu && { nu }) };
+    };
+    const stemStat = { surfaces: 0, chips: 0, words: 0, open: 0, rows: [] };
+    const UNWRITTEN = /^(nif|hif|hof|pual|qpas|poal|polp)$/;
+    const hebStem = v => {
+        let comps; try { comps = JSON.parse(v.components_json || '[]'); } catch { return; }
+        const k = verbOf(v, comps, false); if (!k || comps[k.r].css !== 'root') return;
+        const m = stems.get(k.key), own = (GL.parseTags(v.pos, v.morph, v.strongs).vs) || '', all = m ? Object.keys(m) : [];
+        const total = all.reduce((x, y) => x + m[y], 0), top = all.find(x => m[x] >= 0.95 * total);   // 𐤉𐤊𐤅: causing 214 times, once passive
+        if (top && UNWRITTEN.test(top) && (own === top || (!own && v.pos === 'verb' && all.length === 1 && total >= 2))) {
+            const n = GL.stemChips(comps, k.r, top); if (!n) return;
+            v.components_json = JSON.stringify(comps); stemStat.surfaces++; stemStat.chips += n; stemStat.words += v.count || 0; return;
+        }
+        if (own ? !UNWRITTEN.test(own) : !all.some(x => UNWRITTEN.test(x))) return;   // borrowed as Qal / Piel: nothing is missing
+        const trial = comps.map(c => ({ ...c })); if (!GL.stemChips(trial, k.r, UNWRITTEN.test(own) ? own : all.find(x => UNWRITTEN.test(x)))) return;   // it already says its stem
+        stemStat.open += v.count || 0;
+        stemStat.rows.push([v.count || 0, v.word_raw, v.strongs, own || '-', all.length ? all.map(x => `${x} ${m[x]}`).join(', ') : 'no Masoretic word of these letters', comps.map(c => `${c.paleo || ''} ${c.translation || ''}`).join(' + ')]);
+    };
+    // A verb has ONE subject prefix. An HEB word built on a BHS perfect kept the unwritten 𐤉 [He/it] that parse adds to a perfect,
+    // behind its own written prefix (𐤕𐤇𐤐𐤑 "[She/it] [He/it] …"): the unwritten one goes. A 𐤕 after the prefix is the reflexive
+    // stem's (𐤕𐤕𐤒𐤅𐤌𐤌𐤅), and the Niphal 𐤍 is [Passive], never "[We]". Written letters never change.
+    const onePrefix = v => {
+        let comps; try { comps = JSON.parse(v.components_json || '[]'); } catch { return; }
+        const isPfm = c => c && /^pfm-/.test(c.css || '') && c.css !== 'pfm-ptcp' && c.paleo;
+        const first = comps.find(c => isPfm(c) && !c.synthetic); let hit = false;
+        if (first) {
+            const out = comps.filter(c => !(isPfm(c) && c.synthetic)); if (out.length !== comps.length) { comps = out; hit = true; }
+            const i = comps.indexOf(first), n = comps[i + 1];
+            if (isPfm(n) && n.paleo === '𐤕') { n.css = 'vbs-hit'; n.translation = '[Reflexive]'; hit = true; }
+        }
+        // ONE PRONOUN ENDING, CUT IN TWO: 𐤀𐤄𐤁𐤕𐤉𐤊𐤌 "I loved you all" (John 15:12) read "[Your] [Their]"; 𐤉 before another pronoun is
+        // the plural (or the word's own spelling), never "my" (𐤉𐤅 "his …s" read "[My/Of] [His]").
+        {
+            const t = GL.parseTags(v.pos, v.morph, v.strongs), last = comps.length - 1, x = comps[last - 1], y = comps[last];
+            const r = GL.headAt(comps, comps.map((_, i) => i)), sfx = c => c && c.paleo && /^(prs-|nme-(j|jm|emph|own)$|mod-suff-unk$)/.test(c.css || '');
+            const noun = /^(subs|adjv)$/.test(t.pos) || /^ptc/.test(t.vt || ''), obj = t.pos === 'verb' ? !/^(ptc|inf)/.test(t.vt || '') : !/^(subs|adjv|nmpr)$/.test(t.pos);
+            const JOIN = { '𐤊𐤌': '2mp', '𐤊𐤍': '2fp', '𐤄𐤌': '3mp', '𐤄𐤍': '3fp', '𐤄𐤅': '3ms' };
+            if (r !== undefined && last - 1 > r && sfx(x) && sfx(y)) {
+                const pr = JOIN[x.paleo + y.paleo];
+                if (pr && /^prs-/.test(x.css)) {
+                    comps.splice(last - 1, 2, { ...x, paleo: x.paleo + y.paleo, translit: '', css: 'prs-' + pr, translation: `[${(obj ? GL.OBJ : GL.POSS)[pr]}]`, joinedEnding: true });
+                    delete comps[last - 1].partOfWord; hit = true; joinStat++;
+                }
+            }
+            const z = comps.length - 1, yod = comps[z - 1], end = comps[z];
+            if (r !== undefined && z - 1 > r && yod.paleo === '𐤉' && yod.css === 'prs-1cs' && end && /^prs-/.test(end.css || '') && /^(𐤅|𐤍𐤅|𐤊|𐤊𐤌|𐤄𐤌|𐤄𐤍)$/u.test(end.paleo || '')) {
+                if (noun && !/^H(1|251|6310|2524)$/.test(String(v.strongs || ''))) { yod.css = 'nme-j'; yod.translation = '[Plural]'; }
+                else { yod.css = 'nme-own'; yod.partOfWord = true; yod.translation = ''; }
+                end.joinedEnding = true; hit = true; joinStat++;
+            }
+        }
+        for (const c of comps) if (c && c.css === 'vbs-nif' && c.translation !== '[Passive]') { c.translation = '[Passive]'; hit = true; }
+        if (!hit) return;
+        v.components_json = JSON.stringify(comps);
+        if (v.rendered_paleo != null) v.rendered_paleo = comps.map(c => (c && c.paleo) || '').join('');
+        prefixStat++;
+    };
+    let prefixStat = 0, joinStat = 0;
+    if (hebResult) for (const v of hebResult.surfaces.values()) onePrefix(v);
+    console.log(`  one subject prefix: ${prefixStat.toLocaleString()} HEB surfaces corrected (a second, unwritten subject; 𐤕 [Reflexive]; Niphal 𐤍 [Passive]); ${joinStat.toLocaleString()} endings cut in two read as one`);
     for (const v of surfaceMap.values()) relabel(v, false);
     if (hebResult) for (const v of hebResult.surfaces.values()) relabel(v, true);
+    // "YOU (F)" IN THE HEB EDITION: 𐤊 is written the same to a man and to a woman, and an HEB word took "(f)" from whichever BHS
+    // word it borrowed. "[You]" is true of both; "(f)" stays only where the verse's English names a woman or a city.
+    if (hebResult && _energicEnglishOf) {
+        const FEM = /\b(wom[ae]n|wife|wives|mother|daughters?|sister|widow|virgin|maid|maiden|handmaid|damsel|queen|lady|bride|mary|martha|elisabeth|elizabeth|sarah|sarai|rebekah|rebecca|rachel|leah|eve|hannah|anna|judith|esther|susanna|asenath|deborah|dinah|tamar|ruth|naomi|zuleika|babylon|jerusalem|zion|sion|city|tyre|chorazin|bethsaida|capernaum)\b/i;
+        const kOf = o => `${o.word_raw}\u0000${o.strongs}\u0000${o.pos}\u0000${o.morph}`, by = new Map(), all = new Set();
+        for (const v of hebResult.surfaces.values()) { all.add(kOf(v)); if (/prs=2fs/.test(v.morph || '') && /"prs-2fs"/.test(v.components_json || '')) by.set(kOf(v), v); }
+        let n = 0; const made = new Map();
+        for (const o of hebResult.occurrences) {
+            if (o.source !== 'HEB' || +o.book_id < 40) continue;
+            const v = by.get(kOf(o)); if (!v || !/𐤊$/u.test(letters(o.word_raw)) || FEM.test(_energicEnglishOf(o.book_id, o.chapter, o.verse) || '')) continue;
+            const morph = v.morph.replace('prs=2fs', 'prs=2ms') + '|you=any', k = kOf(o);
+            if (!made.has(k)) {
+                const comps = JSON.parse(v.components_json).map(c => c && c.css === 'prs-2fs' ? { ...c, css: 'prs-2ms', translation: String(c.translation || '').replace(/ \(f\)/, '') } : c);
+                const w = { ...v, morph, components_json: JSON.stringify(comps), count: 0 };
+                made.set(k, w); hebResult.surfaces.set(`you\u0000${k}`, w);
+            }
+            made.get(k).count++; o.morph = morph; n++;
+        }
+        const left = new Set(); for (const o of hebResult.occurrences) left.add(kOf(o));
+        for (const [k, v] of hebResult.surfaces) if (by.has(kOf(v)) && !left.has(kOf(v))) hebResult.surfaces.delete(k);
+        console.log(`  "you (f)" (HEB): ${n.toLocaleString()} words now "you" — nothing in the verse says a woman is spoken to`);
+    }
+    afterReadings = () => {   // run once the AI readings are in: they are HEB words too
+        if (!hebResult) return;
+        for (const v of hebResult.surfaces.values()) hebStem(v);
+        try { require('fs').writeFileSync(require('path').join(__dirname, 'heb-stem-review.txt'),
+            '# HEB-edition verbs whose stem (Passive / Causing) is not written and not certain: no chip added. count, word, SN, borrowed stem, stems of the same letters in the Masoretic text, chips\n' +
+            stemStat.rows.sort((a, b) => b[0] - a[0]).map(r => r.join('\t')).join('\n') + '\n'); } catch { }
+        console.log(`  stems with no letter (HEB): ${stemStat.chips.toLocaleString()} chips on ${stemStat.surfaces.toLocaleString()} surfaces; ${stemStat.open.toLocaleString()} words left open — server/heb-stem-review.txt`);
+    };
     try { require('fs').writeFileSync(require('path').join(__dirname, 'grammar-labels-kept.txt'),
         '# HEB-edition words whose chips disagree with the tags they borrowed: letter labels kept (word, SN, tags, chips)\n' + kept.join('\n') + '\n'); } catch { }
     console.log(`  labels from the tags: ${glStat.chips.toLocaleString()} chips on ${glStat.surfaces.toLocaleString()} surfaces; ` +
@@ -2976,6 +3126,7 @@ console.log(`  AI readings: ${aiStat.applied.toLocaleString()} words took their 
             (aiStat.refused ? `; ${aiStat.refused} chapter(s) REFUSED (see above)` : '') + (aiStat.aramaic ? `; ${aiStat.aramaic} refused: Aramaic number` : '') +
             (aiStat.wordMismatch ? `; ${aiStat.wordMismatch} skipped — the word in the text is no longer the word that was read (re-read those verses)` : ''));
 
+afterReadings();
 // "THE FROM" IS NEVER HEBREW (fieldy 2026-12-17, Rev 2:17 𐤄𐤌𐤒𐤁𐤋 "he who receives" read 𐤄 [the] + 𐤌 [from] + 𐤒𐤁𐤋): a 𐤌
 // right after the article is the word's own 𐤌 — a participle's [One who] on a verb (𐤄𐤌𐤔𐤋𐤇 "the one who sends"), a
 // noun's own letter on a noun (𐤄𐤌𐤋𐤁𐤅𐤔 "the clothing" — drawn with its root, no label). Letters never change.

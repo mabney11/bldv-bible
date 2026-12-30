@@ -5154,3 +5154,25 @@ fieldy (2 Esdras / 4 Ezra verse image): "i dont like the look of the cutoff of l
 verseCard.js `fitTitle`: the book name stops 28 px short of the 𐤌 sun (left or centred) — closer letters first, then a little smaller, then two
 lines (after the "/" of "A / B"). Names that fit are unchanged. The chapter image (chapterCard.js) uses it on one line.
 Checked in Chromium with the real fonts (portrait, square, wide); not on the live site.
+
+## NOTHING IS DROPPED: STEMS, FALSE PRONOUNS (2026-12-30)
+fieldy: "Nothing should be dropped -- that's supposed to be a fact in my app" / "fix all issues that may cause me to misread text".
+- grammar-labels.cjs `stemChips`: a verb stem no letter writes is a chip with NO letters: Niphal / Pual / passive Qal [Passive], Hiphil [Causing],
+  Hophal [Causing] + [Passive]. The Niphal's written 𐤄 is [Passive], not [Causing]. modform-lib keeps these chips, so the reading text says them.
+  Piel is not marked (it has no one English meaning).
+- `particlePronoun` / `notPronoun`: 𐤀𐤉𐤍𐤍𐤅 "he is not" is [Him] (Jeremiah 44:16 alone is [Us]: `WHERE`); the 𐤅 of names (𐤉𐤓𐤌𐤉𐤄𐤅), 𐤉𐤇𐤃𐤅 and
+  𐤉𐤔𐤕𐤇𐤅 is the word's own; of 𐤉𐤊𐤅 [Plural].
+- HEB edition: a stem is added only when the Masoretic words of the same letters + root agree (95%); the rest: server/heb-stem-review.txt.
+  A second, unwritten subject prefix (𐤕 + 𐤉 on one verb) is removed.
+Tested on a copy: full index build, the render steps and every gate; written letters unchanged in all 1.97 million words. Not on the live server.
+
+## "YOU (F)" SAID TO A MAN, "FROM US" FOR "FROM HIM" (2026-12-30)
+fieldy, 2 Kings 2:9 (Elijah to Elisha read "for [you f]"). The source tags had it wrong. Every OT pronoun ending (45,166) was compared with the
+ETCBC tagging of the same text: 619 places in server/lexicon/bhs-pronoun-fixes.json (448 "you (f)" -> "you", 133 𐤌𐤌𐤍𐤅 and verbs "us" -> "him").
+The builder reads a temporary corrected copy of tokens_bhs; corpus.db is not written. `suf=` = who the ending is, when the written letters
+(𐤍𐤅) belong to another tag.
+- HEB edition: "(f)" on 𐤊 stays only where the verse's English names a woman or a city. 𐤊 + 𐤌 "[Your] [Their]" is one ending 𐤊𐤌 (also 𐤊𐤍 𐤄𐤌 𐤄𐤍 𐤄𐤅);
+  𐤉 before another pronoun is [Plural] or the word's own letter, never "my".
+OPEN: tokens_bhs holds no pronoun letters, the parser writes them from the tag, so about 5,500 OT endings are shown shorter than written
+(𐤄𐤌 as 𐤌 2,164; 𐤍𐤉 as 𐤉 1,109; 𐤄𐤅 as 𐤅 1,047). Not changed: fieldy to decide.
+Tested on a copy (index build, render steps, every gate). Not on the live server.

@@ -35,7 +35,7 @@ main() {
   CO_M=$(stat -c %Y server/corpus.db)
   # the builder, the passes it loads, and the reading lists it bakes (2026-12-25: a fix in heb-not-aramaic.cjs looked "current")
   BS_M=$(stat -c %Y server/build-surface-index.js server/heb-*.cjs server/heb-align.js server/grammar-labels.cjs \
-    server/lexicon/heb-*.json server/lexicon/heb-ai-readings/*.json 2>/dev/null | sort -n | tail -1)
+    server/lexicon/heb-*.json server/lexicon/bhs-*.json server/lexicon/heb-ai-readings/*.json 2>/dev/null | sort -n | tail -1)
   # Divine titles (gold chips + Divine Titles tab) are baked into the same file;
   # a newer title list / matcher only needs that quick re-bake, not the full one.
   DT_M=$(stat -c %Y server/lexicon/divine-titles.json server/divine-titles.js server/build-divine-titles.js 2>/dev/null | sort -n | tail -1)
